@@ -107,6 +107,11 @@ No real bank data is included. All examples are synthetic.
 | `docs/06-architecture.md` | System design: ingestion → proof engine → public dashboard |
 | `docs/07-threat-model-and-limits.md` | What it can and cannot prove; attack surface |
 | `docs/08-glossary.md` | Terms for non-specialists |
+| `docs/09-theoretical-foundations.md` | The real problem, with real citations (Basel, Diamond–Dybvig, Lehman, SVB, IMF cyber) |
+| `docs/10-pix-and-money-aggregates-brazil.md` | Pix, M1–M4, and who creates money in Brazil — stock vs flow |
+| `docs/11-cybersecurity.md` | Cyber risk as solvency risk; hardening the proof system itself |
+| `docs/research/` | Hourly research rounds — one topic per round, with sources checked |
+| `CALL.md` / `CHAMADO.md` | The call for contributors — accountants, auditors, mathematicians, bank engineers |
 | `formal/` | Lean sketch of the core invariants (to be completed) |
 | `spec/` | Machine-readable schemas and API sketch |
 | `src/bankproof/` | Reference implementation (Python, v0.1) |
