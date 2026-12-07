@@ -1,0 +1,154 @@
+# BankProof
+
+**Formally verifiable, real-time proof of bank solvency.**
+
+> Fractional-reserve banking is lawful in every country in the world.
+> Banks have nevertheless failed — and committed accounting fraud — throughout
+> economic history. The problem is not fractional reserve itself. The problem
+> is that solvency is asserted in a PDF, months late, and verified by a
+> handful of people behind closed doors.
+>
+> Bitcoin solved a narrower version of this problem in public: it is
+> pseudonymous, yet anyone can verify the total issued, the maximum
+> emission, and every movement. BankProof asks the same question for banks:
+> **can a bank prove, continuously and in public, that its numbers add up?**
+
+BankProof is an open, public project to build software that:
+
+1. **Formalises** the accounting invariants of a bank the way Lean
+   formalises mathematics — as machine-checkable statements, not prose.
+2. **Verifies** Basel III / Basel IV capital, liquidity and leverage
+   requirements continuously, from the same data, in public.
+3. **Publishes** aggregated, privacy-preserving values in real time —
+   for shareholders, depositors and supervisors — without publishing
+   any individual depositor's data.
+4. **Lets anyone re-run the proof** — auditors, accountants,
+   mathematicians, regulators, journalists, depositors.
+
+This repository is the starting point: the vision, the formal model,
+the Basel mapping, the threat model, and a small working prototype.
+It is not a bank, not a regulator, and not a promise that any bank
+is solvent. It is a tool to make that claim checkable.
+
+🇧🇷 Versão em português: [README.pt-BR.md](README.pt-BR.md)
+
+## The central idea, in one paragraph
+
+A bank's balance sheet must always satisfy `Assets = Liabilities + Equity`.
+Capital is not a vibe — it is a ratio: Common Equity Tier 1 (CET1) over
+risk-weighted assets, with floors set by Basel. Liquidity is not a vibe
+either: the Liquidity Coverage Ratio (LCR) and the Net Stable Funding
+Ratio (NSFR) are arithmetic. If those statements are written as formal
+invariants, fed with attested, timestamped data, and published with
+cryptographic commitments (Merkle sum trees for liabilities, signed
+attestations for assets), then solvency stops being a claim and becomes
+a proof that anyone can verify — and a failure to prove becomes visible
+immediately, not in the next quarterly report.
+
+## What BankProof is — and is not
+
+| It is | It is not |
+|---|---|
+| A public specification + reference implementation | A bank, a CBDC, or a new currency |
+| A proof system for *reported* numbers | A guarantee that reported numbers are true |
+| Privacy-preserving aggregation (no individual depositors published) | A leak of customer data |
+| Compatible with fractional-reserve banking | A proposal to abolish fractional reserve |
+| A tool for auditors, supervisors and the public | A replacement for auditors or supervisors |
+
+The honest limit matters: software can prove that *reported* assets,
+liabilities and risk weights satisfy the rules. It cannot prove that a
+bank did not lie at the data-entry door. That is why the design pairs
+formal verification with independent attestation, sampling, reconciliation
+against payment systems, and legal liability for false attestation.
+See [docs/07-threat-model-and-limits.md](docs/07-threat-model-and-limits.md).
+
+## Quick start (prototype, v0.1)
+
+```bash
+python -m pytest tests/ -q
+python -m bankproof.demo
+```
+
+The prototype computes, from a synthetic bank balance sheet:
+
+- CET1 / Tier 1 / Total capital ratios and the leverage ratio
+- LCR and NSFR (simplified)
+- A Merkle sum tree over liabilities, with an inclusion proof for one
+  (pseudonymised) account — proving the total without revealing others
+- A pass/fail verdict against Basel III minima, with every input shown
+
+```text
+[PASS] balance-sheet identity  A = L + E 0.00
+[PASS] CET1 / RWA                       12.40%   (minimum 4.50%)
+[PASS] Tier 1 / RWA                     13.60%   (minimum 6.00%)
+[PASS] Total capital / RWA              15.60%   (minimum 8.00%)
+[PASS] Leverage  Tier 1 / exposure      6.10%    (minimum 3.00%)
+[PASS] LCR  HQLA / outflows (30d)       128.00%  (minimum 100.00%)
+[PASS] NSFR  ASF / RSF                  108.97%  (minimum 100.00%)
+
+Verdict: PASS — all invariants hold on the REPORTED data
+
+Liabilities proven: $920,000,000 over 12,400 accounts
+Merkle root: d28d711a4deaa0b0441820353b1493904b03023075a70296d19a52e21b780da9
+Committed total == published liabilities: True
+```
+
+No real bank data is included. All examples are synthetic.
+
+## Repository map
+
+| Path | What it is |
+|---|---|
+| `docs/01-vision.md` | Why this exists; fractional reserve, bank failures, the Bitcoin parallel |
+| `docs/02-formal-model.md` | The invariants, in Lean-style formal statements |
+| `docs/03-basel-iii-mapping.md` | Basel III/IV rules mapped to checkable formulas |
+| `docs/04-proof-of-liabilities.md` | Merkle sum trees, inclusion proofs, privacy |
+| `docs/05-proof-of-assets.md` | Asset attestation, valuation, haircuts, encumbrance |
+| `docs/06-architecture.md` | System design: ingestion → proof engine → public dashboard |
+| `docs/07-threat-model-and-limits.md` | What it can and cannot prove; attack surface |
+| `docs/08-glossary.md` | Terms for non-specialists |
+| `formal/` | Lean sketch of the core invariants (to be completed) |
+| `spec/` | Machine-readable schemas and API sketch |
+| `src/bankproof/` | Reference implementation (Python, v0.1) |
+| `examples/` | A synthetic bank, end to end |
+
+## Who this is for
+
+- **Accountants and auditors** — to define what "adds up" means, precisely.
+- **Mathematicians and formal-methods people** — to turn those definitions
+  into machine-checked proofs (Lean and beyond).
+- **Bank engineers and supervisors** — to say what data can actually be
+  attested, and how often, without breaking the bank.
+- **Depositors, shareholders, journalists** — to demand the proof, and
+  to verify it themselves.
+
+No background in all four fields is expected of anyone. Start with the
+glossary, then the vision, then the piece closest to your field.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Good first contributions:
+correct a Basel formula, tighten a definition, add a test, translate
+a doc, or challenge an assumption in the threat model — politely,
+with a reference.
+
+## Licence — maximally open
+
+MIT Licence — see [LICENSE](LICENSE). Use it, copy it, modify it,
+sell it, build a business on it. The only condition is keeping the
+licence notice. Documentation in this repository is likewise released
+under CC0 (public domain) unless a file says otherwise, so the
+specification itself can never be locked up.
+
+## Status
+
+**v0.1 — specification + prototype.** Nothing here is production
+software, and nothing here should be used to judge a real bank yet.
+The roadmap is in [ROADMAP.md](ROADMAP.md).
+
+## Origin
+
+Proposed by Álesson (ScorpionCodeBr) on 6 December 2026, as a public,
+open project: a world banking system that is more solid, credible
+and auditable in real time — starting from the observation that
+Bitcoin already proves its supply in public, while banks do not.

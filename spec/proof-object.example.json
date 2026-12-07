@@ -1,0 +1,23 @@
+{
+  "bank": "Synthetic Bank S.A. (EXAMPLE - NOT A REAL BANK)",
+  "timestamp": "2026-12-06T23:00:00-03:00",
+  "currency": "USD",
+  "assets_total": 1000000000,
+  "liabilities_total": 920000000,
+  "equity_total": 80000000,
+  "cet1": 62000000,
+  "tier1": 68000000,
+  "total_capital": 78000000,
+  "rwa": 500000000,
+  "total_exposure": 1115000000,
+  "hqla": 320000000,
+  "net_cash_outflows_30d": 250000000,
+  "available_stable_funding": 850000000,
+  "required_stable_funding": 780000000,
+  "liabilities_merkle_root": "see output of python -m bankproof.demo",
+  "liabilities_total_committed": 920000000,
+  "liabilities_leaf_count": 12400,
+  "previous_snapshot_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "verdict": "PASS",
+  "notes": "Synthetic example only. All figures invented for demonstration."
+}

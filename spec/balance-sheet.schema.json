@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ScorpionCodeBr/bank-proof/spec/balance-sheet.schema.json",
+  "title": "BankProof balance-sheet snapshot (v0.1, synthetic-data only)",
+  "type": "object",
+  "required": ["bank", "timestamp", "currency", "assets_total", "liabilities_total",
+               "equity_total", "cet1", "tier1", "total_capital", "rwa",
+               "total_exposure", "hqla", "net_cash_outflows_30d",
+               "available_stable_funding", "required_stable_funding",
+               "liabilities_merkle_root", "liabilities_total_committed",
+               "liabilities_leaf_count"],
+  "properties": {
+    "bank": {"type": "string", "description": "Pseudonym or legal name of the reporting institution"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "assets_total": {"type": "number", "minimum": 0},
+    "liabilities_total": {"type": "number", "minimum": 0},
+    "equity_total": {"type": "number"},
+    "cet1": {"type": "number", "minimum": 0},
+    "tier1": {"type": "number", "minimum": 0},
+    "total_capital": {"type": "number", "minimum": 0},
+    "rwa": {"type": "number", "minimum": 0},
+    "total_exposure": {"type": "number", "minimum": 0},
+    "hqla": {"type": "number", "minimum": 0},
+    "net_cash_outflows_30d": {"type": "number", "minimum": 0},
+    "available_stable_funding": {"type": "number", "minimum": 0},
+    "required_stable_funding": {"type": "number", "minimum": 0},
+    "liabilities_merkle_root": {"type": "string", "description": "Hex SHA-256 root of the Merkle sum tree over liabilities"},
+    "liabilities_total_committed": {"type": "number", "minimum": 0},
+    "liabilities_leaf_count": {"type": "integer", "minimum": 0}
+  }
+}
