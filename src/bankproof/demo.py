@@ -1,8 +1,30 @@
 """Demo: verify a synthetic bank end to end. Run: python -m bankproof.demo"""
 import json
+import random
 from pathlib import Path
 from .ratios import Snapshot, check_snapshot, verdict
 from .merkle import MerkleSumTree
+
+
+def _generate_balances(total: int = 920_000_000, n: int = 12_400, seed: int = 42) -> dict[str, int]:
+    """Deterministic synthetic accounts summing exactly to `total`."""
+    random.seed(seed)
+    weights = [random.random() + 0.1 for _ in range(n)]
+    s = sum(weights)
+    balances: dict[str, int] = {}
+    acc = 0
+    for i, w in enumerate(weights):
+        v = int(total * w / s) if i < n - 1 else total - acc
+        balances[f"acct-{i:05d}"] = v
+        acc += v
+    return balances
+
+
+def load_balances() -> dict[str, int]:
+    path = Path(__file__).resolve().parents[2] / "examples" / "synthetic_liabilities.json"
+    if path.exists():
+        return {k: int(v) for k, v in json.loads(path.read_text()).items()}
+    return _generate_balances()
 
 SYNTHETIC = Snapshot(
     assets_total=1_000_000_000, liabilities_total=920_000_000, equity_total=80_000_000,
@@ -21,8 +43,7 @@ def main() -> None:
         print(f"[{mark}] {c.name:<32} {val}   (minimum {c.minimum:.2%})" if c.value is not None else f"[{mark}] {c.name}")
     print(f"\nVerdict: {verdict(checks)} — all invariants hold on the REPORTED data\n")
     # Liabilities: 12,400 synthetic accounts summing to the published total.
-    path = Path(__file__).resolve().parents[2] / "examples" / "synthetic_liabilities.json"
-    balances = {k: int(v) for k, v in json.loads(path.read_text()).items()}
+    balances = load_balances()
     tree = MerkleSumTree(balances)
     print(f"Liabilities proven: ${tree.total:,} over {len(balances):,} accounts")
     print(f"Merkle root: {tree.root_hex}")
