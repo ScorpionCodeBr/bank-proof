@@ -1,44 +1,85 @@
-# Roadmap
+# Roadmap — from specification to a bank-usable system
 
-## v0.1 — Specification + prototype (now, Dec 2026)
+## v0.1 — Specification + prototype (done, Dec 2026)
 
 - [x] Vision, formal model, Basel III mapping, threat model
 - [x] Proof-of-liabilities (Merkle sum tree) and proof-of-assets design
 - [x] Python reference implementation on synthetic data, with tests
 - [x] MIT licence (code) + CC0 (docs)
+- [x] Theoretical foundations with real citations (`docs/09`)
+- [x] Pix and Brazilian money aggregates M1–M4 (`docs/10`)
+- [x] Cybersecurity of banks and of the proof system (`docs/11`)
+- [x] Call for contributors (`CALL.md` / `CHAMADO.md`)
+- [x] Hourly research rounds: one topic per hour, logged in
+      `docs/research/`, feeding the documentation
 
-## v0.2 — Make the proof checkable by strangers
+## v0.2 — Make the proof checkable by strangers (next)
 
 - Lean formalisation of invariants 1–10 (core first: identity,
-  CET1, leverage, LCR).
-- Second implementation (Rust or Go) to cross-check the Python one.
-- Machine-readable schemas validated in CI; proof-object examples.
+  CET1, leverage, LCR). Prior work on formal accounting
+  invariants to be surveyed in the research rounds.
+- Second implementation (Rust or Go) to cross-check the Python
+  one — same input, same output, same hashes; disagreement is
+  a bug, publicly.
+- Machine-readable schemas validated in CI; proof-object
+  examples; reproducible builds; pinned dependencies.
 - A static demo dashboard on synthetic data.
+- **Cybersecurity hardening (v0.2 gate):** no secrets in repo,
+  HSM-based signing design, multi-signature publication,
+  key-rotation schedule, revocation list, third-party register
+  (DORA-style), incident-response runbook. No pilot without this.
+- **Research:** proof-of-reserves practice 2023–2026 (Kraken,
+  Binance zk-SNARK, OKX zk-STARK); zero-knowledge liabilities.
 
 ## v0.3 — Pilot with a cooperative institution
 
 - One small bank, credit union or fintech publishes daily proof
-  objects on synthetic-then-real aggregated data, with an auditor.
+  objects on synthetic-then-real aggregated data, with an
+  independent auditor.
 - Independent verifiers (at least two, unaffiliated) re-run proofs.
-- Publish what broke: mapping problems, data gaps, attestation delays.
+- **Brazilian pilot track:** a Brazilian institution first —
+  Pix-settled demand deposits are the liabilities to prove,
+  reconciled daily against SPI settlement and against the
+  bank's share of M1. Publish the reconciliation, including
+  what did *not* reconcile.
+- Publish what broke: mapping problems, data gaps, attestation
+  delays, cyber incidents and how they were handled.
+- Depositor inclusion-proof flow tested with real (volunteer)
+  depositors in the pilot bank's app.
 
 ## v1.0 — A standard others can adopt
 
-- Stable proof-object format (v1), versioned.
-- Supervisor-facing report: same proof, regulator's view.
-- Depositor inclusion-proof flow in a real banking app (pilot).
+- Stable proof-object format (v1), versioned, with a
+  supervisor-facing report: same proof, regulator's view
+  (Pillar 3, continuous).
+- **Real-time money aggregates:** a participating banking
+  system publishes a daily, verifiable M1 proxy — proven
+  demand deposits per bank, summed — alongside the BCB's
+  monthly M1–M4, so the market can see stock and flow together.
+- Cross-bank comparison dashboard (same rules, same format).
 - Multilingual docs (PT-BR, ES, FR at minimum).
+- Formal engagement with the Basel Committee / national
+  supervisors (including the BCB) on continuous Pillar 3
+  disclosure.
 
 ## Beyond v1.0
 
-- Cross-bank comparison dashboard (same rules, same format).
-- Anchoring snapshot hashes in a public ledger (optional).
+- Anchoring snapshot hashes in a public ledger (optional,
+  to make silent rewriting detectable even under collusion).
 - Zero-knowledge variants for finer-grained disclosure without
   revealing individual positions.
-- Formal engagement with the Basel Committee / national supervisors
-  on continuous Pillar 3 disclosure.
+- Tokenised deposits / Drex: proof objects covering tokenised
+  real deposits, once the BCB's Drex pilot defines the form.
+- Post-quantum signatures for proof objects (ML-DSA / SLH-DSA
+  migration planned before it is urgent).
+- Cyber-resilience scoring in the dashboard: a third state
+  between PASS and FAIL — "cannot publish (attack/outage),
+  with evidence" — so the market can tell an attack from
+  a cover-up.
 
 ## Non-goals (will not be added)
 
-- Abolishing fractional reserve; issuing a currency; holding
-  customer funds; replacing auditors, supervisors or the law.
+- Abolishing fractional reserve; issuing a currency (including
+  "Pix money" — Pix is a payment rail, not a currency);
+  holding customer funds; replacing auditors, supervisors
+  or the law.
