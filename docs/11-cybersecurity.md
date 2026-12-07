@@ -144,10 +144,19 @@ mensal (fev/2021–out/2026, 69 meses, coleta direta do BCB):
 
 **O índice nunca ficou abaixo do mínimo normativo em nenhum
 mês da série.** A queda de out–dez/2025 para ~99,98% indica
-um evento de indisponibilidade naquele trimestre, mas a causa
-**não foi verificada neste round**: o endpoint de eventos do
-BCB só retém os últimos 3 meses. Nos últimos 3 meses, houve
-uma única interrupção registrada: **22/08/2026, 23h44–23h55,
+um evento de indisponibilidade naquele trimestre. Segunda
+volta (dez/2026, ver §10.12 do
+`docs/10-pix-and-money-aggregates-brazil.md`): o índice é
+apurado sobre os últimos três meses e set/2025 foi 100% — o
+evento está em **outubro de 2025** e a sua duração implícita é
+de **~25 minutos** (0,01862% de uma janela de 92 dias; as três
+janelas de out, nov e dez/2025 implicam exactamente o mesmo
+valor; o método foi validado contra o evento conhecido de
+22/08/2026, 10m55s, que reproduz o índice de out/2026). A
+**causa** continua sem verificação: o endpoint de eventos do
+BCB só retém os últimos 3 meses e o Relatório Anual do SPI
+2025 não a nomeia. Nos últimos 3 meses, houve uma única
+interrupção registrada: **22/08/2026, 23h44–23h55,
 10m55s** — ela explica os índices de set–out/2026 (~99,991%).
 
 O acordo de nível de serviço (ANS) de tempo, definido no item
@@ -167,7 +176,10 @@ disponibilidade média de 99,98%.
   dez/2025 (+24,32% vs dez/2024); **R$ 29,61 trilhões**
   liquidados em 2025; mais de **R$ 80,33 trilhões** desde o
   lançamento. O maior Pix unitário já liquidado foi de
-  **R$ 3,5 bilhões**.
+  **R$ 3,5 bilhões**. Nov/2026 (série diária do SPI, coletada
+  em 07/12/2026): **7,28 bilhões** de Pix interbancários
+  (+12,6% vs nov/2025); jan–nov/2026 soma 76,30 bilhões, contra
+  64,22 bilhões em jan–nov/2025 (+18,8%).
 - Tíquete médio em dez/2025: **R$ 443,29**; metade das
   transações abaixo de R$ 36; 90% abaixo de R$ 400; 99% abaixo
   de R$ 3.900 — o SPI é um sistema de varejo.

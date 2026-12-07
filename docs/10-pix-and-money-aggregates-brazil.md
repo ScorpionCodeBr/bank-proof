@@ -152,7 +152,12 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   contested transactions per 100k, and what they imply for
   the proof's fraud layer. **Respondido: §10.9** (série mensal
   do BCB, jan/2022–out/2026, coletada em 07/12/2026; log em
-  `docs/research/2026-12-07-round-03.md`).
+  `docs/research/2026-12-07-round-03.md`). **Segunda volta:
+  §10.12** (dez/2026 — nenhum mês novo; denominador do "por
+  100 mil" resolvido para os 58 meses; revisões da série;
+  queda de disponibilidade de out–dez/2025 quantificada em
+  ~25 minutos; Manual v7.4 e agenda 2027; log em
+  `docs/research/2026-12-07-round-14.md`).
 - BCB cybersecurity regulation for Pix participants and the
   SPI's availability record (see `docs/11-cybersecurity.md`
   §11.5 — série mensal de disponibilidade fev/2021–out/2026,
@@ -691,3 +696,209 @@ divergência fica em aberto para uma próxima ronda.
   (fonte secundária; diverge do SGS — ver acima). Eulerpool,
   "Money Supply M1 of Brazil" (mesma fonte TE): jul/2026
   644,05 bi; ago/2026 652,9 bi (coincidem com o SGS).
+
+## 10.12 Segunda volta MED/SPI (dez/2026): denominador resolvido, revisões e a queda de disponibilidade de out–dez/2025 quantificada
+
+Fonte primária: Banco Central do Brasil, séries de dados
+abertos (Olinda), coletadas diretamente da API do BCB em
+07/12/2026 — `EstatisticasFraudesPix` (58 meses, jan/2022–
+out/2026), `PixDisponibilidadeSPI` e `PixInterrupcaoSPI`
+(serviço SPI) e `PixLiquidadosAtual` (série diária de Pix
+liquidados no SPI, 03/11/2020–06/12/2026, 2.225 dias). Log
+completo: `docs/research/2026-12-07-round-14.md`. Arquivos
+brutos em `hidden_files/` (goal workspace).
+
+### Nenhum mês novo — e a série foi revisada
+
+Onze horas depois da coleta da ronda 03 (00:37 do mesmo dia),
+nem o MED nem a disponibilidade do SPI ganharam um mês novo:
+a última observação continua a ser **outubro de 2026**. A
+série do MED é publicada com ~30 dias de defasagem, por isso
+os dados de novembro de 2026 só são esperados para o fim de
+dezembro. O que mudou foi a própria série: o BCB revisou
+ligeiramente os valores já publicados. Contestados de
+jan–out/2026: **31.665.306** (eram 31.665.310 na coleta da
+ronda 03, −4 casos: jan/2026 −1, mar/2026 −1, mai/2026 −2);
+as contagens de usuários e chaves com marcações de fraude
+foram revistas para baixo em 21 meses (maior revisão:
+dez/2024, usuários 115.178 → 115.091 e chaves 126.741 →
+126.619). As contestações aceitas (2.876.398 em jan–out/2026)
+e **todos os valores em reais não mudaram**; nenhum número
+publicado no §10.9 precisa de correção — as revisões ficam
+abaixo da precisão publicada. A série do MED é um retrato
+vivo, não uma tabela congelada: quem a espelhar num painel
+tem de voltar a buscá-la, não de copiar os números uma vez.
+
+### O denominador do "por 100 mil" — resolvido para os 58 meses
+
+A ronda 03 tinha confirmado só para dez/2025 que o campo
+`Qtdecontestacoesaceitasacada100mil` é calculado sobre os Pix
+**interbancários** liquidados no SPI. Nesta ronda, o
+denominador implícito de cada mês (aceitas ÷ taxa × 100.000)
+foi comparado com a soma mensal dos Pix liquidados no SPI
+(série diária `PixLiquidadosAtual`): nos **58 meses** a razão
+fica entre **0,9999 e 1,0001** — o desvio é exactamente o
+arredondamento do campo publicado a 3 casas decimais. O
+denominador é, em todos os meses, o Pix interbancário
+liquidado no SPI, e não o total do arranjo. Confirmações
+laterais da mesma série diária: dez/2025 soma 7.098.633.064
+Pix (os "7,10 bi" do Relatório Anual do SPI 2025) e o dia de
+pico de 2025 é 05/12/2025, com 313.339.828 Pix (os "313,34
+mi" do relatório).
+
+### Novembro de 2026: o volume já é conhecido
+
+A série diária vai até 06/12/2026, por isso novembro de 2026
+já está completo mesmo antes da divulgação mensal: foram
+**7.278.057.906** Pix interbancários liquidados em nov/2026,
+**+12,6%** face a nov/2025 (6.460.898.392). Jan–nov/2026 soma
+76,30 bilhões, contra 64,22 bilhões em jan–nov/2025
+(**+18,8%**). O índice de disponibilidade de nov/2026 ainda
+não foi publicado; a série de disponibilidade continua a
+terminar em out/2026 (99,99176%).
+
+### A queda de disponibilidade de out–dez/2025: ~25 minutos em outubro de 2025
+
+O índice de disponibilidade é apurado sobre os **últimos três
+meses** (Relatório Anual do SPI 2024, cap. 4): set/2025 foi
+100,00000% e out/2025 caiu para 99,98138%, mantendo-se em
+~99,981% em nov e dez/2025. Como a janela de setembro não
+contém outubro, o evento está em **outubro de 2025** — e o
+índice permite estimar-lhe a duração: 0,01862% de uma janela
+de 92 dias são **24,7 minutos**, e as três janelas (ago–out,
+set–nov, out–dez) implicam exactamente o mesmo valor, o que
+é compatível com um único evento (ou soma de eventos) de
+~25 minutos em outubro de 2025. Validação do método: o evento
+conhecido de 22/08/2026 (10m55s) reproduz o índice de
+out/2026 (99,99176% → 10,9 minutos implícitos). A **causa**
+do evento de outubro de 2025 continua sem verificação: o
+endpoint de eventos do BCB só retém 3 meses e o Relatório
+Anual do SPI 2025 não a nomeia. O que esta ronda resolve é a
+magnitude e o mês; a causa fica em aberto.
+
+### O que muda em 2027: Manual v7.4 (IN BCB 774) e a agenda do Fórum Pix
+
+O BCB publicou em **03/09/2026** a versão 7.4 do *Manual de
+Requisitos Mínimos para a Experiência do Usuário do Pix*, com
+vigência a partir de **01/03/2027** (Instrução Normativa BCB
+nº 774, que revoga a IN BCB nº 689 e aposenta a versão 7.3;
+o manual é parte integrante do Regulamento do Pix). O que
+muda, segundo o texto do BCB e a cobertura convergente (G1,
+03/09/2026; InfoDinheiro; The Payments Corner):
+
+- **Comprovantes só com finalidade transacional** — proibidas
+  propaganda, publicidade, ofertas comerciais, hiperlinks e
+  qualquer conteúdo alheio à identificação, execução ou
+  registro da transação, em tela, PDF, imagem e papel.
+- **Jornada de contestação reformulada** — situações descritas
+  em linguagem cotidiana para identificar o tipo de golpe,
+  campos para relatar o contexto e possibilidade de anexar
+  documentos e comprovantes; orientação para os casos que não
+  se enquadram no MED.
+- **Contatos favoritos** — a instituição passa a guardar a
+  chave Pix efetivamente usada e a alertar o usuário quando a
+  identificação do recebedor associada àquela chave mudar.
+- **Comunicação sobre marcações de suspeita de fraude** — o
+  usuário deve ser informado quando a transação for bloqueada
+  por suspeita fundada de fraude e quando a rejeição de um
+  registro de chave decorrer de marcação de fraude.
+
+Correcção importante: **o MED não foi reformado em setembro
+de 2026** — a reforma do mecanismo foi o MED 2.0 (Resolução
+BCB nº 493/2025, obrigatório desde 02/02/2026). As regras
+gerais do MED não mudam com a v7.4: 80 dias para contestar e
+até 11 dias para a instituição responder; a devolução continua
+a depender de saldo e da validação da fraude. Na 29ª Reunião
+Plenária do Fórum Pix (26/11/2026), o BCB apresentou a agenda
+de 2027: indicadores de probabilidade de fraude, melhorias no
+Pix Automático, medidas contra mensagens ofensivas, gestão de
+chaves, critérios para bloqueios preventivos e uma ferramenta
+para facilitar a recuperação de valores enviados por engano. A
+Resolução BCB nº 587, de 18/09/2026, estabeleceu o Pix
+Automático a partir de contas-salário, com entrada em vigor
+prevista para 01/07/2027.
+
+### Leituras de mercado da mesma série (checagem cruzada)
+
+- **Silverguard (2026), 4ª edição da pesquisa *Golpes com
+  Pix***, via NC News, 07/12/2026: 31,7 milhões de pedidos
+  MED em jan–out/2026, contra 15 milhões no mesmo período de
+  2025; cerca de 80% dos processos abertos são legítimos
+  (diretora-executiva Márcia Netto); a parcela de entrevistados
+  que nunca tinha ouvido falar do MED caiu de 68% (2024) para
+  44% (2026); prejuízo médio nos casos aceitos de R$ 2.270 no
+  1º sem/2026, com projeção de R$ 2.278 para o ano (+15% face
+  aos R$ 1.975 de 2025). O valor médio calculado nesta ronda
+  para jan–out/2026 é R$ 2.256 — consistente com o da
+  Silverguard.
+- **O Povo+ (jul/2026)**, compilação dos dados abertos do BCB:
+  de jan/2022 a abr/2026, "pelo menos R$ 24,52 bilhões" em
+  fraudes e 8,9% devolvidos. Nesta ronda, a soma directa da
+  série dá **R$ 24,49 bilhões** aceitos e R$ 2,21 bilhões
+  devolvidos (**9,0%**) — diferença de 0,1%, compatível com
+  as revisões da série entre julho e dezembro.
+- **ecarts.com.br (05/12/2026)**: compilação da mesma série
+  com 31.665.351 contestados em jan–out/2026 — 41 casos acima
+  da coleta da ronda 03 e 45 acima da coleta desta ronda:
+  confirma que compilações secundárias herdam o retrato do
+  dia em que foram feitas.
+- Totais do período inteiro re-verificados nesta ronda
+  (jan/2022–out/2026): R$ 28,32 bilhões aceitos como fraude,
+  R$ 2,67 bilhões devolvidos — **9,4%**, sem alteração face
+  ao §10.9.
+
+### Leituras para o projeto
+
+- **O denominador certo é o Pix interbancário.** A taxa de
+  fraude por 100 mil é calculada sobre o que o SPI liquida;
+  qualquer monitor de fraude do BankProof deve usar o mesmo
+  denominador, e não o total do arranjo.
+- **A série do MED é revisada — o painel tem de re-buscar.**
+  Revisões de 1 a 4 casos por mês e de dezenas de marcações
+  são o comportamento normal da série; um painel que congela
+  os números herda erros pequenos que se acumulam.
+- **O índice de disponibilidade comprime um evento num
+  trimestre.** Um evento de ~25 minutos deixa o índice em
+  ~99,98% durante três meses. Uma métrica de lacunas de
+  publicação da prova desenhada sobre janela móvel tem o
+  mesmo comportamento — e deve ser lida assim, não como três
+  meses de instabilidade.
+- **A contestação de 2027 traz prova estruturada.** A partir
+  de março de 2027, o pedido de devolução chega aos bancos
+  com tipo de golpe identificado, contexto e anexos — a camada
+  de disputa do BankProof deve esperar evidência estruturada
+  de fraude, e não texto livre.
+- **Escala sem explosão de fraude confirmada.** Nov/2026
+  cresceu 12,6% em volume face a nov/2025, enquanto as
+  contestações aceitas por 100 mil Pix caíram de 5,59 (2025)
+  para 4,18 (2026): o trilho cresce e a fraude confirmada por
+  unidade transacionada diminui.
+
+### Referências desta seção
+
+- Banco Central do Brasil, Olinda — `EstatisticasFraudesPix`
+  (58 meses, coleta direta em 07/12/2026);
+  `PixDisponibilidadeSPI` e `PixInterrupcaoSPI` (serviço SPI);
+  `PixLiquidadosAtual` (série diária, 03/11/2020–06/12/2026).
+- Banco Central do Brasil (2026), *Relatório Anual do SPI
+  2025*, 5ª edição; *Relatório Anual do SPI 2024* (índice
+  sobre os últimos três meses, cap. 4).
+- Banco Central do Brasil (set/2026), *Manual de Requisitos
+  Mínimos para a Experiência do Usuário do Pix*, versão 7.4
+  (vigência 01/03/2027); Instrução Normativa BCB nº 774/2026
+  (revoga a IN BCB nº 689/2025).
+- Banco Central do Brasil, Resolução nº 587, de 18/09/2026
+  (Pix Automático em contas-salário, a partir de 01/07/2027).
+- Silverguard (2026), 4ª edição da pesquisa *Golpes com
+  Pix*, via NC News, 07/12/2026.
+- O Povo+ (jul/2026), levantamento a partir dos dados
+  abertos do BCB (jan/2022–abr/2026).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados".
+- G1 (03/09/2026), via blog The Gin Flavors — divulgação da
+  versão 7.4 do manual.
+- The Payments Corner, "The Regulator Writes the Screen" —
+  IN 774 revoga a IN 689; o MED não foi reformado em setembro
+  de 2026.
+- blog Plano na Web, "Pix em 2027" — 29ª Reunião Plenária do
+  Fórum Pix, 26/11/2026.
