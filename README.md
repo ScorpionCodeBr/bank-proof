@@ -1,6 +1,13 @@
 # BankProof
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/ScorpionCodeBr/bank-proof.svg)](https://github.com/ScorpionCodeBr/bank-proof/stargazers)
+
 **Formally verifiable, real-time proof of bank solvency.**
+
+Banks assert solvency in a PDF, months late, behind closed doors.
+BankProof turns that claim into a proof anyone can re-run — in public,
+in real time, from the same reported numbers.
 
 > Fractional-reserve banking is lawful in every country in the world.
 > Banks have nevertheless failed — and committed accounting fraud — throughout
@@ -75,10 +82,20 @@ part. A paper stating the same theorems is in [`paper/`](paper/).
 
 ## Quick start (prototype, v0.1)
 
+Under 5 minutes, no accounts, no real bank data — everything is synthetic.
+
 ```bash
+git clone https://github.com/ScorpionCodeBr/bank-proof.git
+cd bank-proof
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e . pytest
 python -m pytest tests/ -q
 python -m bankproof.demo
 ```
+
+Python 3.10+ required. To check the Lean challenge instead, install
+Lean 4.15.0 and run `lean formal/BankProofChallenge.lean` — see
+[CHALLENGE.md](CHALLENGE.md).
 
 The prototype computes, from a synthetic bank balance sheet:
 
@@ -89,19 +106,22 @@ The prototype computes, from a synthetic bank balance sheet:
 - A pass/fail verdict against Basel III minima, with every input shown
 
 ```text
-[PASS] balance-sheet identity  A = L + E 0.00
+BankProof v0.1 — synthetic demo (NOT a real bank)
+
+[PASS] balance-sheet identity  A = L + E 0.00   (minimum 0.00%)
 [PASS] CET1 / RWA                       12.40%   (minimum 4.50%)
 [PASS] Tier 1 / RWA                     13.60%   (minimum 6.00%)
 [PASS] Total capital / RWA              15.60%   (minimum 8.00%)
-[PASS] Leverage  Tier 1 / exposure      6.10%    (minimum 3.00%)
-[PASS] LCR  HQLA / outflows (30d)       128.00%  (minimum 100.00%)
-[PASS] NSFR  ASF / RSF                  108.97%  (minimum 100.00%)
+[PASS] Leverage  Tier 1 / exposure      6.10%   (minimum 3.00%)
+[PASS] LCR  HQLA / outflows (30d)       128.00%   (minimum 100.00%)
+[PASS] NSFR  ASF / RSF                  108.97%   (minimum 100.00%)
 
 Verdict: PASS — all invariants hold on the REPORTED data
 
 Liabilities proven: $920,000,000 over 12,400 accounts
 Merkle root: d28d711a4deaa0b0441820353b1493904b03023075a70296d19a52e21b780da9
 Committed total == published liabilities: True
+Inclusion proof for account acct-00000: 14 sibling hashes
 ```
 
 No real bank data is included. All examples are synthetic.
@@ -149,10 +169,18 @@ glossary, then the vision, then the piece closest to your field.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). Good first contributions:
-correct a Basel formula, tighten a definition, add a test, translate
-a doc, or challenge an assumption in the threat model — politely,
-with a reference.
+Three steps, no permission needed:
+
+1. **Read** the [vision](docs/01-vision.md) and the
+   [threat model](docs/07-threat-model-and-limits.md) — they define
+   what this project will and will not claim.
+2. **Pick a task** from [GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md),
+   or open an issue for a larger change first.
+3. **Open a small PR**, one idea each, with a source cited
+   (see [CONTRIBUTING.md](CONTRIBUTING.md) for the ground rules).
+
+Accountants, auditors, mathematicians, bank engineers, students,
+depositors — all welcome. You do not need to know all four fields.
 
 ## Licence — maximally open
 

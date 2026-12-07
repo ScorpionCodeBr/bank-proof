@@ -21,6 +21,11 @@ and be willing to be corrected.
 
 ## Good first contributions
 
+See [GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md) — 8 concrete starter
+tasks with acceptance criteria, from proving a Lean helper lemma to
+adding edge-case tests, translating a doc, or citing the Basel
+Framework paragraph behind every minimum. In short:
+
 - Correct or refine a Basel formula in `docs/03-basel-iii-mapping.md`
   (with a BIS citation).
 - Translate a `docs/` file into your language.
