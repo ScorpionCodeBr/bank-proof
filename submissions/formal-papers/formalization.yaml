@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     https://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# formalization.yaml (v0.4): per-work metadata for a Formal Papers entry.
+# DRAFT — prepared locally, NOT submitted. Fields marked TBD must be
+# filled in only once the BankProof paper exists on arXiv. No arXiv ID,
+# version, date or classification has been invented here. Validate with
+# `python3 scripts/formalization_yaml.py validate formalization.yaml`
+# (from the Formal Papers repo) before opening any PR. Do NOT hand-author
+# status.axioms — it is recorded automatically (see README.md in this folder).
+
+version: "v0.4"
+
+project:
+  name: "arxiv-TBD"
+  description: "Lean 4 formalization of \"BankProof: Formally verifiable, real-time proof of bank solvency\" (arXiv:TBD)."
+  authors:
+    - "TBD — the paper's authors, as listed on arXiv"
+  license: "Apache-2.0"
+
+sources:
+  - title: "BankProof: Formally verifiable, real-time proof of bank solvency"
+    authors:
+      - "TBD"
+    id: "https://arxiv.org/abs/TBD"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: TBD
+    url: "https://arxiv.org/abs/TBD"
+    source_category: "arxiv"
+    arxiv: "TBD"
+    arxiv_version: "TBD"
+    submitted_date: "TBD"
+
+classification:
+  arxiv:
+    - "TBD — arXiv primary class of the preprint, e.g. q-fin.GN or cs.CR (do not guess: copy from the arXiv listing once posted)"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/ScorpionCodeBr/bank-proof"
+    relationship: "related"
+    # Note: the BankProof repository (specification, Python prototype
+    # and Lean sketch) is the project this paper describes. It is not
+    # itself a formalization in the Formal Papers sense.
+
+automation:
+  methods:
+    - method: "TBD — e.g. autonomous / agent / human (record honestly how the formalization was produced; see the Formal Papers CONTRIBUTING.md on generative-AI contributions and the CLA)"
+      models:
+        - "TBD"
+
+status:
+  axioms:
+    - "TBD — DO NOT hand-author: recorded automatically by `lake exe axioms` / `#print axioms` (standard Lean axioms only, plus any documented PaperLib megatheorems the work depends on)"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "See README.md"
+  # The per-work README.md must record every divergence encountered
+  # when translating the paper into Lean 4 (omitted conventions,
+  # implicit domain assumptions, translation choices), and must state
+  # explicitly that the Merkle sum tree proves completeness relative
+  # to the supplied leaf set only — see NOTES.md in this folder.
+
+review:
+  status: "TBD — e.g. agent-reviewed / human-reviewed (do not claim a review that has not happened)"

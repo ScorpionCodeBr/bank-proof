@@ -45,3 +45,9 @@ def isValidProof (s : Snapshot) : Prop :=
 -- TODO: prove that `isValidProof` is decidable by computation,
 -- and connect it to the Merkle-sum-tree completeness invariant
 -- (Invariant 8) once liabilities are modelled as a list.
+--
+-- The Merkle sum tree challenge is now stated as genuine theorems
+-- in `formal/BankProofChallenge.lean` (inclusion soundness and
+-- completeness, root sum = leaf sum, no double counting, no
+-- omission, root binding, plus a proved decidability result for
+-- the snapshot ratio checks). See `CHALLENGE.md`.
