@@ -1,10 +1,8 @@
 # Outreach draft (b) — GitHub Discussion for the BankProof repo
 
-**DO NOT POST — draft only.** To be posted as a Discussion in
-https://github.com/ScorpionCodeBr/bank-proof (Discussions must be
-enabled on the repo first; if they are not, post this as an issue
-with the `challenge` label instead, or enable Discussions in the
-repo settings).
+**Status: ready to post** as a Discussion in
+https://github.com/ScorpionCodeBr/bank-proof (if Discussions are not
+enabled on the repo, post this as an issue instead).
 
 ---
 
@@ -23,31 +21,37 @@ asks for the Lean 4 version: machine-checked theorems, no `sorry`.
 
 ## The theorems to prove
 
-Statements and definitions are drafted in
-`submissions/formal-conjectures/BankProofMerkle.lean` and
-`submissions/formal-conjectures/BankProofMerkleDefs.lean`
-(also summarised in `formal/BankProof.lean` for the snapshot
-invariants):
+Statements and definitions are in
+`formal/BankProofChallenge.lean` (self-contained Lean 4, no imports,
+no Mathlib — `lean formal/BankProofChallenge.lean` exits 0 with
+exactly 9 `sorry` warnings). Full rules in `CHALLENGE.md`. The same
+theorems are stated in prose in `paper/paper.md`, Section 5.
 
-1. **`total_eq_sum_leaf_balances`** — the root total equals the sum
-   of the leaf balances (Invariant 8: Σ liabilities in the tree = L).
-2. **`no_double_count`** — with distinct account IDs, each leaf is
-   counted exactly once (Invariant 9).
-3. **`leaf_balance_le_total`** — no leaf balance exceeds the root total.
-4. **`inclusion_verifier_sound`** — a path that verifies against the
-   root total really witnesses membership of that leaf.
-5. **`inclusion_verifier_complete`** — every leaf has a verifying path.
-6. **`no_negative_leaf`** — negative balances are inexpressible
-   (balances are natural numbers).
-7. **`snapshot_valid_isDecidable`** — checking all invariants at once
-   is decidable by computation.
+1. **`inclusion_soundness`** — a verifying inclusion proof implies
+   the account really is a leaf of the committed tree, with that
+   balance. The hard one.
+2. **`inclusion_completeness`** — every leaf has a verifying
+   inclusion proof.
+3. **`root_sum_eq_leaf_sum`** — the root's sum equals the sum of the
+   leaf balances (Invariant 8: Σ liabilities in the tree = L).
+4. **`no_double_counting`** — in a well-formed tree, each account id
+   appears exactly once (Invariant 9).
+5. **`omission_changes_sum`** — erasing a positive-balance leaf
+   strictly decreases the committed sum.
+6. **`root_hash_determines_sum`** — equal root hashes imply equal
+   sums (binding).
+7. **`omission_changes_root`** — erasing a positive leaf changes the
+   root hash.
+
+Already proved, not part of the challenge: `snapshot_decidable` —
+checking the ratio invariants (CET1 ≥ 4.5%, leverage ≥ 3%, LCR/NSFR
+≥ 100%) is decidable by exact arithmetic.
 
 ## Rules
 
-- Lean 4, Mathlib-compatible, **no `sorry`**, no new axioms beyond
-  the standard Lean ones (`propext`, `Classical.choice`,
-  `Quot.sound`). State any extra assumption explicitly; do not hide
-  it in a definition.
+- Lean 4, **no `sorry`**, no new axioms beyond the stated
+  `HashAssumptions` hypotheses. State any extra assumption
+  explicitly; do not hide it in a definition.
 - The hash function is abstracted away on purpose: the theorems are
   about the arithmetic of the tree. Collision-resistance is a
   cryptographic assumption, not something Lean proves. Do not claim
@@ -57,13 +61,13 @@ invariants):
   seven and proves none.
 - Corrections to the statements are welcome as PRs too — if a
   statement is false or misformulated as written, say so and fix it.
+  A counterexample is a result.
 
 ## What "done" looks like
 
-All seven theorems proved, `lake build` passing on the Lean code,
-and the proofs linked from the Formal Conjectures submission (where
-the same statements are filed as `API`/`test`, not as open
-conjectures — they are provable, and the repo is honest about that).
+All seven theorems proved, `lean formal/BankProofChallenge.lean`
+exiting 0 with no `sorry` warnings, and `#print axioms` showing no
+`sorryAx` for any of them.
 
 ## What this challenge is not
 

@@ -144,16 +144,26 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   fetch the latest monthly values each round and record them
   with date and series code. Latest snapshot: §10.8 (October 2026,
   released 27 November 2026); full round log in
-  `docs/research/2026-12-06-round-02.md`.
+  `docs/research/2026-12-06-round-02.md`. **Second pass:
+  §10.11** (dez/2026 — nenhum dado novo; base do K resolvida:
+  razão dos saldos médios mensais; log em
+  `docs/research/2026-12-07-round-13.md`).
 - Pix fraud / MED (Mecanismo Especial de Devolução) statistics:
   contested transactions per 100k, and what they imply for
-  the proof's fraud layer.
+  the proof's fraud layer. **Respondido: §10.9** (série mensal
+  do BCB, jan/2022–out/2026, coletada em 07/12/2026; log em
+  `docs/research/2026-12-07-round-03.md`).
 - BCB cybersecurity regulation for Pix participants and the
-  SPI's availability record (see `docs/11-cybersecurity.md`).
+  SPI's availability record (see `docs/11-cybersecurity.md`
+  §11.5 — série mensal de disponibilidade fev/2021–out/2026,
+  nunca abaixo do mínimo normativo).
 - Drex (the BCB's tokenised-real / CBDC pilot): how a
   tokenised real would change the stock/flow picture, and
   whether BankProof's proof object should cover tokenised
-  deposits as well.
+  deposits as well. **Respondido: §10.10** (estado do piloto
+  em dez/2026, o trilema da privacidade e as implicações
+  para o objeto de prova; log em
+  `docs/research/2026-12-07-round-04.md`).
 
 ## 10.8 Latest values: October 2026 (SGS, released 27 November 2026)
 
@@ -213,8 +223,471 @@ as they happen, rather than a month later.
 ### Method note
 
 The multiplier K reported here is the BCB's published series
-(SGS 7534). An arithmetic ratio of the end-of-period balances
-(M1 / base = 1.49 for October 2026) differs slightly from it
-(1.47); the BCB's K series is compiled on a different balance
-basis, and it is the authoritative figure. Do not substitute
-the arithmetic ratio for the published K.
+(SGS 7534). It is **not** the ratio of the end-of-period
+balances: M1 / base on end-of-period stocks is 1.49 for
+October 2026, while the published K is 1.47. The difference
+was resolved in the second SGS pass of December 2026
+(§10.11): the published K is the ratio of the **monthly
+average balances** (média nos dias úteis do mês), M1 average
+(SGS 27788) over restricted base average (SGS 1785). Do not
+substitute the end-of-period arithmetic ratio for the
+published K — they are different concepts, and the published
+series is the authoritative one.
+
+## 10.9 Fraude no Pix e o MED: o que o fluxo perde
+
+Fonte primária: **Banco Central do Brasil, Estatísticas de
+suspeitas de fraudes no Pix (MED)**, série mensal de dados
+abertos (Olinda, `EstatisticasFraudesPix`), jan/2022–out/2026,
+coletada diretamente da API do BCB em 07/12/2026. A série é
+publicada com 30 dias de defasagem após o fim do mês. Log
+completo da coleta e das checagens:
+`docs/research/2026-12-07-round-03.md`.
+
+### O mecanismo
+
+O Pix é irrevogável depois de liquidado — com uma exceção, o
+**MED (Mecanismo Especial de Devolução)**, previsto no art.
+41-B do Regulamento do Pix (Resolução BCB nº 1/2020, incluído
+pela Resolução BCB nº 103/2021). Ele vale para suspeita fundada
+de fraude, golpe, crime ou falha operacional — não para
+arrependimento nem para desacordo comercial. O fluxo, em
+resumo: a vítima contesta em até **80 dias**; o banco recebedor
+bloqueia o saldo disponível e analisa em até **7 dias
+corridos**; confirmada a fraude, o banco da vítima tem até
+**72 horas** para iniciar a devolução do valor bloqueado, total
+ou parcial.
+
+O **MED 2.0** (Resolução BCB nº 493/2025, publicada em
+28/08/2025; adoção facultativa desde 23/11/2025, obrigatória
+para todos os participantes desde **02/02/2026**) mudou o
+alcance: o rastreamento deixou de parar na primeira conta
+recebedora e passou a seguir o dinheiro pelas contas
+intermediárias, com bloqueio ao longo do caminho e
+compartilhamento das informações entre as instituições. O BCB
+estima a devolução em até **11 dias** após a contestação,
+quando há saldo. Desde outubro de 2025 os bancos são obrigados
+a oferecer o botão de contestação dentro do aplicativo. Desde
+01/09/2026 (Instrução Normativa BCB nº 766), quem recebeu um
+Pix legítimo e sofreu devolução por contestação falsa também
+tem 80 dias, contados da devolução, para contestar.
+
+### A série anual (valores do BCB, soma dos meses)
+
+| Ano | Pix contestados | Contestações aceitas | Aceitação | Valor aceito como fraude | Devolvido pelo MED | Devolução | Não devolvido por saldo insuficiente |
+|---|---|---|---|---|---|---|---|
+| 2022 | 2.145.109 | 1.555.894 | 72,5% | R$ 3,02 bi | R$ 0,19 bi | 6,3% | R$ 1,74 bi (57,4%) |
+| 2023 | 4.555.501 | 2.574.099 | 56,5% | R$ 4,35 bi | R$ 0,39 bi | 9,0% | R$ 2,46 bi (56,6%) |
+| 2024 | 12.294.886 | 4.912.204 | 40,0% | R$ 6,69 bi | R$ 0,54 bi | 8,1% | R$ 4,13 bi (61,8%) |
+| 2025 | 22.233.492 | 3.933.681 | 17,7% | R$ 7,77 bi | R$ 0,70 bi | 9,0% | R$ 4,06 bi (52,3%) |
+| 2026* | 31.665.310 | 2.876.398 | 9,1% | R$ 6,49 bi | R$ 0,86 bi | 13,2% | R$ 3,04 bi (46,9%) |
+
+\* 2026 = janeiro a outubro (a série vai até out/2026; dados de
+nov/2026 ainda não publicados). No período inteiro
+(jan/2022–out/2026): R$ 28,32 bilhões aceitos como fraude, dos
+quais R$ 2,67 bilhões devolvidos pelo MED — **9,4%**.
+
+### Contestações aceitas a cada 100 mil Pix
+
+O BCB publica, mês a mês, o campo
+`Qtdecontestacoesaceitasacada100mil` — contestações aceitas a
+cada 100 mil Pix. Média mensal por ano: 7,55 (2022); 7,12
+(2023); 8,70 (2024); 5,59 (2025); 4,18 (2026, jan–out). Pico
+mensal: **11,088** (jul/2024); mínimo: 3,566 (ago/2026);
+out/2026: **4,753**. Checagem deste round: o denominador
+implícito de dez/2025 (322.502 aceitas ÷ 4,543 × 100.000 ≈
+7,10 bilhões) coincide com o volume de Pix **interbancários**
+liquidados pelo SPI naquele mês (7,10 bilhões, §11.5 do
+`docs/11-cybersecurity.md`), e não com o total do arranjo
+(7,8 bilhões) — ou seja, a taxa é calculada sobre os Pix
+interbancários. A confirmação para os demais meses fica para
+um round futuro.
+
+### Quatro leituras que os números impõem
+
+1. **O botão de contestação mudou o comportamento, não só a
+   fraude.** Em setembro de 2025 houve 1.243.163 Pix
+   contestados; em outubro de 2025, mês da estreia do botão no
+   aplicativo, 3.455.714 (**+178%**). As contestações aceitas
+   subiram bem menos no mesmo intervalo (298.706 → 367.825,
+   +23%). A taxa de aceitação, que era 72,5% em 2022, caiu
+   para 9,1% em 2026: contestar ficou quase gratuito, e a
+   imensa maioria dos pedidos não apresenta indício de fraude,
+   segundo a análise dos bancos. Qualquer mecanismo de disputa
+   que o BankProof venha a desenhar precisa contar com esse
+   efeito — baratear a contestação multiplica os pedidos, não
+   a fraude confirmada.
+2. **A devolução continua baixa, mas 2026 melhorou.** A taxa
+   mensal de devolução (`PercentualdeDevolucao`) ficou abaixo
+   de 10% até 2025 (média anual: 6,9% em 2022; 8,9% em 2023;
+   8,0% em 2024; 9,0% em 2025) e subiu para 13,1% em média em
+   2026 (mín. 10,5%, máx. 16,2%; out/2026: 11,38%). O salto
+   coincide com o MED 2.0 e o rastreamento em cadeia — mas a
+   leitura é de correlação, não de causalidade provada: o
+   período também é o do botão de contestação, que mudou a
+   composição dos casos.
+3. **O motivo dominante é o saldo insuficiente — o tempo é a
+   vantagem do adversário.** Do valor aceito como fraude,
+   R$ 3,04 bilhões (46,9%) não voltaram em jan–out/2026 por
+   saldo insuficiente na conta recebedora; em 2022–2025 a
+   parcela foi de 52% a 62%. O valor médio por contestação
+   aceita subiu: R$ 1.944 (2022), R$ 1.691 (2023), R$ 1.361
+   (2024), R$ 1.975 (2025), **R$ 2.256** (2026) — menos casos
+   aceitos, de valor maior.
+4. **O bloqueio cautelar devolve mais, ao custo de reter
+   Pix legítimos.** Pix bloqueados cautelarmente e depois
+   devolvidos: 217.498 (R$ 0,20 bi) em 2022; 3.187.397
+   (R$ 1,38 bi) em 2025; 4.034.656 (R$ 1,47 bi) em jan–out/2026
+   — a conversão passou de 6,0% da quantidade bloqueada (2022)
+   para **33,3%** (2026). O outro lado: 8.084.558 Pix
+   bloqueados cautelarmente foram liberados depois em
+   jan–out/2026, retendo temporariamente R$ 44,35 bilhões.
+   Usuários com marcações de fraude no mês: 50.594 (dez/2022),
+   115.915 (dez/2025), 97.212 (out/2026); chaves marcadas:
+   55.768, 114.290 e 100.323 nos mesmos meses.
+
+### Escala: a fraude é pequena no fluxo, enorme para a vítima
+
+Em 2025, R$ 7,77 bilhões aceitos como fraude contra mais de
+R$ 35 trilhões movimentados pelo Pix — cerca de 0,02% do
+valor. A fraude não ameaça o arranjo; ameaça quem a sofre, e
+só volta ~9 centavos de cada real. As estimativas de
+vitimização são muito maiores que os valores aceitos no MED —
+o que é esperado, pois o MED conta apenas disputas formalmente
+aceitas: o Fórum Brasileiro de Segurança Pública (2026, 20º
+Anuário Brasileiro de Segurança Pública, jul/2026) registrou
+2.261.055 ocorrências de estelionato em 2025, e levantamento
+FBSP/Datafolha citado no Anuário estima ~24 milhões de pessoas
+vítimas de golpe via Pix entre jul/2024 e jun/2025, com
+prejuízo estimado de R$ 29 bilhões. Os dois números medem
+coisas diferentes e não devem ser somados nem comparados
+diretamente.
+
+### O que isso implica para o BankProof
+
+- **A prova cobre o estoque; o MED mede a perda do fluxo.**
+  A reconciliação diária entre os fluxos de Pix de um banco e
+  a variação do seu estoque provado de depósitos (§10.5, item
+  2) ganha um segundo uso: saídas via Pix persistentemente
+  incompatíveis com o estoque provado são um sinal de alerta
+  que o MED, sozinho, só detecta depois do golpe.
+- **A prova não publica dados de suspeitos de fraude.** As
+  marcações de fraude e as investigações ficam com os bancos
+  e o BCB; o objeto de prova contém apenas agregados e
+  compromissos (ver `docs/11-cybersecurity.md` §11.4).
+- **Os dados do MED são mensais, revisados e defasados** —
+  publicados 30 dias após o fim do mês, com pequenas revisões
+  posteriores (nesta coleta, os totais de jan–out/2026 diferem
+  em 41 contestações de uma compilação secundária da mesma
+  série feita dias antes). É o mesmo padrão de defasagem dos
+  agregados monetários (§10.8): o BankProof propõe a prova
+  diária justamente para encurtar esse intervalo.
+- **Nota de método.** A identidade "contestados = aceitos +
+  rejeitados" vale em todos os meses da série, exceto
+  fev/2026 (−1), abr/2026 (−4) e mai/2026 (−2), em que
+  aceitos + rejeitados superam os contestados por 1 a 4 casos
+  — diferença trivial, provavelmente reclassificação; registrada
+  como observada, sem correção. Os componentes do valor aceito
+  (devolvido integral + parcial + residual + saldo insuficiente
+  + conta encerrada + motivos diversos) somam exatamente o
+  valor aceito nos meses verificados.
+
+## 10.10 Drex / real tokenizado: estado do piloto e implicações para o objeto de prova
+
+**Estado em 07/12/2026: piloto encerrado no formato original,
+sem data de lançamento, sem acesso público.** O Drex é o
+projeto de moeda digital do Banco Central do Brasil (BCB),
+antes chamado Real Digital. O nome foi anunciado em 07/08/2023;
+o "x" aludia à tecnologia de registro distribuído (DLT). A
+ideia original: uma plataforma em que bancos e instituições
+negociassem ativos tokenizados (títulos públicos, debêntures,
+imóveis, recebíveis) e liquidassem as operações na mesma rede,
+em moeda de banco central. O Drex **não** é criptoativo nem
+stablecoin: o real digital seria passivo direto do BCB, e o
+Drex de varejo seria um depósito tokenizado — passivo do banco
+comercial, acessível somente por intermediário financeiro
+autorizado. Usuários finais nunca participaram do piloto; suas
+operações foram simuladas. Nada chamado "Drex" está à venda
+para o público.
+
+### Linha do tempo verificada
+
+| Data | Marco | Fonte |
+|---|---|---|
+| mai/2021 | BCB publica as primeiras diretrizes do Real Digital | BCB (via TKI, 2026) |
+| abr/2023 | Piloto instituído pela Resolução BCB nº 315 | BCB (via TKI, 2026) |
+| jul/2023–out/2024 | **Fase 1**: protocolo de entrega contra pagamento (DvP) de título público federal tokenizado (TPFt) entre clientes de instituições diferentes, em Hyperledger Besu; 16 consórcios selecionados entre 36 propostas, de mais de 100 instituições; só clientes e ativos fictícios | BCB — relatório da 1ª fase; TKI (2026) |
+| 22/05/2024 | BCB: as soluções de privacidade testadas "não demonstraram a maturidade necessária" | BCB (via WB3News, 2026) |
+| set/2024 | **Fase 2**: regulamento atualizado pela Resolução BCB nº 423; 13 temas escolhidos entre 42 propostas — cessão de recebíveis, crédito com garantia em CDB e títulos públicos, imóveis, automóveis, debêntures, agronegócio | BCB (via TKI / Vault Capital, 2026) |
+| 26/02/2025 | **Relatório da 1ª fase** (73 pp.): o trilema privacidade × programabilidade × descentralização; as soluções de privacidade "apresentam limitações que comprometem, no momento, sua adoção"; riscos de fraude em contratos inteligentes e de negação de serviço; falta de controle das autoridades sobre os tokens; limites de programabilidade e componibilidade | BCB (via Cointelegraph, 26/02/2025; WB3News, 2026) |
+| jun/2025 | Febraban Tech: Rogério Lucca (secretário-executivo do BCB) diz que a fase 2 está sendo encerrada e a fase 3 se concentraria em ativos como garantia de crédito, **sem DLT** — a blockchain "não nos dava esse conforto de aderência ao sigilo bancário" | WB3News (2026) |
+| nov/2025 | Imprensa (Finsiders Brasil, 04/11/2025, citando Blocknews; Forbes Brasil) informa que o BCB desligaria a plataforma de testes em 10/11/2025; **o BCB não comentou nem publicou nota** | Vault Capital (lido 25/11/2026) |
+| nov/2025 | Presidente do BCB, Gabriel Galípolo, diz (segundo a imprensa) que, após quatro anos, a tecnologia "não se revelou viável" | WB3News (2026) |
+| 24/12/2025 | Plano estratégico do BCB 2026–2029 mantém "desenvolver o Drex e a tokenização de ativos" entre as prioridades de inovação | BCB (via Vault Capital, 2026) |
+| 11/02/2026 | **TCU, Acórdão 288/2026-Plenário** (TC 008.229/2024-4, relator Min. Jhonathan de Jesus, AudTI): governança adequada; privacidade é o principal desafio em aberto; duas listas de verificação de boas práticas (CBDC e DLT/blockchain); BCB deve enviar relatórios semestrais de andamento e cópias dos relatórios de fim de cada fase | TCU — ficha-síntese do acórdão, lida diretamente neste round |
+| nov/2026 | Página oficial do BCB marca as duas fases como "Encerrada" e o relatório da fase 2 como "em construção"; nenhuma data de lançamento | BCB (via Vault Capital, Investidor10 e JornalBits, consultas de 19–25/11/2026) |
+
+### O trilema, nas palavras do próprio BCB
+
+O relatório da 1ª fase é a fonte primária mais importante
+deste round, e o seu diagnóstico é estrutural, não
+conjuntural. Numa rede DLT, "a privacidade é diferente. A
+nova tecnologia expõe participantes, transações e saldos a
+qualquer membro da rede. A identificação é feita por
+pseudoanonimato, utilizando um par de chaves criptográficas"
+(Cointelegraph, 26/02/2025, citando o relatório). O BCB
+concluiu que só avançaria com soluções que garantissem
+privacidade, proteção de dados (LGPD) e sigilo bancário — e
+nenhuma das soluções testadas passou nesse teste até
+fevereiro de 2025. A saída adotada em 2025–2026 foi
+reduzir o escopo: abandonar a DLT e concentrar-se na
+reconciliação de gravames — os ônus registrados sobre bens
+dados em garantia de crédito — como entrega menor, entre
+instituições, sem carteira para o cidadão.
+
+### Discrepância registrada (não verificada)
+
+Artigos de outubro–novembro de 2026 (Info Dinheiro;
+Mundo do Bitcoin) afirmam que o BCB abriu novo chamamento
+público para a segunda fase, com inscrições de 14/10 a
+29/11/2026, exigindo propostas de negócio com smart
+contracts e mecanismos de privacidade. **Isso não foi
+confirmado em nenhuma fonte oficial**: a página do BCB
+consultada entre 19 e 25/11/2026 continua marcando as fases
+como encerradas, e o JornalBits (22/11/2026) não encontrou
+comunicado oficial do BCB confirmando nova fase ou essas
+datas. Os mesmos números (42 propostas → 13 temas) e o
+mesmo prazo final (29/11) aparecem no chamamento de
+2024/2025 — uma apresentação do BCB de agosto de 2025 já
+trazia "Inscrições até 29/11" para a Fase 2, Etapa 1. A
+hipótese mais provável é reciclagem do chamamento antigo
+com datas atualizadas; registra-se a discrepância e
+**não** se cita o chamamento de 2026 como fato.
+
+### O que isso implica para o BankProof
+
+Estas são leituras do projeto, não fatos do BCB — marcadas
+como tal.
+
+- **O Drex de varejo seria exatamente o passivo que o
+  BankProof prova.** Um depósito tokenizado é um depósito
+  bancário com outra representação. Se um dia existir, o
+  estado do livro-razão tokenizado seria um ancoradouro
+  natural para o objeto de prova — mas só se o estado puder
+  ser comprometido sem expor saldos individuais. O trilema
+  do BCB é a mesma restrição que o desenho do BankProof já
+  assume: prova pública sem livro-razão público.
+- **O BCB validou, na prática, a arquitetura do BankProof.**
+  A conclusão do relatório da 1ª fase — livro-razão
+  compartilhado em claro viola o sigilo bancário — é o
+  argumento central de `docs/04-proof-of-liabilities.md`:
+  publicam-se compromissos (raiz da árvore de Merkle com
+  soma) e provas de inclusão por usuário, nunca saldos. O
+  fracasso do Drex em DLT não é um fracasso da ideia de
+  prova; é a confirmação de que a prova precisa ser
+  criptográfica, não um extrato compartilhado.
+- **Não depender do Drex como fonte de dados.** A guinada
+  para gravames sem DLT significa que, no horizonte
+  visível, não haverá livro-razão tokenizado de depósitos
+  para o BankProof consumir. A camada de prova tem de
+  assentar sobre os sistemas existentes dos bancos (Open
+  Finance, reportes ao estilo SGS) — o Drex é uma
+  dependência que não existe, não um fundamento.
+- **O relatório da 1ª fase reforça o modelo de ameaças
+  (`docs/07-threat-model-and-limits.md`).** Fraude em
+  contratos inteligentes e negação de serviço são riscos de
+  um verificador que executa código arbitrário do banco. A
+  verificação da prova do BankProof é criptografia pura
+  sobre dados comprometidos — nenhum código do banco é
+  executado pelo verificador.
+- **Cadência de atestação.** O TCU determinou relatórios
+  semestrais do BCB sobre o Drex. Uma prova pública diária
+  superaria essa cadência em ~180× — um enquadramento útil
+  para o valor do projeto: o apetite institucional por
+  atestação periódica já existe; o BankProof a torna
+  contínua e verificável por qualquer um.
+- **Drex não substitui o Pix.** O Pix continua sendo o
+  trilho de fluxo (§10.1); o Drex, se um dia existir,
+  mudaria a representação do estoque (depósitos
+  tokenizados), não o trilho. A prova do BankProof cobre o
+  estoque em qualquer representação.
+- **Ponte para a fila, tópico 10.** O relatório do BCB cita
+  as provas de conhecimento zero como uma das famílias de
+  técnicas para reconciliar privacidade e verificação em
+  redes compartilhadas — é o tema da rodada futura sobre ZK
+  para passivos.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2025), *Relatório da 1ª fase do
+  Piloto Drex*, 26/02/2025, 73 pp. — via Cointelegraph
+  Brasil (26/02/2025) e WB3News (2026).
+- Banco Central do Brasil, página oficial do Drex e do
+  Piloto Drex (`bcb.gov.br/estabilidadefinanceira/drex`) —
+  consultada por Vault Capital, Investidor10 e JornalBits
+  entre 19 e 25/11/2026.
+- Tribunal de Contas da União (2026), Acórdão
+  288/2026-TCU-Plenário, sessão de 11/02/2026, TC
+  008.229/2024-4 — ficha-síntese lida diretamente em
+  `portal.tcu.gov.br` neste round.
+- Banco Central do Brasil (2025), Plano Estratégico
+  2026–2029, 24/12/2025 — via Vault Capital (2026).
+- Vault Capital (2026), "Drex Explained: Brazil's Digital
+  Real and What Changed", lido 25/11/2026 (artigo) e
+  consultado neste round em 07/12/2026.
+- WB3News (2026), "Depois de errar com Drex e tokenização,
+  Campos Neto vê redes sociais e IA como porta de entrada
+  para serviços financeiros" — lido integralmente neste
+  round.
+- Finsiders Brasil (04/11/2025) e Forbes Brasil (nov/2025),
+  sobre o desligamento da plataforma de testes — via Vault
+  Capital (2026); o BCB não comentou.
+
+## 10.11 Segunda volta SGS: a base do multiplicador K (dez/2026)
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas diretamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados`) em
+07/12/2026. Log completo:
+`docs/research/2026-12-07-round-13.md`.
+
+### Nenhum dado novo neste round — e isso é um dado
+
+A última observação de todas as séries de agregados continua
+sendo **outubro de 2026** (nota de imprensa de 27/11/2026):
+os dados de novembro de 2026 ainda não foram publicados
+(pelo padrão de ~4 semanas de defasagem, a próxima
+divulgação cai no fim de dezembro de 2026). Os valores de
+outubro de 2026 conferidos em 07/12/2026 são **idênticos**
+aos registrados na ronda 02 — nenhuma revisão desde
+27/11/2026. A série M1 com ajuste sazonal (SGS 27841) está
+um mês atrás: última observação setembro de 2026
+(R$ 650,7 bi).
+
+### A base do K, resolvida
+
+A ronda 02 deixou em aberto por que o K publicado (1,47)
+diferia da razão M1/base em saldos de fim de período
+(1,4855). A resposta: **o K publicado é a razão dos saldos
+médios mensais (média nos dias úteis do mês)**, não dos
+saldos de fim de período. Verificação direta, outubro de
+2026 (R$ bilhões):
+
+| Série (média nos dias úteis) | SGS | Out/2026 |
+|---|---|---|
+| M1 (média) | 27788 | 638,23 |
+| Base monetária restrita (média) | 1785 | 435,55 |
+| Papel-moeda em poder do público (média) | 27786 | 336,23 |
+| Depósitos à vista (média) | 27787 | 302,00 |
+| Papel-moeda em circulação (média) | 1783 | 382,35 |
+| Reservas bancárias (média) | 1784 | 53,19 |
+
+- M1 média / base média = 638,23 / 435,55 = **1,4654 → 1,47**,
+  igual ao K publicado (SGS 7534).
+- Checagens de consistência (exatas a R$ 1 mil de
+  arredondamento): papel-moeda em poder do público + depósitos
+  à vista = M1 média; papel-moeda em circulação + reservas
+  bancárias = base média.
+- O mesmo teste em setembro de 2026 reproduz o K publicado
+  (640,09 / 434,82 = 1,4721 → 1,47). A base é a média mensal,
+  não o fim de período — em dois meses consecutivos.
+
+### Os coeficientes de comportamento, reconstruídos
+
+O BCB publica, ao lado do K, quatro coeficientes (SGS
+7530–7533). O texto de metadados do BCB define o K apenas
+genericamente ("razão entre M1 e a base monetária restrita")
+e remete a "Práticas de compilação" sem detalhar as
+fórmulas; as definições abaixo foram **reconstruídas a
+partir das séries do SGS e verificadas em setembro e
+outubro de 2026** (dez acertos independentes, todos a duas
+casas decimais):
+
+| Coeficiente | SGS | Definição (sobre médias mensais) | Set/2026 | Out/2026 |
+|---|---|---|---|---|
+| C (público) | 7530 | Papel-moeda em poder do público / M1 | 0,53 | 0,53 |
+| D (público) | 7531 | Depósitos à vista / M1 | 0,47 | 0,47 |
+| R1 (bancos) | 7532 | Encaixe (papel-moeda em circulação − em poder do público) / depósitos à vista | 0,15 | 0,15 |
+| R2 (bancos) | 7533 | Reservas bancárias no BCB / depósitos à vista | 0,17 | 0,18 |
+
+Valores calculados: C out/2026 = 336,23/638,23 = 0,5268;
+D = 302,00/638,23 = 0,4732 (C + D = 1,00 — são as duas
+parcelas do M1); R1 = (382,35 − 336,23)/302,00 = 0,1527;
+R2 = 53,19/302,00 = 0,1761. Em setembro: C = 0,5254;
+D = 0,4746; R1 = 0,1496; R2 = 0,1747 — o R2 cruza o
+limite de arredondamento entre os meses (0,17 → 0,18),
+o que confirma que os coeficientes publicados são
+arredondamentos dos valores calculados sobre médias.
+
+A identidade que liga tudo:
+
+> **K = 1 / (C + D·(R1 + R2))**
+
+Com os valores exatos de outubro: 1 / (0,5268 + 0,4732 ×
+0,3289) = 1,4654 → 1,47. Com os coeficientes publicados
+arredondados (0,53; 0,47; 0,15; 0,18), a identidade dá
+1,4596 → 1,46: o resíduo é puro arredondamento a duas
+casas, não erro de fórmula. Não usar os coeficientes
+arredondados para recomputar K.
+
+### Leitura para o BankProof
+
+- **Duas medidas de M1, dois usos.** O M1 de fim de período
+  (R$ 650,7 bi em out/2026) é o estoque numa data; o M1
+  médio (R$ 638,2 bi) é o estoque típico do mês. O K
+  publicado mede a criação de moeda sobre o estoque típico.
+  Uma prova diária de passivos, como a do BankProof,
+  produziria as duas séries — estoque diário e média mensal —
+  e acabaria com a necessidade de escolher entre elas.
+- **O multiplicador é uma média, não um teto.** K ≈ 1,47
+  sobre médias mensais não limita quanto cada banco pode
+  criar; é um agregado ex post. A prova do BankProof opera
+  no nível em que a criação acontece (banco a banco, dia a
+  dia), não no agregado.
+- **R1 e R2 separam o que o banco guarda em caixa do que
+  guarda no BCB.** O encaixe (R1 ≈ 0,15) é papel-moeda nos
+  cofres dos bancos; as reservas (R2 ≈ 0,18) são os saldos
+  no BCB — o dinheiro que liquida o Pix no SPI. A distinção
+  importa para a reconciliação fluxo × estoque (§10.5,
+  item 2): saídas via Pix drenam reservas (R2), não encaixe.
+
+### A divergência do TradingEconomics, estreitada mas não resolvida
+
+O M1 do TradingEconomics (TE) continua divergindo do SGS:
+out/2026 TE R$ 653.296 mi vs SGS R$ 650.688 mi; set/2026 TE
+R$ 654.222 mi vs SGS R$ 651.614 mi. O padrão novo desta
+ronda: **a diferença é exatamente R$ 2.608 milhões nos dois
+meses** (+2.608 em setembro e +2.608 em outubro), enquanto
+em julho e agosto de 2026 o TE coincidia com o SGS
+(jul: 644,05 bi nos dois; ago: 652,9 bi nos dois).
+Hipóteses: (a) o TE está numa safra desatualizada — o M1
+de setembro pode ter sido revisado para baixo em R$ 2,6 bi
+na divulgação de 27/11/2026 (a mesma divulgação revisou o
+M4 de setembro em +R$ 11,5 bi, cf. ronda 02) e o TE não
+incorporou a revisão; (b) o TE soma um componente que o
+SGS "Novo" exclui. Nenhuma das duas foi verificada: não se
+encontrou o valor 654.222 em fonte do BCB, e não existe
+série antiga de M1 no Portal de Dados Abertos para comparar.
+O SGS direto continua sendo a fonte de registro; a
+divergência fica em aberto para uma próxima ronda.
+
+### Referências desta seção
+
+- Banco Central do Brasil, SGS — séries 27788, 1785, 27786,
+  27787, 1783, 1784, 7530, 7531, 7532, 7533, 7534 (valores de
+  set–out/2026 consultados via API em 07/12/2026); séries de
+  fim de período 27791, 27810, 27813, 27815, 1788, 27790,
+  27789 (out/2026, sem revisão desde 27/11/2026); série 27841
+  (M1 com ajuste sazonal, última observação set/2026).
+- Banco Central do Brasil, Portal de Dados Abertos (CKAN) —
+  metadados das séries 7530–7534 (definição genérica do K;
+  remissão a "Práticas de compilação").
+- Banco Central do Brasil (via Public) (27/11/2026), "BC
+  divulga Estatísticas Monetárias e de Crédito à imprensa" —
+  confirmação de que a última divulgação é a de outubro de
+  2026.
+- TradingEconomics, "Brazil Money Supply M1" (consultado em
+  07/12/2026): out/2026 R$ 653.296 mi; set/2026 R$ 654.222 mi
+  (fonte secundária; diverge do SGS — ver acima). Eulerpool,
+  "Money Supply M1 of Brazil" (mesma fonte TE): jul/2026
+  644,05 bi; ago/2026 652,9 bi (coincidem com o SGS).

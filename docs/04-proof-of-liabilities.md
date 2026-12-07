@@ -66,3 +66,12 @@ closed by independent checks, not by the tree alone:
   private channel (the bank's app), and the *format* is public.
 - The prototype implements this in `src/bankproof/merkle.py`
   with SHA-256, on synthetic data.
+
+## The proving systems behind this
+
+The tree alone does not prove non-negativity of the leaves or the
+correctness of the sums — that needs a zero-knowledge proof
+constraining the tree inside a circuit. The state of the art of
+those systems (Groth16, Plonk, STARKs, Bulletproofs, recursion,
+zkVMs, small fields) is surveyed in
+`docs/13-zero-knowledge-proofs-for-liabilities.md`.

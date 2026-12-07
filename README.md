@@ -121,6 +121,9 @@ No real bank data is included. All examples are synthetic.
 | `docs/09-theoretical-foundations.md` | The real problem, with real citations (Basel, Diamond–Dybvig, Lehman, SVB, IMF cyber) |
 | `docs/10-pix-and-money-aggregates-brazil.md` | Pix, M1–M4, and who creates money in Brazil — stock vs flow |
 | `docs/11-cybersecurity.md` | Cyber risk as solvency risk; hardening the proof system itself |
+| `docs/12-deposit-insurance-fgc-vs-fdic.md` | Deposit insurance: FGC vs FDIC — coverage, funding, payout speed (round 10) |
+| `docs/13-zero-knowledge-proofs-for-liabilities.md` | Zero-knowledge proofs for liabilities: the state of the art — Groth16, Plonk, STARKs, Bulletproofs, recursion, zkVMs, small fields (round 11) |
+| `docs/14-bank-resolution-brazil.md` | Bank resolution in Brazil: the 1974–1997 regime in force, PLP 281/2019 (stabilisation, bail-in, NCWO, resolution fund), PRSO, what happens to depositors, the Master case as a stress test (round 12) |
 | `docs/research/` | Hourly research rounds — one topic per round, with sources checked |
 | `CALL.md` / `CHAMADO.md` | The call for contributors — accountants, auditors, mathematicians, bank engineers |
 | `formal/` | Lean sketch of the core invariants (to be completed) + the Merkle challenge (`BankProofChallenge.lean`) |
