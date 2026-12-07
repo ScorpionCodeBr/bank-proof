@@ -142,7 +142,9 @@ R$ 1 trillion, or whether those deposits are covered by assets.
 
 - BCB SGS series: current M1, M2, M3, M4 and multiplier K —
   fetch the latest monthly values each round and record them
-  with date and series code.
+  with date and series code. Latest snapshot: §10.8 (October 2026,
+  released 27 November 2026); full round log in
+  `docs/research/2026-12-06-round-02.md`.
 - Pix fraud / MED (Mecanismo Especial de Devolução) statistics:
   contested transactions per 100k, and what they imply for
   the proof's fraud layer.
@@ -152,3 +154,67 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   tokenised real would change the stock/flow picture, and
   whether BankProof's proof object should cover tokenised
   deposits as well.
+
+## 10.8 Latest values: October 2026 (SGS, released 27 November 2026)
+
+Source: Banco Central do Brasil, Sistema Gerenciador de Séries
+Temporais (SGS), queried directly from the BCB API
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{code}/dados`); reference
+month October 2026, published in the *Estatísticas Monetárias e
+de Crédito* press release of 27 November 2026. Values are
+end-of-period balances, in R$ billion. Full round log:
+`docs/research/2026-12-06-round-02.md`.
+
+| Aggregate | SGS code | Oct 2026 | Sep 2026 | Oct 2025 | YoY |
+|---|---|---|---|---|---|
+| Restricted monetary base | 1788 | 438.0 | 434.9 | 431.9 | +1.42% |
+| M1 | 27791 | 650.7 | 651.6 | 611.8 | +6.35% |
+| M2 | 27810 | 7,910.9 | 7,876.6 | 7,193.9 | +9.97% |
+| M3 | 27813 | 14,266.1 | 14,252.4 | 13,125.9 | +8.69% |
+| M4 | 27815 | 16,173.9 | 16,060.2 | 14,602.9 | +10.76% |
+| Multiplier K | 7534 | 1.47 | 1.47 | 1.44 | — |
+
+Month-on-month in October 2026: base +0.71%, M1 −0.14%,
+M2 +0.44%, M3 +0.10%, M4 +0.71%. Over the last 13 months K
+ranged from 1.40 (January 2026) to 1.51 (April 2026); it was
+1.48 in August and 1.47 in September and October 2026.
+
+### M1 decomposed (October 2026)
+
+| Component | SGS code | Oct 2026 (R$ bn) | Share of M1 |
+|---|---|---|---|
+| Demand deposits | 27790 | 316.6 | 48.7% |
+| Paper money in the hands of the public | 27789 | 334.1 | 51.3% |
+
+The two components sum to M1 (R$ 1 thousand rounding
+difference). Two facts matter for BankProof:
+
+1. **The Pix-movable stock is R$ 316.6 billion** — the demand
+   deposits a BankProof proof object must cover. It is less
+   than half of M1: paper money in the hands of the public
+   (R$ 334.1 billion) is now larger than demand deposits.
+2. **Broad money grows on bank liabilities, not on base.**
+   M4 is up 10.76% year-on-year while the monetary base is up
+   only 1.42%, with K stable around 1.47. The expansion of the
+   money stock is the expansion of banks' liabilities — the
+   stock BankProof proposes to prove daily, bank by bank.
+
+### The lag, and the revision
+
+October's figures were published on 27 November 2026 — a
+lag of about four weeks — and they are revised after release:
+the September 2026 M4 figure was revised upward by R$ 11.5
+billion in the same release. The public therefore learns the
+size of the money stock a month late, in aggregate, and the
+number can move after publication. A daily, bank-level proof
+object would make both the lag and the silent revision visible
+as they happen, rather than a month later.
+
+### Method note
+
+The multiplier K reported here is the BCB's published series
+(SGS 7534). An arithmetic ratio of the end-of-period balances
+(M1 / base = 1.49 for October 2026) differs slightly from it
+(1.47); the BCB's K series is compiled on a different balance
+basis, and it is the authoritative figure. Do not substitute
+the arithmetic ratio for the published K.

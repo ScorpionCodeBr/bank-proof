@@ -62,6 +62,17 @@ formal verification with independent attestation, sampling, reconciliation
 against payment systems, and legal liability for false attestation.
 See [docs/07-threat-model-and-limits.md](docs/07-threat-model-and-limits.md).
 
+## The challenge — prove the Merkle sum tree
+
+The ratio checks are decidable arithmetic. The hard part is the tree:
+does a committed root really mean the total equals the sum of every
+liability, with nothing omitted and nothing counted twice? That is
+stated as 7 theorems in
+[`formal/BankProofChallenge.lean`](formal/BankProofChallenge.lean)
+(self-contained Lean 4, no Mathlib — it compiles, the proofs are left
+open). See [`CHALLENGE.md`](CHALLENGE.md) for the rules and how to take
+part. A paper stating the same theorems is in [`paper/`](paper/).
+
 ## Quick start (prototype, v0.1)
 
 ```bash
@@ -112,7 +123,10 @@ No real bank data is included. All examples are synthetic.
 | `docs/11-cybersecurity.md` | Cyber risk as solvency risk; hardening the proof system itself |
 | `docs/research/` | Hourly research rounds — one topic per round, with sources checked |
 | `CALL.md` / `CHAMADO.md` | The call for contributors — accountants, auditors, mathematicians, bank engineers |
-| `formal/` | Lean sketch of the core invariants (to be completed) |
+| `formal/` | Lean sketch of the core invariants (to be completed) + the Merkle challenge (`BankProofChallenge.lean`) |
+| `CHALLENGE.md` | The open challenge: prove the Merkle sum-tree theorems |
+| `paper/` | arXiv manuscript draft (Markdown + LaTeX) + submission guide |
+| `submissions/` | Draft packages for Formal Conjectures and Formal Papers + outreach drafts |
 | `spec/` | Machine-readable schemas and API sketch |
 | `src/bankproof/` | Reference implementation (Python, v0.1) |
 | `examples/` | A synthetic bank, end to end |
