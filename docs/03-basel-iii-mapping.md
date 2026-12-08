@@ -213,6 +213,11 @@ BCB as Instruções Normativas; the current set is posted at
   and CMS2 (standardised vs modelled RWA comparison); OV1, MR1
   and MR2 gained the RWADRC (default-risk charge) and RWACVA
   (CVA risk) components of market-risk RWA.
+- **IN BCB nº 709/2026** (12 February 2026, DOU 24 February
+  2026) — amends IN BCB nº 385/2023: changes the definition
+  of "Colunas" in table OR2 and the definition of "Linha 1" in
+  table OR3 (operational-risk disclosure). A small 2026 table
+  update; no new template was added.
 - **Resolução BCB nº 356/2023** — new standardised operational-
   risk capital requirement (RWAOPAD), in force January 2025,
   replacing the three previous approaches (BIA, ASA, ASA2) with
@@ -259,7 +264,36 @@ traditional assets, 1B stabilised stablecoins, 2A hedgeable,
 Group 2B, and a 1% of Tier 1 cap on total Group 2 exposure —
 with a transitional rule proposed from 1 July 2026 and full
 effect from 1 January 2027. As of 26 November 2026 the final
-rule had not been published (Vault Capital, 2026).
+rule had not been published and the transitional rule had not
+become a norm (Vault Capital, 2026); no final rule was found
+in this round's searches as of 8 December 2026, and none was
+found in round 35 either — the transitional date (1 July
+2026) has lapsed without a rule, and the full-effect date
+(1 January 2027) is 24 days away with no rule published, so
+Brazil is set to enter 2027 with no bank capital rule for
+crypto exposures. The
+Basel text itself is also unsettled: the Committee agreed in
+November 2025 to expedite a review of targeted elements of
+SCO60, said on 1 October 2026 it expected an update by the
+end of the year, and then said on **3 December 2026** that
+the review continues and an update will be provided in the
+**first quarter of 2027** (Basel Committee, media release,
+3 December 2026, read directly); no further statement had
+appeared by 8 December 2026. Do not confuse this
+prudential-capital consultation with the separate VASP
+authorisation framework (Resolução Conjunta nº 18 and
+Resoluções BCB nº 519, 520 and 521, November 2025;
+Resolução BCB nº 589, 22 September 2026, barring regulated
+institutions from dealing with unauthorised VASPs from
+6 November 2026), which governs who may provide cryptoasset
+services, not how banks must capitalise crypto exposures.
+That framework did advance in 2026: 120 platforms had filed
+for authorisation by the 30 October 2026 deadline and 24 had
+been approved by early December (reported in the press,
+secondary source), and since February 2026 VASPs must report
+proof-of-reserves and staking information under IN BCB
+nº 713 — proof of reserves arrived first through the conduct
+door, while the capital rule is still missing.
 
 ### 3.4.3 Pillar 3 as open data — the DASFN catalogue
 
@@ -281,10 +315,164 @@ suspension was **revoked by IN BCB nº 650, de 19 de agosto de
 DASFN catalogue lists the *URLs each institution declares*;
 whether every institution's endpoint is live and current is a
 data-quality question, not settled by the catalogue's existence.
-A BankProof deployment should treat the DASFN Pilar 3 feed as
-its first ingestion source and log coverage gaps.
+Coverage check (8 December 2026, via the Olinda API, full
+catalogue read): **9,955** declared `pilar3` resources
+(round 18 had read only the first two pages of 1,000 and
+reported "at least 2,000"), across **247 institutions**, all
+with status "Produção", across table versions 1.2.0 (7,269),
+2.0.0 (2,476) and **2.0.1 (210 — new since round 18)**. Only
+15 institutions had declared entries for 2026-3 (third
+quarter 2026) and 46 for 2026-2, so the catalogue lags the
+reporting calendar. A delivery spot-check of seven declared
+endpoints the same day found three distinct failure modes:
+two Sicoob endpoints (Banco Sicoob and Cocred, `mra/v2/2025`)
+both answered **HTTP 520** — a host-wide failure, unchanged
+since 7 December; an IBM `ova/2022` URL redirected to a
+generic IBM marketing page (the declared JSON file is gone);
+and a Safra `ccr3/v2/2026-2` URL answered HTTP 200 with an
+empty `{}` body. Four endpoints (BRB `km1/v2/2025-2`, Banco do
+Brasil and BTG Pactual `ccr3/v2/2026-1`) returned valid JSON
+payloads. Retest of the IBM URL on 8 December 2026 (round
+35): the declared address now serves the Banco IBM S.A.
+institutional page (directors, LGPD, data-protection officer)
+as HTML — still no JSON file, and no republication at another
+address was found. The catalogue proves declarations, not delivery —
+and a 200 with an empty body passes any naive availability
+check. A BankProof deployment should treat the DASFN Pilar 3
+feed as its first ingestion source and log coverage gaps per
+institution and per table, with retests.
 
-### 3.4.4 What this means for BankProof (project readings)
+### 3.4.4 RCAP: how Brazil's implementation was graded
+
+The Basel Committee's Regulatory Consistency Assessment
+Programme (RCAP) checks whether a member's domestic rules
+match the Basel standards. Brazil has been assessed four
+times, and **graded "Compliant" — the highest of the four
+grades — in all four**:
+
+| Assessment | Report date | Grade |
+|---|---|---|
+| Risk-based capital (Basel III) | December 2013 | Compliant |
+| Liquidity Coverage Ratio (LCR) | October 2017 | Compliant |
+| Net Stable Funding Ratio (NSFR) | March 2019 | Compliant |
+| Large exposures framework (LEX) | March 2019 | Compliant |
+
+Sources: Basel Committee, *Implementation of Basel standards
+— A report to G20 Leaders on implementation of the Basel III
+regulatory reforms* (November 2020), Annex 3, which tabulates
+all four grades and dates for Brazil; the individual RCAP
+reports on bis.org (LCR report, October 2017; NSFR report and
+LEX report, March 2019; the LEX report states the grade
+explicitly). A post-RCAP follow-up report (status as of
+31 December 2017, published March 2018) records, by
+self-report, the rectifications Brazil made to the findings of
+the 2013 capital and 2017 LCR assessments; the Committee did
+not re-review those self-reported actions. No further RCAP
+assessment of Brazil was found in this round's searches — the
+four assessments above remain the latest. Note also that the
+RCAP grade "materially non-compliant" was renamed
+"partially non-compliant" in October 2025; the rename does not
+affect Brazil's grades.
+
+**RCAP beyond Brazil (2026).** On 13 October 2026 the
+Committee published the first multi-jurisdictional batch of
+leverage-ratio RCAPs — Australia, Canada, Japan, Korea,
+Switzerland and the United Kingdom: Australia, Japan, Korea
+and Switzerland graded Compliant; Canada and the United
+Kingdom Largely compliant (Canada's leverage exposure measure
+runs derivatives through unmodified SA-CCR; the UK excludes
+more central-bank claims than Basel allows). A second batch
+(China, EU, Indonesia, US) is expected in the second quarter
+of 2027. The Committee's Basel III adoption progress update
+of 5 October 2026 (status as of 30 September 2026) records
+that three quarters of member jurisdictions have published
+rules adopting the final Basel III standards, that
+implementation is complete in 47% of jurisdictions, and that
+the revised credit-risk and operational-risk standards and the
+output floor are effective in around 85% of jurisdictions
+(CVA ~70%, revised market risk >40%); implementation is
+expected to be nearly complete by the first half of 2027.
+
+**The 2026 G-SIB assessment.** The FSB's 2026 G-SIB list
+(25 November 2026, end-2025 data) keeps the same 29 banks as
+2025: BNP Paribas moved from bucket 2 to bucket 3 (additional
+CET1 buffer 1.5% → 2.0%) and MUFG from bucket 2 to bucket 1
+(1.5% → 1.0%); JPMorgan Chase remains alone in bucket 4
+(2.5%) and bucket 5 is empty; the new buffers apply from
+1 January 2028. The Basel Committee published the denominators,
+bank-level indicators, cut-off score and bucket thresholds the
+same day. The G-SIB framework itself changed on 16 October
+2026 (*Global systemically important banks — revised
+assessment framework to address window dressing*): stock
+G-SIB indicators must be calculated as averages over the
+reporting year rather than year-end values, implemented by
+1 January 2030 (best-efforts parallel run from 1 January
+2028), and the reporting and disclosure threshold rises from
+EUR 200 billion to **EUR 350 billion** of leverage ratio
+exposure measure from the end-2026 assessment exercise. Note
+a discrepancy in the published texts: the SCO40 version
+effective 1 January 2027 carries the EUR 350 billion threshold
+(SCO40.32, read directly), but the DIS75 version effective the
+same date still states EUR 200 billion in the scope of Template
+GSIB1 (read directly, PDF generated 8 December 2026). A
+consultation on whether to incorporate the treatment of
+cross-border exposures within the European Banking Union into
+the G-SIB methodology is open until 14 January 2027.
+
+What RCAP grades do — and do not — mean for BankProof: a
+"Compliant" grade says Brazil's *rules on paper* match the
+Basel minimum; it says nothing about any individual bank's
+capital position, about supervisory effectiveness, or about
+the data a bank publishes. That is exactly the gap BankProof
+addresses: the rules are compliant, the disclosure templates
+exist, but the published numbers are quarterly aggregates.
+RCAP validates the framework BankProof plugs into; it does
+not substitute for the proof.
+
+**Pipeline 2026–2027 — update of 8 December 2026 (round
+35).** The consultation on targeted revisions to the 2008
+*Principles for Sound Liquidity Risk Management and
+Supervision* was **published on 8 December 2026** (Basel
+Committee, consultative document, 38 pp., ISBN
+978-92-9279-009-7; comments until **8 March 2027**). It
+amends Principles 1, 7, 10, 11 and 12 of chapter LQY10 of
+the Consolidated Guidelines: Principle 1 (LQY10.9–10, role
+of central-bank liquidity facilities and operational
+readiness to access them); Principle 7 (LQY10.73,
+concentration of deposits across customer segments, sectors
+or product types); Principle 10 (LQY10.105, significant
+deposit outflows in the first few days of stress, and the
+capacity to monetise assets); Principle 11 (new paragraphs
+requiring the contingency funding plan to cover an acute
+short-term stress scenario and operational readiness to
+access central-bank facilities); Principle 12 (LQY10.138,
+barriers to monetisation including the potential impact on
+capital; LQY10.139, monetising liquid assets through all
+available channels). No changes are proposed to Principles 5
+or 14–17. The full text of the 30 November 2026 technical
+amendments was read directly in round 35 (4 pp., ISBN
+978-92-9279-011-0; comments until 14 January 2027): the
+Effective EPE formula (CRE53.13) gains a multiplier of one
+year divided by the netting-set maturity, capped at one, so
+the formula matches the text for maturities under one year;
+the LCR40.11 footnote will trigger a review of the deposit
+insurance criteria whenever IADI updates its Core Principles
+(last update 2025); the 3% stable-deposit run-off rate is
+unchanged. A separate consultation on consequential
+amendments for the consolidated guidelines (November 2026,
+comments until 21 December 2026) changes DIS only in
+cross-references: DIS25/CC1, DIS30/PV1 and DIS40/CRB-A now
+cite CAD30, PAP10 and LQY10; no template changes content.
+CP 126/2025 still has no final rule as of 8 December 2026,
+with the draft's full-effect date (1 January 2027) 24 days
+away; the Basel cryptoasset-standard (SCO60) review update
+remains promised for Q1 2027. The chapter-by-chapter diff of
+the DIS version effective 1 January 2027 is still partial:
+the BIS timeline page lists nine framework changes, but the
+list is not extractable as text; DIS75 and SCO40 were
+verified directly in round 27.
+
+### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
   + CC1 + CC2 + LR2 + LIQ1/LIQ2 already define, in fixed
@@ -319,12 +507,32 @@ its first ingestion source and log coverage gaps.
 - **Watch the 2026–2027 pipeline.** The leverage-ratio
   phase-in (2% → 3% by January 2028), the subconsolidated LCR
   (July 2026), the LCR extension to S2 (January 2027) and the
-  cryptoasset framework (proposed January 2027) all change
-  what KM1 must show. A BankProof deployment must version its
-  template parser against the IN BCB table updates, not hard-
-  code the 2025 set.
+  cryptoasset framework (proposed January 2027, now with no
+  final rule and the Basel review update slipped to Q1 2027)
+  all change what KM1 must show. The DIS version effective
+  1 January 2027 carries the G-SIB window-dressing package
+  (Basel Committee, 16 October 2026): stock G-SIB indicators
+  averaged over the year by 1 January 2030 and the
+  reporting/disclosure threshold raised to EUR 350 billion
+  from the end-2026 exercise — but the DIS75 template text
+  itself still reads EUR 200 billion, so a parser must
+  reconcile chapters rather than trust one. Brazil has no
+  G-SIB, so the direct effect on Brazilian templates is
+  limited, but DIS75 also carries the CCyB1
+  countercyclical-buffer template. Two consultations close
+  on 14 January 2027 (technical amendments to CCR and LCR,
+  published 30 November 2026; G-SIB treatment of
+  cross-border exposures within the European Banking Union),
+  and a consultation on targeted revisions to the 2008
+  *Principles for Sound Liquidity Risk Management and
+  Supervision* was published on 8 December 2026 (38 pp.;
+  Principles 1, 7, 10, 11 and 12 of LQY10; comments until
+  8 March 2027). A BankProof deployment
+  must version its template parser against the IN BCB table
+  updates, not hard-code the 2025 set — and version it per
+  Basel chapter, with cross-chapter reconciliation.
 
-### 3.4.5 Sources for §3.4
+### 3.4.6 Sources for §3.4
 
 - Bank for International Settlements, Basel Committee on
   Banking Supervision, *Basel Framework — DIS, Disclosure
@@ -336,13 +544,89 @@ its first ingestion source and log coverage gaps.
   framework*, January 2022 (consolidated DIS standard); January
   2023 update adding pre-floor KM1/OV1 rows and the output-floor
   disclosure.
+- Basel Committee, *Global systemically important banks —
+  revised assessment framework to address window dressing*,
+  16 October 2026 (reporting/disclosure threshold EUR 200bn
+  → EUR 350bn from 1 January 2027; averaging of stock
+  indicators by 1 January 2030; parallel run from 1 January
+  2028). SCO40 version effective 1 January 2027 (threshold
+  in SCO40.32, read directly) and DIS75 version effective
+  1 January 2027 (GSIB1 scope still EUR 200bn, read directly,
+  PDF generated 8 December 2026) — discrepancy recorded in
+  §3.4.4. Consultation on cross-border exposures within the
+  European Banking Union open until 14 January 2027.
+- Financial Stability Board, *2026 List of Global Systemically
+  Important Banks (G-SIBs)*, 25 November 2026 (29 banks;
+  BNP Paribas bucket 2 → 3, MUFG 2 → 1; buffers from
+  1 January 2028); Basel Committee, 2026 G-SIB assessment
+  denominators and bank-level indicators, same day.
+- Basel Committee, media release, *Basel Committee discusses
+  risks and vulnerabilities faced by global banking system*,
+  18 November 2026 (liquidity-principles consultation promised
+  for December 2026 — published 8 December 2026, see below;
+  CCR/LCR technical-amendments consultation promised for
+  November 2026; SCO60 review continues; work programme
+  2027–2028 to GHOS in early 2027).
+- Basel Committee, consultative document, *Principles for
+  Sound Liquidity Risk Management and Supervision*,
+  8 December 2026 (38 pp., ISBN 978-92-9279-009-7; comments
+  until 8 March 2027) — read directly, round 35. Amends
+  Principles 1, 7, 10, 11 and 12 of LQY10 (short-term acute
+  liquidity shocks; central-bank liquidity facilities and
+  operational readiness; asset monetisation); no changes to
+  Principles 5 or 14–17. Media release of the same day, read
+  directly.
+- Basel Committee, consultation, *Various technical
+  amendments*, 30 November 2026 (effective-EPE correction,
+  CRE53.13 — multiplier of one year over netting-set
+  maturity, capped at one; LCR footnote on the 3% stable-deposit
+  run-off rate tied to IADI Core Principles updates; comments
+  until 14 January 2027) — full text read directly in round 35
+  (4 pp., ISBN 978-92-9279-011-0); round 27 had recorded it
+  from concordant summaries only.
+- Basel Committee, consultation, *Consequential amendments to
+  the Basel Framework for the consolidated guidelines*,
+  November 2026 (ISBN 978-92-9279-003-5; comments until
+  21 December 2026) — read directly, round 35. DIS changes are
+  cross-references only (DIS25/CC1, DIS30/PV1, DIS40/CRB-A
+  citing CAD30, PAP10, LQY10); Annex 2 migrates the
+  "Application guidance" chapters (CAP99, CRE99, LCR99, NSF99,
+  MAR99, SRP98, SRP99) to the consolidated guidelines.
+- Basel Committee, Regulatory Consistency Assessment
+  Programme, leverage-ratio assessments, 13 October 2026
+  (Australia, Japan, Korea, Switzerland: Compliant; Canada,
+  United Kingdom: Largely compliant; next batch Q2 2027);
+  *Basel III adoption progress summary (September 2026)*,
+  5 October 2026 (three quarters of jurisdictions published
+  final Basel III rules; 47% fully implemented).
+- Basel Committee, Regulatory Consistency Assessment
+  Programme: *Assessment of Basel III risk-based capital
+  regulations — Brazil*, December 2013; *Assessment of Basel
+  III LCR regulations — Brazil*, October 2017; *Assessment of
+  the Basel Committee's NSFR regulations — Brazil*, March 2019;
+  *Assessment of the Basel Committee's large exposures
+  framework — Brazil*, March 2019 (grade "Compliant" stated
+  explicitly); *Post-RCAP follow-up report: Brazil*, March
+  2018 (status as of 31 December 2017, self-reported
+  rectifications). Grades tabulated in Basel Committee,
+  *Implementation of Basel standards — A report to G20 Leaders
+  on implementation of the Basel III regulatory reforms*,
+  November 2020, Annex 3.
+- Basel Committee, media release, *Basel Committee review of
+  prudential standard for banks' cryptoasset exposures*,
+  3 December 2026, read directly at bis.org, 7 December 2026:
+  "An update on this work will be provided in the first
+  quarter of 2027." (Prior statement, 1 October 2026, had
+  expected an update by the end of 2026.)
 - Banco Central do Brasil, Resolução BCB nº 54, de 16 de
   dezembro de 2020 (DOU 17 December 2020); Resolução BCB
   nº 265, de 25 de novembro de 2022; Resolução BCB nº 306, de
   2023; Instrução Normativa BCB nº 385, de 30 de maio de 2023;
   Instrução Normativa BCB nº 425, de 29 de novembro de 2023;
   Instrução Normativa BCB nº 532, de 24 de outubro de 2024;
-  Instrução Normativa BCB nº 650, de 19 de agosto de 2025.
+  Instrução Normativa BCB nº 650, de 19 de agosto de 2025;
+  Instrução Normativa BCB nº 709, de 12 de fevereiro de 2026
+  (DOU 24 February 2026; OR2/OR3 definitions).
 - Banco Central do Brasil, Resolução BCB nº 229, de 12 de maio
   de 2022 (RWACPAD); Resolução BCB nº 356, de 28 de novembro
   de 2023 (RWAOPAD); Resolução BCB nº 448, de 23 de dezembro
@@ -364,7 +648,16 @@ its first ingestion source and log coverage gaps.
 - Banco Central do Brasil, Consulta Pública nº 126/2025, 29
   October 2025 (prudential treatment of cryptoasset
   exposures); final rule not published as of 26 November 2026
-  (Vault Capital, "Basileia e cripto", 2026).
+  (Vault Capital, "Basileia e cripto", 2026); no final rule
+  found as of 8 December 2026 (rounds 27 and 35) — the
+  transitional date (1 July 2026) has lapsed and the full-effect
+  date (1 January 2027) is 24 days away with no rule published. For the separate VASP authorisation framework, see
+  Resolução Conjunta nº 18 and Resoluções BCB nº 519, 520 and
+  521 (November 2025), Resolução BCB nº 589, de 22 de setembro
+  de 2026, and IN BCB nº 713 (February 2026, proof-of-reserves
+  and staking reporting); VASP authorisation numbers (120
+  applications, 24 approved by early December 2026) from press
+  reporting (CoinAligator, 2 December 2026), secondary source.
 - Published Pillar 3 reports consulted: UBS Brasil, Pilar III
   3T25; BNDES, Relatório de Pilar 3, 4th quarter 2022; Banco
   Safra, Relatório de Gerenciamento de Riscos — Pilar 3,
@@ -376,13 +669,26 @@ its first ingestion source and log coverage gaps.
   "Tabelas do Relatório de Pilar 3 (v1)" and "(v2)" (DASFN,
   API `pilar3`); specifications at
   `bcb.gov.br/htms/dasfn/pilar3/1.2.0/redoc.html` and
-  `.../pilar3/2.0.0/redoc.html`.
+  `.../pilar3/2.0.0/redoc.html`. Coverage check via the Olinda
+  API, 8 December 2026 (round 27): 9,955 declared `pilar3`
+  resources, 247 institutions, all status "Produção",
+  versions 1.2.0 (7,269), 2.0.0 (2,476) and 2.0.1 (210);
+  delivery spot-check of seven declared endpoints — two
+  Sicoob endpoints HTTP 520 (host-wide, persistent since
+  7 December), one IBM URL redirecting to a generic page,
+  one Safra URL returning HTTP 200 with an empty `{}` body,
+  four endpoints returning valid JSON. (Round 18, 7 December
+  2026, had read only the first two catalogue pages and
+  reported "at least 2,000" resources.)
 - Matera (2025), "Prepare-se para o novo requerimento de
   capital para Risco Operacional" — BCB estimate of ~R$ 34bn
   aggregate impact of Resolução BCB nº 356/2023 (secondary
   source for the estimate only).
 
-> Research log: `docs/research/2026-12-07-round-05.md`.
+> Research log: `docs/research/2026-12-07-round-05.md`,
+> `docs/research/2026-12-07-round-18.md`,
+> `docs/research/2026-12-08-round-27.md`,
+> `docs/research/2026-12-08-round-35.md`.
 
 ## 3.5 Large exposures and concentration
 

@@ -127,6 +127,30 @@ no ano). No Brasil, 75% dos depósitos elegíveis estão
 concentrados em instituições do segmento prudencial S1 (FGC,
 2026).
 
+**Atualização junho de 2026 (round 26, FGC, *Relatório
+Semestral 2026*, lido diretamente):** depósitos elegíveis
+**R$ 5,74 trilhões**; volume coberto **R$ 2,74 trilhões
+(47,87%)**; **641 milhões de contas**, das quais **639 milhões
+(99,63%)** integralmente cobertas. Composição dos elegíveis:
+depósitos a prazo 60,13%, poupança 16,95%, LCI 9,39%, LCA 8%.
+O quadro é estável face a dezembro de 2025: quase todas as
+contas cabem no limite, menos da metade do dinheiro.
+
+**Atualização agosto de 2026 (round 34, FGC, censo mensal,
+painel "EAD — Censo Mensal", base 08/2026, lido directamente
+no sítio do FGC):** depósitos elegíveis **R$ 5,79 trilhões**;
+volume coberto **R$ 2,77 trilhões (~47,9%)**; **640,9 milhões
+de contas** no censo (soma dos segmentos prudenciais: S1
+426,1 mi; S2 137,2 mi; S3 68,9 mi; S4 8,6 mi; S5 1.193);
+depósitos a prazo **R$ 3,50 trilhões** (~60,4% dos elegíveis,
+na mesma ordem dos 60,13% de junho). **179 instituições**
+informaram o censo na base 08/2026. A base 08/2026 é a mais
+recente publicada no painel — não há censo de setembro,
+outubro ou novembro de 2026 disponível no sítio do FGC nesta
+data. O quadro mantém-se estável: elegíveis de R$ 5,53 tri
+(dez/2025) para R$ 5,74 tri (jun/2026) e R$ 5,79 tri
+(ago/2026); a parcela coberta se mantém em ~48%.
+
 A cauda não segurada é onde as corridas começam: no fim de
 2022, 94% dos depósitos do Silicon Valley Bank não eram
 segurados (IADI, 2025, p. 18, citando a revisão do Inspetor
@@ -146,9 +170,36 @@ sobretudo para quem não tem fundo para segurá-lo.
   referência, o patrimônio líquido ajustado e a captação de
   referência da instituição — ou seja, precificação de risco
   (CMN 4.222/2013).
-- **Contribuição especial (DPGE): 0,02% ao mês** para
-  instituições com saldo de DPGE emitido com garantia de
-  alienação fiduciária de recebíveis.
+- **Resolução CMN 5.295, de 23/04/2026 (em vigor desde
+  01/06/2026; revoga a Res. CMN 5.238/2025) — contribuição
+  adicional e alocação compulsória em títulos públicos:**
+  o art. 2º-A passa a exigir contribuição adicional quando o
+  Valor de Referência (VR) superar **quatro vezes o Patrimônio
+  Líquido Ajustado (PLA) e 60% das Captações de Referência
+  (CR)**; o novo art. 2º-B obriga a instituição a manter
+  montante alocado **exclusivamente em títulos públicos
+  federais** quando o VR superar (i) seis vezes o PLA e 80%
+  das CR, (ii) dez vezes o PLA, ou (iii) o **Ativo de
+  Referência (AR)** — conceito introduzido pela mesma
+  resolução, apurado pelo BCB. O montante (MATPF) entra em
+  fases: 5% do excedente a partir de 1º jul 2026, 15% em jan
+  2027, 30% em jul 2027, 60% em jan 2028 e 100% em jul 2028.
+  É o regulador a precificar, por regra, o risco de quem
+  capta muito com o selo do FGC em relação ao próprio
+  patrimônio — o mesmo princípio que o BankProof quer
+  operacionalizar com dados públicos contínuos (§12.8).
+  Texto lido diretamente no round 26 (Res. CMN 4.222/2013
+  consolidada, fgc.org.br).
+- **Contribuição especial (DPGE): 0,03% ao mês** sobre o saldo
+  de DPGE **sem cessão fiduciária** de recebíveis; **0,02% ao
+  mês** quando o FGC aceita em cessão fiduciária recebíveis de
+  operações de crédito e de arrendamento mercantil originadas
+  pela instituição emitente — Resolução CMN 4.785, de
+  23/03/2020, art. 3º (que alterou a Res. CMN 4.222/2013).
+  Confirmado neste round (17) no texto da resolução e no
+  material do próprio FGC ("Material para corretoras",
+  versão dez/2025); o round 10 registrava a alíquota de
+  0,03% apenas via fonte secundária.
 - **Outras receitas:** taxas de Recheque (cheque sem fundos),
   recuperações de créditos sub-rogados, remuneração de operações
   com associadas e rendimento das aplicações do fundo.
@@ -177,7 +228,71 @@ A **Reserva de Resolução (FR)**, criada em 2018, é a reserva
 contábil para a qual o FGC aloca recursos quando cumpre o índice
 mínimo de liquidez; em dez/2025 somava R$ 27,6 bilhões. A faixa
 de liquidez de 2,3%–2,7% dos depósitos elegíveis foi estabelecida
-em 2018 (FGC, 2026, linha do tempo).
+em 2018 (FGC, 2026, linha do tempo). A meta de liquidez é de
+**2,5%** dos depósitos elegíveis, com banda de 2,3%–2,7%
+(Regulamento, art. 4º); a meta do FR é de **no mínimo 1%** dos
+saldos cobertos (art. 6º), destinado a assistência a instituições
+S1 ou sistemicamente importantes. O art. 7º do Regulamento
+(Res. CMN 5.279/2026) só admite proposta de **redução** das
+contribuições quando a liquidez apurada for igual ou superior
+ao índice médio por **doze meses consecutivos** e o FR estiver
+na meta.
+
+**Atualização junho de 2026 (round 26, FGC, *Relatório
+Semestral 2026*, lido diretamente):**
+
+| Item | Valor (fim de jun/2026) |
+|---|---|
+| Patrimônio líquido | R$ 125,1 bilhões |
+| Liquidez | R$ 115,9 bilhões |
+| Liquidez / depósitos elegíveis | 2,02% (fim de 2025: 1,48%; meta CMN: 2,5%) |
+| Superávit do 1º semestre de 2026 | R$ 1,8 bilhão |
+| Contribuições das associadas no semestre | R$ 3,4 bilhões |
+| Resultado financeiro dos investimentos | R$ 9,2 bilhões (6,16% no semestre; 90,74% da Selic média) |
+| Despesas operacionais no semestre | R$ 61 milhões (3,3% do superávit; 0,05% do patrimônio) |
+| Garantias pagas no semestre | R$ 50,4 bilhões (§12.6) |
+
+A recuperação da liquidez (1,48% → 2,02%) incorpora a
+antecipação de contribuições de R$ 32 bilhões recebida em
+março de 2026 (60 contribuições ordinárias antecipadas, à
+escolha das associadas: integral ou parcelada). Pelas
+demonstrações financeiras de agosto de 2026, o patrimônio
+líquido do FGC era de **R$ 129,4 bilhões** (FGC, 2026,
+*Financial Statements — August/2026*).
+
+**Atualização agosto de 2026 (round 34, FGC, *Financial
+Statements — August/2026*, lido directamente; é o balancete
+mensal mais recente publicado no sítio do FGC — não há
+balancete de setembro, outubro ou novembro de 2026 nesta
+data):** patrimônio líquido **R$ 129,42 bilhões** (superávit
+acumulado R$ 99,48 bi; reserva estatutária R$ 29,94 bi);
+ativo total **R$ 160,77 bilhões**; superávit do ano até agosto
+**R$ 6,17 bilhões**; despesas com garantias de créditos
+sub-rogados no resultado do ano **R$ 11,57 bilhões**;
+recuperações de créditos sub-rogados **R$ 0,63 bilhão**.
+Leitura contabilística a registar: os **R$ 50,4 bilhões pagos
+no 1º semestre** (§12.6) não aparecem como despesa do exercício
+— na sua maior parte, foram baixas da **provisão de R$ 40,6
+bilhões constituída em dezembro de 2025** para o conglomerado
+Master; só os pagamentos sem provisão prévia transitam como
+despesa do ano. É por isso que o resultado de 2026 regista
+R$ 11,57 bi de despesas com garantias enquanto o caixa pagou
+muito mais. A provisão é o mecanismo pelo qual o custo de
+uma liquidação é reconhecido no ano do decreto, não no ano do
+pagamento — e é também o mecanismo que esconde, no resultado
+corrente, a escala do choque.
+
+**Resolução BCB 551, de 03/03/2026 (companheira da Res. CMN
+5.279/2026):** permite às associadas **compensar as
+contribuições antecipadas ao FGC com os recolhimentos
+compulsórios** sobre recursos à vista e a prazo já mantidos
+junto ao BCB — ou seja, a antecipação de contribuições
+(§12.4.3) pode ser paga com reservas compulsórias, não com
+caixa novo. A Instrução Normativa BCB 715, de 06/03/2026,
+detalha a mecânica da dedução (parcelas por data de
+antecipação; componentes de compulsório à vista e a prazo).
+Fonte: Mattos Filho (2026), boletim do 1º tri 2026; IN BCB
+715/2026 (DOU).
 
 ### 12.4.2 FDIC — *assessments* trimestrais precificados por risco
 
@@ -229,6 +344,87 @@ incluindo a avaliação especial. A IADI (2025) registra o mesmo
 movimento: o *reserve ratio* do DIF caiu de 1,25% (4º tri 2022)
 para 1,11% (2º tri 2023) e voltou a 1,28% no 4º tri 2024.
 
+**Atualização 2026 (round 17, FDIC, QBP 2º e 3º tri 2026,
+lidos diretamente em fdic.gov):** o DIF continuou a crescer —
+**US$ 161,1 bilhões em 30 jun 2026** (*reserve ratio*
+**1,48%**, +5 pb no trimestre, +12 pb no ano; receita de
+*assessments* US$ 2,9 bi e juros US$ 1,3 bi no trimestre;
+47 instituições problemáticas; 4.238 instituições seguradas)
+e **US$ 163,5 bilhões em 30 set 2026** (*reserve ratio*
+**1,50%**, +2 pb no trimestre, +10 pb no ano; *assessments*
+US$ 3,0 bi e juros US$ 1,3 bi; provisão para perdas com
+seguro de US$ 933 mi, perdas não realizadas em títulos
+disponíveis para venda de US$ 580 mi e despesas operacionais
+de US$ 503 mi no trimestre; depósitos segurados +0,4% no
+trimestre e +2,0% no ano; 39 instituições problemáticas;
+4 falências no trimestre; 4.205 instituições seguradas).
+QBP publicado em 25 ago 2026 (2º tri) e 24 nov 2026 (3º tri).
+No mesmo 3º tri, as perdas não realizadas em títulos do
+sistema subiram de US$ 326,7 bi para **US$ 486 bi** — ainda
+bem abaixo do pico do 3º tri 2023, segundo a FDIC.
+
+**Depósitos segurados em 30 set 2026 — item em aberto do round
+17, fechado no round 26 e confirmado na fonte primária no
+round 34:** **US$ 10.934.563 milhões (US$ 10,93 trilhões)**,
+55,25% do total de depósitos; os não segurados somavam
+US$ 8,86 trilhões (44,75%). Valor exacto lido directamente
+na **Tabela I-C do QBP 3º tri 2026** (*Insurance Fund
+Balances and Selected Indicators*, p. 31 do PDF): depósitos
+segurados +2,05% em 12 meses; *reserve ratio* **1,50%**
+(2º tri 2026: 1,48%; 3º tri 2025: 1,40%); saldo do DIF
+**US$ 163.545 milhões** (início do trimestre US$ 161.147 mi;
++US$ 2,4 bi no trimestre). A conta fecha: 163.545 /
+10.934.563 ≈ 1,50%. No trimestre, os segurados subiram
+US$ 35,3 bi (+0,3%) e os não segurados US$ 163,0 bi (+1,9%)
+— quase todo o crescimento dos depósitos domésticos
+(+US$ 163,3 bi) foi dinheiro não segurado. As leituras
+secundárias do round 26 confirmam-se: Pocket Plain
+(US$ 10,93 tri) e PolicyRix (US$ 10,94 tri, cálculo
+independente a partir do BankFind). A mesma análise mostra a
+parcela segurada a cair de 58,2% (mar/2023, o trimestre das
+falências do SVB e do Signature) para 55,3% (set/2026).
+**Ressalva de série:** a série do FRED
+(QBPBSTLKDPDOFFDPESTIDP, "domestic office estimated insured
+deposits", fonte FDIC) regista US$ 10,87 tri em 30 set 2026 —
+é a série de balanço por escritório doméstico, não a Tabela
+I-C do QBP usada no cálculo do *reserve ratio*; os dois
+números não devem ser misturados. (O absoluto do 2º tri,
+US$ 10,90 tri, citado no round 17 via fonte secundária, é
+consistente com o *reserve ratio* de 1,48% então divulgado.)
+
+**Falências americanas no 3º tri 2026 (round 34, QBP 3º tri
+2026, narrativa "Insurance Fund Indicators" e Tabela II-C):**
+**4 instituições** no trimestre (duas delas *community
+banks*); **6 no ano até 30 set 2026**, com activos totais de
+US$ 1.409 milhões. A 7ª falência de 2026 é o United Fidelity
+Bank (27 nov 2026, US$ 1,83 bi de custo estimado para o DIF),
+fora do período do QBP — ver o doc de falências (round 29).
+
+**Impacto da falência do United Fidelity Bank no DIF (round
+26; o caso em si está no doc de falências, round 20):** o
+banco foi fechado pelo OCC em 27 nov 2026 — a 7ª falência
+americana de 2026, a maior desde abril de 2024, com
+US$ 5,9 bi em ativos e US$ 5,4 bi em depósitos (30 set 2026);
+a FDIC estima o custo para o DIF em **US$ 1,83 bilhão**
+(31% dos ativos), com a First Citizens a assumir os depósitos
+e a maior parte dos ativos. Segundo a cobertura da Banking
+Dive (via 567business, 02/12/2026), a FDIC já tinha
+provisionado parte da perda no 3º tri e o restante seria
+contabilizado no 4º tri — ou seja, o DIF de US$ 163,5 bi em
+30 set 2026 ainda não reflete o custo total. Para escala: o
+custo é cerca de 1,1% do saldo do DIF e equivale a cerca de
+61% das *assessments* de um trimestre (US$ 3,0 bi no 3º tri). a FDIC pode tomar emprestado do Tesouro dos EUA até
+**US$ 100 bilhões** em aberto a qualquer momento, sujeito à
+aprovação do Secretário do Tesouro, para fins de seguro —
+12 U.S.C. § 1824(a)(1). O aumento temporário para até
+US$ 500 bilhões só valeu de 20 mai 2009 a 31 dez 2010
+(expired). A FDIC também pode tomar emprestado do Federal
+Financing Bank (§ 1824(b)). Contraste com o FGC: o fundo
+brasileiro não tem *backstop* público — a Lei de
+Responsabilidade Fiscal veda o uso de recursos públicos
+(§12.2) — e o seu funding de emergência é a antecipação de
+contribuições das associadas (§12.4.3).
+
 ### 12.4.3 O panorama global (IADI, 2025 — dados do Annual Survey 2024)
 
 - **98%** dos seguradores são financiados *ex ante* (antes da
@@ -272,7 +468,13 @@ Os dois fundos têm a mesma ordem de grandeza relativa (~1,4%–
 2,2% dos depósitos). Nenhum dos dois cobre nem de longe o total
 segurado: o fundo é uma ponte de confiança, não um cofre com
 100% dos depósitos. A diferença está no que acontece quando a
-ponte é testada — §12.5.
+ponte é testada — §12.5. **Atualização:** em 30 set 2026 o DIF
+estava em US$ 163,5 bi, com *reserve ratio* de 1,50% — a
+trajetória de reconstrução pós-2023 continua (§12.4.2).
+**Atualização (ronda 20):** o custo estimado da falência
+do United Fidelity Bank, de 27 nov 2026 — US$ 1,83 bi —
+é posterior a esse balanço e equivale a mais de 1,1% do
+fundo inteiro, numa única resolução.
 
 ## 12.5 Velocidade de pagamento: do decreto ao dinheiro
 
@@ -313,14 +515,90 @@ O processo do FGC, descrito no seu relatório anual (FGC, 2026,
 3. **Pagamento** na conta indicada pelo credor, **geralmente
    em até 3 dias úteis** após a assinatura do termo — com
    camadas adicionais de verificação antifraude que podem
-   alongar casos individuais. Uma resolução recente determina
-   que o processo de pagamento da garantia ordinária **comece
-   em até três dias úteis** após o FGC receber as informações
-   finais do liquidante, e exige que o segurador obtenha das
-   associadas, diretamente, informações tempestivas, precisas
-   e abrangentes sobre os instrumentos garantidos (número e
-   data exatos da resolução não conferidos neste round — ver
-   log do round 10).
+   alongar casos individuais. A **Resolução CMN 5.279, de
+   22/01/2026** (em vigor desde 23/01/2026; aprovada pelo CMN
+   em 22/01/2026, noticiada pela Reuters no mesmo dia),
+   alterou o Regulamento do FGC (Anexo II à Res. CMN
+   4.222/2013): o prazo de **até três dias úteis** para o
+   início do pagamento da garantia ordinária conta, em
+   princípio, do recebimento formal, pelo FGC, das
+   informações finais do liquidante, e se estende enquanto
+   houver divergência ou atraso nessas informações
+   (Regulamento, art. 2º, § 12, que remete ao art. 9º,
+   §§ 2º e 3º). A mesma resolução exige que o FGC obtenha
+   das associadas, diretamente, informações tempestivas,
+   precisas e abrangentes sobre os instrumentos garantidos.
+   **Correção do round 17:** o round 10 descrevia a regra
+   como "resolução do fim de 2025" e deixava número e data
+   por conferir; a resolução é de **janeiro de 2026**, não
+   do fim de 2025. A mesma resolução incluiu o art. 2º,
+   § 11 do Regulamento: a partir da decretação, o valor
+   garantido **para de render** pelas taxas do contrato.
+   **Confirmação do round 26:** o § 11 foi lido diretamente
+   no texto consolidado da Res. CMN 4.222/2013 (Anexo II,
+   fgc.org.br): *"A partir da data da decretação dos eventos
+   previstos no art. 3º, caput, inciso I, alíneas 'a' e 'b',
+   do Estatuto do FGC, o valor objeto da garantia ordinária
+   deixa de ser corrigido pelos índices previstos nos seus
+   respectivos contratos."* (Incluído pela Res. CMN
+   5.279/2026.) O § 12, também lido no original, remete o
+   pagamento da garantia ordinária ao art. 9º, §§ 2º, 3º e
+   5º — ou seja, o prazo de até três dias úteis, a sua
+   prorrogação por divergência ou atraso de informações e a
+   correção pelos índices contratuais **até a data do
+   decreto**. Fecha-se assim o item em aberto do round 17
+   (o texto da resolução). Outras regras da mesma resolução,
+   lidas no original no round 26: o limite de cobertura é o
+   vigente **na data da decretação** (art. 2º, § 10); o
+   representante legal da instituição deve fornecer as
+   informações ao FGC e o FGC deve **provisionar os valores
+   na data da decretação** (art. 3º e parágrafo único); não
+   há ordem de preferência entre garantia ordinária e
+   especial (art. 10-A). O decreto, portanto, congela o
+   passivo garantido — a lista de credores passa a ser um
+   retrato datado, exactamente o objecto que uma prova de
+   passivos contínua produziria (§12.8).
+
+**Confirmação do round 34 — texto autónomo da Res. CMN
+5.279/2026 lido directamente** (BCB, *Exibe Normativo*,
+cópia hospedada em fgc.org.br; fecha o item em aberto do
+round 26): além do já registado, a resolução traz (i) o
+**art. 11, parágrafo único, do Estatuto** — a associação ao
+FGC implica autorizar o **compartilhamento FGC–BCB de
+informações** (inclusive protegidas por sigilo, excluídas as
+que permitam identificar titulares) para monitorar o risco
+das associadas e calcular a suficiência de liquidez do FGC;
+a **avaliação, a qualquer tempo, pelo FGC ou por terceiros
+contratados, dos sistemas e controles** das associadas sobre
+apuração dos valores dos instrumentos garantidos, cálculo e
+recolhimento das contribuições, limites de emissão do DPGE e
+produção de estatísticas; e a **divulgação ao público de
+relatórios consolidados por associada** sobre os instrumentos
+garantidos; (ii) o **art. 10, §§ 3º a 5º, do Estatuto** —
+valores de contribuições apurados a maior ou a menor são
+restituídos ou complementados, corrigidos pela Selic, em até
+36 meses, e em até cinco dias úteis contados da requisição ou
+da apuração; instituições sob intervenção ou liquidação
+**não recolhem contribuições**; (iii) a definição de liquidez
+do Regulamento (**art. 4º, § 1º**: caixa + aplicações
+financeiras líquidas + títulos públicos federais, deduzidos a
+reserva FR e demais passivos e provisões reconhecidos) — é
+esta a "regra nova" de liquidez citada no §12.4.1; (iv) o
+**art. 36, § 2º, do Estatuto**: demonstrações semestrais e
+anuais examinadas por auditores independentes e divulgadas no
+sítio do FGC; (v) governança — Conselho de Administração de
+5 a 9 membros, sem controladores ou empregados de instituições
+financeiras; mandatos de até 3 anos, no máximo 6 consecutivos;
+quarentena remunerada de 6 meses, com multa de 12 vezes a
+última remuneração em caso de descumprimento; quórum de 2/3
+para as excepcionalidades e para a antecipação de
+contribuições. A resolução entrou em vigor na data da sua
+publicação (art. 4º; DOU de 23/01/2026). O ponto (i) é o mais
+relevante para o BankProof: o fundo já tem, por norma, o
+poder de auditar os sistemas que produzem os números da
+garantia e de publicar relatórios consolidados por associada —
+a prova pública e contínua é a forma verificável de exercer
+esse poder (§12.8, implicação 10).
 
 Ou seja: o pagamento em si é rápido (3 dias úteis); o gargalo
 é a **lista de credores**, que depende do liquidante e leva
@@ -331,6 +609,18 @@ atalho para valores pequenos: em 13 de fevereiro de 2026
 começou o **pagamento antecipado de até R$ 1.000** pelo
 aplicativo da própria instituição liquidada, para credores
 diretos com créditos de até esse valor.
+
+**O tempo real, nos casos de 2026 (round 26):** no
+conglomerado Master, liquidado em 18 nov 2025, os pagamentos
+começaram em **19 de janeiro de 2026** — cerca de dois meses
+depois do decreto; no Banco Pleno, liquidado em 18 fev 2026,
+os pedidos foram abertos em **23 de março de 2026**; na
+Simpala CFI, liquidada em agosto de 2026, o pagamento começou
+em **31 de agosto de 2026** (CCM Advocacia, 2026; FGC, 2026,
+*Relatório Semestral 2026*). O prazo legal de três dias úteis
+só começa a correr quando a lista chega; na prática, o
+depositante espera semanas a meses — e o § 11 congela os
+rendimentos nesse intervalo.
 
 ### 12.5.3 O padrão internacional
 
@@ -401,6 +691,89 @@ extrajudiciais.
   registra que a potencial liquidação do conglomerado Master
   poderia ter consumido **cerca de metade das suas reservas
   de caixa**.
+- **Primeiro semestre de 2026 (round 26, FGC, *Relatório
+  Semestral 2026*, lido diretamente):** foram pagos
+  **R$ 50,4 bilhões** em garantias a **cerca de 2,2 milhões
+  de beneficiários** (Master, Master de Investimento,
+  Letsbank, Will Bank e Banco Pleno). Em agosto de 2026 o BCB
+  decretou ainda a liquidação extrajudicial da **Simpala
+  S.A. CFI**; o pagamento começou em 31 de agosto e, até ao
+  início de setembro, tinham sido pagos R$ 206,7 milhões a
+  cerca de 5,5 mil credores (~32,5% do total a desembolsar
+  nessa liquidação). Posição dos pagamentos até **10 set
+  2026**:
+
+  | Instituição | Valor pago | % do total | Credores pagos |
+  |---|---|---|---|
+  | Conglomerado Master | R$ 40,2 bi | 98,82% | 722 mil (94,20%) |
+  | Will Bank (até R$ 1 mil) | R$ 136,8 mi | 76,91% | 1,3 milhão (21,24%) |
+  | Will Bank (acima de R$ 1 mil) | R$ 5,9 bi | 96,51% | 284 mil (91,00%) |
+  | Banco Pleno | R$ 4,6 bi | 95,48% | 138 mil (90,53%) |
+  | Simpala CFI | R$ 338,6 mi | 53,29% | 9,7 mil (44,61%) |
+  | **Total** | **R$ 51,2 bi** | — | **2,5 milhões** |
+
+  A tabela mostra o mesmo padrão do §12.5.2: o pagamento,
+  uma vez iniciada a lista, avança depressa (Master a 98,82%
+  do valor); o que demora é a lista — a Simpala, a mais
+  recente, ia a 53,29% do valor dez dias depois do início.
+
+  **Atualização novembro de 2026 — um ano da liquidação
+  (round 34; balanço do FGC de 16 nov 2026, via SBT News e
+  G1, 18 nov 2026; detalhamento via Times Brasil/CNBC):**
+  o FGC já desembolsou **R$ 54,8 bilhões** no caso Master —
+  cerca de **R$ 50 bilhões após a quebra** (Master, Master de
+  Investimento, Letsbank, Will Bank, Pleno, Simpala) e
+  **R$ 4,3 bilhões de assistência no 1º semestre de 2025**,
+  quando o grupo ainda operava (os dois componentes são
+  aproximações da fonte e não somam exactamente o total).
+  Posição por instituição:
+
+  | Instituição | Valor pago | % do total | Credores pagos |
+  |---|---|---|---|
+  | Banco Master | R$ 28,8 bi | 98,89% | ~570,5 mil |
+  | Master de Investimento | R$ 11,2 bi | 99,30% | ~305 mil |
+  | Will Bank | R$ 6,03 bi | — | 1,687 milhão |
+  | Banco Pleno | R$ 4,6 bi | 96,23% | 139 mil |
+  | Letsbank | R$ 172,4 mi | 93,29% | — |
+  | Simpala CFI | R$ 514,5 mi | 81,05% | 15,5 mil |
+
+  **Ainda por pagar: R$ 923,5 milhões** (Times Brasil/CNBC,
+  a partir do mesmo balanço): R$ 600 mi a 78,3 mil credores
+  do Master, Master de Investimento, Letsbank e Will Bank —
+  dos quais R$ 416,5 mi a 53,3 mil clientes da primeira leva
+  (18 nov 2025) — mais os pendentes do Pleno e da Simpala
+  (Simpala: R$ 120,4 mi a 6,5 mil credores). Desde janeiro,
+  o FGC já restituiu R$ 40,1 bi a 941,2 mil clientes das três
+  instituições da primeira leva. Um ano depois do decreto,
+  **36,4 mil credores do Banco Master (6% do total) ainda
+  não receberam**. **Divergência a reconciliar:** o SBT News
+  e o Atom noticiam, a partir do mesmo balanço, **R$ 2,4 bi
+  ainda por pagar** — número que não reconcilia com os
+  R$ 923,5 mi itemizados pelo Times Brasil/CNBC; fica como
+  item em aberto até a próxima publicação do FGC.
+  **A cauda longa dos micro-créditos:** 4,9 milhões de
+  clientes do Will Bank com menos de R$ 1 mil a receber
+  **não solicitaram o resgate** de ~R$ 40,2 milhões — cerca
+  de 90% deles têm menos de R$ 10 a receber. O gargalo final
+  da operação não é o pagamento nem a lista: é o credor
+  pedir. Quem atingiu o teto de R$ 250 mil por conglomerado
+  no Master não tem valores adicionais a receber do Will Bank
+  (mesmo conglomerado). O FGC não respondeu ao Times Brasil
+  até a publicação da matéria.
+  **Contexto (Metrópoles/UOL, 18 nov 2026, com dados do BC):**
+  em 2026 o BC decretou **21 liquidações extrajudiciais** —
+  o maior número desde 2002 (24); **11 ligadas ao caso
+  Master**; em 2025 foram apenas 4 (todas do conglomerado
+  Master); média da última década: 5 por ano. As 10 não
+  ligadas ao Master foram por infrações ligadas ao Pix e a
+  regras cambiais; as mais recentes: MW Pay (29 out),
+  Cooperagre e Consórcios Roma (nov). O Banco Master Múltiplo,
+  em RAET desde nov/2025, foi liquidado definitivamente em
+  março de 2026. Estimativas de imprensa (não oficiais)
+  colocam o prejuízo total do caso em ~R$ 76 bilhões,
+  somando FGC, BRB, regimes de previdência e empresas — o
+  número não é oficial e não é usado como facto neste
+  documento.
 - **Resposta de funding:** antecipação de 60 contribuições
   (R$ 32,2 bilhões, §12.4.3). Mesmo após o choque, o FGC
   afirma manter reservas robustas para cenários severos de
@@ -498,6 +871,61 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
    verificável de entregar esses dados — sem revelar posições
    individuais, via Merkle + prova de conhecimento zero
    (§04, §05).
+7. **O regulador já precifica o risco a partir de dados de
+   balanço — a prova tornaria esse preço contínuo e público.**
+   A Res. CMN 5.295/2026 (§12.4.1) cobra mais de quem capta
+   muito com o selo do FGC face ao próprio património e
+   obriga-o a alocar o excedente em títulos públicos. É
+   precificação de risco com dados declarados, apurados
+   mensalmente, visíveis só ao regulador e ao fundo. Uma
+   prova de passivos pública e contínua daria o mesmo sinal
+   ao mercado, em tempo real, sem esperar pela apuração
+   mensal — e sem depender de a instituição declarar
+   correctamente o seu Valor de Referência.
+8. **O decreto congela o passivo — a prova é o retrato
+   congelado.** O § 11 (§12.5.2) fixa o valor garantido na
+   data do decreto e corta os rendimentos a partir daí; o
+   art. 3º obriga o FGC a provisionar nessa mesma data. Tudo
+   no regime vigente assume que existe, no dia do decreto,
+   uma lista verdadeira de credores e valores. Hoje essa
+   lista é reconstruída depois, pelo liquidante, em 30–60
+   dias. A prova de passivos contínua é essa lista, já
+   provada, no momento em que o decreto a congela — e o
+   facto de o valor parar de render no decreto torna o
+   atraso da lista um custo directo para o depositante, não
+   uma mera lentidão administrativa.
+9. **A última milha não é pagar — é o credor pedir.** Um ano
+   depois do decreto, 98,89% do valor do Banco Master estava
+   pago, mas 4,9 milhões de clientes do Will Bank com menos
+   de R$ 1 mil nunca pediram o resgate — ~90% deles por
+   menos de R$ 10. O fundo resolveu o problema dos grandes
+   valores e esbarrou no problema dos pequenos: o custo de
+   pedir excede o valor a receber. Uma prova de passivos
+   pública, com a lista de credores já provada no decreto,
+   não resolve sozinha a fricção do pedido — mas muda o seu
+   desenho: o credor não precisaria provar o que tem a
+   receber, só indicar onde receber. O valor em jogo é
+   pequeno em reais (R$ 40,2 mi) e enorme em pessoas
+   (4,9 mi) — é a medida de quantos depositantes o sistema
+   actual deixa para trás por fricção, não por falta de
+   cobertura.
+10. **O regulador já constrói o tubo de dados que a prova
+    precisa.** A Res. CMN 5.279/2026 (§12.5.2) dá ao FGC o
+    poder de auditar os sistemas que apuram os valores
+    garantidos e de publicar relatórios consolidados por
+    associada; a regulamentação da Res. CMN 5.295/2026
+    prevê, a partir de novembro de 2026, informações mais
+    detalhadas às associadas sobre investidores e aplicações
+    cobertas; e a Res. BCB 551/2026 liga a antecipação de
+    contribuições ao compulsório. O regime está a mover-se,
+    por via normativa, na direcção de dados por instituição,
+    auditáveis e correntes. O que falta é a camada de
+    verificação pública: os dados circulam entre regulador,
+    fundo e associadas, mas o depositante continua a ver só
+    o selo. A prova de passivos é a camada que falta — não
+    uma infra-estrutura paralela, mas a publicação
+    verificável da infra-estrutura que o regulador já está a
+    construir.
 
 ## Bibliografia — adições, round 10 (7 dez 2026)
 
@@ -561,11 +989,282 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
   Diretoria, 25 jun 2026. Redução proposta de 2 pb (pequenas)
   e 1 pb (grandes); limiar US$ 10 bi → US$ 30 bi; ajuste por
   prontidão de resolução.
-- Conselho Monetário Nacional. Resolução CMN 5.279, de janeiro
-  de 2026 (quantificação da liquidez do FGC). Citada via FGC
-  (2026), *Annual Report 2025*.
+- Conselho Monetário Nacional. Resolução CMN 5.279, de 22 de
+  janeiro de 2026 (em vigor desde 23/01/2026). Quantificação
+  da liquidez do FGC e prazo de até 3 dias úteis para o início
+  do pagamento da garantia ordinária (Regulamento do FGC,
+  art. 2º, §§ 11 e 12). Número e data conferidos no round 17
+  (Reuters, 22 jan 2026; textos secundários que citam o
+  regulamento consolidado).
 - Federal Deposit Insurance Corporation (FDIC). *Statistics at
   a Glance — Historical Trends, Fourth Quarter 2025*.
   fdic.gov. Série do DIF (2022: US$ 128,2 bi; 2023: US$ 121,8
   bi; 2024: US$ 137,1 bi; 2025: US$ 153,9 bi); instituições
   seguradas e problemáticas.
+
+## Bibliografia — adições, round 17 (7 dez 2026)
+
+- Conselho Monetário Nacional. Resolução CMN 4.785, de 23 de
+  março de 2020 (altera a Res. CMN 4.222/2013). Art. 3º:
+  contribuição especial de 0,03% a.m. sobre DPGE sem cessão
+  fiduciária; 0,02% a.m. com cessão fiduciária de recebíveis.
+  Texto lido diretamente neste round (fgc.org.br; versão
+  consolidada em normativos.bcb.gov.br).
+- Fundo Garantidor de Créditos (FGC). "Material para
+  corretoras", versão dezembro/2025. fgc.org.br. Confirma
+  0,02% a.m. (DPGE com alienação de recebíveis) e 0,03% a.m.
+  (estoque de DPGE sem alienação de recebíveis).
+- Federal Deposit Insurance Corporation (FDIC). *Quarterly
+  Banking Profile, Second Quarter 2026*. Washington: FDIC,
+  25 ago 2026. fdic.gov. Lido diretamente neste round: DIF
+  US$ 161,1 bi em 30 jun 2026 (+US$ 3,7 bi no trimestre);
+  *reserve ratio* 1,48% (+5 pb no trimestre, +12 pb no ano);
+  *assessments* US$ 2,9 bi; juros US$ 1,3 bi; depósitos
+  segurados US$ 10,90 tri (Tabela I-C, via maseconomics);
+  4.238 instituições; 47 instituições problemáticas.
+- Federal Deposit Insurance Corporation (FDIC). *Quarterly
+  Banking Profile, Third Quarter 2026*. Washington: FDIC,
+  24 nov 2026. fdic.gov. Lido diretamente neste round: DIF
+  US$ 163,5 bi em 30 set 2026 (+US$ 2,4 bi no trimestre);
+  *reserve ratio* 1,50% (+2 pb no trimestre, +10 pb no ano);
+  *assessments* US$ 3,0 bi; juros US$ 1,3 bi; provisão para
+  perdas com seguro US$ 933 mi; perdas não realizadas em
+  títulos disponíveis para venda US$ 580 mi; despesas
+  operacionais US$ 503 mi; depósitos segurados +0,4% no
+  trimestre, +2,0% no ano; 39 instituições problemáticas;
+  4 falências no trimestre; 4.205 instituições; perdas não
+  realizadas em títulos US$ 486 bi (2º tri: US$ 326,7 bi).
+- United States Code, 12 U.S.C. § 1824(a)(1) — *Borrowing
+  authority*: FDIC autorizada a tomar emprestado do Tesouro
+  até US$ 100 bilhões em aberto a qualquer momento, sujeito
+  à aprovação do Secretário do Tesouro; aumento temporário
+  até US$ 500 bilhões só de 20 mai 2009 a 31 dez 2010.
+  Texto lido diretamente neste round (uscode.house.gov;
+  fdic.gov, Section 14, *Borrowing Authority*).
+- Reuters (2026). "CMN aprova mudanças no estatuto do FGC
+  para aprimorar governança e proteção a depositantes",
+  22 jan 2026. reuters.com. Aprovação da Res. CMN 5.279/2026
+  e prazo máximo de três dias para o início dos pagamentos
+  após o recebimento formal das informações dos liquidantes.
+
+## Bibliografia — adições, round 26 (8 dez 2026)
+
+- Conselho Monetário Nacional. Resolução CMN 4.222, de 23 de
+  maio de 2013, texto consolidado (versão 19, fgc.org.br).
+  Lido diretamente neste round: art. 2º (contribuição
+  ordinária 0,01% a.m.); art. 2º-A (contribuição adicional,
+  redação da Res. CMN 5.295/2026); art. 2º-B (alocação em
+  títulos públicos federais, MATPF, redação da Res. CMN
+  5.295/2026, com os factores f', f'' de 0,05 em jul/2026 a
+  1,0 em jul/2028); art. 3º (DPGE 0,03%/0,02% a.m.);
+  Anexo II (Regulamento), art. 2º, §§ 10, 11 e 12 (limite
+  vigente na decretação; cessação da correção contratual a
+  partir da decretação; remissão ao art. 9º, §§ 2º, 3º e
+  5º), art. 3º (provisionamento na data da decretação),
+  arts. 4º e 6º (meta de liquidez 2,5%, banda 2,3%–2,7%;
+  meta do Fundo de Resolução ≥1%), art. 7º (redução de
+  contribuições só após 12 meses ≥ índice médio e FR na
+  meta), art. 9º, §§ 2º, 3º e 5º (DPGE: 3 dias úteis;
+  prorrogação; correção até o decreto), art. 10, § 2º e
+  art. 10-A.
+- Conselho Monetário Nacional. Resolução CMN 5.295, de 23 de
+  abril de 2026 (em vigor desde 01/06/2026; revoga a Res.
+  CMN 5.238/2025). Contribuição adicional e Ativo de
+  Referência. Texto lido diretamente neste round
+  (fgc.org.br, PDF da resolução).
+- Fundo Garantidor de Créditos (FGC). *Relatório Semestral
+  2026* (release de 11 set 2026). fgc.org.br. Lido
+  diretamente neste round: PL R$ 125,1 bi e liquidez
+  R$ 115,9 bi em 30 jun 2026 (2,02% dos elegíveis; meta
+  2,5%; 1,48% no fim de 2025); antecipação de R$ 32 bi em
+  março de 2026; superávit de R$ 1,8 bi no semestre;
+  contribuições R$ 3,4 bi; resultado financeiro R$ 9,2 bi
+  (6,16% no semestre, 90,74% da Selic média); despesas
+  operacionais R$ 61 mi; depósitos elegíveis R$ 5,74 tri;
+  volume coberto R$ 2,74 tri (47,87%); 641 mi de contas,
+  639 mi (99,63%) integralmente cobertas; composição
+  (prazo 60,13%, poupança 16,95%, LCI 9,39%, LCA 8%);
+  garantias pagas R$ 50,4 bi a ~2,2 mi de beneficiários no
+  semestre; liquidação da Simpala CFI (ago/2026) e início
+  dos pagamentos em 31 ago 2026; tabela de pagamentos até
+  10 set 2026 (total R$ 51,2 bi, 2,5 mi de pessoas).
+- Fundo Garantidor de Créditos (FGC). *Relatório Anual 2025*
+  (release de 28 abr 2026). fgc.org.br. PL de R$ 123,2 bi
+  no fim de 2025; déficit de R$ 17,1 bi no exercício;
+  liquidez de R$ 123,4 bi; provisão de R$ 40,6 bi para o
+  conglomerado Master; pagamentos iniciados em 17 jan 2026;
+  total estimado de garantias R$ 51,7 bi; impacto combinado
+  de ~R$ 57,4 bi; ~R$ 49 bi pagos a ~870 mil credores até
+  à data do relatório (94,5% do volume); antecipação de
+  R$ 32,2 bi recebida em 23–25 mar 2026; PL e liquidez de
+  R$ 118,5 bi e R$ 110,9 bi em março de 2026.
+- Fundo Garantidor de Créditos (FGC). *Financial Statements
+  — August/2026*. fgc.org.br. Patrimônio líquido de
+  R$ 129,4 bi em agosto de 2026; superávit acumulado no ano
+  de R$ 6,2 bi (valores em milhares de reais, lidos no
+  documento).
+- Federal Deposit Insurance Corporation (FDIC). *Quarterly
+  Banking Profile, Third Quarter 2026*. Washington: FDIC,
+  24 nov 2026. fdic.gov (página e comunicado lidos
+  diretamente neste round): lucro líquido US$ 84,8 bi;
+  ROA 1,28%; depósitos domésticos +US$ 163,3 bi (+0,9%,
+  9º trimestre consecutivo de alta); depósitos segurados
+  +US$ 35,3 bi (+0,3%) e não segurados +US$ 163,0 bi
+  (+1,9%); DIF US$ 163,5 bi; *reserve ratio* 1,50%.
+- Pocket Plain (2026). "FDIC Q3 Report: What It Means for
+  Savers", nov 2026. pocketplain.com. Leitura do QBP 3º tri
+  2026: depósitos segurados ~US$ 10,93 tri (55,25% do
+  total); não segurados US$ 8,86 tri (44,75%).
+- PolicyRix (2026). "US Bank Deposits: $8.9 Trillion Sit
+  Above the…", 02 dez 2026. policyrix.com. Cálculo
+  independente a partir dos dados do BankFind da FDIC:
+  US$ 10,94 tri segurados e US$ 8,86 tri não segurados em
+  30 set 2026 (55,3%); parcela segurada de 58,2% (mar/2023)
+  para 55,3% (set/2026).
+- Federal Reserve Bank of St. Louis (FRED), série
+  QBPBSTLKDPDOFFDPESTIDP (FDIC, QBP). Depósitos segurados
+  estimados por escritório doméstico: US$ 10,87 tri em
+  30 set 2026; US$ 10,84 tri em 30 jun 2026; US$ 10,95 tri
+  em 31 mar 2026. Série distinta da Tabela I-C do QBP —
+  registada como tal, não como alternativa ao valor da
+  Tabela I-C.
+- Federal Deposit Insurance Corporation (FDIC). Press
+  release: fecho do United Fidelity Bank, fsb (Evansville,
+  Indiana) e aquisição pela First-Citizens Bank & Trust
+  Company, 27 nov 2026. fdic.gov (via coberturas
+  convergentes: Wikipedia; Propmodo; South Shore Press,
+  02 dez 2026; Senate Banking Committee, dez 2026):
+  ativos ~US$ 5,9 bi e depósitos ~US$ 5,4 bi em 30 set 2026;
+  custo estimado para o DIF de US$ 1,83 bi (31% dos
+  ativos); 7ª falência de 2026, a maior desde abril de 2024.
+- 567business (2026). "US bank failures hit 7 this year, the
+  most since 2017", 02 dez 2026. 567business.com. Sete
+  falências em 2026 (oito em 2017); parte da perda do
+  United Fidelity provisionada no 3º tri, o restante no
+  4º tri (Banking Dive); CET1 de 11% para 4,7% e
+  inadimplência de 0,5% para ~71% num trimestre; empréstimos
+  multifamiliares ~90% da carteira.
+- CCM Advocacia (2026). "Banco liquidado e aplicações acima
+  de R$ 250 mil no FGC". ccmadvocacia.com.br. Pagamentos do
+  Master desde 19 jan 2026 (~2 meses após o decreto);
+  pedidos do Banco Pleno abertos em 23 mar 2026; regras
+  mais rígidas desde 01/06/2026 (Res. CMN 5.295/2026).
+- Instituto Brasileiro de Executivos de Finanças do Espírito
+  Santo — IBEF-ES (2026). "Nota Executiva — Novas regras do
+  CMN sobre o uso do FGC na captação de recursos".
+  ibefes.org.br. Res. CMN 5.295/2026: Ativo de Referência;
+  gatilho anterior (Res. CMN 5.238/2025) de 75% reduzido
+  para 60% e majoração da contribuição adicional de 0,01%
+  para 0,02%.
+
+## Bibliografia — adições, round 34 (8 dez 2026)
+
+- Federal Deposit Insurance Corporation (FDIC). *Quarterly
+  Banking Profile, Third Quarter 2026*. Washington: FDIC,
+  24 nov 2026. fdic.gov. **Tabela I-C lida directamente
+  neste round** (PDF, p. 31): depósitos segurados estimados
+  US$ 10.934.563 mi em 30 set 2026 (+2,05% em 12 meses;
+  55,25% do total); *reserve ratio* 1,50% (2º tri 2026:
+  1,48%; 3º tri 2025: 1,40%); saldo final do DIF
+  US$ 163.545 mi (inicial US$ 161.147 mi). Narrativa
+  "Insurance Fund Indicators" (p. 30): 4 falências no 3º
+  tri 2026 (duas *community banks*). Tabela II-C (p. 31):
+  6 falências em 2026 até 30 set, activos totais
+  US$ 1.409 mi.
+- Conselho Monetário Nacional. Resolução CMN 5.279, de 22 de
+  janeiro de 2026. **Texto autónomo lido directamente neste
+  round** (BCB, *Exibe Normativo*, cópia em fgc.org.br):
+  art. 1º (alterações ao Estatuto, Anexo I): art. 3º, § 1º
+  (sub-rogação); art. 4º, § 1º (operações subsidiadas e
+  encargos); art. 10, §§ 3º–5º (restituição/complemento de
+  contribuições, Selic, 36 meses, 5 dias úteis; isenção de
+  instituições sob intervenção/liquidação); art. 11,
+  parágrafo único (compartilhamento FGC–BCB; avaliação de
+  sistemas e controles; relatórios consolidados por
+  associada); art. 25 (Conselho 5–9 membros, vedações);
+  art. 31 (quarentena de 6 meses, multa de 12x); art. 36,
+  § 2º (demonstrações auditadas e divulgadas no sítio);
+  art. 2º (alterações ao Regulamento, Anexo II): art. 2º,
+  §§ 10, 11 e 12; art. 3º e parágrafo único
+  (provisionamento na decretação); art. 4º, § 1º (definição
+  de liquidez); art. 7º, parágrafo único; art. 10-A;
+  art. 4º (vigência na publicação; DOU 23/01/2026).
+- Banco Central do Brasil. Resolução BCB 551, de 3 de março
+  de 2026; Instrução Normativa BCB 715, de 6 de março de
+  2026 (DOU). Compensação de contribuições antecipadas ao
+  FGC com recolhimentos compulsórios sobre recursos à vista
+  e a prazo. Via Mattos Filho (2026), boletim do 1º tri
+  2026, e texto da IN BCB 715 (in.gov.br).
+- Fundo Garantidor de Créditos (FGC). *Financial Statements
+  — August/2026*. fgc.org.br. **Lido directamente neste
+  round** (balancete mensal mais recente publicado; não há
+  balancete de set/out/nov 2026 no sítio nesta data): PL
+  R$ 129.416.007 mil; ativo total R$ 160.774.591 mil;
+  superávit acumulado R$ 99.479.833 mil; reserva
+  estatutária R$ 29.936.174 mil; superávit do ano
+  R$ 6.167.536 mil; despesas com garantias sub-rogadas
+  R$ 11.565.029 mil; recuperações R$ 631.708 mil.
+- Fundo Garantidor de Créditos (FGC). Censo mensal de
+  depósitos elegíveis, base 08/2026, painel "EAD — Censo
+  Mensal". fgc.org.br. **Lido directamente neste round**
+  (base mais recente publicada; não há censo de set/out/nov
+  2026 no sítio nesta data): elegíveis R$ 5,788 tri;
+  cobertos R$ 2,774 tri (~47,9%); contas 640.904.151 (soma
+  dos segmentos S1–S5); depósitos a prazo R$ 3.498 tri;
+  179 instituições informantes.
+- SBT News / G1 (18 nov 2026). Balanço do FGC de 16 nov
+  2026: R$ 54,8 bi desembolsados no caso Master (~R$ 50 bi
+  após a quebra; R$ 4,3 bi de assistência no 1º sem 2025);
+  Banco Master R$ 28,8 bi a ~570,5 mil credores (98,89%);
+  Master de Investimento R$ 11,2 bi a ~305 mil (99,30%);
+  36,4 mil credores do Master (6%) por receber; R$ 2,4 bi
+  ainda por pagar (divergente — ver log do round 34).
+  Via Atom Educacional, Melhor Investimento, Midia Cuiabá
+  e La Caribe News (2026), que citam o balanço do FGC e o
+  G1.
+- Times Brasil — Licenciado Exclusivo CNBC (nov 2026).
+  "FGC ainda tem R$ 600 milhões a pagar a credores do Banco
+  Master e outras instituições". timesbrasil.com.br. Lido
+  directamente neste round: pendentes R$ 600 mi a 78,3 mil
+  credores (Master, Master de Investimento, Letsbank, Will
+  Bank); Will Bank R$ 6,03 bi a 1,687 mi de credores; 4,9 mi
+  de clientes com < R$ 1 mil não solicitaram ~R$ 40,2 mi
+  (~90% com < R$ 10); primeira leva: 53,3 mil clientes e
+  R$ 416,5 mi pendentes; R$ 40,1 bi restituídos a 941,2 mil
+  clientes desde janeiro; Pleno R$ 4,6 bi a 139 mil; Simpala
+  R$ 514,5 mi a 15,5 mil, pendentes R$ 120,4 mi a 6,5 mil;
+  total pendente R$ 923,5 mi; FGC não respondeu até a
+  publicação.
+- iamonitormews.com.br (nov 2026). "FGC ainda tem R$ 324,7
+  milhões a pagar após um ano da liquidação do Banco
+  Master". Master R$ 28,8 bi (98,89%); Master de
+  Investimento R$ 11,2 bi (99,30%); Pleno R$ 4,6 bi a 139
+  mil (96,23%); Will Bank ≤ R$ 1 mi R$ 1,37 bi e > R$ 1 mi
+  R$ 5,9 bi; Letsbank R$ 172,4 mi (93,29%); Simpala
+  R$ 514,9 mi (81,05%). Nota: o valor de R$ 1,37 bi para o
+  Will ≤ R$ 1 mil diverge 10x do registado no round 26
+  (R$ 136,8 mi até 10 set 2026) — não usado como facto
+  neste documento; provável erro da fonte ou contagem
+  diferente.
+- Metrópoles / UOL (18 nov 2026). "Com caso Master, Banco
+  Central bate recorde de liquidações em 24 anos".
+  economia.uol.com.br. 21 liquidações extrajudiciais em
+  2026 (maior número desde 2002, 24); 11 ligadas ao Master;
+  4 em 2025 (todas do conglomerado Master); média da década
+  5/ano; 10 não ligadas ao Master por infrações ligadas ao
+  Pix e a regras cambiais; mais recentes MW Pay (29 out),
+  Cooperagre e Consórcios Roma (nov); lista mensal das
+  liquidações de 2026.
+- Mattos Filho (2026). "Boletim de Bancos e Financiamento:
+  atualizações do primeiro trimestre de 2026" /
+  "Banking and finance newsletter: Brazil Q1 2026 updates".
+  mattosfilho.com.br. Res. CMN 5.279/2026 e Res. BCB
+  551/2026: avaliação de sistemas e controles das
+  associadas; isenção de contribuições sob intervenção/
+  liquidação; compensação de antecipações com compulsório.
+- Times Brasil — Licenciado Exclusivo CNBC (2026). "BC
+  regulamenta regras do CMN para limitar uso do FGC por
+  bancos". timesbrasil.com.br. Regulamentação da Res. CMN
+  5.295/2026 (Ativo de Referência); a partir de novembro de
+  2026, informações mais detalhadas às associadas sobre
+  investidores e aplicações cobertas.

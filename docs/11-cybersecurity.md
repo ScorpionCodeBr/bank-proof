@@ -179,12 +179,22 @@ disponibilidade média de 99,98%.
   **R$ 3,5 bilhões**. Nov/2026 (série diária do SPI, coletada
   em 07/12/2026): **7,28 bilhões** de Pix interbancários
   (+12,6% vs nov/2025); jan–nov/2026 soma 76,30 bilhões, contra
-  64,22 bilhões em jan–nov/2025 (+18,8%).
+  64,22 bilhões em jan–nov/2025 (+18,8%). Dez/2026 (parcial,
+  1–6 dez): 1,69 bilhão; **novo recorde diário em 04/12/2026:
+  330.506.576 Pix (R$ 188,2 bi)**, superando os 319.678.792 de
+  06/11/2026 — ver §10.15 do
+  `docs/10-pix-and-money-aggregates-brazil.md`. Quarta
+  verificação (08/12/2026): série diária idêntica, sem dia
+  novo; nenhuma interrupção nova — ver §10.18 do mesmo
+  documento.
 - Tíquete médio em dez/2025: **R$ 443,29**; metade das
   transações abaixo de R$ 36; 90% abaixo de R$ 400; 99% abaixo
   de R$ 3.900 — o SPI é um sistema de varejo.
 - Dias de pico em 2025: 05/dez (313,34 mi), 28/nov (297,39 mi),
-  19/dez (296,02 mi). Média por dia: sextas-feiras 225,03 mi;
+  19/dez (296,02 mi). Dias de pico em 2026 (até 06/12):
+  04/dez (330,51 mi), 06/nov (319,68 mi), 04/set (318,12 mi)
+  — os seis maiores dias da série são todos sextas-feiras
+  (ver §10.15). Média por dia: sextas-feiras 225,03 mi;
   domingos 147,61 mi; feriados 154,35 mi; sábados 203,53 mi —
   o sábado já opera no patamar de dia útil. Em nenhuma faixa
   horária a média cai abaixo de 1 milhão de transações por
