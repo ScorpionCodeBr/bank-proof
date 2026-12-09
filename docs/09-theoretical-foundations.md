@@ -3203,6 +3203,232 @@ watch; still statements only. No real bank
 data, no solvency claim about any named bank
 — per the rules.
 
+### 9.8.11 Seventh pass — December 2026: the Horvath paper finished (appendices D–E), Geiger's forensic audit of Alpöge's 41 files, toolchain re-verified
+
+The seventh pass of the Lean / double-entry-accounting
+topic (updating round 56, the sixth pass) closes the
+one item round 56 left open and adds one independent
+audit of the week's most-discussed Lean artefact.
+
+**Horvath, appendices D–E — now read in full.**
+The two appendices occupy pages 24–25 of the 25-page
+paper and contain no numbered theorems or lemmas; they
+are two tables with explanatory paragraphs, and they
+are where the paper's axiom discipline becomes
+concrete enough to copy.
+
+Appendix D, "Four Ed25519 verification tiers" (p. 24),
+lists four tiers, each with its upstream Lean
+declaration: T1, byte-level acceptance equation,
+`verify_accepts_iff`; T2, canonical encoding lift,
+`verify_accepts_iff_point`; T3, injectivity / point
+equation, `verify_accepts_iff_point_eq`; T4,
+constructive decompression lift,
+`verify_accepts_iff_decompress`. One paragraph follows:
+all four tiers share one opaque boundary — the
+SHA-512 challenge hash and the selected wire-format
+interfaces (§6); the arithmetic and group certificates
+beneath them rest on Lean's foundational axioms alone.
+The tiering is the point: a consumer who trusts only
+the byte-level equation need not trust the
+decompression lift, and the paper says so in the
+table rather than in prose.
+
+Appendix E, "SLH-DSA verification certificates and
+their cones" (pp. 24–25), covers eleven certificates
+over the extracted SLH-DSA-SHA2-128s verify path
+(leaf 18): ten loop theorems plus one acceptance
+characterisation, `slh_verify_128s_accepts_iff`.
+The table's eight layers, with the uninterpreted
+hash oracles in each certificate's cone:
+
+| Layer | Lean declaration(s) | Oracles in the cone |
+|---|---|---|
+| Digit/byte plumbing | `to_int_loop_eq`, `to_byte_loop_eq`, `wots_csum_loop_eq`, `base2b_outer_loop_eq` | — (none) |
+| Chain walk | `chain_free_loop_eq` | f |
+| WOTS pk recomputation | `wots_loop1_eq` | f |
+| XMSS Merkle ascent | `xmss_loop_eq` | h |
+| FORS inner ascent | `fors_inner_loop_eq` | h |
+| FORS outer loop | `fors_outer_loop_eq` | f, h |
+| Hypertree walk | `ht_loop_eq` | f, h, t_l |
+| Acceptance characterisation | `slh_verify_128s_accepts_iff` | all five |
+
+The five oracles model the parameter set's SHA-256
+hash-suite instantiations: `h_msg` (message digest),
+`f` (chain step and FORS leaf), `h` (Merkle node),
+`t_l` and `t_len` (the WOTS and FORS compressors —
+two axioms over what is one Rust primitive,
+deliberately conservative, with the source's naming
+inversion against the standard's T_l/T_k documented
+at the declarations). Beyond Lean's three foundational
+axioms, each certificate's exact axiom set is the
+listed oracles, enforced by the audit as set equality
+in both directions — the table is machine-checked,
+not documentation. The cone grows with the layer:
+pure digit/byte arithmetic rests on the kernel alone;
+the apex carries all five oracles.
+
+Two structural facts in the closing paragraph matter
+for BankProof. First, the acceptance characterisation
+is proved directly from the verifier's structure, not
+by composing the ten loop theorems — it would remain
+provable if any of the ten were deleted. Second, each
+loop certificate carries assurance only insofar as a
+human has checked its reference fold against the
+corresponding FIPS 205 algorithm. The paper is
+explicit that the machine check ends where the
+human check of the model begins — the same boundary
+round 56 flagged from the differential-testing catch,
+now stated inside the paper's own appendix rather
+than inferred from it. With appendices D–E read, the
+Horvath paper is now read in full (body in round 56,
+appendices A–C in round 56, D–E in this round).
+
+**Geiger's forensic audit of Alpöge's 41 files.**
+Geiger, L. (2026), "Forensic Architecture, Kernel
+Type-Checking Audit, and the 12 + j Ackermann
+Induction Ladder of Alpöge's 41 Lean Statements",
+Zenodo, published 8 December 2026, CC BY 4.0
+(concept DOI 10.5281/zenodo.24977938; this version
+DOI 10.5281/zenodo.24983273; files
+`alpoge_41_lean_forensics_de.pdf` /
+`alpoge_41_lean_forensics_en.pdf`; record verified
+via the Zenodo API 9 December 2026). The audit takes
+the archive as released — `statements_only.tar.gz`,
+69,913 bytes, SHA-256
+`8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796`,
+41 comment-free Lean 4 specification files, 7,424
+lines, each ending with a single `sorry` leaf — and
+runs a cold kernel audit on it: all 41 files elaborate
+cleanly with exit code 0 in 130.024 s under Lean
+v4.36.0 + Mathlib4 (`fc4f59e5`), across 1,016 `def`,
+53 `abbrev`, 49 `structure` and 47 instance-level
+registrations, with a uniform axiom footprint of
+`[propext, sorryAx, Classical.choice, Quot.sound]`
+and zero custom axioms (findings as reported in the
+paper's abstract; the paper itself was not opened
+this round). The audit also reconstructs the
+dependency graph from the flattened declarations —
+including the minimal Weierstrass cancellation shift
+n ↦ n + 5 turning tower 3 (12n + 90) into tower 3
+(12n + 150) between the abc and Szpiro files — and
+reports a 41-stage Grassmann exterior-power reduction
+keeping the Subspace-theorem corollaries within
+Grzegorczyk class E3. What the audit does not do is
+what no audit of this archive can do: the proofs are
+still absent, the key definition is still withheld,
+and the statements' correspondence to the announced
+mathematics still rests on the authors' word. Alpöge
+still has no proof published as of 9 December 2026;
+the Wikipedia entry on the Skolem problem now records
+the December 2026 announcement with the same caveat
+(formal statements released, proofs not made public,
+claim not independently verified). The audit is
+nonetheless the first independent, machine-checked
+statement about the archive: the statements are
+well-formed Lean, they elaborate, and they carry no
+hidden axioms beyond `sorryAx`.
+
+**Toolchain re-verified, unchanged.** `lean
+formal/BankProofChallenge.lean` under 4.15.0, 4.36.0
+and 4.37.0-rc2: exit 0, nine `sorry` warnings (lines
+208, 218, 236, 251, 264, 274, 287, 299, 314) under
+all three. `lean formal/BankProof.lean` under 4.15.0:
+exit 1, typeclass instance problem stuck at 23:13;
+under 4.36.0 and 4.37.0-rc2: exit 0, clean. Witness
+(`docs/research/2026-12-08-round-46-witness.lean`)
+under all three: exit 0; `#print axioms` —
+`hashAssumptions_satisfiable`, `pair_inj`,
+`tri_mono`, `add_left_cancel'`,
+`add_right_cancel'` depend on no axioms. Lean 4.37.0
+stable is still unreleased: latest stable v4.36.0
+(published 2026-11-16T15:45:27Z); releases list
+v4.37.0-rc2 (2026-12-02), v4.37.0-rc1 (2026-11-18),
+v4.36.0. Lean master latest commit 2026-12-09T13:46:41Z,
+"test: add benchmarks for the kernel's unit-like eta
+check (#17075)". The lean4lean repository path still
+returns 404 via the GitHub API (9 December 2026).
+
+**Neighbours, unchanged.** Issue #1: open, 0
+comments, updated 2026-12-07T03:23:20Z; pull
+requests 0 — about 60 h after publication, still
+untouched. pacioli: last commit 20 August 2026
+(#53). btc-verified: last commit 16 November 2026
+(PR #256 merge). bookspec: `spec/laws.md` read
+directly via the Gitea API — 47 numbered laws
+(max 47), 159 lines; latest commit 21 November 2026
+(`5127b5b9b110`, law 47); the front page still says
+"(1 – 39)". Lean Transparency Log live site: tree
+size 19, v0.15 — unchanged. Rand Protocol
+proof-of-liabilities docs: unchanged, still "Last
+verified against fullnode commit `48dc04b` (chain 18)
+on 2026-09-30".
+
+**Ecosystem.** The Palomar registry, whose first
+entry (SPLAT, 3 December 2026) round 56 recorded,
+is growing daily: entries registered 9 December 2026
+include PALOMAR-2026-12-09-000021 (proof of
+arXiv:2501.03234 Conjecture 4.4) and
+PALOMAR-2026-12-09-000003 (Erdős Problem #264,
+irrationality sequence), with further entries on
+8 and 7 December; each entry records the Lean
+version, the proof and statement checksums, and
+verification by Lean's kernel plus the independent
+kernels con-ron and nanoda. DeepMind Formal Papers:
+no new count this round; the last values stand
+(25,031 works, recount 6 December 2026; ~270M
+lines, Lichtman, 8 December 2026).
+
+**Project readings.** (1) Appendix E's cone table is
+the format BankProof's own audit story should
+imitate: for every certificate, the exact axiom set,
+enforced as set equality, not asserted in prose —
+the challenge's eventual solutions should be
+required to state their axiom footprint the same
+way. (2) The acceptance characterisation proved
+directly from the verifier's structure, independent
+of the loop theorems, is a design pattern for the
+challenge: prove the acceptance predicate directly
+and let the loop lemmas be supporting evidence, so a
+divergence in a loop proof cannot silently carry the
+acceptance claim with it. (3) Geiger's audit shows
+what a cold kernel audit can and cannot settle about
+a `sorry`-laden archive — well-formedness and axiom
+footprint, yes; truth of the statements, no. The
+same distinction applies to BankProof's challenge:
+nine `sorry` warnings are a precise, checkable
+statement of what is unproved, and nothing more.
+(4) Palomar's per-entry record — Lean version,
+checksums, two independent kernels — is the
+distribution model the Horvath paper argues for,
+now operating as a public registry; BankProof's
+challenge should be submittable there when a
+solution exists.
+
+Open / unresolved: `formal/BankProof.lean` fix (bump
+the pin to 4.36.0 for the sketch, add a Mathlib
+import, or rework the ratios off `Rat`) — not done
+in this round (docs-only mandate); the file currently
+compiles only under ≥4.36.0 as written. The witness
+is not yet merged into the challenge file — it lives
+as a research artifact
+(`docs/research/2026-12-08-round-46-witness.lean`);
+merging it needs a round allowed to touch `formal/`.
+Lean 4.37.0 stable release — watch; the witness and
+the challenge already compile under rc2. lean4lean
+verification completion ("in the next few months",
+de Moura, Oct 2026) — watch; the TYPES 2025 paper is
+published but the full verification is still pending,
+and the public repository path returns 404.
+Horvath paper — now read in full, appendices D–E
+closed this round. Sandboxed `lake check` unusable in
+this VM (bwrap / proc mount denied) — CI, not this
+machine, is where a trust-grade check should run.
+Issue #1 still untouched. Alpöge abc proofs — watch;
+still statements only, now with Geiger's independent
+kernel audit of the statements. No real bank data, no
+solvency claim about any named bank — per the rules.
+
 ## 9.9 Case log: bank failures 2023–2026
 
 Between 10 March 2023 and 27 November 2026, sixteen
@@ -6298,3 +6524,55 @@ largest failure since April 2024 was being resolved.
     the change not public; plan to refill to about
     US$ 1bn; about US$ 2.85bn of stolen assets frozen
     or intercepted by 3 November.
+
+## Bibliography — additions, research round 66 (9 Dec 2026)
+
+275. Geiger, L. (2026). "Forensic Architecture,
+    Kernel Type-Checking Audit, and the 12 + j
+    Ackermann Induction Ladder of Alpöge's 41 Lean
+    Statements", Zenodo, published 8 December 2026,
+    CC BY 4.0, concept DOI 10.5281/zenodo.24977938
+    (this version DOI 10.5281/zenodo.24983273; files
+    `alpoge_41_lean_forensics_de.pdf` /
+    `alpoge_41_lean_forensics_en.pdf`). Record
+    verified via the Zenodo API 9 December 2026
+    (created 2026-12-08T18:03:38Z, modified
+    2026-12-09T01:54:34Z). Elaboration findings as
+    reported in the paper's abstract (search result,
+    OpenAlex W7248841641): all 41 files elaborate
+    cleanly, exit 0, in 130.024 s under Lean v4.36.0
+    + Mathlib4 (`fc4f59e5`); 1,016 `def`, 53 `abbrev`,
+    49 `structure`, 47 instance-level registrations;
+    uniform axiom footprint [propext, sorryAx,
+    Classical.choice, Quot.sound]; zero custom axioms.
+    Archive `statements_only.tar.gz`, 69,913 bytes,
+    SHA-256
+    8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796.
+    The paper itself was not opened this round.
+276. Horvath, O. (2026) — entry 239, continued.
+    Appendices D–E read in full 9 December 2026 via
+    the live browser (browser task
+    398638a0-b70d-5bd9-b0b6-de7d7870807e): Appendix D,
+    "Four Ed25519 verification tiers" (p. 24), four
+    tiers T1–T4 (`verify_accepts_iff`,
+    `verify_accepts_iff_point`,
+    `verify_accepts_iff_point_eq`,
+    `verify_accepts_iff_decompress`); Appendix E,
+    "SLH-DSA verification certificates and their
+    cones" (pp. 24–25), eleven certificates over the
+    extracted SLH-DSA-SHA2-128s verify path (leaf 18)
+    — ten loop theorems plus `slh_verify_128s_accepts_iff`
+    — with five uninterpreted hash oracles (`h_msg`,
+    `f`, `h`, `t_l`, `t_len`). The paper is now read
+    in full.
+277. Palomar registry (2026). Entries registered
+    9 December 2026, via search results 9 December
+    2026: PALOMAR-2026-12-09-000021 (proof of
+    arXiv:2501.03234 Conjecture 4.4, Theta Arithmetic
+    Sum Growth) and PALOMAR-2026-12-09-000003
+    (Erdős Problem #264, irrationality sequence
+    2^(2^n)); further entries registered 8 and
+    7 December 2026. Each entry records the Lean
+    version, proof and statement checksums, and
+    verification by Lean's kernel plus the independent
+    kernels con-ron and nanoda.
