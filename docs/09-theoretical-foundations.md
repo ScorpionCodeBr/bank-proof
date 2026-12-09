@@ -3474,7 +3474,7 @@ at-closing figure. Its deposits were US$ 176.4bn at
 estimate as of 31 July 2026 (compilation of FDIC BankFind
 data). The six costed 2026 failures were re-verified
 directly from the FDIC failures dataset (full-column CSV
-fetch, index built 7 December 2026) in rounds 48 and 58:
+fetch, index built 7 December 2026) in rounds 48, 58 and 68:
 US$ 18.6m, US$ 97.3m, US$ 1.2m, US$ 5.7m, US$ 5.4m and
 US$ 114.1m, all as of 30 September 2026; United Fidelity
 still carries no cost in the dataset. § FDIC preliminary estimate at closure; the Treasury
@@ -3496,25 +3496,31 @@ By year: 2023 — 5 failures, about US$ 532bn in assets
 US$ 7.35bn in assets and about US$ 2.07bn in DIF costs.
 There were no FDIC-insured failures at all in 2018, 2021 or
 2022. The FDIC Failed Bank List was fetched directly again
-for round 58 (morning of 9 December 2026): its latest entry
+for round 68 (evening of 9 December 2026): its latest entry
 is still United Fidelity, 27 November 2026, fund 10556,
 with Nano Banc fund 10555. No further failure was reported
-in December 2026 as of the morning of 9 December 2026; no
+in December 2026 as of the evening of 9 December 2026; no
 closure was reported on Friday 4 December, the first
 December closing date, and the next Friday closing date,
 11 December, had not yet been reached; the 2026 count
 stands at seven. The FDIC's failed-bank dataset itself is
 unchanged since round 48: its index is still
-`failures_1796671769087`, built 7 December 2026, 19:29 UTC,
-and a full-column CSV fetch in round 58 returns the
-identical figures — the six costed 2026 failures as
-US$ 18.6m, US$ 97.3m, US$ 1.2m, US$ 5.7m, US$ 5.4m and
-US$ 114.1m (all as of 30 September 2026), totalling
-US$ 242.3m; United Fidelity still carries no cost in
-the dataset — the US$ 1.83bn remains a press-release
-estimate only. Quarter-before-failure assets total
-US$ 7,363.7m and deposits US$ 6,703.1m, confirming the
-~US$ 7.35bn figure below.
+`failures_1796671769087`, built 7 December 2026, 19:29 UTC
+(re-confirmed by the JSON meta in round 68, create
+timestamp 2026-12-07T19:29:29Z), and a full-column CSV fetch
+in round 68 returns the identical figures — the six costed
+2026 failures as US$ 18.6m, US$ 97.3m, US$ 1.2m, US$ 5.7m,
+US$ 5.4m and US$ 114.1m (all as of 30 September 2026),
+totalling US$ 242.3m; United Fidelity still carries no cost
+in the dataset — twelve days after the closure, the
+US$ 1.83bn remains a press-release estimate only. Quarter-
+before-failure assets total US$ 7,363.7m and deposits
+US$ 6,703.1m, confirming the ~US$ 7.35bn figure below.
+The system around the failures, for contrast, was calm:
+the FDIC's problem-bank list fell to 39 in the third
+quarter of 2026, the fewest since 2022, and the industry
+earned US$ 84.8bn in the quarter (FDIC Quarterly Banking
+Profile, Q3 2026, via Travis Valuation — secondary).
 
 ### 9.9.1 The 2023 triad: SVB, Signature, First Republic
 
@@ -3859,9 +3865,11 @@ the DOJ and IRS releases of 7 May 2026 both say he
 minority reading — admitting a scheme running from
 March 2020 to September 2024, and was prohibited from
 banking by OCC consent order on 11 May 2026; no sentencing
-date had been set at last check (re-checked in round 58:
-the latest reporting, November 2026, still says "a
-sentencing date has not yet been set"). A borrower, Shaun U.
+date had been set at last check (re-checked in rounds 58
+and 68 — evening of 9 December 2026; the latest reporting,
+November 2026, still says "a sentencing date has not yet
+been set", and the IRS release of 7 May 2026 says the
+same). A borrower, Shaun U.
 Christian, was indicted on 7 April 2026 and pleaded guilty
 on 24 September 2026 to conspiracy to commit bank fraud and
 money laundering, admitting he had submitted false
@@ -3870,11 +3878,13 @@ Treasury OIG's FY 2027 annual plan lists in-depth reviews
 of both Lindsay and Santa Anna as in progress. As of
 9 December 2026 neither in-depth review had been published
 (oversight.gov lists only the two limited reviews,
-OIG-25-024 and OIG-26-023, re-checked in round 58); the
-Lindsay limited review itself anticipated the in-depth
-review's completion no later than December 2025, a date
-now about a year past, and secondary coverage puts the
-Santa Anna in-depth review due by December 2026.
+OIG-25-024 and OIG-26-023, re-checked in rounds 58 and 68
+— evening of 9 December 2026); the Lindsay limited review
+itself anticipated the in-depth review's completion no
+later than December 2025, a date now about a year past,
+and secondary coverage puts the Santa Anna in-depth review
+due by December 2026. Secondary coverage of 26 November
+2026 confirms both in-depth reviews are still open.
 
 Pulaski Savings Bank (Chicago, US$ 49.5m) failed on
 17 January 2025 with US$ 20.7m of deposits kept off the core
@@ -3950,7 +3960,10 @@ year-to-date US$ 362,593k at 30 September (against US$ 139k
 at 30 June — the charge-off cliff was entirely a
 third-quarter event, BankFind financials CSV, round 48); net income
 −US$ 249,641k year-to-date at 30 September, against
-−US$ 2,790k at 30 June. (An earlier draft of this section
+−US$ 2,790k at 30 June. The third quarter alone lost
+US$ 246.9m (The Daily BS, 7 December 2026, from the call
+report — consistent with the BankFind-verified year-to-date
+figures just given). (An earlier draft of this section
 said noncurrent loans were US$ 16.2m in June; the filed
 figure is US$ 16.7m, corrected here — round 37.) The
 allowance figures (US$ 81.7m → US$ 6.3m) remain
@@ -4023,7 +4036,8 @@ were wrong against the table's own figures and are
 corrected here — round 29.) First Citizens assumed about
 US$ 4.5bn of the US$ 5.4bn in deposits and US$ 3.1bn in
 loans, with a US$ 2.6bn asset discount — about 44% of
-the assets taken over. The bank was itself a buyer of
+the assets taken over — and no deposit premium (First
+Citizens release, via secondary coverage). The bank was itself a buyer of
 failed banks: it had acquired First City Bank of Florida
 out of FDIC receivership in October 2020. The House Financial Services
 Committee examined the failure four days later, at its
@@ -4053,8 +4067,8 @@ Travis Hill told the hearing the US$ 1.8bn loss would be
 absorbed by DIF provisions taken in the third and fourth
 quarters of 2026, resulting in higher assessments for
 riskier banks (hearing summaries; the official transcript
-was still not published as of the morning of 9 December
-2026 — re-checked in round 58 — though unofficial
+was still not published as of the evening of 9 December
+2026 — re-checked in round 68 — though unofficial
 transcripts are available: the timestamped transcript at
 hearinghighlights.com and an AI-generated transcript of
 the NTD broadcast; the Congressional
@@ -4094,7 +4108,9 @@ were told to contact their brokers. Answers were due
 9 December 2026): still no public answer, five days past
 the deadline; the senator's office posted on 3 December
 that it was demanding answers, but no FDIC response has
-been published. For scale, at 30 June 2026 the bank reported
+been published. Re-checked in round 68 (evening of
+9 December 2026): still no public answer; the senator's
+press page still carries only the letter itself. For scale, at 30 June 2026 the bank reported
 US$ 969.4m of uninsured deposits — 18.30% of domestic
 deposits — and at 30 September 2026 US$ 1,078.2m, 21.4%
 of domestic deposits, both now verified directly from the
@@ -4113,8 +4129,11 @@ years contributed to the failure — the largest failure
 of an OCC-supervised bank since 2009, in her letter —
 and asked the regulators for records and materials on
 their roles in supervising and resolving the bank, and
-for material loss reviews reported to Congress. The
-staffing claim now has numbers: Office of Personnel
+for material loss reviews reported to Congress. She also
+asked the Treasury OIG to conduct a material loss review
+of the failure on the staffing question (Financial
+Regulation News, December 2026). The staffing claim now
+has numbers: Office of Personnel
 Management data reported in December 2026 put the OCC
 workforce at 3,614 in January 2025 and 2,528 at the end
 of September 2026 — a reduction of about 30% (Credit
@@ -4127,11 +4146,15 @@ the corresponding least-cost test analysis, the Bank
 Merger Act approval order for the First Citizens
 acquisition, and the rescission of provisions in the
 FDIC's June 2026 assessment proposal that would reduce
-premiums for big banks. Her letter to the Federal
+premiums for big banks (not yet due at round 68; checked
+9 December, nothing published early). Her letter to the Federal
 Reserve notes the bank's three holding companies had
 been operating under a consent order for safety and
 soundness deficiencies since 2024, and asks for records
-of the Fed's supervision of them. The Deposit Insurance Fund held US$ 163.5bn with a
+of the Fed's supervision of them; the Fed had itself
+issued enforcement actions against the three holding
+companies in 2024 (Credit and Collection News,
+December 2026). The Deposit Insurance Fund held US$ 163.5bn with a
 1.50% reserve ratio at 30 September 2026 (FDIC Quarterly
 Banking Profile, Q3 2026, published 24 November 2026) —
 before the US$ 1.83bn United Fidelity cost, which alone is
@@ -4178,8 +4201,9 @@ DIF cost US$ 114,106,000 as of 30 September 2026
 rounds 48 and 58 — the figure is unchanged; an earlier draft said US$ 114,000,000, the
 press-release preliminary figure — corrected here). No
 FDIC OIG failed bank review of Nano Banc had been
-published as of 9 December 2026 (re-checked in round 58;
-the OIG's reports listing still shows no Nano Banc entry,
+published as of 9 December 2026 (re-checked in rounds 58
+and 68 — evening of 9 December 2026; the OIG's reports
+listing still shows no Nano Banc entry,
 and its latest in-depth review remains Pulaski Savings
 Bank, EVAL-26-01).
 Tioga-Franklin Savings Bank (Philadelphia, US$ 68m, August
@@ -4251,22 +4275,48 @@ and that the gap between the least-cost resolutions and
 the lowest all-deposit bids was about US$ 5.5m combined —
 and asked Congress to consider a *de minimis* exception to
 the least-cost rule, so the FDIC could protect uninsured
-depositors when the added cost stays small (reported by
-American Banker, FinanceFeeds and Morning Interest, 1–2
-December 2026; the figure is the Chairman's, as reported,
-not re-derived here). In the same testimony Hill asked
+depositors when the added cost stays small. The figure is
+now verified directly from the Chairman's written
+statement as published on fdic.gov, read in round 68:
+"the combined difference in cost to the DIF between the
+least-cost resolution method and the lowest-cost
+all-deposit bids was approximately $5.5 million, about
+1/20th of 1% of the estimated cost of covering uninsured
+deposits at Silicon Valley Bank, and less than 1/200th of
+1% of the net worth of the DIF." It had previously been
+carried here as reported by American Banker, FinanceFeeds
+and Morning Interest, 1–2 December 2026. In the same testimony Hill asked
 Congress to fix a gap in the GENIUS Act (P.L. 119-27,
 in force 18 January 2027): section 11(g) directs the FDIC
 to wind down an uninsured national bank that issues payment
 stablecoins, but says neither how the wind-down would be
 carried out nor how it would be funded — and, in Hill's
 view, the Deposit Insurance Fund, paid for by insured
-institutions, must not fund such a resolution. The
+institutions, must not fund such a resolution (passage
+verified in the primary text in round 68). The
 testimony also records that the FDIC approved 19 deposit
 insurance applications in 2026, the most since before the
 financial crisis, including 11 traditional community
 banks — new entry into the system continuing even as its
-largest failure since April 2024 was being resolved.
+largest failure since April 2024 was being resolved
+(verified in the primary text in round 68).
+
+The same testimony records two further items on the 2023
+resolutions. The FDIC has engaged an independent third
+party to conduct a comprehensive review of the resolutions
+of Silicon Valley Bank, Signature Bank and First Republic
+Bank, intended to provide public transparency around them
+and to inform the agency's efforts to improve preparedness
+for future large bank failures; and earlier in 2026 the
+FDIC released a staff study of deposit flows at the three
+banks, using detailed data from their deposit and wire
+systems to give a day-by-day account of depositor behaviour
+around the closures. Both belong in the record of what the
+resolver is willing to publish about its own decisions —
+and the independent review, when it appears, will be the
+next document that can test whether the least-cost test was
+demonstrable in the three cases the OIG's valuation report
+already criticised.
 
 ### 9.9.5 What the case log means for BankProof (project readings, not facts)
 
@@ -4371,7 +4421,14 @@ largest failure since April 2024 was being resolved.
    crossed a line but when it could no longer meet its
    daily obligations — a liquidity trigger that no
    capital-ratio disclosure, at any cadence, would have
-   fired. The gap is
+   fired. Round 68 adds a third sharpening: the FDIC's own
+   failures dataset, re-fetched on the evening of
+   9 December 2026, still carries no cost for United
+   Fidelity twelve days after the closure — the public
+   record of a US$ 1.83bn failure is still a press-release
+   number with no dataset row behind it; a proof object
+   that waited for the official dataset would still be
+   waiting. The gap is
    therefore not only one of disclosure cadence but of
    what the disclosed numbers are made to show.
 8. **Annulment is not reversal, and a proof must record the
@@ -4404,7 +4461,9 @@ largest failure since April 2024 was being resolved.
    questions, due 4 December 2026, were not public as of
    9 December. Re-checked in round 58 (morning of
    9 December 2026): still not public, five days past the
-   deadline. A second channel opened
+   deadline. Re-checked again in round 68 (evening of
+   9 December 2026): still not public — the senator's press
+   page still carries only the letter itself. A second channel opened
    on 2 December — Senator Warren's four letters, with
    the FDIC's items due 18 December — and whether those
    answers are published on time will be the next test of
@@ -6576,3 +6635,132 @@ largest failure since April 2024 was being resolved.
     version, proof and statement checksums, and
     verification by Lean's kernel plus the independent
     kernels con-ron and nanoda.
+
+## Bibliography — additions, research round 68 (9 Dec 2026)
+
+278. Federal Deposit Insurance Corporation (2026),
+    BankFind API, failures endpoint — full-column CSV
+    fetch and JSON meta, read directly 9 December 2026,
+    evening America/Sao_Paulo (round 68): index
+    `failures_1796671769087`, create timestamp
+    2026-12-07T19:29:29Z — unchanged since rounds 48
+    and 58; 7 failures in 2026 with figures identical to
+    rounds 48 and 58 — costs US$ 18,598,139
+    (Metropolitan Capital), US$ 97,284,000 (West
+    Georgia), US$ 1,194,000 (Kentland), US$ 5,671,000
+    (Small Business Bank), US$ 5,445,000 (Tioga-
+    Franklin), US$ 114,106,000 (Nano Banc), all as of
+    30 September 2026; United Fidelity COST blank,
+    twelve days after closure; quarter-before-failure
+    assets US$ 7,363,723k, deposits US$ 6,703,105k.
+    Copy of the fetch saved as
+    `failures_2026_round68.csv` (byte-identical to the
+    round-58 copy).
+279. Hill, T., Chairman, FDIC (2026), written testimony,
+    "Oversight of Prudential Regulators", House
+    Committee on Financial Services, 1 December 2026 —
+    read directly on fdic.gov in round 68 (full text;
+    the govdelivery copy had returned only the
+    introduction in round 58): "Least Cost Test" section
+    verifies the ~US$ 5.5m combined gap in the primary
+    text ("approximately $5.5 million, about 1/20th of
+    1% of the estimated cost of covering uninsured
+    deposits at Silicon Valley Bank, and less than
+    1/200th of 1% of the net worth of the DIF") and the
+    *de minimis* proposal; GENIUS Act §11(g) passage
+    verified in the primary text (DIF must not fund
+    resolution of an uninsured stablecoin-issuing
+    national bank); 19 deposit insurance applications
+    approved in 2026, the most since before the financial
+    crisis, including 11 traditional community banks,
+    verified in the primary text; "Review of 2023 Bank
+    Failures" section — independent third-party
+    comprehensive review of the SVB, Signature and First
+    Republic resolutions engaged, and a staff study of
+    deposit flows at the three banks released earlier in
+    2026.
+280. Banks, J., U.S. Senate (2026), letter to FDIC
+    Chairman Travis Hill, 30 November 2026 —
+    re-checked 9 December 2026, evening (round 68): no
+    public FDIC answer found, five days past the
+    4 December deadline; the senator's press page still
+    carries only the letter itself.
+281. House Financial Services Committee hearing,
+    "Oversight of Prudential Regulators",
+    1 December 2026 — official transcript still
+    unpublished as of the evening of 9 December 2026
+    (re-checked round 68); unofficial transcripts:
+    hearinghighlights.com (timestamped) and ScribeHawk
+    (AI-generated transcript of the NTD broadcast).
+    Hill's full written statement is now on fdic.gov
+    and financialservices.house.gov (see 279).
+282. Warren, E., U.S. Senate (2026), letters of
+    2 December 2026 to the Treasury OIG, FDIC, OCC and
+    Federal Reserve — new details, read via search in
+    round 68 (Financial Regulation News; Credit and
+    Collection News; cdbanks.org; The Daily BS, 7
+    December 2026): Warren asked the Treasury OIG to
+    conduct a material loss review of the United
+    Fidelity failure on the OCC staffing question; the
+    OCC workforce fell from 3,614 (January 2025) to
+    2,528 (end September 2026), about 30%; the Federal
+    Reserve had issued enforcement actions against the
+    bank's three holding companies in 2024; the bank
+    posted a US$ 246.9m loss in the third quarter of
+    2026; the OCC had flagged problems with the bank's
+    lending standards and management of interest-rate
+    and liquidity risk in 2023 and issued a corrective
+    directive in September 2026; the FDIC items (bids
+    with least-cost test analysis, Bank Merger Act
+    approval order, assessment-proposal rescission) are
+    due 18 December 2026 — not yet due at round 68,
+    nothing published early.
+283. United Fidelity Bank, fsb — third-quarter 2026
+    loss: US$ 246.9m (The Daily BS, 7 December 2026,
+    from the call report), consistent with the
+    BankFind-verified year-to-date net income of
+    −US$ 249,641k at 30 September 2026 against
+    −US$ 2,790k at 30 June 2026 (round 37). First
+    Citizens deal: no deposit premium (First Citizens
+    release, via secondary coverage).
+284. Seibel sentencing — re-checked 9 December 2026,
+    evening (round 68): no sentencing date set; the IRS
+    release of 7 May 2026 still says "A sentencing date
+    has not yet been set"; latest reporting (GC News
+    Star, November 2026) says the same. Treasury OIG
+    in-depth reviews of Lindsay and Santa Anna: still
+    unpublished as of the evening of 9 December 2026
+    (re-checked round 68); secondary coverage of
+    26 November 2026 (Zavient) confirms both in-depth
+    reviews are still open; the Santa Anna in-depth
+    review is due by December 2026 (OIG-26-023) and the
+    Lindsay one is about a year past the December 2025
+    completion its own limited review anticipated.
+285. Federal Deposit Insurance Corporation, Office of
+    Inspector General (2026), failed bank reviews —
+    re-checked 9 December 2026, evening (round 68): no
+    Nano Banc review published; the latest in-depth
+    review remains Pulaski Savings Bank, EVAL-26-01.
+286. Federal Deposit Insurance Corporation (2026),
+    Quarterly Banking Profile, Q3 2026 — problem banks
+    39 in the third quarter of 2026, the fewest since
+    2022, and industry net income US$ 84.8bn in the
+    quarter; via Travis Valuation (secondary), read via
+    search in round 68.
+287. Federal Deposit Insurance Corporation (2026),
+    Failed Bank List — secondary compilations retrieved
+    8 December 2026 confirm 7 failures in 2026, latest
+    United Fidelity Bank, fsb, 27 November 2026
+    (brandcomparisons.org; ismymoneyinsured.com, which
+    checks the FDIC lists every Friday night US time).
+288. Gould, J., Comptroller of the Currency (2026),
+    testimony, House Financial Services Committee,
+    1 December 2026 — as reported convergently by
+    ecommerceparadise.com and The Daily BS (December
+    2026): United Fidelity "failed on cash, not
+    capital"; the September call report did not show
+    the bank as critically undercapitalized; the closure
+    came from the bank's inability to meet its daily
+    obligations; emergency financing was arranged with
+    the Federal Reserve Bank of St. Louis and the
+    Federal Home Loan Bank of St. Louis.

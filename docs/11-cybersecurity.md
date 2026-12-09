@@ -40,11 +40,21 @@ signing key has the same shape of risk.
 
 ## 11.2 Threats to a bank's numbers (and to BankProof)
 
+The countermeasures in this table presuppose the append-only,
+hash-chained, externally anchored publication log of docs/06
+§5 — and since R5 that log is **mandatory, not optional**. An
+earlier version of docs/06 called the external log optional;
+that was an internal contradiction in the project, resolved by
+R5 in favour of this section: without the mandatory log, the
+rows below that say "the log shows…" would be assuming the very
+thing the architecture left out. Every row that invokes the log
+invokes a requirement, not an assumption.
+
 | Threat | Solvency effect | BankProof countermeasure |
 |---|---|---|
-| Ransomware encrypts the core banking system | Bank cannot prove anything; deposits frozen; run risk | Proof objects are published *before* the attack from an append-only, hash-chained log held outside the core system; the last good snapshot is public and timestamped |
+| Ransomware encrypts the core banking system | Bank cannot prove anything; deposits frozen; run risk | Proof objects are published *before* the attack into the mandatory append-only, hash-chained transparency log held outside the core system (docs/06 §5); the last good snapshot is public and timestamped — the log, not the bank, is what survives the attack |
 | Attacker alters the general ledger | False solvency: assets inflated, liabilities hidden | Hash-chained snapshots + custodian/central-bank reconciliation: a rewritten ledger breaks the chain and disagrees with independent sources |
-| Attacker steals the bank's signing key | Fake proof objects published | Key rotation, multi-signature publication (bank + auditor), public key transparency log; a proof signed with a revoked key is invalid |
+| Attacker steals the bank's signing key | Fake proof objects published | Key rotation (90 days, published calendar), multi-signature publication (bank + auditor, 2-of-2), public key transparency log with 1-of-2 revocation in ≤ 4h; a proof signed with a revoked key is invalid and the snapshot is INCOMPLETE (docs/06 §5; §11.3 items 5–6) |
 | Supply-chain compromise (vendor, library) | Proof engine computes wrong ratios, silently | Two independent implementations (Python + Rust/Go, roadmap v0.2) cross-checking; reproducible builds; pinned dependencies |
 | Insider alters risk weights / valuations | Ratios look fine; assets are not worth what they claim | Risk weights and valuation bases are *published per asset class* (§9.4, docs/03); changing them is a visible event, not a silent edit |
 | DDoS / outage of the payment rail (Pix/SPI) | Payments stop; in Brazil, where Pix is the daily rail, economic activity stops | The proof system must not depend on the payment rail to publish: snapshots are published on a separate channel, and a missed publication is shown as a gap, not hidden |
@@ -67,10 +77,30 @@ meet them before publishing:
 4. **Least privilege ingestion.** The ingestion layer reads the
    ledger; it cannot write to it. The public layer reads proof
    objects; it cannot reach the ledger at all.
-5. **Key management:** multi-signature publication, key
-   rotation with a published schedule, revocation list.
-6. **Incident response:** a compromised proof is *revoked in
-   public*, with the reason, within hours — not quietly replaced.
+5. **Key management (key transparency, R5):** publication is
+   2-of-2 (bank + auditor) per snapshot; keys rotate every 90
+   days on a calendar published in the log; revocation for
+   compromise is 1-of-2 (bank or auditor) within ≤ 4h in the key
+   transparency log. The proof object carries `key_id`,
+   `key_revocation_checked_at` and `signatures[]`. A snapshot
+   without `key_id`, or signed with a revoked key, is INCOMPLETE.
+   Reference: `src/bankproof/transparency.py`
+   (`KeyTransparencyLog`, `snapshot_key_status`); design:
+   docs/06 §5.
+6. **Incident response — three revocations, kept distinct:** (a)
+   **key revocation** — the signing key is revoked in the key
+   transparency log (item 5 above); snapshots signed with it
+   become INCOMPLETE. (b) **Proof revocation** — a published
+   proof is withdrawn only by supersession: a new snapshot with
+   `supersedes` and a mandatory `correction_reason`; the old
+   snapshot is preserved and marked SUPERSEDED. The log is
+   append-only — nothing is deleted, and a silent replacement
+   is a log FAIL, not a correction. (c) **Attestation
+   revocation** — an attestation (auditor, valuer) is withdrawn;
+   the snapshot that depended on it becomes INCOMPLETE (and
+   STALE/MISSING by freshness inheritance, docs/06 §3.2) until
+   re-attested. A compromised proof is revoked in public, with
+   the reason, within hours — not quietly replaced.
 7. **Third-party register:** every vendor and library the proof
    depends on is listed (DORA-style), with a fallback if it fails.
 8. **No individual customer data** in any proof object, log, or
@@ -837,13 +867,21 @@ prejuízo identificado continua em cerca de R$ 3 milhões
 e a investigação continua a apurar a extensão das perdas
 e outros possíveis envolvidos; não há registo público de
 denúncia, novas prisões ou revisão do valor até esta
-data. Um ângulo novo é apenas de imprensa: reportagens
+data. Verificado no round 67 (09/12/2026): **continua sem
+desdobramento público novo** — a nota da PF de 01/12
+continua a ser a fonte primária mais recente; o prejuízo
+identificado continua em cerca de R$ 3 milhões e não há
+registo público de denúncia, novas prisões ou revisão do
+valor. Um ângulo novo é apenas de imprensa: reportagens
 (TV Globo/g1, via Neura Artificial) apontam o possível
 uso de uma ferramenta ofensiva movida por IA, a **Artex**,
 já alvo de alerta do FBI semanas antes — **a nota oficial
 da PF não menciona IA nem a Artex**, pelo que o ângulo
 fica registado como apuração jornalística, não como facto
-estabelecido.
+estabelecido. A UOL (Fábio Serapião, 01/12/2026) dá o
+detalhe adicional, por "interlocutores", de que os
+ataques miraram os sistemas internos das instituições
+**sem atingir directamente as contas dos clientes**.
 
 ### 11.6.5 Novembro de 2026: o mês em que o alvo passou a ser o cadastro
 
@@ -876,7 +914,21 @@ a notificar os titulares afectados. Verificado no round 57
 expostos; um e-mail enviado a um cliente, obtido pelo ND
 Mais, incluía a nacionalidade entre os dados copiados, item
 que não consta do comunicado ao mercado (Quenty, via ND
-Mais). O incidente não atingiu
+Mais). Verificado no round 67 (09/12/2026): **continua sem
+conclusão pública da perícia** — mas há agora um comunicado
+da própria CVP aos titulares de dados (institucional, sem
+data de publicação na página consultada, lido via
+DevLevelUp): a investigação continua, com apoio de
+consultoria externa; a empresa afirma que não houve impacto
+na assistência nem na continuidade das operações, que
+monitoriza a internet para eventual exposição dos dados e
+que está a notificar os titulares com telefone ou e-mail
+expostos e os grupos vulneráveis; **o número total de
+pessoas afectadas continua por divulgar** e o vector de
+entrada continua por revelar. O comunicado não traz data
+para a comunicação à ANPD nem detalha os campos por
+titular — os titulares recebem um e-mail individual com o
+detalhamento. O incidente não atingiu
 as contas-correntes da Caixa Econômica Federal enquanto
 banco, nem outras subsidiárias como a Caixa Cartões ou a
 Caixa Loterias (Agência Brasil, 12–13/11/2026, via
@@ -890,6 +942,12 @@ alertas de segurança do navegador (Pode Conversar, 05/12/2026).
 Ver §11.6.3: ~30 mil cadastros do e-Serviços e ~4 mil chaves
 Pix de beneficiários de pagamentos federais; sem impacto
 financeiro declarado; comunicado à ANPD e ao CTIR Gov.
+Verificado no round 67 (09/12/2026): **sem actualização
+após o comunicado de 13/11** (página do gov.br modificada
+em 18/11 sem conteúdo novo sobre a origem); a causa e a
+origem continuam por divulgar, e não há registo público de
+que os serviços temporariamente indisponíveis não tenham
+sido normalizados na manhã de 16/11, como previsto.
 
 **Banco do Brasil — 12 de novembro de 2026.** O banco avisou
 correntistas de que nome, CPF, e-mail, agência e, em alguns
@@ -899,7 +957,43 @@ acesso foi identificado em 12 de novembro; segundo o banco,
 sem invasão de sistemas e sem transacção indevida
 (InfoMoney, 19/11/2026; Convergência Digital, via HSM
 Management). Verificado no round 57 (09/12/2026): nenhum
-desdobramento público localizado após 19/11.
+desdobramento público localizado após 19/11. **Actualização
+do round 67 (09/12/2026) — o caso ganhou os seus factos
+centrais.** O Banco do Brasil publicou o comunicado oficial
+aos titulares (bb.com.br, 18/11/2026): o acesso não
+autorizado foi identificado em **12/11/2026** e decorreu do
+**uso indevido, por terceiros, de uma credencial válida
+numa aplicação web exposta na internet**, já revogada; a
+notificação aos titulares começou em 17/11. O banco afirma
+que **não houve invasão aos sistemas**, nem exposição de
+senhas, tokens ou códigos de segurança, nem transacções
+financeiras decorrentes do incidente; os dados
+potencialmente acedidos são nome, CPF, e-mail, agência e,
+em alguns casos, número da conta — e o risco apontado é o
+de golpes por phishing e engenharia social. O número de
+clientes atingidos **não foi divulgado pelo banco**. Em
+paralelo, a imprensa especializada (TecMundo, via
+SantoDigital; Tekimobile) relata que um agente com o
+alcunha "bozzmk" anunciou a venda, em 10/11/2026 no fórum
+DarkForums, de **22,7 milhões de registos atribuídos ao
+Banco do Brasil** — cerca de metade das contas da
+instituição, segundo o vendedor — com capturas de um painel
+de consulta; o TecMundo enviou ao banco as evidências em
+12/11, o mesmo dia em que o BB diz ter identificado o
+acesso. **O BB não confirmou nem negou o volume**; a
+reportagem do Estadão que revelou o caso diz não ter obtido
+evidências que sustentem a alegação dos 22,7 milhões, e o
+painel exibido pelo vendedor traz mais campos (data de
+nascimento, conta corrente) do que o comunicado do banco
+admite. Regista-se, portanto, em dois planos: o facto
+estabelecido é o acesso por credencial válida revogada, com
+campos e datas confirmados pelo banco; o número de 22,7
+milhões é **alegação de um vendedor de dados, não
+verificada**. O caso fecha o item em aberto do round 57 —
+e é, a par do caso do certificado do REF §2.5 (§11.6.1), o
+segundo caso de 2026 em que o vector é uma credencial
+válida, não uma invasão: a credencial comprometida é o
+padrão do ano, não a excepção.
 
 **Pluxee (benefícios, não é banco) — 25 de novembro de
 2026.** A Pluxee (antiga Sodexo Benefícios, ~156 mil empresas
@@ -929,6 +1023,43 @@ sem divulgação pública** até 09/12/2026 (round 57), e a comunicação
 aos usuários chegou cerca de três dias após a detecção
 (25/11 → 28/11) — dentro do prazo formal de três dias
 úteis da Resolução CD/ANPD nº 15/2024, no limite.
+Verificado no round 67 (09/12/2026): o número de titulares
+atingidos no Brasil **continua por divulgar**. Há, porém,
+um antecedente do grupo que o round 57 não tinha: a
+**Pluxee Bélgica** detectou actividade maliciosa num
+servidor em **2 de novembro de 2026** e, em 04/11, avisou
+por e-mail os titulares de cartões na Bélgica de que nome,
+e-mail e telefone podiam ter sido consultados por pessoas
+não autorizadas — sem transacções suspeitas, sem problema
+no sistema de pagamentos e sem número de afectados
+divulgado (Reuters, 05/11/2026; Cyberkracht; CyPro). A
+base belga é de 2,5 milhões de pessoas; o número de
+afectados não foi divulgado em nenhum dos dois países.
+**Não há fonte pública que ligue os dois incidentes** —
+mesma empresa, três semanas de distância, campos
+semelhantes, mas sistemas e países diferentes — pelo que a
+ligação fica registada como hipótese por confirmar, não
+como facto. Se se confirmar, o caso brasileiro passa de
+incidente isolado a segundo capítulo de um incidente de
+grupo.
+
+**PF investiga furto electrónico contra a Caixa Econômica
+Federal — 4 de novembro de 2026 (caso distinto da CVP).**
+A Polícia Federal deflagrou em 4 de novembro de 2026 uma
+operação, divulgada em 05/11, para aprofundar a
+investigação de furto electrónico contra a **Caixa
+Econômica Federal** (nota oficial da PF, gov.br,
+05/11/2026): foram cumpridos mandados de busca e apreensão
+na Cidade Ocidental/GO e em Brasília/DF, contra uma pessoa
+com endereços nos dois municípios, por indícios de
+envolvimento no crime. Não é o incidente da CVP: são
+entidades diferentes (o banco, não a seguradora), e nenhuma
+das fontes consultadas liga os dois casos — a operação da
+PF não é mencionada no comunicado da CVP nem vice-versa.
+Não há registo público de desdobramento após 05/11 até
+09/12/2026 (round 67); o valor eventualmente desviado não
+foi divulgado. Regista-se como investigação em curso, sem
+facto estabelecido sobre o método ou o alcance.
 
 **BC Saúde (o próprio regulador, caso adjacente) — acesso em
 18 de outubro, comunicado em 19 de novembro de 2026.** O
@@ -962,7 +1093,29 @@ restaurantes e entregadores no ano (Olhar Digital,
 19/11/2026, via HSM) — a primeira, em junho de 2026, expôs
 nome e CPF de cerca de 1,2 milhão de pessoas (Yaso,
 Substack) — caso não financeiro, registado apenas como
-contexto do mês.
+contexto do mês. **Actualização do round 67 (09/12/2026)
+— o comunicado oficial do iFood (19/11/2026) detalha o
+incidente de 14/11.** O acesso não autorizado foi
+identificado e contido em **14 de novembro de 2026**; a
+comunicação individual aos atingidos começou por e-mail em
+19/11 e a ANPD foi notificada. O impacto varia por público:
+**clientes** (e usuários do iFood Benefícios) — apenas o
+número de telefone, sem nome, CPF, e-mail ou endereço;
+**representantes de restaurantes e parceiros** — telefone
+e/ou CPF; **entregadores** — nome, e-mail, telefone e CPF
+e, em alguns casos, os números de agência e conta de
+repasse; os endereços dos entregadores **não** foram
+acedidos. Senhas, cartões, meios de pagamento, saldos,
+extractos e dados biométricos não foram acedidos, segundo
+a empresa, e até 19/11 não havia evidência de divulgação
+ou uso indevido das informações. **O número de pessoas
+afectadas não foi divulgado.** A primeira exposição, de
+junho de 2026, corresponde a um incidente de dezembro de
+2025, divulgado só após a circulação de informações sobre
+a possível venda dos dados num fórum — cerca de 1,2 milhão
+de pessoas, ~2% da base de usuários (Canaltech; Tecnoblog).
+Não há informação pública de relação entre os dois
+incidentes do iFood.
 
 ### 11.6.6 Dezembro de 2026: o alerta da criptografia — IA, pós-quântico e o Pix
 
@@ -1188,6 +1341,22 @@ com datas) e a nova alínea em §11.6.7.
   suas APIs. Uma prova publicada por hora, com conciliação
   tempestiva, é o equivalente, do lado da solvência, à
   monitorização contínua do lado da segurança.
+- **A BN254 caiu primeiro — a curva é um parâmetro, não
+  uma constante (6 de dezembro de 2026).** A Ethereum
+  Foundation declarou a BN254 insegura, inclusive contra
+  atacantes clássicos (§11.6.9): é a primeira curva em
+  produção formalmente desclassificada no evento de
+  dezembro, e é a curva por defeito dos zk-SNARKs no
+  Ethereum. A docs/13 mede Groth16 sobre BN254 e descreve
+  o Groth16 de referência sobre a BLS12-381 — nenhuma das
+  duas curvas é "a curva do projecto", e é assim que tem de
+  ficar: o desenho da prova deve fixar a afirmação e deixar
+  a curva como parâmetro com versão, com as provas antigas
+  re-verificáveis depois da troca. As provas baseadas em
+  hashes (STARK/FRI) não dependem de curva de emparelhamento
+  e não são atingidas por este aviso — a preferência do
+  §13.5, ponto 1, passa a ser também uma mitigação de um
+  risco datado, não só uma posição de princípio.
 
 ### 11.6.8 8–9 de dezembro de 2026: a curva elíptica é nomeada — e o TLS dos bancos já é pós-quântico
 
@@ -1303,12 +1472,170 @@ produz, só sobre os números que ela cobre. A criptoagilidade
 algoritmo porque o calendário o exige, e trocar o algoritmo
 porque um achado o impôs.
 
+### 11.6.9 9 de dezembro de 2026: a BN254 é declarada insegura — e o mês do cadastro ganha os seus desdobramentos
+
+No dia seguinte ao fecho do §11.6.8, a curva elíptica que
+faltava nomear ganhou um nome — não a secp256k1, mas a
+**BN254**, a curva dos zk-SNARKs do Ethereum. É o primeiro
+caso do evento de dezembro em que uma curva em produção é
+formalmente desclassificada por uma fonte primária, e é o
+caso que mais directamente toca o BankProof: a docs/13
+regista medições com Groth16 sobre BN254, e a BN254 é a
+curva por defeito de quase todos os sistemas de prova
+implementados no Ethereum.
+
+**O aviso da Ethereum Foundation (6 de dezembro de 2026,
+14:12 UTC).** Num aviso de segurança assinado pelos
+investigadores Justin Drake e Antonio Sanso, publicado no
+blogue da Ethereum Foundation e na rede X, a fundação
+diz que a **BN254 "should now be treated as insecure,
+including against classical, non-quantum attackers"** —
+deve passar a ser tratada como insegura, inclusive contra
+atacantes clássicos, sem computador quântico. A BN254
+(também chamada alt_bn128) é a curva de emparelhamento
+usada para verificar provas de conhecimento zero em
+aplicações como o **Tornado Cash**, a **RAILGUN** e os
+**Privacy Pools**; o aviso recomenda aos utilizadores do
+Tornado Cash que retirem os fundos "calmamente, ao longo
+das próximas semanas", sem pressa — uma transacção por
+depósito, para uma carteira que controlem, com endereço
+novo por levantamento, sem nunca partilhar a nota de
+depósito —, remete os utilizadores da RAILGUN e dos
+Privacy Pools para as orientações de cada aplicação e pede
+a **rollups, pontes e aplicações que usem provas BN254, em
+qualquer cadeia**, que reexaminem a sua defesa em
+profundidade. A fundação sublinha o que **não** está em
+risco: "Ethereum L1 is not at risk. ETH and tokens held in
+ordinary wallets are not affected and need no action." O
+aviso **não publica nenhum método de ataque, custo, data
+de descoberta nem autor do achado**, e não relata nenhuma
+exploração activa nem fundos roubados até 07/12/2026 (The
+Block; crypto.news; Cointelegraph; The Register,
+06–07/12/2026). As quatro pools de ETH do Tornado Cash
+detinham cerca de **306.483 ETH, ~US$ 444 milhões**, no
+domingo do aviso, segundo o The Block (via seedcrypt).
+
+**O que já se sabia sobre a BN254 — e o que o aviso
+acrescenta.** A BN254 foi desenhada para ~128 bits de
+segurança, mas desde o ataque exTNFS de 2016 que a sua
+segurança estimada é inferior: a EIP-2537 (fevereiro de
+2020, co-autoria do próprio Sanso) atribuía-lhe cerca de
+**80 bits, contra mais de 120 da BLS12-381**; um artigo
+de 2026 de Gautam Botrel, "Twisted Towers: Fully Costed
+Special Tower NFS Attacks on BLS12-381 and BN254", dá a
+análise de custo completa do ataque STNFS às duas curvas
+(citado via The CyberSec Guru, não lido directamente nesta
+ronda). Vitalik Buterin escreveu no mesmo dia que o aviso
+**não se baseia num ataque novo**: a BN254 já estaria nos
+~**78 bits** antes de qualquer achado novo, e os avanços
+rumorados poderiam levá-la para perto dos **60 bits** — o
+que tornaria um ataque cerca de 260.000 vezes mais barato
+(Cointelegraph; CoinCentral; seedcrypt). Drake, na rede X:
+"a BN254 tem sido a base dos SNARKs baseados em curvas no
+Ethereum desde a introdução do precompile de emparelhamento
+em 2017. Durante nove anos serviu-nos bem. Este é o fim de
+uma era." A fundação aponta como objectivo tornar o
+Ethereum resistente tanto ao quântico como aos ataques
+descobertos por IA **até meados de 2028** (The Block), e a
+segunda devnet pós-quântica do Ethereum estava marcada
+para 8 de dezembro, com 65.536 validadores (crypto.news).
+O aviso não liga explicitamente a BN254 ao achado da
+Anthropic/OpenAI — Drake referiu, na rede X, achados
+criptanalíticos que os laboratórios de IA mantêm sob sigilo
+— e **continua por nomear a curva (ou curvas) do achado
+de outubro/novembro**: a secp256k1 segue por confirmar, e
+a P-256 segue sob a leitura de Valsorda, também por
+confirmar (§11.6.6, §11.6.8).
+
+**O Pix, segundo cinco especialistas, a 3 de dezembro.**
+A coluna AI-451 do Times Brasil/CNBC (03/12/2026) ouviu
+cinco especialistas em cibersegurança sobre o risco para
+o Pix e os bancos: **"não há sinal de que o sistema tenha
+sido comprometido, nem demonstração pública de ataque capaz
+de fazê-lo"** (Marcelo Branquinho, CEO da TI Safe); as
+informações públicas de 3 de dezembro não indicam
+comprometimento do Pix nem dão ao cliente motivo para
+mudar a forma como usa o serviço. O risco estratégico é
+alto, mas o risco operacional imediato não pode ser
+quantificado com as informações públicas (Leonardo
+Maximiliano, DominiPay/DSEC Labs); uma quebra prática das
+curvas exporia o conteúdo de comunicações capturadas e uma
+quebra do RSA abriria o risco de falsificar assinaturas —
+embora o invasor ainda tivesse de vencer outras barreiras,
+como o acesso restrito à rede financeira (Branquinho;
+Manoel Lúcio, CTO da NearX). Regista-se a avaliação como
+avaliação datada (03/12), não como garantia.
+
+**Leitura para o BankProof.** A BN254 é o primeiro
+componente criptográfico em produção a ser formalmente
+desclassificado no evento de dezembro — antes dela, só
+havia avisos de calendário (NIST, Chrome) e um achado sem
+curva nomeada. Três consequências directas. **Primeiro,**
+a docs/13 usa a BN254 como corpo de medição (o Groth16
+sobre BN254 da medição da Wavect, §13.3.7) e descreve o
+Groth16 de referência sobre a BLS12-381 (§13.3.1): a
+medição continua válida como medição, mas qualquer desenho
+que assumisse a BN254 como curva de produção passa a ter
+de a tratar como **parâmetro substituível, não como
+constante** — e a BLS12-381, embora com mais de 120 bits
+atribuídos, partilha a família de ataque STNFS e está sob
+a mesma reavaliação (Botrel, 2026). **Segundo,** o aviso
+valida a escolha do §13.5, ponto 1 (preferir sistemas
+transparentes baseados em hashes): as provas STARK/FRI
+não dependem de nenhuma curva de emparelhamento e, por
+isso, não são atingidas por este aviso — a diversificação
+de risco entre "prova por curva" e "prova por hash" deixa
+de ser preferência estética e passa a ser mitigação de um
+risco datado. **Terceiro,** o padrão do aviso é o padrão
+que o projecto deve copiar: a fundação publicou o que
+sabia (a curva, os sistemas afectados, o que fazer), o que
+não sabia (o método, o custo) e o que não estava em risco
+(a L1, as carteiras comuns) — sem esperar pelo ataque.
+Uma prova de solvência que dependa de uma curva deve
+poder dizer o mesmo, na mesma hora, sobre a sua própria
+curva. Ver §11.6.7 (nova alínea) e docs/13 §13.5 (nova
+leitura, ponto 10).
+
+**Fecho dos itens de novembro — verificação do round 67
+(09/12/2026).** O Banco do Brasil ganhou os seus factos
+centrais (§11.6.5, actualizado nesta ronda); a CVP ganhou
+o comunicado aos titulares, sem conclusão da perícia; o
+iFood ganhou o comunicado oficial de 19/11; a Pluxee
+ganhou o antecedente belga de 02/11; a operação da PF
+contra a Caixa Econômica Federal (04/11) entra como caso
+distinto da CVP. **Sem actualização:** o Tesouro Nacional
+(causa e origem por divulgar) e a Operação Black Token
+(sem desdobramento desde 01/12). **Sem incidente novo de
+chaves Pix em dezembro localizado até 09/12** — a contagem
+mais recente continua a da Yaso (12.º incidente de 2026,
+17.º desde o lançamento). **A página de registo de
+incidentes do BCB continua por localizar** — quarta
+tentativa (rondas 38, 47, 57, 67); o que a ronda encontrou
+em vez dela foi a **Instrução Normativa BCB nº 412, de 26
+de setembro de 2023**, que estabelece os procedimentos
+operacionais para a comunicação aos titulares em caso de
+incidente com dados pessoais em base relacionada com o Pix:
+o BCB identifica os titulares afectados e envia a cada
+participante, pelo STA, um ficheiro APIX003 com a relação
+de chaves cujos titulares devem ser comunicados — ou seja,
+o mecanismo de registo existe e é operacional, mesmo que
+a página pública não tenha sido localizada. **Nenhuma
+exigência do BCB de migração pós-quântica para o Pix ou o
+SPB foi localizada até 09/12/2026** — o item em aberto do
+round 47 continua em aberto.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
   ledger (e.g. periodic anchoring) to make silent rewriting
-  detectable even by a colluding bank + auditor? (Roadmap:
-  beyond v1.0, optional.)
+  detectable even by a colluding bank + auditor? **No longer an
+  open question in this form:** R5 made daily anchoring
+  mandatory (docs/06 §5) — primary anchor the supervisor mirror
+  with signed receipt, independence anchor the public ledger
+  (OpenTimestamps). What remains open is deployment, not
+  principle: who operates the log and the archivists, who pays
+  for daily anchoring, and which ledger for the reference
+  deployment.
 - Post-quantum signatures for proof objects: the proof must
   remain verifiable for decades; ML-DSA / SLH-DSA migration
   should be planned now, not after a break. **Update
@@ -1337,6 +1664,17 @@ porque um achado o impôs.
   homepage and login), while the Pix security manual v6.00
   still does not mention PQC; the ITI points to 2027 as
   the consolidation year and 2028 as the migration start.
+  **Update (round 67, §11.6.9):** on 06/12/2026 the
+  Ethereum Foundation formally declared the BN254 pairing
+  curve insecure, including against classical attackers
+  (Drake & Sanso, EF blog) — the first production curve
+  downgraded in the December event, and the default curve
+  of Ethereum zk-SNARKs. The curve of the Anthropic/OpenAI
+  October–November finding is still unnamed; secp256k1 is
+  unconfirmed. The proof design must therefore treat the
+  curve as a replaceable parameter, not a constant (docs/13
+  §13.5, point 10), and hash-based proofs (STARK/FRI) are
+  unaffected by this warning.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot

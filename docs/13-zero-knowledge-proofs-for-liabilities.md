@@ -30,7 +30,17 @@ fecha os itens de Mai 2026 (Orchard/NU6.2 com o registo completo e
 os dois bugs do Jolt, corrigidos) e actualiza o rastreador ethproofs
 e os benchmarks CSP (resultados de 2 nov 2026, lidos ao vivo a 9 dez)
 — o confronto Plonky3-vs-Stwo continua sem verificação
-independente, agora com uma razão estrutural registada. Nenhum
+independente, agora com uma razão estrutural registada. Actualizado
+na ronda 69 (9 dez 2026), sétima volta do tópico #10: resolve o
+evento criptográfico de dezembro em três ameaças distintas (ataque
+quântico a reticulados, fraqueza clássica não divulgada em curvas
+elípticas, desclassificação da BN254), regista o "modo de guerra"
+criptográfico da Ethereum Foundation e a Hegotá para o 1.º trimestre
+de 2027, relê o rastreador ethproofs e os benchmarks CSP ao vivo à
+noite (75,3% abaixo de 10 s; tabela inalterada, com a coluna de
+auditoria agora registada), fecha o registo do RISC Zero 3.1.0 (a
+falsificação de recibos Groth16 e o remendo como migração) e dá
+local de publicação à LPOR (IEEE ICBC 2026). Nenhum
 dado real de banco, nenhuma afirmação sobre a solvência de um banco
 nomeado.*
 
@@ -279,8 +289,8 @@ banco.
 - **Kim, Upadhayaya, Bator & Le (2026).** "LPOR: A Layered
   Proof of Reserves Framework for Usable and Publicly Auditable
   Solvency Verification", arXiv:2606.08211v1 (jun 2026,
-  pré-impressão, sem local de publicação revisto por pares até
-  esta ronda). Donggoo Kim, Rajesh Upadhayaya, Milosz Bator e
+  pré-impressão; aceite no IEEE ICBC 2026 — ver actualização da
+  ronda 69 no fim desta entrada). Donggoo Kim, Rajesh Upadhayaya, Milosz Bator e
   Tao Le (Georgia Tech / University of New Mexico). A LPOR não
   compete com os sistemas criptográficos acima em expressividade
   — compete em **usabilidade**, e é esse o seu contributo para
@@ -319,7 +329,11 @@ banco.
   de curto prazo** ("window dressing"). Para o BankProof, a
   lição é o ponto 13 da §13.5: o total público e a verificação
   barata não são um luxo de comunicação — são o mecanismo que
-  faz a completude funcionar.
+  faz a completude funcionar. **Actualização da ronda 69:** aceite
+  no IEEE ICBC 2026 (Proc. 2026 IEEE International Conference on
+  Blockchain and Cryptocurrency (ICBC), Brisbane, Austrália);
+  continua só a v1 (submetida a 6 jun 2026) — fecha a linha "sem
+  local de publicação revisto por pares" da ronda 59.
 - **Zhou, Cai, Chen, Zhang & Kan (2026).** "Pethoa: Dynamic
   Proofs of Assets for Hidden Address Sets on Account-Based
   Blockchains", IACR ePrint 2026/2982, anunciado a 23 nov 2026.
@@ -727,6 +741,21 @@ os sistemas de pagamento — é um programa, não um circuito fixo.
   fonte: SP1 v6.10.0, RISC Zero v3.1.0, OpenVM v2.1.0, Jolt
   v0.3.0-alpha, Noir 1.0.0 — nenhuma versão nova registada
   entre 5 e 9 dez 2026.
+- **Rastreador ethproofs, segunda leitura ao vivo de 9 dez 2026
+  (21:06 UTC) — actualização da ronda 69.** A corrida continua
+  na fase 2 de 5, com os mesmos 8 provadores avaliados e os
+  mesmos 3 elegíveis (ZisK 4x5090, ZisK 2x5090, Pico 3.2
+  4x5090). Desempenho agregado: **401 488 blocos avaliados,
+  75,3% de sucessos abaixo de 10 s** (1,56% "atordoados", 0,07%
+  "paralisados", 23,1% offline) — **acima da meta de ≥70%**,
+  contra 74,6% na leitura das 11:38 UTC do mesmo dia (401 560
+  blocos). Total de provas 308 523, das quais 302 259 elegíveis
+  (98%). Elegibilidade semanal inalterada (ZisK 4x5090 81%,
+  zkDTVM 1x5090 19%, ZisK 2x5090 19%, Pico 3.2 4x5090 15%, os
+  restantes 0%). O aviso da ronda 59 mantém-se: o denominador
+  voltou a mexer-se (401 560 → 401 488), por o rastreador
+  trabalhar sobre uma janela móvel — a subida de 0,7 pontos
+  está dentro do ruído da janela, não é uma tendência medida.
 
 ### 13.3.7 A viragem dos corpos pequenos (2022–2026)
 
@@ -848,6 +877,28 @@ que o hardware faz depressa.
   zero: não" — a classificação do próprio rastreador mudou, e
   fica aqui registada a divergência, não resolvida nesta
   ronda). E continua a não haver nem Plonky3 nem Stwo na lista.
+- **Benchmarks do lado do cliente — segunda leitura, noite de
+  9 dez 2026 (actualização da ronda 69).** Os resultados de
+  2 nov 2026 estão **inalterados** na releitura ao vivo
+  (ethproofs.org/csp-benchmarks, 21:06 UTC): os mesmos 15
+  sistemas, os mesmos números. A releitura regista duas colunas
+  que a ronda 59 não tinha registado. **Auditoria:** só o
+  Plonky2 aparece como "auditado"; o Circom e o RISC Zero como
+  "parcialmente auditados"; os outros doze como "não
+  auditados" — incluindo o mais rápido da tabela (Binius64,
+  67 ms) e o único sistema que combina conhecimento zero,
+  segurança pós-quântica e 128 bits (ProveKit). **Manutenção:**
+  o Plonky2 e o Cairo-M aparecem como "não mantidos"; os
+  restantes como "mantidos". Tabelas de velocidade não são
+  tabelas de segurança, e a diferença fica registada onde os
+  números vivem. **Pergunta em aberto:** a tabela de
+  propriedades indica o **campo/curva BN254** para o ProveKit
+  (Spartan+WHIR), o ProveKit-Groth16, o Jolt, a Ligetron, o
+  Barretenberg e o Circom. O aviso da EF de 6 dez 2026 diz
+  respeito aos logaritmos discretos de emparelhamento; se um
+  PCS baseado em hashes (WHIR) sobre o corpo da BN254 é
+  afectado por ele é uma pergunta que o aviso não responde —
+  fica registada, não respondida (ver §13.5, ponto 14).
 - **Diamond & Posen (2023).** "Succinct Arguments over Towers of
   Binary Fields", IACR ePrint 2023/1784, publicado no
   *EUROCRYPT 2025*. O sistema Binius: SNARKs sobre torres de
@@ -913,7 +964,12 @@ nítidos — o provador mais rápido com conhecimento zero e
 pós-quântico (Binius64, 67 ms) fica nos 96 bits, não nos 128; a
 prova mais pequena (ProveKit-Groth16, 200 bytes) precisa de
 1,54 GB de RAM e de um setup confiável; e só o ProveKit cumpre os
-três critérios ao mesmo tempo na tabela actual.
+três critérios ao mesmo tempo na tabela actual. **Actualização
+da ronda 69:** a releitura nocturna da tabela (9 dez 2026) não
+muda esta conclusão — o ProveKit continua a ser o único sistema
+que cumpre os três critérios — mas acrescenta-lhe um asterisco:
+o campo do ProveKit é a BN254, a curva que a EF declarou
+insegura a 6 dez 2026 (ver §13.5, ponto 14).
 Segundo, a coluna "pós-quântico" não é um detalhe
 futurista para um sistema que pretende guardar provas de solvência
 durante anos: uma prova guardada hoje com Groth16 pode ser
@@ -1077,6 +1133,41 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     contra um modelo de referência derivado da especificação
     Sail — a verificação formal de zkVMs deixou de ser uma
     aspiração e passou a ser um programa em execução.
+    **Actualização da ronda 69 — o RISC Zero 3.1.0 e o remendo
+    como migração.** A 10 nov 2026 o RISC Zero publicou a
+    versão 3.1.0 do seu zkVM para corrigir cinco falhas do
+    sistema de prova, a mais crítica uma **substituição de
+    alegação em recibos Groth16** (GHSA-g6qg-9j8p-7j87,
+    Crítica): o verificador Groth16 aceitava um recibo cuja
+    síntese de alegação tinha sido substituída pela síntese de
+    outra alegação à escolha do atacante — quem produzisse um
+    único recibo Groth16 válido podia ver aceite qualquer
+    alegação, incluindo outro identificador de imagem, outro
+    diário e outro código de saída, sob a mesma raiz de
+    controlo. A causa foram duas decomposições de bits sem
+    restrição de intervalo no caminho da prova até à síntese
+    pública da alegação; a mesma versão corrigiu uma S-box do
+    Poseidon254 que não era uma permutação (`x^8` → `x^7`),
+    um traço que podia conter mais do que uma execução, uma
+    verificação de intervalo de palavras do anfitrião e um
+    enchimento de conhecimento zero. A correcção exigiu **um
+    novo setup confiável (2026-10-20.1), uma nova chave de
+    verificação e um novo verificador em cadeia (selector
+    `0xe71e6620`)** — e os recibos gerados antes da 3.1.0 não
+    verificam com a 3.1.0, nem vice-versa: não há solução
+    alternativa, é preciso regenerar todos os recibos em que
+    se confia. É o caso de Mai 2026 com a lição completa: a
+    falha não estava na matemática da prova, estava na **cola
+    entre a prova e a alegação** — a prova era válida, já não
+    estava ligada à afirmação que devia provar — e o remendo
+    foi uma migração, exactamente como o ponto 11 prevê para
+    uma versão fixada do sistema de prova. O OpenVM v2.1.0
+    (5 nov 2026) soma o outro lado da mesma lição: verificação
+    STARK opcional com um **verificador Swirl certificado em
+    Lean** e cinco avisos corrigidos, dois de severidade Alta.
+    E o ataque quântico a reticulados de 30 nov não mudou os
+    parâmetros do Lattice Jolt (Thaler, 2 dez 2026): os
+    parâmetros, não o nome da família, carregam a segurança.
 12. **A prova tem de ligar as épocas, não só fotografar cada
     uma.** A lição do Notus (2024, §13.2): snapshots mensais
     independentes — o modelo da Binance e da OKX — não detectam
@@ -1110,6 +1201,88 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     publicar um total legível por humanos e uma verificação que
     um cliente comum consiga fazer — e medir a participação,
     não apenas a correcção criptográfica.
+14. **A curva é um parâmetro substituível, não uma
+    constante — a BN254 caiu em 6 de dezembro de 2026.**
+    A Ethereum Foundation declarou a BN254 insegura,
+    inclusive contra atacantes clássicos (Drake & Sanso,
+    2026): a curva por defeito dos zk-SNARKs no Ethereum —
+    Tornado Cash, RAILGUN, Privacy Pools — e o corpo da
+    medição Groth16 da Wavect citada no §13.3.7. A BN254 já
+    estava estimada em ~78 bits (desenhada para ~128; EIP-2537
+    atribuía-lhe ~80, contra mais de 120 da BLS12-381), e os
+    avanços rumorados podem levá-la para perto dos 60 bits
+    (Buterin, 2026). Consequência para o BankProof: nenhuma
+    curva de emparelhamento pode ser fixada na especificação
+    como definitiva — a prova deve indicar a curva, a versão
+    e o nível de segurança demonstrável (ponto 6), e prever a
+    troca de curva com as provas antigas re-verificáveis
+    (ponto 4). As provas baseadas em hashes (STARK/FRI,
+    ponto 1) não dependem de curva de emparelhamento e não
+    são atingidas por este aviso — a escolha transparente
+    passa a ser também uma mitigação de um risco datado. A
+    BLS12-381, usada no Groth16 de referência do §13.3.1,
+    partilha a família de ataque STNFS e está sob a mesma
+    reavaliação (Botrel, 2026), pelo que também ela é um
+    parâmetro, não uma constante.
+    **Actualização da ronda 69 — a segunda semana do evento de
+    dezembro.** O evento resolve-se agora em **três ameaças
+    distintas**, e só uma delas é accionável para a escolha de
+    um sistema de prova hoje. (a) O ataque quântico a
+    reticulados de 30 nov 2026 (quatro artigos da Anthropic):
+    quase-polinomial, mas "galáctico" na avaliação do grupo de
+    21 criptógrafos que o reviu — teoricamente real, muito
+    impraticável nos parâmetros do ML-KEM e do ML-DSA — e a
+    OpenAI e a Anthropic afirmam que os seus achados não
+    afectam as normas pós-quânticas do NIST; os parâmetros do
+    Lattice Jolt não mudaram. (b) A fraqueza clássica não
+    divulgada em criptografia de curvas elípticas: a Anthropic
+    identificou-a em outubro, a OpenAI reproduziu-a em
+    novembro, e **nenhuma das duas empresas nomeou
+    publicamente as curvas afectadas** (declaração conjunta de
+    5 dez 2026; New York Times, 7 dez). O que existe de
+    nomeação são duas leituras com ressalvas: Justin Drake
+    (X, 2–3 dez) nomeia a **secp256k1** — "can no longer be
+    considered unconditionally safe" — com os números
+    explicitamente "speculative best guesses" (um ataque
+    2^{n/3} degradaria a segurança para ~85 bits); e o aviso
+    da NSA de 2 dez assinala as curvas elípticas "other than
+    P-384 or P-521", o que cobre todas as curvas de 256 bits
+    (leitura de Valsorda). Nenhum método de ataque, custo ou
+    artigo foi publicado; nenhum laboratório ou agência
+    confirmou o ataque. (c) A BN254, já registada acima. A
+    resposta institucional veio a 8 dez no blogue da EF
+    ("PQAI #2: Cryptographic War Mode", lido directamente):
+    **modo de guerra até o Ethereum ser pós-quântico na
+    mainnet**, PQAI como prioridade máxima de toda a fundação,
+    Hegotá com lançamento na mainnet previsto para o 1.º
+    trimestre de 2027 (segurança PQAI completa em protocolo na
+    camada de execução), parâmetros do leanSPHINCS e do
+    leanXMSS a congelar "nos próximos dias", e três devnets já
+    a correr (hegota-devnet-0, Daisugi — as primeiras
+    transacções de utilizador à prova quântica, EIP-8288 sobre
+    EIP-8141 — e pq-devnet-1, camada de consenso por XMSS
+    baseado em hashes). A pq-devnet-2 arrancou no mesmo dia
+    com 65.536 validadores em 182 nós sobre leanXMSS desde o
+    génesis — meia hora inicial difícil (80 de 160 slots
+    saltados, participação de 16%) e estável a 98% cerca de
+    duas horas depois. Buterin propôs a 8 dez acelerar a
+    EIP-8288 e o leanPCS para junho de 2027 ("today there's no
+    good option for doing $100m-scale things privately") e a
+    BLS12-381 — a curva das assinaturas dos validadores — "is
+    no longer comfortably safe". Consequência para o BankProof:
+    a lista de curvas sob reavaliação cresceu de uma (BN254)
+    para três (BN254, BLS12-381, secp256k1 — esta última com
+    ressalvas), e a resposta certa continua a ser a mesma do
+    ponto 14: nenhuma curva fixada como definitiva, versão e
+    nível demonstrável registados, troca de curva prevista com
+    as provas antigas re-verificáveis — e as provas baseadas
+    em hashes continuam fora do alcance do aviso. Fica em
+    aberto se o aviso à BN254 afecta um PCS baseado em hashes
+    (WHIR) sobre o corpo da BN254: o único sistema da tabela
+    CSP que combina conhecimento zero, segurança pós-quântica
+    e 128 bits (ProveKit) corre sobre esse corpo, e o aviso
+    diz respeito a logaritmos discretos de emparelhamento, não
+    a PCS baseados em hashes (ver §13.3.7).
 
 ## Bibliografia — adições, ronda de pesquisa 11 (7 dez 2026)
 
@@ -1339,3 +1512,140 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     verificação formal em Lean da expansão de bytecode do
     Jolt (60 de 67 instruções), citada via CryptoBriefing
     (fonte secundária).
+
+## Bibliografia — adições, ronda de pesquisa 67 (9 dez 2026)
+
+44. Drake, J. & Sanso, A. (2026). "A security warning about
+    the BN254 curve", Ethereum Foundation Blog, 6 dez 2026
+    (blog.ethereum.org/2026/12/06/bn254-security-warning).
+    Aviso primário: a BN254 "should now be treated as
+    insecure, including against classical, non-quantum
+    attackers"; utilizadores do Tornado Cash devem retirar os
+    fundos ao longo das próximas semanas; RAILGUN e Privacy
+    Pools remetidos para as suas próprias orientações;
+    rollups, pontes e aplicações com provas BN254 devem
+    reexaminar a defesa em profundidade; a L1 do Ethereum e
+    as carteiras comuns não são afectadas. Lido directamente
+    nesta ronda (resumo do blogue e confirmação via The
+    Block, 06/12/2026).
+45. Buterin, V. (2026). Publicação na rede X, 6 dez 2026,
+    sobre o aviso da BN254 (citado via Cointelegraph,
+    CoinCentral e seedcrypt): o aviso não se baseia num
+    ataque novo; a BN254 já estaria nos ~78 bits de segurança
+    efectiva (desenhada para ~128) e os avanços rumorados
+    poderiam levá-la para perto dos 60 bits. Citado via
+    fontes secundárias, não lido directamente nesta ronda.
+46. Gabizon, A., Williamson, Z. J. & Ciobotaru, O. (2019).
+    EIP-2537, "Precompile for BLS12-381 curve operations",
+    fev 2020 (co-autoria de Antonio Sanso): atribui ~80 bits
+    de segurança à BN254, contra mais de 120 bits à
+    BLS12-381. Citado via ethnews (06/12/2026).
+47. Botrel, G. (2026). "Twisted Towers: Fully Costed Special
+    Tower NFS Attacks on BLS12-381 and BN254". Análise de
+    custo completa do ataque STNFS às duas curvas. Citado via
+    The CyberSec Guru (dez 2026); artigo não lido
+    directamente nesta ronda.
+48. The Block (2026). "Ethereum Foundation says widely used
+    cryptography is weak, urges Tornado Cash users to withdraw
+    funds", 6 dez 2026: as quatro pools de ETH do Tornado Cash
+    detinham cerca de 306.483 ETH (~US$ 444 milhões) no
+    domingo do aviso; a fundação aponta meados de 2028 como
+    objectivo de resistência quântica e a ataques descobertos
+    por IA. Lido via resultados de pesquisa.
+
+## Bibliografia — adições, ronda de pesquisa 69 (9 dez 2026)
+
+49. Ethereum Foundation (2026). "PQAI #2: Cryptographic War
+    Mode", EF Blog, 8 dez 2026 (blog.ethereum.org/2026/12/08/
+    pqai-2). Modo de guerra até o Ethereum ser pós-quântico na
+    mainnet; Hegotá com lançamento na mainnet previsto para o
+    1.º trimestre de 2027 (segurança PQAI completa em protocolo
+    na camada de execução); parâmetros do leanSPHINCS e do
+    leanXMSS a congelar nos próximos dias; devnets hegota-
+    devnet-0, Daisugi e pq-devnet-1. Lido directamente nesta
+    ronda.
+50. EthProofs (2026). Rastreador de prova em tempo real —
+    segunda leitura ao vivo de 9 dez 2026 (21:06 UTC):
+    8 provadores avaliados, 3 elegíveis; 401.488 blocos, 75,3%
+    abaixo de 10 s (meta ≥70% cumprida); total de provas
+    308.523, elegíveis 302.259 (98%); elegibilidade semanal
+    inalterada.
+51. EthProofs (2026). Benchmarks de prova do lado do cliente —
+    releitura ao vivo de 9 dez 2026 (21:06 UTC): resultados de
+    2 nov 2026 inalterados; coluna de auditoria (só o Plonky2
+    auditado; Circom e RISC Zero parcialmente; os outros doze
+    não auditados); manutenção (Plonky2 e Cairo-M não
+    mantidos); campo/curva BN254 para o ProveKit, o
+    ProveKit-Groth16, o Jolt, a Ligetron, o Barretenberg e o
+    Circom.
+52. RISC Zero (2026). Notas de lançamento do risc0-zkvm v3.1.0,
+    10 nov 2026 23:26 UTC: cinco falhas do sistema de prova; a
+    mais crítica, a substituição de alegação em recibos Groth16
+    (GHSA-g6qg-9j8p-7j87, Crítica); S-box do Poseidon254 `x^8`
+    → `x^7`; novo setup confiável 2026-10-20.1 e nova chave de
+    verificação; novo verificador em cadeia (selector
+    `0xe71e6620`); recibos anteriores não verificam com a
+    3.1.0. Lidas via o espelho newreleases.io do lançamento no
+    GitHub (espelho secundário de um texto primário).
+53. OpenVM v2.1.0 (2026). Verificador STARK certificado em Lean
+    (Swirl); cinco avisos corrigidos, dois de severidade Alta
+    (5 nov 2026). Citado via o arquivo ZK Tech do B3Pay Blog
+    (fonte secundária).
+54. Drake, J. (2026). Publicações na rede X, 2–3 dez 2026:
+    ataque clássico melhorado ao logaritmo discreto de curvas
+    elípticas encontrado por superinteligência matemática; a
+    secp256k1 "can no longer be considered unconditionally
+    safe"; números "speculative best guesses" (2^{n/3} →
+    ~85 bits); titulares com menos de US$ 10 milhões sem acção
+    por agora; custodiantes com migração em 8–12 semanas.
+    Citado via knowingbitcoin.com, crypto.news e The Block /
+    TradingView (fontes secundárias).
+55. NSA / CISA (2026). Declaração conjunta e aviso da NSA,
+    2 dez 2026: "immediately accelerate" a transição
+    pós-quântica; descobertas que afectam "the security of some
+    cryptography currently in use", sem "immediate and
+    widespread threat"; aviso assinala curvas elípticas "other
+    than P-384 or P-521". Citado via o blogue da Kaspersky
+    (7 dez 2026), knowingbitcoin.com e Medium (fontes
+    secundárias). Leitura de Valsorda (via Kaspersky): curvas
+    de 256 bits "likely broken or significantly weaker than
+    thought".
+56. OpenAI & Anthropic (2026). Declaração conjunta, 5 dez 2026:
+    as fraquezas "are in the underlying mathematics and have
+    always existed", sem nomear os algoritmos; "do not affect
+    NIST's post-quantum standards and they aren't an immediate
+    threat to the public"; migrações próprias antecipadas para
+    o primeiro semestre de 2027. Citado via crypto.news e
+    knowingbitcoin.com (fontes secundárias).
+57. The New York Times (2026), 7 dez 2026: a Anthropic
+    identificou a fraqueza em outubro, a OpenAI reproduziu-a em
+    novembro; "serious mathematical attack" contra a
+    criptografia de curvas elípticas, extensão por esclarecer;
+    curvas específicas não nomeadas. Citado via crypto.news
+    (fonte secundária).
+58. Buterin, V. (2026). Publicação na rede X, 8 dez 2026:
+    acelerar a EIP-8288 e o leanPCS para junho de 2027; "today
+    there's no good option for doing $100m-scale things
+    privately"; a BLS12-381 "is no longer comfortably safe".
+    Citado via meta-force.space, analyticsinsight.net e
+    particle.news (fontes secundárias).
+59. pq-devnet-2 (2026). Lançamento a 8 dez 2026, 18:30 hora de
+    Pequim: 65.536 validadores em 182 nós, leanXMSS desde o
+    génesis, oito clientes de consenso; 80 de 160 slots
+    saltados e participação de 16% na primeira meia hora,
+    estável a 98% cerca de duas horas depois. Citado via
+    elebank, particle.news e xshorts.news (fontes secundárias).
+60. Anthropic (2026). Quatro artigos sobre reticulados,
+    30 nov 2026: algoritmo quântico quase-polinomial para
+    certos problemas de reticulados; avaliação do Cryptography
+    Incident Review Group ("galactic" — sem ameaça prática nos
+    parâmetros do ML-KEM e do ML-DSA). Citado via o blogue da
+    Kaspersky e Medium (fontes secundárias). Thaler, J. (2026):
+    os parâmetros do Lattice Jolt não mudam com o ataque
+    (via B3Pay Blog, 2 dez 2026, fonte secundária).
+61. Kim, Upadhayaya, Bator & Le (2026). LPOR, arXiv:2606.08211:
+    aceite no IEEE ICBC 2026 (Proc. 2026 IEEE International
+    Conference on Blockchain and Cryptocurrency (ICBC),
+    Brisbane, Austrália, 2026); continua só a v1 (submetida a
+    6 jun 2026). Verificado via a página do arXiv (resultado
+    de pesquisa).
