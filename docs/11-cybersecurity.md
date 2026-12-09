@@ -233,7 +233,11 @@ disponibilidade média de 99,98%.
   1º semestre de 2026 (+19,3% em 12 meses, maioria P2B) e
   regista que **99% das transações foram processadas pelo SPI
   em até 0,364 segundos** — ~12,6× abaixo do tecto do ANS
-  (99% < 4,6 s, ver acima).
+  (99% < 4,6 s, ver acima). Oitava verificação (09/12/2026):
+  série diária até 08/12/2026, sem dia novo e **sem nenhuma
+  revisão** nos 2.227 dias; nenhuma interrupção nova;
+  disponibilidade continua a terminar em out/2026 (99,99176%)
+  — ver §10.31 do mesmo documento.
 - Tíquete médio em dez/2025: **R$ 443,29**; metade das
   transações abaixo de R$ 36; 90% abaixo de R$ 400; 99% abaixo
   de R$ 3.900 — o SPI é um sistema de varejo.
