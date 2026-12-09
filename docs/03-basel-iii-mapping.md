@@ -550,7 +550,9 @@ a live check of the BCBS publications list on 9 December
 single item, the liquidity-principles consultation of
 8 December 2026, and a search for "machine-readable Pillar 3"
 returns only the December 2025 consultation (d604, ISBN
-978-92-9259-913-3, comments closed 5 March 2026). The
+978-92-9259-913-3, comments closed 30 April 2026 — corrected
+in round 64; round 54 recorded 5 March 2026 from a secondary
+source). The
 publication window is now three weeks from year-end with no
 text available; the final standard's scope, formats and
 implementation timetable remain unverifiable until it appears.
@@ -579,6 +581,74 @@ full-effect date. The IBM Pillar 3 endpoint (ova/2022) was
 retested on 9 December 2026 and still serves the bank's
 institutional page as HTML with no JSON (fourth
 confirmation; HTTP 200, ~162 kB).
+
+**Pipeline 2026–2027 — update of 9 December 2026 (round
+64).** The final standard for **machine-readable Pillar 3
+disclosure** is **still unpublished as of 9 December 2026**:
+a second live check of the BCBS publications list on
+9 December 2026, 13h37–13h42 -03, filtered to December 2026,
+returns a single item, the liquidity-principles consultation
+of 8 December 2026, and a search for "machine-readable Pillar
+3" returns only the December 2025 consultation (d604), whose
+"Subsequent version" tab is greyed out — no later version is
+linked. The list holds 819 items in total. The publication
+window is now 22 days from year-end with no text available.
+The **d604 comment deadline is corrected to 30 April 2026**:
+the d604 page, read live this round, says "The Committee
+welcomes comments by 30 April 2026", superseding the 5 March
+2026 recorded in round 54 from a secondary source (whether
+the deadline was extended or the secondary source erred was
+not established). The **"Various technical amendments"
+consultation (30 November 2026)** is confirmed on the BCBS
+list with comments until **14 January 2027** — CRE53.13
+(Effective EPE correction for netting sets under one year)
+and LCR40.11 (deposit-insurance criteria reviewed when IADI
+updates its Core Principles, latest version 2025). The
+**0% risk weight for claims on the Inter-American Investment
+Corporation (IDB Invest, CRE20.14)** was published as a
+**standard on 30 November 2026**, integrated into the
+consolidated Basel Framework — closing the item from the
+18 November 2026 media release. The **G-SIB methodology
+review consultation (16 October 2026)** is located on the
+BCBS list with comments until **14 January 2027**; it is the
+consultation carrying the EBU cross-border treatment, so the
+DIS75 threshold question (EUR 200 billion in the forthcoming
+text vs EUR 350 billion in SCO40.32 and in the consultation's
+Annex 2) can only be settled after it closes. The **2026
+G-SIB list is an FSB publication, not a BCBS one** (FSB,
+25 November 2026, P251126) — which is why the BCBS list
+shows no item with that title; the BCBS published the same
+day the denominators, thresholds, thirteen indicators and
+links to banks' disclosures. The 29 G-SIBs hold EUR 72,477
+billion of leverage-ratio exposure, 65.5% of the assessment
+sample total. The **SCO60 cryptoasset review has formally
+slipped**: BIS media release of 3 December 2026 — "An update
+on this work will be provided in the first quarter of 2027",
+replacing the end-of-2026 expectation from the October
+guidance. The **18 November 2026 meeting media release was
+read in full**: the Committee's work programme and strategic
+priorities for 2027–28 go to the GHOS for endorsement in
+early 2027; information security and third-party dependency
+remain the leading supervisory priorities, with digital
+channels, cloud and AI raising exposure to cyber attacks,
+fraud, technology failures and correlated dependencies; the
+RCAP now commences jurisdictional assessments of the
+outstanding Basel III standards, the first covering Hong Kong
+SAR's revised credit-risk and operational-risk standards.
+**Basel III implementation** (progress update of 5 October
+2026, position at 30 September 2026): three quarters of the
+27 member jurisdictions have published regulations adopting
+the full final Basel III package; revised credit risk and
+operational risk plus the output floor are effective in
+around 85%; almost all jurisdictions have announced banks
+must apply Basel III by April 2027 or earlier. CP 126/2025
+still has no final rule as of 9 December 2026, 22 days from
+its proposed full-effect date, with no source newer than
+26 November 2026. The IBM Pillar 3 endpoint (ova/2022) was
+retested on 9 December 2026 and still serves the bank's
+institutional page as HTML with no JSON (fifth confirmation;
+HTTP 200, 312,765 bytes — the page is live and its size
+changes; the absence of JSON does not).
 
 ### 3.4.5 What this means for BankProof (project readings)
 
@@ -674,6 +744,27 @@ confirmation; HTTP 200, ~162 kB).
   must version its template parser against the IN BCB table
   updates, not hard-code the 2025 set — and version it per
   Basel chapter, with cross-chapter reconciliation.
+- **A formal slip cascades.** The SCO60 update is the first
+  pipeline clock to slip *in writing*: the Committee said in
+  October that an update would come by the end of 2026, and
+  on 3 December 2026 it said the first quarter of 2027. The
+  BCB's CP 126 mirrors SCO60, so the international delay is a
+  ready-made justification for a national one — a proof design
+  that promises the revised crypto treatment on 1 January 2027
+  is building on a date, not a rule. The same lesson applies
+  to metadata: round 54 recorded the d604 comment deadline as
+  5 March 2026 from a secondary source, and the official page
+  says 30 April 2026. Consultation metadata (deadlines, series,
+  status) changes without notice and secondary sources freeze
+  the first version — BankProof must read the publication page,
+  not the summary.
+- **The G-SIB list is a yearly snapshot with fourteen months
+  of latency.** The 2026 list scores banks on end-2025 data,
+  was published in November 2026 and takes effect in January
+  2028. BNP Paribas moved up a bucket for activity that
+  happened a year ago. A daily proof of liabilities does not
+  change anyone's bucket; it changes the fact that the market
+  only learns about systemic risk a year late.
 
 ### 3.4.6 Sources for §3.4
 
@@ -722,7 +813,13 @@ confirmation; HTTP 200, ~162 kB).
   denominators and bank-level indicators, same day. List
   confirmed against the primary source (fsb.org, P251126.pdf)
   in round 45: JPMorgan Chase sole occupant of bucket 4 (2.5%),
-  bucket 5 empty, next list November 2027.
+  bucket 5 empty, next list November 2027. **Update (round
+  64):** the list is an FSB publication, not a BCBS one — the
+  BCBS publications list carries no item with that title
+  (live check, 9 December 2026). Aggregate figures (The Global
+  Banker, 30 November 2026, secondary): the 29 G-SIBs hold
+  EUR 72,477 billion of leverage-ratio exposure, 65.5% of the
+  total for the 77 banks in the assessment sample.
 - Basel Committee, *Consolidated guidelines and sound
   practices*, finalised 5 November 2026 without change after
   consultation (February 2026 consultation drew eight
@@ -757,7 +854,10 @@ confirmation; HTTP 200, ~162 kB).
   EBU consultation, comments until 14 January 2027).
 - Basel Committee, consultative document, *Machine-readable
   Pillar 3 disclosure*, December 2025 (d604, ISBN
-  978-92-9259-913-3; comments until 5 March 2026); media
+  978-92-9259-913-3; comments until 30 April 2026 — corrected
+  in round 64: the d604 page, read live 9 December 2026, says
+  "comments by 30 April 2026"; round 54 recorded 5 March 2026
+  from a secondary source); media
   release, *Basel Committee meets to advance supervisory and
   regulatory initiatives*, 1 October 2026 (final standard
   approved; "will be published around the end of the year").
@@ -780,8 +880,37 @@ confirmation; HTTP 200, ~162 kB).
   18 November 2026 (liquidity-principles consultation promised
   for December 2026 — published 8 December 2026, see below;
   CCR/LCR technical-amendments consultation promised for
-  November 2026; SCO60 review continues; work programme
-  2027–2028 to GHOS in early 2027).
+  November 2026 — published 30 November 2026, comments until
+  14 January 2027; SCO60 review continues — update now promised
+  for Q1 2027 per the 3 December 2026 release; work programme
+  2027–2028 to GHOS in early 2027). Read in full, round 64:
+  information security and third-party dependency remain the
+  leading supervisory priorities; RCAP commences jurisdictional
+  assessments of the outstanding Basel III standards, first
+  Hong Kong SAR (revised credit risk and operational risk);
+  0% risk weight for claims on IDB Invest (CRE20.14).
+- Basel Committee, media release, *Basel Committee review of
+  prudential standard for banks' cryptoasset exposures*,
+  3 December 2026 — read directly, round 64: the review of
+  targeted elements of SCO60 continues; "An update on this work
+  will be provided in the first quarter of 2027."
+- Basel Committee, *Risk weight for the Inter-American
+  Investment Corporation*, standard, 30 November 2026 —
+  0% risk weight for claims on IDB Invest, integrated into the
+  consolidated Basel Framework; confirmed on the BCBS
+  publications list, live check 9 December 2026 (round 64).
+- Basel Committee, media release, *Basel III applicable in
+  almost all member jurisdictions by 2027*, 5 October 2026
+  (progress update, position at 30 September 2026): three
+  quarters of the 27 member jurisdictions have published
+  regulations adopting the full final Basel III package;
+  revised credit risk and operational risk plus the output floor
+  effective in around 85%; almost all jurisdictions have
+  announced banks must apply Basel III by April 2027 or
+  earlier. Dashboard figures (implementation completed in 47%
+  of jurisdictions; CVA in nearly 70%; revised market risk in
+  more than 40%) via secondary reporting (RegReportingDesk,
+  GOWISE Academy) — not read directly on the dashboard.
 - Basel Committee, consultative document, *Principles for
   Sound Liquidity Risk Management and Supervision*,
   8 December 2026 (38 pp., ISBN 978-92-9279-009-7; comments

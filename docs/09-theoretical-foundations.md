@@ -562,6 +562,25 @@ borrowed-for-the-day asset leaves a visible discontinuity.
     denominator (implication 14) and to the address
     list (implication 16): what the proof covers is
     as much a claim as the number it reports.
+19. **A snapshot must bind both sides at the same
+    instant — a reserve figure that moves after the
+    snapshot is not a snapshot.** On 9 December
+    2026 Binance's 1 December page showed the same
+    Merkle root and the same liabilities at 02:48
+    and at 12:38, but the BTC reserve balance had
+    fallen by exactly 300 BTC in between, and the
+    ratio had moved 100.15% to 100.11%
+    (§9.5.15). Whether the page re-reads live
+    wallets or republishes corrected figures is
+    unverified — either way, the displayed reserve
+    side is not frozen at the snapshot instant. A
+    ratio computed from liabilities frozen at T
+    and reserves read at T+10h is not a claim
+    about T. A bank proof must therefore hash or
+    sign the reserve balances together with the
+    liability commitment at the same instant, and
+    any later correction must be a new versioned
+    snapshot, not a silent edit of the old one.
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -1448,6 +1467,9 @@ reserve-side figures — about 66,800 BTC and
 637,400 ETH — that would imply an ether ratio
 near 109%, conflicting with AutoSignal's 101%;
 those figures were checked and not used.)
+(Correction, round 63, §9.5.15: the 24 November
+snapshot report was #42, not #43; #43 is the
+1 December snapshot, in which USDe returns.)
 
 **Bitget — growth detail on the 49th report.**
 The 49th report itself was covered in round 43;
@@ -1515,6 +1537,219 @@ US$ 397,182,993.27); breakdown USD 38.16%, BP
 The three-identical-readings streak is broken by
 a genuine daily update: small moves, in the
 direction a live business would produce.
+
+### 9.5.15 Seventh pass — December 2026: the snapshot that moved, and the scope that came back
+
+Research round 63 (9 December 2026) revisited the
+proof-of-reserves practice ten hours after round
+53. The December snapshot is still the latest,
+the promised post-migration refresh is still
+unpublished, one exchange's report quietly
+restored the asset it had dropped, the Kraken
+date label finally renders, and the Brazilian
+filing clock keeps running.
+
+**Binance — third live verification: same
+snapshot, same Merkle root, different reserve
+figure.** The proof-of-reserves page was read
+live on 9 December 2026, 12:38 America/Sao_Paulo
+(browser task 9c917b54-4128-5e40-8776-adc4fe948c4f).
+It still shows Audit Time "01/12/26 00:00:00 UTC
+| BTC Block Height 978255", zk-SNARKs, and the
+same Merkle root hash
+03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d.
+The selector lists the monthly snapshots back to
+22/11/22, with the two off-cycle hack snapshots
+(12/11/26, 04/11/26) — no December date after
+1 December. The post-migration refresh promised
+on 5 December ("once the adjustment is complete")
+is still unpublished, three days after the
+migration's completion (6 December). New this
+round: the page's BTC reserve figure moved
+between the round-53 read (02:48, same day) and
+this read (12:38). Net account balances are
+unchanged at 674,902.034 and third-party custody
+unchanged at 7,245.585, but the Exchange Balance
+fell by exactly 300 BTC — 668,693.219 to
+668,393.219 — so the on-chain wallet balance
+reads 675,638.804 (was 675,938.804) and the BTC
+ratio reads 100.11% (was 100.15%). Both readings
+are internally consistent (exchange + custody =
+on-chain, in each case), so this is a genuine
+change on the page, not a misread: the reserve
+side of a "snapshot" moved while the liability
+side and the Merkle root stayed fixed. Whether
+the page re-reads live wallet balances or
+republished corrected figures is unverified; either
+way, the displayed reserve figure is not frozen
+at the snapshot instant. The other ratios are
+unchanged: ETH 100.58%, USDT 102.80%, USDC
+100.16%, BNB 100.23%, SOL 106.04%. This motivates
+implication 19. Two clarifications from the
+secondary record: the "new PoR snapshot"
+headlines dated 3 December describe the 12
+November snapshot (198 tokens, announced 12
+November), not a post-migration refresh — the
+two were conflated in December coverage. And the
+regulator's follow-up has begun: Abu Dhabi's
+Financial Services Regulatory Authority is
+examining Binance's governance, outsourcing and
+wallet setup 39 days after the 29 October hack
+(TopAML, ~7 December 2026); Binance says the
+attackers compromised two engineers' computers
+through a fake job interview and malware hidden
+in an ad, and that it will absorb the impact
+rather than users. The loss figures stand as
+reported: about US$ 6.3bn (Binance, 30 October
+estimate) to US$ 6.34bn (3 November), with
+roughly US$ 2.85bn frozen or intercepted by
+3 November. On 28 November Binance moved 7,500
+BTC out of SAFU to its own treasury and 500
+million USDC in; the fund's size after the change
+is not public, and the plan is to refill it to
+about US$ 1bn (Coinyara, 5 December 2026).
+
+**OKX 50th report — still unpublished (fourth
+check).** The OKX page itself was not re-read
+live this round. Three independent secondaries
+agree it is still the 49th: CryptoKeyhole at
+14:00 UTC 9 December still lists OKX's newest
+file as 31 October 2026 (12,916 addresses), its
+nodes seeing 181,461 BTC and US$ 20.6bn in
+total; Crypto Economy, last verified 7 December
+2026, still lists the 1 November 2026 report as
+latest; a fresh reading of the OKX detail page
+(Backcom.io) still dates its ratios to the
+1 November 2026 report — BTC 108% (account
+assets 156,609; wallet assets 169,755), ETH
+101%, USDT 106%, USDC 100%, with a headline of
+US$ 33.87bn across 21 assets. One discrepancy is
+recorded, not reconciled: CryptoKeyhole's "OKX
+says it holds" is 162,592 BTC (31 October file,
+all networks), while Backcom's wallet-assets
+figure for the same report is 169,755 BTC — the
+two counts differ, and neither is used here as
+the other's check. The 50th report is now more
+than five weeks past the 31 October file, against
+a monthly pattern of 2 October and 31 October.
+The custody move announced 5 December (Star Xu)
+therefore still has no snapshot reflecting it.
+
+**Bybit — the scope came back.** Bybit's 43rd
+report (snapshot 1 December 2026) restores
+USDe: about 737 million tokens, up 34.39% from
+27 October (CoinCentral, citing Wu Blockchain).
+Customer bitcoin is about 66,800 BTC, up 2.47%
+from 24 November; ether is up 9.11%; USDT is
+down about US$ 231m. The omission lasted exactly
+one snapshot and was reversed with no
+explanation. (Correction, round 63: §9.5.14
+called the 24 November snapshot report "#43";
+it was #42 — crypto.news, 1 December 2026 —
+and #43 is the 1 December snapshot. Implication
+18 stands: the scope moved twice in two
+snapshots, silently both times.) The round-53
+open item is closed: USDe is back in scope.
+
+**River — the technical details arrived, with a
+new proof of reserves.** River's updated reserve
+disclosure (15:29 UTC, 5 December 2026) shows
+33,114.43 BTC in assets against 32,918.09 BTC
+in customer liabilities — about 100.6%
+(CoinInsider, reading river.com/reserves). The
+nine new SegWit addresses took the 32,231.62
+BTC in a single transaction on 5 December; about
+20,000 BTC went to one address and about 10,000
+to another, the rest split across seven smaller
+ones. River says the system took a year to
+build, that this is its second reserve-address
+rotation in 2026 (the first was in August), and
+that the new practice avoids keeping cold-storage
+funds at addresses whose public keys have
+already been revealed — the quantum rationale,
+shared with Binance's and OKX's moves this
+month. Binance Research (10 November 2026) is
+the number behind the concern: about 7.12
+million BTC — 35.4% of issued supply — had
+exposed public keys. Two caveats stay open.
+First, concentration is reduced, not removed:
+two addresses still hold about 30,000 of the
+32,231 BTC. Second, River avoids proving
+control by transactions that would reveal the
+public keys — which leaves the proof-of-control
+question open, since a signature is itself a
+revelation of the key it proves. The new
+addresses are now listed on River's own proof-of-
+reserves page, which is the confirmation the
+round-53 open item asked for; how control of a
+never-exposed key is demonstrated without
+exposing it remains a design question, not a
+settled practice.
+
+**Bitget — the 49th report, now with its own
+numbers.** Bitget's press release of 7 December
+2026 confirms the 49th report (snapshot 13
+November 2026, UTC+8): 47 asset categories, up
+from 19 in September and 4 when monthly
+disclosure began in December 2022, with an
+overall reserve ratio of 124% — BTC 127%
+(34,343.04 BTC held), ETH 103% (230,462.75
+ETH), USDT 114% (861,904,718.19), USDC 119%
+(220,205,409.53). New categories include BGBTC,
+rMSTR and PAXG. The movement figures from round
+53 (BTC +11.6%, ETH +7.0%, USDC +45.9% vs the
+previous period) are the same report, now
+anchored to its own release. No 50th report has
+appeared. The contrast with Bybit is the
+lesson: scope moved both ways this month — one
+exchange widened it from 19 to 47 assets, the
+other narrowed it for one snapshot and then
+restored it. A proof's scope is a moving part,
+and only versioning makes the movement visible.
+
+**Kraken — the date label finally renders.**
+Read live 9 December 2026, 12:38 -03 (same
+browser task): the "Snapshot date" field now
+displays "September 30, 2026", with a "Select
+audit" selector. The open item from rounds 43
+and 53 is closed — the date rests on a rendered
+label now, not on the ratio set, and it confirms
+30 September 2026. The ratios are unchanged
+(BTC 103.2%, ETH 100.7%, SOL 101.7%, XRP
+102.7%, ADA 100.9%, USDC 105%+, USDT 105%+,
+USDG 103.9%), and all carry an asterisk with a
+footnote about possible material changes. No new
+Kraken snapshot has appeared, consistent with
+its quarterly cadence.
+
+**Backpack — fifth daily snapshot, no change.**
+Read live 9 December 2026, 12:38 -03 (same
+browser task): snapshot "Dec 9, 2026" (Next
+button disabled), total ratio 100.45%, customer
+US$ 396,889,106.89, Backpack US$ 398,692,600.32,
+breakdown USD 38.16%, BP 31.88%, BTC 13.48%,
+Other 16.48% — identical, figure for figure, to
+the round-53 read at 02:48 the same day. The
+daily snapshot is stable within the day; the next
+one is due 10 December.
+
+**The tracker stays frozen, and the Brazilian
+clock keeps running.** CryptoKeyhole at 14:00
+UTC 9 December reads US$ 44.8bn at Binance's
+published addresses (301,950 BTC, 3.31M ETH,
+US$ 23.8bn stablecoins) — but its Binance lists
+are still the 4/7 November ones, so the
+independent check remains frozen at the same
+date as the lists (§9.5.14). On the Brazilian
+side, no new normative instruction under
+article 90-B was found in this round's searches:
+Blue Consult's conservative reading stands —
+keep the current 5710/5711 routine until the
+Banco Central publishes the new rule. One new
+detail: all SPSAVs sit in the S4 prudential
+segment from 1 January 2027 (Resolução BCB
+580, via Matera). The clock now reads 22 days
+to 1 January 2027.
 
 ## 9.6 Cyber risk is now a solvency risk
 
@@ -5937,3 +6172,129 @@ largest failure since April 2024 was being resolved.
     answers (Ft Wayne Times, December 2026).
     Warren letters (2 December 2026): items due
     18 December 2026, not yet due at this round.
+
+## Bibliography — additions, research round 63 (9 Dec 2026)
+
+258. Binance (2026). Proof of Reserves page, read
+    live 9 December 2026, 12:38 America/Sao_Paulo
+    (browser task 9c917b54-4128-5e40-8776-adc4fe948c4f):
+    still Audit Time 01/12/26 00:00:00 UTC, BTC block
+    height 978255, same Merkle root hash
+    03ccd8acf1…32f9d; BTC ratio 100.11% (was 100.15%
+    at 02:48 the same day), on-chain wallet balance
+    675,638.804 (was 675,938.804), Exchange Balance
+    668,393.219 (was 668,693.219), Third-Party Custody
+    7,245.585 and net account balances 674,902.034
+    unchanged; ETH 100.58%, USDT 102.80%, USDC
+    100.16%, BNB 100.23%, SOL 106.04%; selector lists
+    monthly snapshots back to 22/11/22 plus the
+    off-cycle 12/11/26 and 04/11/26.
+259. CoinCentral (2026). "Bybit Reserve Report
+    Reveals 9.11% ETH Rise and a $231M USDT Decline"
+    — 43rd report, snapshot 1 December 2026: USDe
+    about 737 million tokens (+34.39% vs 27 October),
+    BTC about 66,800 (+2.47% vs 24 November), ETH
+    +9.11%, USDT down about US$ 231m; USDe returned
+    after its absence from the previous report (Wu
+    Blockchain).
+260. CryptoNews (1 December 2026). "Bybit Proof-of-
+    Reserves Report Omits Ethena USDe as User Bitcoin
+    Holdings Rise 13.56%" — the 24 November snapshot
+    report was the 42nd (not #43 as §9.5.14 said):
+    BTC about 65,200, ETH 584,100, USDT about
+    3.239 billion; USDe omitted with no explanation.
+261. CryptoKeyhole (2026). "Live Proof of Reserves",
+    read 9 December 2026, 14:00 UTC: Binance
+    US$ 44.8bn at published addresses (301,950 BTC,
+    3.31M ETH, US$ 23.8bn stablecoins), lists still
+    04/11 and 07/11; OKX US$ 20.6bn, latest file
+    31 October 2026 (12,916 addresses), 181,461 BTC
+    seen vs 162,592 BTC stated; OKX ether seen 1.15M
+    vs 1.87M stated (stated covers all networks and
+    staked coins).
+262. Crypto Economy (2026). "OKX: licences, proof of
+    reserves and track record", last verified
+    7 December 2026: latest report still
+    1 November 2026.
+263. Backcom.io (2026). "OKX Proof Of Reserves: BTC
+    108%, ETH 101%, USDT 106%" — reading of the OKX
+    detail page, 1 November 2026 report: BTC 108%
+    (account assets 156,609; wallet assets 169,755),
+    ETH 101%, USDT 106%, USDC 100%; headline
+    US$ 33.87bn across 21 assets. Recorded
+    discrepancy, not reconciled: CryptoKeyhole's
+    "OKX says it holds" is 162,592 BTC for the same
+    report.
+264. CoinInsider (2026). "River Moves 32,231 Bitcoin
+    in Custody Security Upgrade" — new proof of
+    reserves: 33,114.43 BTC in assets vs 32,918.09
+    BTC in customer liabilities, about 100.6%, as of
+    15:29 UTC 5 December 2026; nine new SegWit
+    addresses matched against the published
+    proof-of-reserves page.
+265. TradingView / Crypto Briefing (5 December 2026).
+    "River moves 32,231 Bitcoin into a new in-house
+    custody system" — single transaction 4–5
+    December 2026; about 20,000 BTC to one address
+    and about 10,000 BTC to another; system took a
+    year to build; second reserve-address change in
+    2026 (first in August); new PoR promised shortly.
+266. CoinCourier (2026). "River Completes 32,231 BTC
+    Custody Migration" — Binance Research, 10
+    November 2026: about 7.12 million BTC, 35.4% of
+    issued supply, had exposed public keys.
+267. Bitget (7 December 2026). "Bitget Reports 124%
+    Reserve Ratio in Latest PoR" (press release) —
+    49th report, snapshot 13 November 2026 (UTC+8):
+    47 asset categories (4 at start in December
+    2022, 19 in September 2026), overall ratio 124%;
+    BTC 127% (34,343.04 BTC held), ETH 103%
+    (230,462.75 ETH), USDT 114% (861,904,718.19),
+    USDC 119% (220,205,409.53); new categories
+    include BGBTC, rMSTR and PAXG.
+268. Kraken (2026). Proof of Reserves page, read
+    live 9 December 2026, 12:38 America/Sao_Paulo
+    (same browser task as 258): "Snapshot date" now
+    renders "September 30, 2026", with a "Select
+    audit" selector; ratios unchanged (BTC 103.2%,
+    ETH 100.7%, SOL 101.7%, XRP 102.7%, ADA 100.9%,
+    USDC/USDT 105%+, USDG 103.9%), each with an
+    asterisk and a footnote about material changes.
+269. Backpack Exchange (2026). Reserves page, read
+    live 9 December 2026, 12:38 America/Sao_Paulo
+    (same browser task): snapshot Dec 9, 2026, total
+    ratio 100.45%, customer US$ 396,889,106.89,
+    Backpack US$ 398,692,600.32, breakdown USD
+    38.16%, BP 31.88%, BTC 13.48%, Other 16.48% —
+    identical to the 02:48 read the same day.
+270. Blue Consult (2026). "Supervisão do BC a partir
+    de 2027: o que a SPSAV vai reportar" — no new
+    normative instruction under art. 90-B found;
+    conservative reading: keep the current 5710/5711
+    routine until the Banco Central publishes the new
+    rule; Res. BCB 589 art. 2, II, from 1 January 2027.
+271. Matera (2026). "Como iniciar uma operação de
+    ativos virtuais pronta para operar em padrão
+    'nível banco'" — all SPSAVs in the S4 prudential
+    segment from 1 January 2027 (Resolução BCB 580);
+    IN BCB 713 mechanics (5711 daily, 5710 monthly).
+272. TopAML (2026). "FSRA Reviews Binance Governance
+    After $6.3B Hack" — Abu Dhabi's Financial
+    Services Regulatory Authority examining Binance's
+    governance, outsourcing and wallet setup 39 days
+    after the 29 October 2026 hack; attackers
+    compromised two engineers' computers through a
+    fake job interview and malware hidden in an ad.
+273. BitRss (1 December 2026). "Binance says it
+    covered assets hit by breach and publishes
+    reserve snapshot" — the "new snapshot" in the
+    3 December headlines is the 12 November snapshot
+    (198 tokens, announced 12 November 2026), not a
+    post-migration refresh.
+274. Coinyara (2026). "Is Binance safe after the
+    October 2026 hack?" (checked 5 December 2026) —
+    SAFU change of 28 November 2026: 7,500 BTC out
+    to treasury, 500 million USDC in; fund size after
+    the change not public; plan to refill to about
+    US$ 1bn; about US$ 2.85bn of stolen assets frozen
+    or intercepted by 3 November.
