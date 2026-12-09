@@ -138,6 +138,7 @@ mensal (fev/2021–out/2026, 69 meses, coleta direta do BCB):
 | Mínimo histórico (mai/2021) | 99,90812% | o pior mês da série — ainda acima do mínimo |
 | Dez/2024 | 99,95943% | |
 | Abr–set/2025 | 100,00000% | seis meses sem indisponibilidade apurada |
+| Jan–jun/2026 | 100,00000% | seis meses sem indisponibilidade apurada (quinta volta) |
 | Out–dez/2025 | ~99,98% | queda no trimestre (ver abaixo) |
 | Dez/2025 | 99,98138% | o relatório anual registra "99,98%" — confere |
 | Out/2026 (último dado) | 99,99176% | nov/2026 ainda não publicado |
@@ -180,18 +181,34 @@ disponibilidade média de 99,98%.
   em 07/12/2026): **7,28 bilhões** de Pix interbancários
   (+12,6% vs nov/2025); jan–nov/2026 soma 76,30 bilhões, contra
   64,22 bilhões em jan–nov/2025 (+18,8%). Dez/2026 (parcial,
-  1–6 dez): 1,69 bilhão; **novo recorde diário em 04/12/2026:
+  1–8 dez): 2,25 bilhões, R$ 1,04 tri; **novo recorde diário em 04/12/2026:
   330.506.576 Pix (R$ 188,2 bi)**, superando os 319.678.792 de
   06/11/2026 — ver §10.15 do
-  `docs/10-pix-and-money-aggregates-brazil.md`. Quarta
-  verificação (08/12/2026): série diária idêntica, sem dia
-  novo; nenhuma interrupção nova — ver §10.18 do mesmo
-  documento.
+  `docs/10-pix-and-money-aggregates-brazil.md`. Quinta
+  verificação (08/12/2026): série diária até 07/12/2026, com a
+  **primeira revisão detectada** — 06/12/2026 revisto em alta
+  (+34.520 transações; +R$ 11,99 mi); nenhuma interrupção nova
+  — ver §10.21 do mesmo documento. Sexta verificação
+  (09/12/2026): série diária até 07/12/2026, sem dia novo e
+  **sem nenhuma revisão** nos 2.226 dias — a revisão de 06/12
+  mantém-se estável; nenhuma interrupção nova; disponibilidade
+  continua a terminar em out/2026 (99,99176%) — ver §10.24
+  do mesmo documento. Sétima verificação (09/12/2026): série
+  diária até 08/12/2026, com dia novo e a **segunda revisão
+  detectada** — 07/12/2026 revisto em alta (+32.820
+  transações; +R$ 6,91 mil); nenhuma interrupção nova;
+  disponibilidade continua a terminar em out/2026 (99,99176%)
+  — ver §10.27 do mesmo documento. O REF de outubro de 2026
+  (§1.4) mede o Pix em **31,0% dos pagamentos de varejo** no
+  1º semestre de 2026 (+19,3% em 12 meses, maioria P2B) e
+  regista que **99% das transações foram processadas pelo SPI
+  em até 0,364 segundos** — ~12,6× abaixo do tecto do ANS
+  (99% < 4,6 s, ver acima).
 - Tíquete médio em dez/2025: **R$ 443,29**; metade das
   transações abaixo de R$ 36; 90% abaixo de R$ 400; 99% abaixo
   de R$ 3.900 — o SPI é um sistema de varejo.
 - Dias de pico em 2025: 05/dez (313,34 mi), 28/nov (297,39 mi),
-  19/dez (296,02 mi). Dias de pico em 2026 (até 06/12):
+  19/dez (296,02 mi). Dias de pico em 2026 (até 08/12):
   04/dez (330,51 mi), 06/nov (319,68 mi), 04/set (318,12 mi)
   — os seis maiores dias da série são todos sextas-feiras
   (ver §10.15). Média por dia: sextas-feiras 225,03 mi;
@@ -279,7 +296,8 @@ adequações para o trânsito de informações do *split payment*
 ## 11.6 Incidentes cibernéticos em bancos brasileiros e no Pix — casos públicos (2021–2026)
 
 Fontes primárias e secundárias verificadas no round 09
-(2026-12-07); o log do round lista cada fonte checada. Regra
+(2026-12-07) e actualizadas no round 38 (2026-12-08); os
+logs dos rounds listam cada fonte checada. Regra
 do projeto: nenhum dado real de banco, nenhum dado de
 cliente, nenhuma afirmação de solvência sobre banco nomeado
 — os casos abaixo são incidentes de segurança e fraude, com
@@ -318,6 +336,200 @@ próprios sistemas não foram violados.
   das contas de liquidação e dos processos internos das
   instituições. A mesma edição traz um levantamento junto a
   1.365 instituições sobre os controles declarados.
+- **Leitura directa do REF, §2.5 (round 38).** O round 09
+  conferiu os números por coberturas convergentes; o
+  round 38 leu o PDF do BCB directamente
+  (`bcb.gov.br/content/publicacoes/ref/202610/
+  RELESTAB202610-refPub.pdf`, v. 25, n. 2, out/2026) e
+  confirma: 99 incidentes até setembro de 2026, 68
+  fraudes (69%); 2025: 39 fraudes em 76 incidentes
+  (51%); total +30%, fraudes +74% sobre 2025. O
+  levantamento do primeiro semestre de 2026 ouviu 1.365
+  instituições supervisionadas; os percentuais abaixo são
+  **autodeclaratórios** — o próprio BCB adverte que
+  indicam o estágio de implementação, não a efectividade
+  avaliada pela supervisão.
+  - *Tabela 2.5.1 — gestão de terceiros:* avaliação
+    prévia de prestadores 76%; formalização contratual
+    com cláusulas de segurança/continuidade 75%;
+    selecção de prestador 67%; inventário de prestadores
+    65%; canais de reporte tempestivo de incidentes no
+    prestador 64%; classificação de prestadores 60%;
+    monitorização e avaliação periódica 56%;
+    identificação e regularização de relacionamentos em
+    desconformidade 56%; procedimentos de encerramento
+    de relacionamento 47%; avaliação periódica dos
+    riscos de cada prestador 42%; gestão de riscos de
+    concentração/ecossistema de prestadores 35%.
+  - *Tabela 2.5.2 — controlo de acessos:* concessão 88%;
+    revogação 87%; bloqueio 85%; centralização da gestão
+    de acessos 63%; controlo baseado em funções (RBAC)
+    68%; revisão periódica e tempestiva de permissões,
+    em especial de terceirizados, 75%; MFA no acesso
+    externo à rede 72%; MFA em soluções de TI que
+    suportam processos críticos 69%; MFA em contas
+    privilegiadas 65%; MFA em soluções expostas
+    externamente 56%; MFA em todos os processos de
+    negócio 49%.
+  - *Tabela 2.5.3 — segurança em API* (base: 1.107
+    instituições que usam serviços via API): controlos e
+    requisitos específicos de segurança 60%; mecanismos
+    contra injecção de dados maliciosos 43%; avaliações
+    periódicas de segurança das soluções 43%; limites
+    operacionais definidos e monitorados 48%.
+  - *Tabela 2.5.4 — monitorização transaccional e
+    prevenção de fraudes e golpes:* critérios de
+    monitorização de operações 70%; integração das
+    ocorrências de fraude à gestão de incidentes 68%;
+    monitorização por linha de negócio 68%; fontes
+    externas e inteligência no monitoramento 65%;
+    validação específica de operações relevantes 64%;
+    critérios de bloqueio preventivo 64%; bloqueio
+    preventivo de operações 66%; controlos por canal,
+    produto e serviço 67%; conciliação de informações
+    sobre operações 58%; uso de IA na detecção e
+    prevenção de fraudes 30% (monitorização em tempo
+    real, análise de padrões de comportamento e
+    identificação de actividades suspeitas).
+  - *Padrões de ataque descritos no §2.5:* APIs
+    exploradas para automatizar transacções fraudulentas
+    e contornar fluxos de aprovação, enviando
+    directamente instruções de transferência; falhas na
+    lógica de aplicações permitiram estornos, recargas
+    ou reversões indevidas, gerando créditos artificiais
+    ou repetição de operações; eventos ligados ao
+    registo e à liquidação de recebíveis de arranjos de
+    pagamento, com operações não reconhecidas, registos
+    de contratos fraudulentos e alterações indevidas de
+    informações de liquidação; fragilidades no ingresso
+    de participantes, na validação de informações
+    registadas por integradores e no monitoramento de
+    transacções — alguns eventos só foram identificados
+    após contestação de participante ou usuário
+    afectado. O relatório descreve ainda um caso sem
+    nomear o prestador: o acesso indevido ao ambiente de
+    um fornecedor de solução tecnológica possibilitou a
+    obtenção de chaves privadas associadas a certificado
+    digital usado por uma instituição contratante; os
+    certificados não haviam sido desativados após mudanças
+    no modelo de conexão e permaneciam válidos, permitindo
+    a geração e o envio de mensagens fraudulentas que
+    aparentavam legitimidade. O BCB adoptou medidas
+    prudenciais preventivas, incluindo a limitação
+    temporária de operações e a substituição de
+    certificados digitais. (O padrão corresponde ao caso
+    Sinqia, §11.6.2, mas o REF não nomeia o prestador —
+    não se afirma aqui que seja o mesmo caso.) O
+    diagnóstico de vulnerabilidades do BCB: gestão de
+    terceiros e prestadores críticos; credenciais e
+    acessos privilegiados; protecção de certificados
+    digitais, chaves privadas e segredos; segurança e
+    governança de APIs; exposição indevida de serviços e
+    interfaces administrativas; falhas de segregação de
+    ambientes; activos tecnológicos e credenciais legados;
+    limitações de registos, conciliação e monitorização de
+    comportamentos anómalos.
+  - *Discrepância interna do REF (resolvida no round 57).*
+    O Sumário Executivo (p. 8) afirma que "as fraudes
+    representam 73% dos incidentes", mas o §2.5 dá 68 de
+    99 = 69%. A cobertura do boca.com.br (27/10/2026)
+    repete o 73% **na mesma frase em que dá 68 de 99** —
+    ou seja, o próprio texto secundário é internamente
+    inconsistente, e a aritmética (68/99 = 68,7%) confirma
+    o 69% da tabela do §2.5. Conclusão: usa-se 69%; o 73%
+    é um lapso do sumário do REF, repetido pela imprensa.
+    (Nota: o mesmo 73% aparece noutro contexto no sumário
+    — 73% das instituições pesquisadas estão muito ou
+    totalmente confiantes na resiliência do SFN — e a
+    extracção de texto do PDF mistura colunas; é plausível
+    que o 73% do sumário tenha vindo dessa confusão, mas
+    isso não está provado.) Fecha o item em aberto dos
+    rounds 38 e 47.
+- **Actualização de dezembro de 2026.** A proposta de
+  Instrução Normativa BCB nº 663, em elaboração, inclui
+  requisitos de cibersegurança para sistemas financeiros
+  e de pagamentos, entre eles autenticação multifator para
+  acessos externos à rede corporativa e para o acesso
+  administrativo aos ambientes (CiberLATAM, actualização
+  de 05/12/2026). Na 67ª reunião do Comef, o BCB registou
+  o aumento de incidentes cibernéticos no SFN e decidiu
+  intensificar a supervisão e o monitoramento da
+  resiliência cibernética, com atenção a acessos,
+  terceiros, APIs e monitoramento (idem). Nenhuma das
+  duas medidas é ainda uma exigência publicada — regista-se
+  como movimento regulatório em curso.
+- **Actualização de novembro de 2026.** Em evento da
+  Febraban em 17 de novembro de 2026 (congressos de PLDFT
+  e GRISC), Aristides Cavalcante, chefe do Degef do BCB,
+  citou **115 incidentes no ano até meados de novembro,
+  78 deles de fraude** (Valor Econômico, 17/11/2026, via
+  Infomach) — mais 16 incidentes e mais 10 fraudes em
+  cerca de seis semanas após o fecho de setembro do REF.
+- **Agentes de IA nos ataques.** Segundo o mesmo relato
+  do Valor Econômico, o BCB observa, **desde outubro de
+  2026, o uso intensivo de agentes de IA especializados
+  em ataques cibernéticos em alguns incidentes**; num
+  caso de 2026, sem nome da vítima, agentes de IA
+  conduziram todas as fases de uma ofensiva contra uma
+  prestadora de serviços de activos virtuais. A ata do
+  Comef de junho de 2026 já apontava que modelos de IA
+  recentes têm capacidade de explorar vulnerabilidades
+  tecnológicas e defendeu intensificar a resiliência
+  cibernética, com foco em gestão de vulnerabilidades,
+  desenvolvimento seguro e risco de terceiros
+  (Finsiders Brasil). Em 26 de novembro de 2026, o CIO
+  do Itaú Unibanco, Ricardo Guerra, disse num painel no
+  Cubo Itaú que cibersegurança é hoje a prioridade número
+  um do banco, citando modelos de IA capazes de encontrar
+  falhas em infraestrutura (o exemplo dado foi o Claude
+  Mythos, da Anthropic, do Project Glasswing: cerca de 50
+  participantes iniciais encontraram mais de 10 mil falhas
+  de severidade alta ou crítica; programa ampliado para
+  cerca de 150 organizações em junho de 2026 — Anthropic,
+  02/06/2026). A Pesquisa Febraban de Tecnologia Bancária
+  2026 estima que os bancos investirão **R$ 50,4 bilhões
+  em tecnologia em 2026** (+8% sobre 2025), dos quais
+  cerca de 10% em cibersegurança (~R$ 5 bilhões).
+- **Base normativa (continuação).** **Resoluções BCB nº
+  496, 497 e 498/2025** (setembro de 2025, resposta aos
+  ataques à C&M e à Sinqia): a Resolução BCB nº 498/2025
+  exige o credenciamento de prestadores de serviços de
+  tecnologia da informação (PSTI) conectados à rede
+  financeira nacional, com património mínimo de R$ 15
+  milhões, directores dedicados de segurança cibernética
+  e de crise, monitorização de fraude 24×7 com capacidade
+  de interromper todas as transacções, trilhas de
+  auditoria, testes de intrusão, certificação, auditorias
+  externas anuais e seguro; as Resoluções BCB nº 496 e
+  497/2025 impuseram um limite de R$ 15.000 por transacção
+  de Pix e TED para instituições conectadas por meio de
+  PSTI não credenciado, até o credenciamento; em janeiro
+  de 2026 o prazo de adaptação foi prorrogado para oito
+  meses (cobertura secundária: Machado Meyer via
+  CyberTarget; Jornal de Brasília). A **Resolução CMN nº
+  5.274/2025 e a Resolução BCB nº 538/2025** (dezembro de
+  2025, adequação até 1º de março de 2026) exigem, entre
+  outros pontos, autenticação multifactor nas comunicações
+  de rede (em especial Pix e STR), teste de intrusão anual
+  independente com relatório e plano de correcção
+  documentados, controlos sobre sistemas de terceiros,
+  proibição de acesso de terceiros a chaves privadas,
+  isolamento de ambientes e monitorização de credenciais;
+  a comunicação electrónica de dados com a rede financeira
+  nacional passou a ser classificada como serviço relevante
+  para efeitos de terceirização, sujeita a gestão de riscos
+  e supervisão do BCB (Finsiders). **Lei nº 15.397, de 30
+  de abril de 2026** (DOU 04/05/2026, em vigor na
+  publicação): o art. 155, § 4º-B, do Código Penal passa a
+  punir o furto mediante fraude por meio de dispositivo
+  electrónico ou informático com reclusão de 4 a 10 anos
+  e multa (antes, 4 a 8 anos); o art. 171, § 2º-A, fixa a
+  fraude electrónica em 4 a 8 anos; a lei criou ainda o
+  tipo penal da cessão de conta bancária a "laranjas".
+  A ANPD recebeu **423 comunicações de incidentes de
+  segurança entre janeiro e setembro de 2026**, contra 321
+  no mesmo período de 2025 (+31,8%) (First Tech, com base
+  em dados da ANPD).
 - **Base normativa.** Resolução CMN nº 4.893/2021: política
   de segurança cibernética e plano de resposta a incidentes
   aprovados pelo conselho de administração, com comunicação
@@ -355,19 +567,40 @@ R$ 15.000 (R$ 5.000 + R$ 10.000, o segundo pagamento para
 ajudar a criar o acesso); o funcionário foi preso em 3 de
 julho (algumas fontes dizem 4 de julho). Entre 4h e 7h de 30 de junho, os atacantes
 emitiram ordens fraudulentas de Pix a partir das contas-reserva de
-**seis instituições** no Banco Central, em menos
+instituições no Banco Central, em menos
 de três horas. A Polícia Civil de São Paulo (Deic) estimou
 o desvio da **BMP** — a maior vítima — em **R$ 541
 milhões** (G1, 4 de julho de 2025; UOL, 4 de dezembro de
-2026); a imprensa, nos primeiros dias, falou em um total
-próximo de **R$ 800 milhões** (algumas manchetes, ~R$ 1
-bilhão — **não verificado**). Cerca de R$ 270 milhões foram
-bloqueados numa das contas receptoras. Parte do dinheiro
+2026). **Total consolidado (round 38): mais de R$ 813
+milhões**, segundo a denúncia do Ministério Público de São
+Paulo e a nota da própria Polícia Federal na segunda fase
+da **Operação Magna Fraus** (30 de julho de 2025) — mais de
+400 transferências Pix fraudulentas, a partir de **oito
+instituições** (a estimativa preliminar do BCB, via Brazil
+Journal, já apontava R$ 800 milhões de oito instituições;
+as seis instituições dos primeiros dias eram as
+confirmadas então). Na segunda fase da Magna Fraus foram
+cumpridos 42 mandados de busca e apreensão e 26 de prisão
+(19 preventivas e 7 temporárias) em nove estados, com
+bloqueio de bens e valores de até R$ 640 milhões; 12
+pessoas foram presas no Brasil e 7 no exterior (6 na
+Espanha e 1 na Argentina), com apoio da Interpol e da
+Brigada Central de Fraudes Informáticos da Polícia Nacional
+da Espanha (Security Leaders, 30/07/2025; G1). Em 2026, o presidente do STJ, ministro Herman Benjamin,
+manteve a prisão preventiva de um empresário acusado de
+integrar o esquema, preso na Argentina e transferido ao
+Brasil (STJ, HC 1.064.588). Cerca de R$ 270 milhões foram
+bloqueados numa das contas receptoras; a PF recuperou
+R$ 5,5 milhões ao apreender a chave privada de uma carteira
+de criptoativos. Parte do dinheiro
 foi convertida em criptoativos (bitcoin, ether, USDT) via
 balcões OTC latino-americanos — o investigador ZachXBT
 estimou US$ 30–40 milhões. O Banco Central determinou o
-desligamento da C&M em 2 de julho e liberou a retomada
-dois dias depois, sob monitoramento; afirmou que nenhum
+desligamento preventivo da C&M em 30 de junho (tornado
+público em 2 de julho) e autorizou a retomada parcial em
+3 de julho, apenas em dias úteis e em horário restrito, com
+o consentimento expresso das instituições participantes e
+monitorização de fraude reforçada; afirmou que nenhum
 sistema seu foi violado e que não houve prejuízo a contas
 de clientes. A C&M afirmou que não houve falha técnica em
 seus sistemas, e sim uso não autorizado de credenciais
@@ -382,7 +615,13 @@ permitiu a retomada até revisar as medidas. Cerca de
 **R$ 710 milhões em transações B2B não autorizadas**,
 atingindo duas instituições clientes, foram processados
 pelo ambiente Pix da Sinqia em 29 de agosto de 2025;
-parte do valor foi recuperada. A perícia preliminar
+parte do valor foi recuperada — cerca de **R$ 589 milhões
+bloqueados** (Convergência Digital/Canaltech, via HSM
+Management); em 1º de setembro de 2025 o valor bloqueado
+então apurado era de R$ 366 milhões (Tecflow). Os
+criminosos chegaram a tentar movimentar mais de R$ 1
+bilhão, mas parte das operações foi barrada pelo BCB
+(Tecflow). A perícia preliminar
 indicou que as transações foram introduzidas por meio
 de **credenciais legítimas de fornecedores de TI da
 Sinqia**. A imprensa (O Globo, via InfoMoney, setembro
@@ -394,7 +633,23 @@ Público de São Paulo (CyberGAECO) deflagraram a
 **Operação Cofre Digital** contra o grupo suspeito de
 lavar os R$ 710 milhões por meio de empresas de fachada
 e criptomoedas: três prisões temporárias e cinco mandados
-de busca e apreensão em São Paulo e no Paraná.
+de busca e apreensão em São Paulo e no Paraná. Os detalhes
+da operação só foram localizados no round 47 (Portal do
+Bitcoin, 02/12/2026, com base na nota do MPSP): o grupo é
+suspeito de usar empresas de fachada para converter parte
+do dinheiro desviado em criptomoedas e reinseri-lo no
+sistema formal; foram bloqueados bens e valores de quatro
+pessoas físicas e 28 empresas, com bloqueio autorizado de
+até R$ 28 milhões por investigado, por ordem da Vara
+Criminal Especializada em Crimes Tributários, Organização
+Criminosa e Lavagem de Bens e Valores de São Paulo. A nota
+do MPSP fala em **mais de R$ 710 milhões desviados de duas
+instituições financeiras** — valor que se alinha ao ~R$
+710 milhões do 8-K da Evertec, não ao R$ 670 milhões
+(R$ 630 milhões HSBC + R$ 40 milhões Artta) da cobertura
+da Tecflow; a repartição por vítima continua, por isso,
+não reconciliada entre as fontes. Nenhum desdobramento
+posterior à operação foi localizado até 08/12/2026.
 
 **Banco do Nordeste — 26 de janeiro de 2026.** Incidente
 na infraestrutura de transações Pix, por vulnerabilidade
@@ -412,7 +667,15 @@ comunicado inicial não quantificava o desvio).
 ### 11.6.3 Exposição de dados cadastrais de chaves Pix (DICT)
 
 O Banco Central mantém uma página pública de incidentes com
-dados pessoais do Pix e comunica cada caso. O que vaza são
+dados pessoais do Pix e comunica cada caso. O procedimento
+operacional é a **Instrução Normativa Bacen nº 412, de 26
+de setembro de 2023**: o BCB identifica os titulares
+potencialmente afectados e envia a cada participante, por
+meio do Sistema de Transferência de Arquivos (STA), um
+ficheiro APIX003 com as chaves cujos titulares devem ser
+comunicados; a comunicação ao titular é feita pelo
+participante detentor da conta, por aplicativo ou internet
+banking, no prazo definido pelo BCB para cada evento. O que vaza são
 dados cadastrais — nome, CPF, instituição, agência e conta
 — **não** senhas, saldos, movimentações nem dados sob
 sigilo bancário, segundo o BCB. O risco é engenharia social:
@@ -426,13 +689,16 @@ cronológica):
 | dez/2021 | Acesso Soluções de Pagamento | 160.147 |
 | jan/2022 | Logbank | 2.112 |
 | 2022 | Abastece Aí Clube Automobilista Payment | ~137.000 |
-| jan–fev/2024 | instituição não identificada nas fontes checadas | 46.093 |
+| jan–fev/2024 | Fidúcia Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte | 46.093 |
 | 24–25/set/2024 | Caixa Econômica Federal | 644 |
+| set/2024 | Qesh Instituição de Pagamento | 53.383 |
 | 2024 | 99Pay Instituição de Pagamento | ~39.000 |
 | mar/2025 | QI Sociedade de Crédito Direto | 25.349 |
 | jul/2025 | Conselho Nacional de Justiça (Sisbajud) | 46.893.242 |
-| 2026 | Agibank | >5.000 |
-| nov/2025 | Secretaria do Tesouro Nacional | ~4.000 |
+| fev/2026 | Agibank | 5.290 |
+| abr/2026 | Polícia Civil do Maranhão | 828 |
+| 2026 | Pefisa S.A. (braço financeiro das Lojas Pernambucanas) | 28.203 |
+| nov/2026 | Secretaria do Tesouro Nacional | ~4.000 |
 
 - O caso do **CNJ (julho de 2025)** domina a série: dados
   cadastrais vinculados a **46.893.242 chaves de 11.003.398
@@ -442,13 +708,81 @@ cronológica):
   24 de julho de 2025 (Agência Brasil). É o maior incidente
   da série — e não envolveu um banco, e sim um sistema do
   Poder Judiciário com acesso ao DICT.
+- O caso da **Fidúcia (janeiro–fevereiro de 2024)** foi
+  identificado no round 38: as 46.093 chaves eram de clientes
+  da Fidúcia Sociedade de Crédito ao Microempreendedor e à
+  Empresa de Pequeno Porte; o BCB comunicou o caso em 18 de
+  março de 2024, atribuindo-o a falhas pontuais nos sistemas
+  da instituição de pagamento, e abriu apuração detalhada
+  (Bora Investir/B3; Tecflow, 22/03/2024). A Fidúcia negou
+  o vazamento. Fecha o item em aberto do round 09.
+- O caso da **Qesh (setembro de 2024, 53.383 chaves)** foi
+  acrescentado no round 38 (BitNotícias, com base no BCB; a
+  nota do BCB é citada por Mostrador). Em março de 2026 a
+  Qesh pediu o cancelamento da sua autorização de
+  funcionamento (Comunicado BCB nº 46.389).
+- O caso da **Polícia Civil do Maranhão (abril de 2026, 828
+  chaves)** foi acrescentado no round 38: acessos indevidos
+  entre 23 e 30 de abril de 2026, com uso irregular de
+  credenciais, comunicados pelo BCB em 12 de junho de 2026
+  (JusPresso/JusFeed). Tal como o CNJ, não envolve um banco
+  — envolve um órgão com acesso a sistemas que consultam o
+  DICT.
+- O caso do **Agibank (fevereiro de 2026)** foi corrigido no
+  round 38: **5.290 chaves** (Reuters, 13/02/2026), e não
+  apenas ">5.000" — nome, CPF com máscara, instituição,
+  agência e número e tipo da conta.
+- O caso de **28.203 chaves em 2026** é a **Pefisa S.A.**,
+  braço financeiro das Lojas Pernambucanas — identificado
+  no round 57 (ITShow, com base no comunicado do BCB de
+  20/03/2026): falhas sistémicas entre 30 de agosto de
+  2025 e 27 de fevereiro de 2026; dados cadastrais
+  expostos, sem senhas, saldos ou histórico de transacções,
+  segundo o BCB. Fecha o item em aberto dos rounds 38 e
+  47 (a instituição por trás do caso).
 - O caso do **Tesouro Nacional** (acesso identificado em 4
-  de novembro de 2025): ~30 mil cadastros e ~4 mil chaves
-  Pix de beneficiários de pagamentos do governo federal; o
-  órgão comunicou à ANPD e ao CTIR Gov. Segundo a mesma
-  cobertura, o BCB divulgou cinco incidentes de segurança
-  com dados de chaves Pix em 2026, somando 34.381 registros
-  potencialmente expostos.
+  de novembro de **2026** — corrigido no round 38; o round
+  09 registara 2025 por lapso da cobertura então usada):
+  ~30 mil cadastros do portal e-Serviços (nome, CPF,
+  e-mail) e ~4 mil chaves Pix de beneficiários de pagamentos
+  do governo federal, com dados dos pagamentos; divulgado
+  publicamente na noite de 12 de novembro de 2026
+  (comunicado do Ministério da Fazenda, 13/11/2026). O
+  órgão afirmou não haver impacto financeiro nem
+  comprometimento de sistemas estruturantes; parte dos
+  sistemas ficou indisponível por precaução, com
+  normalização prevista até 16 de novembro; o caso foi
+  comunicado à ANPD e ao CTIR Gov e está sob investigação
+  técnica. Verificado no round 57 (09/12/2026): **nenhuma
+  actualização pública após 13–14/11** — causa e origem
+  continuam por esclarecer, e as duas bases (30 mil
+  cadastros; 4 mil chaves) não devem ser somadas, porque
+  podem referir-se aos mesmos titulares. Segundo a cobertura
+  usada no round 09, o BCB divulgou cinco incidentes de
+  segurança com dados de chaves Pix em 2026, somando 34.381
+  registros potencialmente expostos — número que **não
+  reconcilia** com as linhas desta tabela, e que contradiz
+  ainda uma contagem secundária de 12 incidentes com chaves
+  Pix só em 2026, o 17º desde o lançamento do sistema
+  (Substack Yaso). **Tentativa de reconciliação (round
+  57):** Agibank 5.290 + Pefisa 28.203 = 33.493, o que
+  corresponde ao "mais de 33,5 mil chaves em 2026" do
+  ITShow (março de 2026); somando a Polícia Civil do
+  Maranhão (828) chega-se a 34.321 — perto dos 34.381 do
+  round 09, mas com uma diferença de 60 chaves por
+  explicar. Quanto às contagens: o ITShow diz que a Pefisa
+  foi o 3º incidente de 2026 e o 23º desde o lançamento
+  (em março); o Yaso diz 12º em 2026 e 17º desde o
+  lançamento (em finais de novembro). Os números de 2026
+  são compatíveis ao longo do tempo (3 em março → 12 em
+  novembro), mas os números "desde o lançamento" (23 vs
+  17) contradizem-se sob qualquer regra única de contagem
+  — uma das duas compilações conta de forma diferente, e
+  não se sabe qual. **A contagem corrente de 2026 continua
+  em aberto**: o round 57 tentou uma terceira vez localizar
+  a página de registo do BCB (buscas em 09/12/2026) e não
+  a encontrou — a reconciliação directa com o registo do
+  BCB fica para uma ronda futura.
 - Total acumulado: cerca de **47,9 milhões de chaves**
   expostas desde o lançamento do Pix (compilação secundária
   a partir dos comunicados do BCB) — 46,9 milhões só no
@@ -462,29 +796,300 @@ cronológica):
   usa nome + CPF + agência para se passar pelo banco da
   vítima.
 
-### 11.6.4 Investigação em curso (dezembro de 2026)
+### 11.6.4 Operação Black Token (dezembro de 2026)
 
-Em **1º de dezembro de 2026**, a Polícia Federal deflagrou
-operação para investigar suspeitas de ataques cibernéticos
-contra **Caixa Econômica Federal, Itaú Unibanco, Bradesco
-e Banco BV**: um investigado de São Paulo foi alvo de
-mandado de prisão temporária, por suspeita de participação
-em ofensivas que teriam comprometido mecanismos de
-autenticação e permitido transações fraudulentas. A hipótese
-investigada é de uma mesma estrutura criminosa, com
-ferramentas de automação e infraestrutura mantida no
-exterior; as apurações teriam começado após comunicações
-das próprias instituições, que identificaram acessos não
-autorizados e movimentações suspeitas sucessivas. Até a
-manhã da operação, não havia dimensão pública das perdas
-por banco, do número de clientes afetados, nem confirmação
-independente de interrupções generalizadas de serviços
-(Gazeta Mercantil, 1º de dezembro de 2026). Registra-se
-como **investigação em curso, não como fato estabelecido**
-— e os bancos figuram aqui como alvos de ataque, não
-como rés.
+Em **1º de dezembro de 2026**, a Polícia Federal deflagrou a
+**Operação Black Token** para investigar ataques cibernéticos
+coordenados contra instituições financeiras públicas e
+privadas do Sistema Financeiro Nacional (nota oficial da PF,
+gov.br, 01/12/2026, 07h38). Foram cumpridos um mandado de
+prisão temporária em São Paulo e dois mandados de busca e
+apreensão (São Paulo/SP e Formosa/GO), expedidos pela
+Justiça Federal em São Paulo. A investigação começou após
+comunicações de diversas instituições sobre sucessivos
+ataques com acessos indevidos a sistemas, comprometimento
+de mecanismos de autenticação, extracção ilícita de dados
+e transacções financeiras fraudulentas; as apurações
+identificaram conexões entre os ataques, indicando possível
+actuação criminosa coordenada, com ferramentas de automação
+e infraestrutura tecnológica internacional. Prejuízo
+efectivo identificado até então: **cerca de R$ 3
+milhões**. Os investigados poderão responder, em tese, por
+invasão de dispositivo informático e furto mediante fraude
+electrónica. O nome "Kill Switch", usado por parte da
+cobertura inicial (UOL), **não** é o nome oficial da
+operação — a nota da PF diz Black Token. A nota oficial
+não nomeia as instituições atingidas; a identificação de
+**Caixa Econômica Federal, Itaú Unibanco, Bradesco e Banco
+BV** como alvos vem de apuração jornalística (UOL, 1º de
+dezembro de 2026, colunista Fabio Serapião). O Itaú negou
+que seus sistemas tenham registado qualquer acesso externo,
+invasão ou vazamento de dados; o Banco BV afirmou que não
+foram identificados vazamentos de dados ou perdas
+financeiras relacionadas ao caso (Convergência Digital, via
+SindPD). Caixa e Bradesco não se tinham manifestado até a
+publicação da reportagem do UOL. Regista-se como
+**investigação em curso, não como facto estabelecido** — e
+os bancos figuram aqui como alvos de ataque, não
+como rés. Verificado no round 57 (09/12/2026): **nenhum
+desdobramento público novo** desde a deflagração — o
+prejuízo identificado continua em cerca de R$ 3 milhões
+e a investigação continua a apurar a extensão das perdas
+e outros possíveis envolvidos; não há registo público de
+denúncia, novas prisões ou revisão do valor até esta
+data. Um ângulo novo é apenas de imprensa: reportagens
+(TV Globo/g1, via Neura Artificial) apontam o possível
+uso de uma ferramenta ofensiva movida por IA, a **Artex**,
+já alvo de alerta do FBI semanas antes — **a nota oficial
+da PF não menciona IA nem a Artex**, pelo que o ângulo
+fica registado como apuração jornalística, não como facto
+estabelecido.
 
-### 11.6.5 O que isso implica para o BankProof
+### 11.6.5 Novembro de 2026: o mês em que o alvo passou a ser o cadastro
+
+Novembro de 2026 concentrou quatro exposições de dados
+cadastrais em larga escala, sem desvio de dinheiro — o
+padrão inverso ao de 2025. Nenhum dos casos envolveu quebra
+do Pix ou do SPI; em três deles o vector foi uma credencial
+válida ou um acesso não autorizado a bases cadastrais.
+
+**Caixa Vida e Previdência — 6 de novembro de 2026.** A
+Caixa Seguridade informou ao mercado em 12 de novembro de
+2026 (comunicado à CVM) que a sua subsidiária Caixa Vida e
+Previdência identificou, na sexta-feira 6 de novembro, um
+ataque cibernético com cópia não autorizada de dados da sua
+base cadastral: **os 7,6 milhões de clientes activos**,
+além de ex-clientes em número não divulgado. Foram copiados
+nomes e CPFs e, em parte dos registos, endereços, telefones,
+e-mails e datas de nascimento. A apuração preliminar não
+identificou indícios de comprometimento de dados financeiros
+ou de autenticação (valores de apólices, saldos de
+previdência, dados bancários, senhas) — conclusão preliminar,
+sujeita à investigação em curso. A empresa comunicou o
+incidente à ANPD e a outras autoridades em 11 de novembro,
+contratou consultoria externa de perícia forense, bloqueou
+os mecanismos usados no ataque e passou a monitorizar a
+internet para identificar eventual exposição dos dados; está
+a notificar os titulares afectados. Verificado no round 57
+(09/12/2026): **nenhum desdobramento público após 12–13/11**
+— nem conclusão da perícia, nem lista completa dos campos
+expostos; um e-mail enviado a um cliente, obtido pelo ND
+Mais, incluía a nacionalidade entre os dados copiados, item
+que não consta do comunicado ao mercado (Quenty, via ND
+Mais). O incidente não atingiu
+as contas-correntes da Caixa Econômica Federal enquanto
+banco, nem outras subsidiárias como a Caixa Cartões ou a
+Caixa Loterias (Agência Brasil, 12–13/11/2026, via
+Contadores.cnt.br; Caixa Seguridade, comunicado ao mercado).
+Como efeito colateral, o sítio de emissão da Certidão de
+Regularidade do FGTS da Caixa apresentou falhas nos dias
+seguintes, com utilizadores a relatar redireccionamento para
+alertas de segurança do navegador (Pode Conversar, 05/12/2026).
+
+**Secretaria do Tesouro Nacional — 4 de novembro de 2026.**
+Ver §11.6.3: ~30 mil cadastros do e-Serviços e ~4 mil chaves
+Pix de beneficiários de pagamentos federais; sem impacto
+financeiro declarado; comunicado à ANPD e ao CTIR Gov.
+
+**Banco do Brasil — 12 de novembro de 2026.** O banco avisou
+correntistas de que nome, CPF, e-mail, agência e, em alguns
+casos, número da conta foram consultados por terceiros com
+uma credencial válida — já revogada, segundo o banco. O
+acesso foi identificado em 12 de novembro; segundo o banco,
+sem invasão de sistemas e sem transacção indevida
+(InfoMoney, 19/11/2026; Convergência Digital, via HSM
+Management). Verificado no round 57 (09/12/2026): nenhum
+desdobramento público localizado após 19/11.
+
+**Pluxee (benefícios, não é banco) — 25 de novembro de
+2026.** A Pluxee (antiga Sodexo Benefícios, ~156 mil empresas
+clientes e 7,7 milhões de usuários no Brasil, segundo a
+Folha de S.Paulo via Times Brasil) identificou em 25 de
+novembro um acesso não autorizado a parte do seu ambiente
+tecnológico no Brasil e confirmou-o publicamente em 29 de
+novembro. Foram acessados nome, CPF e número do cartão de
+benefícios; senhas e dados biométricos não foram acessados
+e, até o comunicado, não foram identificadas transacções
+indevidas ou tentativas de fraude. Como medida preventiva,
+a empresa cancelou todos os cartões virtuais da base de
+usuários potencialmente impactada (26/11) e suspendeu
+temporariamente as operações com plataformas online
+parceiras (iFood, 99Food, Keeta), já restabelecidas; os
+cartões físicos e os saldos não foram afectados. O número
+de titulares atingidos não foi divulgado. Regista-se aqui
+como caso adjacente — operadora de benefícios, não
+instituição financeira nem incidente do Pix — porque mostra
+o mesmo padrão de novembro: cadastro exposto em massa,
+sem dinheiro movido (Pluxee, comunicado, 29/11/2026;
+Contábeis, 30/11/2026). O aviso da empresa, relido no
+round 47, confirma que os titulares afectados foram
+informados dentro do prazo da ANPD e que a ANPD foi
+comunicada; o número de titulares atingidos **continua
+sem divulgação pública** até 09/12/2026 (round 57), e a comunicação
+aos usuários chegou cerca de três dias após a detecção
+(25/11 → 28/11) — dentro do prazo formal de três dias
+úteis da Resolução CD/ANPD nº 15/2024, no limite.
+
+**BC Saúde (o próprio regulador, caso adjacente) — acesso em
+18 de outubro, comunicado em 19 de novembro de 2026.** O
+portal do BC Saúde, plano de saúde dos servidores do Banco
+Central, sofreu acesso não autorizado em 18 de outubro de
+2026, com identificação de mensagens fraudulentas no dia
+seguinte; o comunicado aos prestadores é de 19 de novembro
+de 2026 (BCB; Sinal, 20/11/2026). Entre os dados possivelmente
+envolvidos: nome, CPF, género, e-mail e data de nascimento
+de beneficiários, e, para prestadores pessoa jurídica, razão
+social, CNPJ, e-mail, dados bancários e o *hash* da senha —
+não a senha em texto claro. O número de pessoas atingidas
+não foi confirmado nas fontes consultadas, nem a exposição
+de prontuários. O BCB indicou o endereço
+bcsaude.incidente@bcb.gov.br para dúvidas. Regista-se aqui
+porque o regulador que exige inventário criptográfico e
+gestão de credenciais aos supervisionados foi ele próprio
+atingido num sistema periférico — e porque o intervalo de
+um mês entre o acesso (18/10) e o comunicado (19/11)
+contrasta com os três dias úteis da Resolução CD/ANPD
+nº 15/2024 aplicados aos casos de novembro (a norma da
+ANPD rege controladores de dados pessoais; o comunicado
+não esclarece o enquadramento aplicado ao caso).
+
+**Custos e contexto.** A edição 2026 do estudo da IBM com o
+Ponemon Institute calcula em **R$ 7,44 milhões o custo
+médio de uma violação de dados no Brasil**, o maior da
+série (via HSM Management). O iFood confirmou em novembro
+de 2026 uma segunda exposição de dados de clientes,
+restaurantes e entregadores no ano (Olhar Digital,
+19/11/2026, via HSM) — a primeira, em junho de 2026, expôs
+nome e CPF de cerca de 1,2 milhão de pessoas (Yaso,
+Substack) — caso não financeiro, registado apenas como
+contexto do mês.
+
+### 11.6.6 Dezembro de 2026: o alerta da criptografia — IA, pós-quântico e o Pix
+
+Em dez dias, entre 30 de novembro e 5 de dezembro de 2026,
+a criptografia que sustenta o Pix e o sistema bancário
+passou de "ameaça futura" a calendário com datas. Nada foi
+quebrado em público — nenhum algoritmo foi nomeado — mas a
+pressão sobre o cronograma de migração deixou de vir só do
+computador quântico, que ainda não tem data, e passou a
+vir também de modelos de IA que já existem. A sequência,
+com as fontes checadas no round 47:
+
+| Data | Facto |
+|---|---|
+| 27/10/2026 | NIST publica a versão final do **IR 8547**: algoritmos de chave pública vulneráveis ao quântico são **depreciados após 2030 e proibidos após 2035**, em qualquer tamanho de chave (SecurityPal; Framework Digital). |
+| 18/11/2026 | ABIN (Cepesc) apresenta, em evento em Brasília, a **Estratégia de Transição para a Criptografia Pós-Quântica** e as **Recomendações Técnicas para a Transição Pós-Quântica**: quatro etapas (conscientização; inventário de activos criptográficos; planejamento por prioridade; execução), com marcos de 2027 (conscientização), 2028 (mapeamento), **2029 (activos críticos em protocolos híbridos)** e **2035 (conclusão da transição)**. É **recomendação, sem força de norma** (gov.br/ABIN; pqc-security.org: estratégia publicada em 24/11/2026). |
+| 30/11/2026 | Anthropic publica quatro artigos de matemática sobre criptografia baseada em reticulados: um ataque quântico teórico aos problemas de módulo-reticulado por trás do **ML-KEM** e do **ML-DSA**, sem melhoria clássica e sem efeito demonstrado nos parâmetros usados na prática; avaliação inicial do Cryptography Incident Review Group (painel independente): o ataque exigiria muito mais poder computacional do que os métodos conhecidos oferecem (Chertoff Group; Crypto ID). |
+| 02/12/2026 | **NSA** publica o aviso *Immediate Actions to Push Toward Post-Quantum*, mandando proprietários, operadores e fornecedores de Sistemas de Segurança Nacional dos EUA "acelerar imediatamente" a migração para os padrões pós-quânticos do NIST e priorizar o **CNSA 2.0**; no mesmo dia, declaração conjunta da **ONCD (Casa Branca), NSA e CISA**: os modelos de fronteira mais recentes resolvem "alguns dos problemas mais complexos e antes não resolvidos no campo da matemática", e os avanços recentes "não representam uma ameaça imediata e generalizada" — mas as organizações devem migrar "com urgência". Cita a Executive Order 14412 (junho de 2026). Nove grandes empresas de tecnologia (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle) apoiam o apelo (Chertoff Group; CoinMarketCap; SecurityPal). |
+| 03/12/2026 | Chrome anuncia que **deixará de confiar em chaves ECDSA P-256 de autoridades certificadoras em 15 de março de 2027**; o NCSC do Reino Unido (CTO Ollie Whitehouse) diz que os avisos decorrem de uma descoberta "nova e válida", sem ameaça imediata; o bitcoin cai mais de 11% no dia, a US$ 52.077 (Times Brasil/CNBC; Crypto ID). |
+| 05/12/2026 | **OpenAI e Anthropic confirmam em nota conjunta** que pesquisadores das duas empresas encontraram, separadamente e em testes de modelos não lançados, as fraquezas por trás do alerta da NSA. Três afirmações centrais: as fraquezas estão na matemática da criptografia em uso e sempre existiram; **não afectam os padrões pós-quânticos do NIST** (ML-KEM/ML-DSA continuam recomendados); e **não representam ameaça imediata e generalizada**. Não disseram quais algoritmos foram atingidos, se a exploração exige computador quântico, quanto custaria um ataque, nem os métodos ou as datas exactas — e restringiram o acesso aos achados. As duas empresas antecipam a própria migração para o **primeiro semestre de 2027**, começando pelos sistemas críticos, e passam a testar as capacidades criptográficas dos modelos antes de cada lançamento (Crypto ID, 06/12/2026). |
+
+**O que não se sabe — e a divisão entre especialistas.**
+Nenhuma fonte oficial disse até agora que um algoritmo
+específico foi quebrado. O informe técnico da NSA lista
+EdDSA, a criptografia baseada em emparelhamentos e as
+curvas elípticas diferentes de P-384 e P-521 como
+algoritmos não aprovados no CNSA 2.0 ou no CNSA 1.0, **sem
+afirmar que algum deles foi quebrado**. Filippo Valsorda
+(mantenedor da criptografia da biblioteca padrão do Go)
+inferiu da lista da NSA que as curvas de 256 bits (P-256,
+X25519, Ed25519) são as prováveis atingidas, por um ataque
+clássico que dispensaria computador quântico — e, em 4 de
+dezembro, questionado se mantinha a interpretação,
+respondeu "Yes. Completely."; a declaração das empresas
+não confirma nem descarta essa leitura. Bruce Schneier
+acrescentou em 3 de dezembro que ouviu de uma fonte
+confiável que a P-256 foi quebrada — com a ressalva de
+que criptógrafos usam "quebrada" num sentido diferente
+do público. Na direcção oposta, Rob Joyce (ex-director de
+cibersegurança da NSA) afirmou que não há quebra do RSA
+e que a criptografia de curvas elípticas continua sólida.
+A Mozilla disse que não foi informada da descoberta, mas
+entende que houve um avanço substancial contra pelo menos
+um sistema de chave pública amplamente usado. Regista-se
+a divergência como divergência: **o facto estabelecido é
+a aceleração do calendário, não a quebra de um
+algoritmo** (Crypto ID).
+
+**O que isto muda para o Pix e para o sistema bancário
+brasileiro.** O manual de segurança do Banco Central, na
+versão 6.00, exige **assinatura digital com RSA nas
+mensagens de pagamento** e conexões que combinam o próprio
+RSA com curvas elípticas — e **não menciona criptografia
+pós-quântica**. Uma quebra prática das curvas exporia o
+conteúdo de comunicações capturadas; uma quebra do RSA
+abriria o risco de falsificar assinaturas ou de alguém se
+passar por uma instituição — embora o invasor ainda
+tivesse de vencer outras barreiras, como o acesso
+restrito à rede financeira (Times Brasil, com Marcelo
+Branquinho, CEO da TI Safe; Leonardo Maximiliano,
+DominiPay/DSEC Labs; Manoel Lúcio, CTO da NearX). Para o
+cliente, o risco directo é pequeno — a chave Pix, sozinha,
+não esvazia uma conta — mas uma fraude em larga escala
+atingiria o cliente por tabela. Trocar o algoritmo num
+sistema que funciona dia e noite é a parte difícil: em
+2022, o BC, a Brazil Quantum e a Microsoft, com apoio da
+Fenasbac, testaram no ambiente do Pix um algoritmo
+pós-quântico chamado **Picnic** — e as versões avaliadas
+**não atendiam à exigência de desempenho**. Os padrões
+que vieram depois (ML-KEM/ML-DSA) precisam passar pela
+própria prova, em homologação e com a carga dos horários
+de pico; a receita dos entrevistados começa pelo
+inventário criptográfico, segue por modo híbrido na troca
+de chaves e exige transição própria para assinaturas e
+autenticação. No Brasil, o calendário já começou a
+desenhar-se por outras vias: a **ICP-Brasil incluiu
+algoritmos pós-quânticos (ML-KEM e ML-DSA) nos seus
+padrões em janeiro de 2026** (Instrução ITI nº 35/2026);
+a proposta da ABIN é recomendação, não norma; e não foi
+localizada, até 08/12/2026, nenhuma exigência do BCB de
+migração pós-quântica para o Pix ou o SPB. A pesquisa
+Global Digital Trust Insights 2026 (PwC) informa que
+menos de 10% das organizações ouvidas priorizam a
+preparação quântica no orçamento e só 3% adoptaram todas
+as medidas necessárias; a Febraban previu R$ 50,4 bilhões
+de investimento dos bancos em tecnologia em 2026, sem
+indicar quanto vai para a troca de algoritmos. O assunto
+chegou à programação do Febraban Tech. Fora do sistema
+financeiro, o episódio tem um corolário de engenharia
+social imediato: **nem banco nem Banco Central ligam a
+pedir para "actualizar a criptografia" ou a chave Pix —
+se isso acontecer, é golpe** (Times Brasil).
+
+**Dois antecedentes que o episódio reabre.** Primeiro, em
+julho de 2026 um ataque derivado do Claude contra o HAWK,
+então esquema de assinatura candidato, recuperou uma chave
+de assinatura a partir de um parâmetro de teste — o HAWK
+foi retirado um dia depois, sem afectar sistemas em
+produção. Modelos de IA já apareciam em pesquisa
+criptográfica antes de dezembro; dezembro é o primeiro
+caso em que o achado muda o calendário público de um
+governo (Crypto ID). Segundo, o risco **"forge later"**
+(forjar depois): o presidente da ANCD, Márcio Nunes,
+alerta que assinaturas electrónicas em documentos de alto
+valor ou longa duração entram no mesmo horizonte de risco
+do "harvest now, decrypt later" — uma assinatura feita
+hoje com um algoritmo enfraquecido pode ser forjada
+depois, quando o ataque ficar barato. Para uma prova de
+solvência que deve continuar verificável por décadas, a
+assinatura é o ponto mais exposto (Crypto ID).
+
+**Implicação directa para o BankProof.** O esquema de
+assinatura dos objectos de prova **não está fixado na
+especificação** (docs/06 fala apenas em "a assinatura do
+banco") — e o evento de dezembro torna essa lacuna um
+requisito com datas, não uma pergunta aberta: a prova
+precisa de **criptoagilidade** (troca de algoritmo sem
+quebrar a verificação de provas antigas), de um caminho
+de migração para ML-DSA (ou SLH-DSA) alinhado aos marcos
+do NIST (depreciar após 2030, proibir após 2035) e da
+ABIN (híbrido em activos críticos até 2029), e de um
+inventário criptográfico próprio antes de qualquer
+escolha — a mesma receita que os entrevistados dão para
+o Pix. Ver §11.7 (a pergunta aberta pós-quântica, agora
+com datas) e a nova alínea em §11.6.7.
+
+### 11.6.7 O que isso implica para o BankProof
 
 - **O elo fraco é o intermediário, não o trilho.** Nos três
   ataques com desvio de dinheiro, o ponto de entrada foi
@@ -522,6 +1127,181 @@ como rés.
   assinatura multissetorial da prova (§11.2–11.3) não são
   "requisitos de TI": são o que impede que um único par de
   credenciais fabrique ou esconda uma prova de solvência.
+- **Dezembro de 2026: a criptoagilidade ganhou datas.**
+  O evento da criptografia (§11.6.6) não quebrou nenhum
+  algoritmo em público, mas pôs datas no calendário — NIST
+  2030/2035, ABIN 2029/2035, Chrome 15 de março de 2027 —
+  e mostrou que a pressão pode vir de modelos de IA que já
+  existem, não só de um computador quântico sem data. Uma
+  prova de solvência que deve ser verificável por décadas
+  não pode ter o algoritmo de assinatura como detalhe de
+  implementação: precisa de criptoagilidade e de um plano
+  de migração para ML-DSA/SLH-DSA desde já, com as provas
+  antigas a continuar verificáveis depois da troca. O
+  risco "forge later" aplica-se directamente à prova: uma
+  assinatura de hoje, forjada amanhã, reescreve o passado.
+- **O desligamento é uma alavanca real do BCB — e foi
+  usada fora do contexto cibernético.** Em 26 de novembro
+  de 2026, no âmbito da Operação Cofre Ativo (MP-SP e
+  Polícia Civil, contra uma estrutura de pagamentos de
+  apostas ilegais), a Justiça determinou que o Banco
+  Central desligasse duas instituições de pagamento do Pix
+  e suspendesse as operações de uma terceira, com saldos
+  congelados (MP-SP, 26/11/2026; Ministério da Fazenda).
+  O mesmo instrumento que desligou preventivamente a C&M
+  em 30 de junho de 2025 serve para cortar um participante
+  do sistema — o que reforça o terceiro estado do painel
+  (o caso do BNB, no bullet acima): "desligado pelo BCB" é
+  um estado observável, distinto de "atacado" e de "não
+  quer publicar".
+- **Novembro de 2026: o cadastro virou o alvo.** Quatro
+  exposições em massa num só mês (CVP 7,6 milhões, Tesouro,
+  Banco do Brasil, Pluxee) não moveram dinheiro — mas o
+  cadastro exposto é a matéria-prima do golpe que compra a
+  próxima credencial. A prova de solvência precisa de um
+  estado para "atacado e a vazar cadastro, operações
+  normais", distinto de "atacado e parado" (o terceiro
+  estado do BNB) e de "não quer publicar".
+- **O TLS público já migrou; o trilho de pagamentos, não.**
+  Em 1 de dezembro de 2026, os quatro maiores bancos
+  brasileiros já negociavam troca de chaves híbrida
+  pós-quântica nas suas páginas e logins (§11.6.8) — e o
+  manual do Pix v6.00 continua sem uma menção a PQC. A
+  migração chega primeiro à fachada, onde o custo é baixo
+  e o padrão é de prateleira, e por último ao trilho, onde
+  o custo é a latência de milissegundos e a assinatura de
+  cada mensagem. Para a prova, a lição é a mesma: a
+  assinatura é o componente mais caro de migrar — e é por
+  isso que tem de ser desenhada como substituível desde o
+  primeiro dia. E a ressalva vale nos dois sentidos: TLS
+  híbrido no *login* não diz nada sobre o cofre, tal como
+  uma prova válida não diz nada sobre o sistema que a
+  produziu.
+- **O tempo do atacante mudou.** O BCB observa agentes de
+  IA a conduzir ofensivas desde outubro de 2026; um
+  atacante que não cansa torna a monitorização contínua o
+  controlo vinculativo — não o pentest anual, que é uma
+  fotografia de um dia. O próprio levantamento do REF mostra
+  a lacuna: só 30% das instituições usam IA na detecção de
+  fraudes, só 42% reavaliam periodicamente o risco de cada
+  prestador e só 43% avaliam periodicamente a segurança das
+  suas APIs. Uma prova publicada por hora, com conciliação
+  tempestiva, é o equivalente, do lado da solvência, à
+  monitorização contínua do lado da segurança.
+
+### 11.6.8 8–9 de dezembro de 2026: a curva elíptica é nomeada — e o TLS dos bancos já é pós-quântico
+
+Dois dias depois do fecho do §11.6.6, a pergunta que o
+round 47 deixara em aberto — *quais algoritmos?* — ganhou
+uma primeira resposta, por fontes jornalísticas, e o mapa
+da migração pós-quântica ganhou um dado novo: a fachada
+pública dos maiores bancos brasileiros já negocia troca de
+chaves pós-quântica, enquanto o trilho de pagamentos ainda
+não.
+
+**A curva elíptica é nomeada (7–8 de dezembro de 2026).**
+O *New York Times* (7/12/2026, Dustin Volz e Charlie
+Savage) noticiou, citando pessoas familiarizadas com o
+assunto, que os modelos da Anthropic descobriram em
+outubro uma fraqueza na **criptografia de curvas elípticas
+(ECC)** e que os da OpenAI a reproduziram em grande parte
+em novembro; as fontes descreveram um "ataque matemático
+sério" (*serious mathematical attack*) à ECC. A gravidade
+não foi determinada pelo jornal: algumas fontes disseram
+que o ataque é prático e **não exige computador quântico**;
+uma fonte disse que só uma versão mais fraca do padrão
+parece afectada. Nenhum dos dois laboratórios confirmou
+que a ECC está envolvida — questionados pelo *Times*,
+remeteram para a nota conjunta de 5 de dezembro — e
+**nenhuma curva foi nomeada**: não está estabelecido se a
+secp256k1, a curva das assinaturas do Bitcoin, é afectada
+(The Block, 08/12/2026; Decrypt; Unchained). O *Financial
+Times* noticiou que o RSA-2048 não foi quebrado. Segundo
+o *Times*, a NSA pediu aos dois laboratórios que
+restringissem a investigação criptográfica a equipas
+pequenas em coordenação estreita com a agência, e a
+preocupação das autoridades americanas é que um Estado
+sofisticado (a China é nomeada) encontre a mesma fraqueza
+e a aplique a dados recolhidos ao longo de cerca de 15 anos.
+O mercado reagiu: o bitcoin caiu para cerca de US$ 41.000,
+menos 21% em sete dias (The Block). Do lado das respostas
+técnicas: nove programadores do Bitcoin comprometeram-se a
+desenvolver propostas de assinaturas resistentes ao
+quântico até ao fim de janeiro, com o apoio do Bitcoin
+Security Consortium (membros: BlackRock, Fidelity, Coinbase
+e Strategy); investigadores do Ethereum disseram ao *The
+Block* que grande parte do trabalho pós-quântico está feita
+e que a rede está em fase de implementação — e os
+programadores do Ethereum retiraram o FOCIL, ferramenta
+anti-censura prevista para a actualização Hegotá, para
+libertar capacidade para as prioridades pós-quânticas
+(The Block, 08/12/2026). Regista-se a mudança de estado
+com precisão: **a ECC foi nomeada por fontes do *Times*,
+não por confirmação oficial** — a leitura de Valsorda (as
+curvas de 256 bits como prováveis atingidas, §11.6.6) ganha
+apoio, mas continua por confirmar, e a divergência entre
+especialistas mantém-se.
+
+**O TLS público dos bancos já é híbrido pós-quântico
+(1 de dezembro de 2026).** A leitura mensal do
+PostQuantumSecurity.org (varrimento de 1/12/2026, sobre
+os 100 maiores bancos do mundo por activos, S&P Global)
+encontrou **64 de 100 páginas iniciais** e **52 de 97
+logins de banca online** a negociar troca de chaves híbrida
+pós-quântica (X25519MLKEM768 — X25519 clássico + ML-KEM-768
+do NIST); os logins subiram de 51 de 97 em 1 de novembro.
+A América Latina regista 8 de 8 *hosts* com PQC (100%) e,
+no Brasil, os quatro bancos medidos — **Itaú Unibanco,
+Banco do Brasil, Bradesco e Caixa Econômica Federal** —
+negociam a troca híbrida tanto na página inicial como no
+login. **Zero certificados pós-quânticos** foram
+observados em toda a amostra, e 44 *hosts* continuam
+limitados a TLS 1.2. A ressalva metodológica é decisiva e
+o próprio rastreador a faz: a medição cobre apenas as
+ligações TLS públicas — que podem terminar numa CDN, não
+no banco — e **nada diz sobre os sistemas internos** de
+pagamentos, autorização de transferências, custódia ou
+livros de saldos (PostQuantumSecurity.org; CryptoSlate;
+Newisty; Gazewire, 04–08/12/2026). Uma leitura paralela
+(AERE, 04/12/2026) confirma que todos os bancos medidos
+no Brasil, no Japão, no Reino Unido, no Canadá e na
+Austrália estão "protegidos" nesse sentido restrito.
+
+**O calendário brasileiro ganha datas (3 de dezembro de
+2026).** O Instituto Nacional de Tecnologia da Informação
+(ITI) divulgou detalhes da preparação da ICP-Brasil para a
+transição pós-quântica: há discussões com o Banco Central,
+instituições financeiras e grupos técnicos do Open Finance
+sobre a adopção dos novos padrões; o planeamento considera
+**2027 como o ano de consolidação** dos trabalhos com os
+novos algoritmos e **2028 como horizonte para o início da
+migração** das infraestruturas, com o cronograma detalhado
+ainda em elaboração (ITI, via BitNotícias, 03/12/2026).
+A Pesquisa Febraban de Tecnologia Bancária 2026 indica que
+**71% dos bancos brasileiros consideram que a computação
+quântica terá relevância no curto ou médio prazo** (idem).
+**Nenhuma exigência do BCB de migração pós-quântica para o
+Pix ou o SPB foi localizada até 09/12/2026** — o item em
+aberto do round 47 continua em aberto, agora com um
+calendário indicativo (ITI 2027/2028) em vez de vazio.
+
+**Leitura para o BankProof.** O contraste é o facto novo
+mais relevante desta secção: a fachada pública dos quatro
+maiores bancos brasileiros já negocia ML-KEM híbrido,
+enquanto o manual de segurança do Pix v6.00 continua a
+exigir RSA + curvas elípticas sem menção a PQC (§11.6.6).
+A prova de solvência senta-se entre as duas realidades —
+e a sua assinatura, ainda por especificar (docs/06), fica
+agora sob duas pressões datadas em simultâneo: a pergunta
+clássica, encontrada por IA, sobre a robustez da ECC, e o
+calendário de migração para o ML-DSA. A ressalva do
+rastreador aplica-se também ao projecto: um *login* com
+TLS híbrido não prova nada sobre o cofre — tal como uma
+prova de solvência não prova nada sobre o sistema que a
+produz, só sobre os números que ela cobre. A criptoagilidade
+(§11.6.7) passa a ter de cobrir os dois cenários: trocar o
+algoritmo porque o calendário o exige, e trocar o algoritmo
+porque um achado o impôs.
 
 ## 11.7 Open questions
 
@@ -531,7 +1311,32 @@ como rés.
   beyond v1.0, optional.)
 - Post-quantum signatures for proof objects: the proof must
   remain verifiable for decades; ML-DSA / SLH-DSA migration
-  should be planned now, not after a break.
+  should be planned now, not after a break. **Update
+  (round 47, §11.6.6):** the December 2026 AI-crypto event
+  turned this from an open question into a dated
+  requirement — NIST IR 8547 (deprecate after 2030,
+  disallow after 2035), ABIN strategy (critical assets on
+  hybrid protocols by 2029, transition complete by 2035),
+  Chrome stops trusting P-256 CA keys on 15 March 2027.
+  The spec must fix the proof object's signature scheme
+  with crypto-agility (old proofs stay verifiable after
+  the switch) and a migration path to ML-DSA; the scheme
+  is currently unspecified (docs/06 says only "the bank's
+  signature"). No BCB PQC requirement for Pix/SPB was
+  located as of 09/12/2026 — the project should not wait
+  for one. **Update (round 57, §11.6.8):** the algorithm
+  question is now half-answered — the *New York Times*
+  (07/12/2026) reports, from sources familiar with the
+  matter, that the Anthropic/OpenAI finding is a "serious
+  mathematical attack" on elliptic-curve cryptography
+  (Anthropic in October, OpenAI replication in November);
+  neither lab has confirmed ECC, no curve has been named,
+  and secp256k1 is unconfirmed. The Brazilian banks'
+  public TLS already negotiates hybrid ML-KEM (scan of
+  01/12/2026: Itaú, Banco do Brasil, Bradesco, Caixa —
+  homepage and login), while the Pix security manual v6.00
+  still does not mention PQC; the ITI points to 2027 as
+  the consolidation year and 2028 as the migration start.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot

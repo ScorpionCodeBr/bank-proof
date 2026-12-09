@@ -178,7 +178,28 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   apresentação do BCB de 14/10/2025; identidade contabilística
   do MED verificada ao cêntimo; proposta de transparência por
   participante; duas correções à tabela anual; log em
-  `docs/research/2026-12-08-round-31.md`).
+  `docs/research/2026-12-08-round-31.md`). **Quinta volta:
+  §10.21** (dez/2026 — nenhum mês novo pela quarta coleta
+  seguida idêntica; primeira revisão detectada na série
+  diária do SPI; IN BCB 766/767 com vigências por seção e
+  TransactionDepth; regras de 01/03/2027; REF de outubro de
+  2026: Pix 31,0% do varejo, 99% em até 0,364 s; log em
+  `docs/research/2026-12-08-round-41.md`). **Sexta volta:
+  §10.24** (dez/2026 — nenhum mês novo, mas a série mensal
+  foi revisada em 56 dos 58 meses, 141 campos; série diária
+  do SPI sem dia novo e sem revisão; comunicação sobre
+  marcações de 01/02/2027 com âncora normativa na Res. BCB
+  587; IN BCB 746 e Res. BCB 597 confirmadas por fontes
+  secundárias convergentes; checagem cruzada dos "31,7 mi /
+  91% negados"; log em
+  `docs/research/2026-12-09-round-51.md`). **Sétima volta:
+  §10.27** (dez/2026 — nenhum mês novo, mas segunda revisão
+  em massa em 9 horas, 186 campos em todos os 58 meses, todos
+  para baixo; segunda revisão da série diária do SPI; checagem
+  cruzada ecarts e Pardi e Morais; projeção Silverguard de
+  ~39 milhões de contestações em 2026; Res. BCB 587 com datas
+  precisadas; log em
+  `docs/research/2026-12-09-round-61.md`).
 - BCB cybersecurity regulation for Pix participants and the
   SPI's availability record (see `docs/11-cybersecurity.md`
   §11.5 — série mensal de disponibilidade fev/2021–out/2026,
@@ -206,7 +227,37 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   contraditória; PL 3.341/2024 resolvido por cronologia;
   CVM admite as duas primeiras redes de teste do piloto DLT,
   com chave de auditoria; JornalBits lido integralmente;
-  log em `docs/research/2026-12-08-round-32.md`).
+  log em `docs/research/2026-12-08-round-32.md`). **Quinta
+  volta: §10.22** (dez/2026 — página oficial re-verificada
+  ao vivo em 08/12/2026, 15h37–15h39 -03: a contradição
+  interna desapareceu entre as duas leituras do mesmo dia;
+  Inovativos lido integralmente — R$ 10 bi e "50×" seguem
+  sem segunda fonte; admissão das redes da ABToken no piloto
+  DLT da CVM, sem juízo de mérito; CNJ Provimento 242/2026
+  e CNG em produção com calendário publicado; log em
+  `docs/research/2026-12-08-round-42.md`). **Sexta volta:
+  §10.25** (dez/2026 — página oficial re-verificada ao vivo
+  em 09/12/2026, 01h37–01h40 -03, imóvel desde 08/12;
+  desligamento ganha cronologia — comunicação aos consórcios
+  em 04/11/2025, plataforma desligada em 10/11/2025,
+  Galípolo em 12/11/2025; retomada esperada só em 2027, 55
+  participantes; ABToken comunica a execução do piloto DLT
+  da CVM; IN BCB 766 confirmada por fontes secundárias
+  convergentes; log em
+  `docs/research/2026-12-09-round-52.md`). **Sétima volta:
+  §10.28** (dez/2026 — página oficial re-verificada ao vivo
+  em 09/12/2026, 11h37–11h39 -03, imóvel desde 08/12, terceira
+  leitura seguida sem alteração; divergência de contagem das
+  "Notas à imprensa" resolvida como artefacto de contagem
+  (2 itens visíveis, 2 duplicados vazios); data de cabeçalho
+  de 19/11/2026 do JornalBits não confirmada — a página não
+  exibe data nenhuma; janela do 2º sem/2026 fechou sem entrega
+  de gravames; PL 3.341/2024 com registo legislativo completo
+  em fontes secundárias (CDE, relatora Bia Kicis, parecer
+  21/05/2026, PEC anunciada sem número); admissão da ABToken
+  no piloto DLT fixada em dezembro de 2026; API da Câmara
+  indisponível pela 5ª vez; log em
+  `docs/research/2026-12-09-round-62.md`).
 
 ## 10.8 Latest values: October 2026 (SGS, released 27 November 2026)
 
@@ -282,7 +333,9 @@ series is the authoritative one.
 Fonte primária: **Banco Central do Brasil, Estatísticas de
 suspeitas de fraudes no Pix (MED)**, série mensal de dados
 abertos (Olinda, `EstatisticasFraudesPix`), jan/2022–out/2026,
-coletada diretamente da API do BCB em 07/12/2026. A série é
+coletada diretamente da API do BCB em 07/12/2026 e
+**re-coletada em 09/12/2026** (rondas 51 e 61 — a série foi
+revisada duas vezes; ver §§10.24 e 10.27). A série é
 publicada com 30 dias de defasagem após o fim do mês. Log
 completo da coleta e das checagens:
 `docs/research/2026-12-07-round-03.md`.
@@ -323,10 +376,19 @@ tem 80 dias, contados da devolução, para contestar.
 | 2023 | 4.555.501 | 2.574.099 | 56,5% | R$ 4,35 bi | R$ 0,39 bi | 9,0% | R$ 2,46 bi (56,6%) |
 | 2024 | 12.294.886 | 4.912.204 | 40,0% | R$ 6,69 bi | R$ 0,54 bi | 8,1% | R$ 4,13 bi (61,8%) |
 | 2025 | 22.233.491 | 3.933.681 | 17,7% | R$ 7,77 bi | R$ 0,70 bi | 9,0% | R$ 4,06 bi (52,3%) |
-| 2026* | 31.665.306 | 2.876.398 | 9,1% | R$ 6,49 bi | R$ 0,86 bi | 13,2% | R$ 3,04 bi (46,9%) |
+| 2026* | 31.665.057 | 2.876.366 | 9,1% | R$ 6,49 bi | R$ 0,86 bi | 13,2% | R$ 3,04 bi (46,9%) |
 
 \* 2026 = janeiro a outubro (a série vai até out/2026; dados de
-nov/2026 ainda não publicados). No período inteiro
+nov/2026 ainda não publicados). **Nota de revisão (09/12/2026,
+ronda 51):** os totais exactos de 2026 foram revistos pelo BCB
+— contestados 31.665.306 → **31.665.295** e aceitas 2.876.398 →
+**2.876.401**; os valores arredondados da tabela não mudam.
+Ver §10.24. **Segunda revisão (09/12/2026, ronda 61):**
+contestados 31.665.295 → **31.665.057** (−238) e aceitas
+2.876.401 → **2.876.366** (−35); valor aceito
+R$ 6.488.463.091,11 → R$ 6.488.387.531,41 (−R$ 75.559,70);
+os valores arredondados da tabela continuam a não mudar.
+Ver §10.27. No período inteiro
 (jan/2022–out/2026): R$ 28,32 bilhões aceitos como fraude, dos
 quais R$ 2,67 bilhões devolvidos pelo MED — **9,4%**.
 
@@ -385,9 +447,13 @@ um round futuro.
    para **33,3%** (2026). O outro lado: 8.084.558 Pix
    bloqueados cautelarmente foram liberados depois em
    jan–out/2026, retendo temporariamente R$ 44,35 bilhões.
-   Usuários com marcações de fraude no mês: 50.594 (dez/2022),
-   115.915 (dez/2025), 97.212 (out/2026); chaves marcadas:
-   55.768, 114.290 e 100.323 nos mesmos meses.
+   Usuários com marcações de fraude no mês: 50.272 (dez/2022),
+   112.846 (dez/2025), 95.914 (out/2026); chaves marcadas:
+   55.375, 111.146 e 98.638 nos mesmos meses. (Valores revistos
+   em 09/12/2026 — ronda 61; eram 50.592, 115.907 e 97.190;
+   55.766, 114.283 e 100.305 — ver §10.27. Antes, ronda 51:
+   eram 50.594, 115.915 e 97.212; 55.768, 114.290 e 100.323 —
+   ver §10.24.)
 
 ### Escala: a fraude é pequena no fluxo, enorme para a vítima
 
@@ -420,11 +486,13 @@ diretamente.
   compromissos (ver `docs/11-cybersecurity.md` §11.4).
 - **Os dados do MED são mensais, revisados e defasados** —
   publicados 30 dias após o fim do mês, com pequenas revisões
-  posteriores (nesta coleta, os totais de jan–out/2026 diferem
-  em 41 contestações de uma compilação secundária da mesma
-  série feita dias antes). É o mesmo padrão de defasagem dos
-  agregados monetários (§10.8): o BankProof propõe a prova
-  diária justamente para encurtar esse intervalo.
+  posteriores. A coleta de 09/12/2026 revisou 141 campos em 56
+  dos 58 meses (ver §10.24); uma compilação secundária da
+  mesma série feita dias antes (ecarts, 05/12/2026) difere da
+  coleta actual em 56 contestações. É o mesmo padrão de
+  defasagem dos agregados monetários (§10.8): o BankProof
+  propõe a prova diária justamente para encurtar esse
+  intervalo.
 - **Nota de método.** A identidade "contestados = aceitos +
   rejeitados" vale em todos os meses da série, exceto
   fev/2026 (−1), abr/2026 (−4) e mai/2026 (−2), em que
@@ -464,8 +532,10 @@ para o público.
 | set/2024 | **Fase 2**: regulamento atualizado pela Resolução BCB nº 423; 13 temas escolhidos entre 42 propostas — cessão de recebíveis, crédito com garantia em CDB e títulos públicos, imóveis, automóveis, debêntures, agronegócio | BCB (via TKI / Vault Capital, 2026) |
 | 26/02/2025 | **Relatório da 1ª fase** (73 pp.): o trilema privacidade × programabilidade × descentralização; as soluções de privacidade "apresentam limitações que comprometem, no momento, sua adoção"; riscos de fraude em contratos inteligentes e de negação de serviço; falta de controle das autoridades sobre os tokens; limites de programabilidade e componibilidade | BCB (via Cointelegraph, 26/02/2025; WB3News, 2026) |
 | jun/2025 | Febraban Tech: Rogério Lucca (secretário-executivo do BCB) diz que a fase 2 está sendo encerrada e a fase 3 se concentraria em ativos como garantia de crédito, **sem DLT** — a blockchain "não nos dava esse conforto de aderência ao sigilo bancário" | WB3News (2026) |
-| nov/2025 | Imprensa (Finsiders Brasil, 04/11/2025, citando Blocknews; Forbes Brasil) informa que o BCB desligaria a plataforma de testes em 10/11/2025; **o BCB não comentou nem publicou nota** | Vault Capital (lido 25/11/2026) |
-| nov/2025 | Presidente do BCB, Gabriel Galípolo, diz (segundo a imprensa) que, após quatro anos, a tecnologia "não se revelou viável" | WB3News (2026) |
+| 04/11/2025 | BCB comunica aos consórcios do piloto a decisão de desligar a plataforma (InfoMoney, via Central do Varejo, 09/10/2026); no mesmo dia, a imprensa (Finsiders Brasil, citando Blocknews; Forbes Brasil) informa o desligamento para 10/11/2025 | Central do Varejo (lido 09/12/2026); Vault Capital (lido 25/11/2026) |
+| 10/11/2025 | Plataforma de testes desligada (segunda-feira), segundo o InvestNews | InvestNews, via Central do Varejo (lido 09/12/2026) |
+| 12/11/2025 | Presidente do BCB, Gabriel Galípolo, diz que, após quatro anos, a tecnologia "não se revelou viável" (CNN Brasil); o BCB seguirá com uma infraestrutura para transações seguras com ativos digitais, sem data para a substituta | CNN Brasil, via Central do Varejo (lido 09/12/2026); WB3News (2026) |
+| nov/2025 | **Correcção (ronda 52):** a §10.10 dizia que "o BCB não comentou nem publicou nota" sobre o desligamento. Não há nota pública do BCB — mas houve comunicação aos consórcios (04/11) e declaração do presidente (12/11). O silêncio era de nota pública, não de comunicação. | §10.25 |
 | 24/12/2025 | Plano estratégico do BCB 2026–2029 mantém "desenvolver o Drex e a tokenização de ativos" entre as prioridades de inovação | BCB (via Vault Capital, 2026) |
 | 11/02/2026 | **TCU, Acórdão 288/2026-Plenário** (TC 008.229/2024-4, relator Min. Jhonathan de Jesus, AudTI): governança adequada; privacidade é o principal desafio em aberto; duas listas de verificação de boas práticas (CBDC e DLT/blockchain); BCB deve enviar relatórios semestrais de andamento e cópias dos relatórios de fim de cada fase | TCU — ficha-síntese do acórdão, lida diretamente neste round |
 | nov/2026 | Página oficial do BCB marca as duas fases como "Encerrada" e o relatório da fase 2 como "em construção"; nenhuma data de lançamento | BCB (via Vault Capital, Investidor10 e JornalBits, consultas de 19–25/11/2026) |
@@ -474,6 +544,9 @@ para o público.
 | 07/12/2026 | Segunda volta: o "chamamento 2026" é a reciclagem do chamamento de 2024 (fonte BC: 10/10/2024); entrega de gravames do 2º sem/2026 sem comunicado do BCB até 12/11/2026; relatório da fase 2 segue "em construção" (última verificação 20/11/2026); verificação ao vivo da página do BCB bloqueada (acesso pendente de aprovação) — **bloqueio resolvido na terceira volta, §10.16** | §10.13; Legismap; Blog do Bitcoin (12/11/2026) |
 | 07/12/2026, 21h38 | **Terceira volta: página oficial verificada ao vivo** — fases 1 e 2 "Encerrada"; relatório da fase 2 ainda "em construção"; sem menção a gravames, lançamento ou 2026; janela do 2º sem/2026 fechada sem entrega; PL 4.212/2025 aprovado na CDE em 10/06/2026 (segue para CFT e CCJ); piloto DLT da CVM formalizado (Res. CVM 249, 13–14/10/2026), sem menção ao Drex | §10.16; BCB (página oficial, lida diretamente); Cointelegraph (10/06/2026); CVM (17/11/2026) |
 | 08/12/2026, 05h38 | **Quarta volta: página oficial re-verificada ao vivo** — inalterada; corpo ainda diz "a segunda fase do Piloto Drex está em execução desde setembro de 2024", contradizendo o título "Fase 2 (Encerrada)"; notícias relacionadas todas de 2023–2024; PL 3.341/2024 resolvido por cronologia (Coinstats é de 27/05/2026; aprovado na CDE, Jusdocs 29/06/2026); CVM admite as duas primeiras redes de teste do piloto DLT (ABToken, 06/12/2026), com DvP e chave de auditoria | §10.19; BCB (página oficial, lida diretamente); Coinstats (27/05/2026); BitNotícias (06/12/2026) |
+| 08/12/2026, 15h37 | **Quinta volta: página oficial re-verificada ao vivo** — a frase "em execução desde setembro de 2024" desapareceu entre as leituras das 05h38 e das 15h37 do mesmo dia ("setembro" não ocorre; "execução" só no parágrafo do CEG); fases "Encerrada", relatório da fase 2 "em construção" sem link, sem "gravame" nem "2026"; Inovativos lido integralmente (R$ 10 bi e "50×" seguem sem segunda fonte; artigo exagera ao dizer que o BCB "anunciou" o desligamento); admissão das redes da ABToken no piloto DLT da CVM — automática, sem juízo de mérito (FCM.law); CNJ Provimento 242/2026 e CNG em produção, com lotes a partir de 24/05/2027 | §10.22; BCB (página oficial, lida diretamente); Inovativos; FCM.law; CNJ (Provimento 242/2026) |
+| 09/12/2026, 01h37 | **Sexta volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37 (fases "Encerrada"; relatório da fase 2 "em construção" sem link; sem "gravame", "2026", "2025", "lançamento", "segundo semestre", "setembro", "2027" ou "Fase 3"); "Notas à imprensa" com 2 itens (eram 3 na ronda 42 — divergência registada); desligamento ganha cronologia (comunicação aos consórcios 04/11/2025, plataforma desligada 10/11/2025, Galípolo 12/11/2025); retomada esperada só em 2027 e 55 participantes (Valor); ABToken comunica a execução do piloto DLT da CVM; IN BCB 766 confirmada por fontes secundárias convergentes | §10.25; BCB (página oficial, lida diretamente); Central do Varejo (09/10/2026); Silverbullet (02/12/2026); Brasil Inovador; CryptoID; Jusdocs |
+| 09/12/2026, 11h37 | **Sétima volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, terceira leitura seguida sem alteração de texto, contagem ou estrutura; "Notas à imprensa" com 2 itens visíveis — **divergência de contagem resolvida** (4 elementos de ligação, 2 sem texto repetindo o endereço da 1ª nota; a 3ª unidade da ronda 42 era um duplicado vazio); data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada** — a página não exibe data nenhuma; sem aviso sobre golpes de falso "Drex"; janela do 2º sem/2026 fechou sem entrega de gravames; PL 3.341/2024 com registo legislativo completo em fontes secundárias (CDE, relatora Bia Kicis, parecer 21/05/2026, trecho de acesso do BCB a dados suprimido, PEC anunciada sem número; API da Câmara indisponível pela 5ª vez); admissão da ABToken no piloto DLT da CVM fixada em dezembro de 2026 (Portal do Bitcoin 04/12/2026; Itaú, Inter, Mercado Bitcoin, Parfin; multichain e Stellar, XDC e ZKsync); base legal do Drex (art. 164 CF, Lei 4.595/1964, Lei 14.478/2022) | §10.28; BCB (página oficial, lida diretamente); JornalBits (22/11/2026); Jusdocs (29/06/2026); Blog do Bitcoin (nov/2026); Coinstats (27/05/2026); Brasil Inovador; Portal do Bitcoin (04/12/2026) |
 
 ### O trilema, nas palavras do próprio BCB
 
@@ -642,6 +715,13 @@ saldos de fim de período. Verificação direta, outubro de
   arredondamento): papel-moeda em poder do público + depósitos
   à vista = M1 média; papel-moeda em circulação + reservas
   bancárias = base média.
+  > **[Correcção da ronda 50, §10.23]** A segunda
+  > consistência não é exacta em outubro: circulação
+  > 382.353.711 + reservas 53.194.581 = 435.548.292, contra
+  > base 435.548.291 — diferença de +1 (R$ 1 mil). A
+  > consistência do M1 é exacta. A ronda 13 somou os valores
+  > arredondados a R$ 10 milhões, nível em que o desvio é
+  > invisível.
 - O mesmo teste em setembro de 2026 reproduz o K publicado
   (640,09 / 434,82 = 1,4721 → 1,47). A base é a média mensal,
   não o fim de período — em dois meses consecutivos.
@@ -2510,8 +2590,8 @@ referência para este tópico.
 
 - **Primeiro relatório semestral do BCB ao TCU** (Acórdão
   288/2026-Plenário, sessão 11/02/2026, TC 008.229/2024-4,
-  relator Min. Jhonathan de Jesus): **terceira busca sem
-  registo público** (rondas 15, 24 e 32). A ficha-síntese
+  relator Min. Jhonathan de Jesus): **quarta busca sem
+  registo público** (rondas 15, 24, 32 e 42). A ficha-síntese
   do acórdão confirma a determinação (relatórios
   semestrais + cópias dos relatórios de fim de cada fase);
   nenhum envio ou publicação foi encontrado. A
@@ -2522,14 +2602,34 @@ referência para este tópico.
 - **R$ 10 bi/ano de ineficiências de garantias e o "50×"
   da criptografia homomórfica** (Inovativos, ~jul/2026):
   **continua fonte única, opinião — não citar como facto.**
+  Artigo lido integralmente na ronda 42 (§10.22 §2):
+  os R$ 10 bi são atribuídos a uma "estimativa do próprio
+  Banco Central", sem documento do BCB citado; e o artigo
+  afirma que o BCB "anunciou" o desligamento da plataforma
+  — o que nenhuma fonte primária confirma (ver §10.10,
+  nov/2025). Não é, por isso, uma segunda fonte fiável
+  para nenhum dos dois números.
 - **Início exacto dos testes do piloto DLT da CVM**
-  (09/11 vs 05/11 — ver §3).
+  (09/11 vs 05/11 — ver §3): **parcialmente resolvido na
+  ronda 42** (§10.22 §3): a FCM.law regista que a CVM não
+  divulgou data de início na comunicação das 11 propostas
+  — as duas datas são inferências secundárias, não datas
+  publicadas pelo regulador.
 - **Texto da IN BCB 766** (segue por ler directamente;
   fontes secundárias convergentes desde a ronda 23).
 - **Relatório da fase 2 do Piloto Drex**: segue "em
   construção" desde pelo menos nov/2026; quando
   publicado, é a próxima fonte primária a ler para este
   tópico.
+- **[Correcção da ronda 42, §10.22 §1]** A contradição
+  interna da página oficial registada nesta secção (§1 e
+  "Leituras" — título "Fase 2 (Encerrada)" vs corpo "a
+  segunda fase ... está em execução desde setembro de
+  2024") **já não existe**: na leitura ao vivo de
+  08/12/2026, 15h37–15h39, a frase desapareceu da página
+  ("setembro" não ocorre; "execução" só no parágrafo do
+  CEG). A página mudou entre as leituras das 05h38 e das
+  15h37 do mesmo dia — sem comunicado do BCB.
 
 ### Leituras para o projecto (não são factos do BCB)
 
@@ -2537,7 +2637,11 @@ referência para este tópico.
   "Encerrada" vs corpo "em execução") é um **novo tipo
   de ruído**: até aqui o problema era o silêncio ou a
   reciclagem; agora a própria fonte primária diz duas
-  coisas incompatíveis. Uma prova que lesse só o título
+  coisas incompatíveis. **[Correcção da ronda 42: a
+  contradição desapareceu da página entre as leituras
+  das 05h38 e das 15h37 de 08/12/2026 — ver §10.22 §1.
+  A lição mantém-se, e agrava-se: a página muda sem
+  aviso nem registo de versão.]** Uma prova que lesse só o título
   diria "encerrado"; uma que lesse só o corpo diria "em
   execução". A regra do projecto passa a ser: **registar
   a contradição, não escolher um lado** — e é por isso
@@ -2649,3 +2753,2651 @@ referência para este tópico.
   Jhonathan de Jesus) — ficha-síntese; determinação de
   relatórios semestrais; terceira busca sem registo
   público de envio (rondas 15, 24 e 32).
+
+## 10.20 Quinta volta SGS (dez/2026): nenhum mês novo; a reconstrução chega a dez meses; a hipótese (c) da divergência TE é refutada; quebra de regime em R2
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas diretamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados`) em
+08/12/2026. Log completo:
+`docs/research/2026-12-08-round-40.md`. A quinta volta
+começa aqui: a quarta volta (#1–#10) esgotou-se na ronda
+39.
+
+### Nenhum mês novo — e nenhuma revisão
+
+A última observação continua sendo **outubro de 2026** em
+todas as séries verificadas: fim de período (27791 M1,
+27810 M2, 27813 M3, 27815 M4, 1788 base restrita, 7534 K)
+e médias nos dias úteis (27788 M1, 1785 base, 27786 PMPP,
+27787 DV, 1783 circulação, 1784 reservas). Os valores de
+outubro são **idênticos** aos das rondas 02, 13, 22 e 30 —
+nenhuma revisão desde a nota de imprensa de 27/11/2026.
+Fim de período, out/2026 (sem alteração): base
+438.019.276; M1 650.687.929; M2 7.910.949.081; M3
+14.266.116.876; M4 16.173.898.265; K 1,47 (R$ mil, exceto
+K). Fim de período re-verificado nesta ronda: M1 jul
+644.047.513, ago 652.916.660; base jul 432.551.687, ago
+432.655.492. A série M1 com ajuste sazonal (SGS 27841)
+continua um mês atrás das demais: última observação
+setembro de 2026 (R$ 650.724.890 mil); julho
+647.036.436, agosto 649.012.381.
+
+### A reconstrução dos coeficientes, estendida a janeiro–abril de 2026: dez meses consecutivos
+
+Valores em R$ mil, médias nos dias úteis do mês; C, D,
+R1, R2 e K publicados pelo BCB (SGS 7530–7534).
+
+| Mês | M1 | Base | PMPP | DV | Circulação | Reservas | C / D / R1 / R2 / K |
+|---|---|---|---|---|---|---|---|
+| Jan/2026 | 625.882.823 | 448.317.100 | 320.721.278 | 305.161.545 | 366.323.969 | 81.993.131 | 0,51 / 0,49 / 0,15 / 0,27 / 1,40 |
+| Fev/2026 | 622.667.342 | 443.131.081 | 320.663.845 | 302.003.497 | 365.582.076 | 77.549.005 | 0,51 / 0,49 / 0,15 / 0,26 / 1,41 |
+| Mar/2026 | 624.185.108 | 443.323.247 | 320.677.121 | 303.507.987 | 365.663.076 | 77.660.171 | 0,51 / 0,49 / 0,15 / 0,26 / 1,41 |
+| Abr/2026 | 633.512.842 | 420.896.229 | 321.582.612 | 311.930.230 | 367.132.664 | 53.763.566 | 0,51 / 0,49 / 0,15 / 0,17 / 1,51 |
+
+Verificações (valores exactos, quatro casas):
+
+- Jan: C = 0,5124; D = 0,4876; R1 = 0,1494; R2 = 0,2687;
+  K = 1,3961; identidade K = 1/(C + D·(R1+R2)) = 1,3961.
+  PMPP + DV = M1 exacto; circulação + reservas = base
+  exacto.
+- Fev: C = 0,5150; D = 0,4850; R1 = 0,1487; R2 = 0,2568;
+  K = 1,4052; identidade 1,4052. Ambas as somas exactas.
+- Mar: C = 0,5138; D = 0,4862; R1 = 0,1482; R2 = 0,2559;
+  K = 1,4080; identidade 1,4080. Ambas as somas exactas.
+- Abr: C = 0,5076; D = 0,4924; R1 = 0,1460; R2 = 0,1724;
+  K = 1,5052; identidade 1,5052. PMPP + DV = M1 exacto;
+  circulação + reservas − base = **+1 (R$ 1 mil)** —
+  terceira discrepância de R$ 1 mil da reconstrução (as
+  duas anteriores foram agosto, ronda 22, e junho, ronda
+  30, ambas −1); esta é a primeira com sinal positivo e
+  na identidade da base, não na do M1.
+
+Com estes quatro meses, a reconstrução cobre **dez meses
+consecutivos (jan–out/2026), 50 verificações de
+coeficiente**, todas a arredondar para os valores
+publicados, e as duas identidades exactas ao milhar salvo
+as três discrepâncias de R$ 1 mil registadas. Como nas
+rondas 13, 22 e 30: não usar os coeficientes publicados
+arredondados para recomputar K — o resíduo de
+arredondamento muda de mês para mês.
+
+### Quebra de regime em R2: janeiro–março vs abril–outubro
+
+O dado novo desta ronda não é um mês novo, é um corte
+na série: **R2 foi 0,26–0,27 em jan–mar/2026 e 0,17 de
+abr/2026 em diante**. As reservas bancárias (média mensal)
+caíram de R$ 77,5–82,0 bilhões (jan–mar) para R$ 51–54
+bilhões (abr–out), enquanto o papel-moeda em circulação
+ficou estável em R$ 365–382 bilhões. O multiplicador K
+acompanhou o corte: 1,40–1,41 em jan–mar, 1,49–1,51 de
+abr em diante. A causa **não foi verificada** nesta ronda
+— nenhuma alegação causal é feita aqui: pode ser mudança
+operacional do BCB, reclassificação, ou efeito de
+calendário nas médias. Fica registado como pergunta em
+aberto, com os números exactos acima para quem a quiser
+investigar. O que o corte estabelece, sem causalidade, é
+que os componentes de K são variáveis operacionais, não
+constantes — ver "Leituras".
+
+### A divergência do TradingEconomics: hipótese (c) refutada; o hiato não é constante
+
+Dois avanços nesta ronda, ambos contra hipóteses antigas:
+
+1. **Hipótese (c) refutada.** A página do BCB
+   (`bcb.gov.br/estatisticas/estatisticasmonetariascredito`)
+   devolveu desta vez o texto integral da nota de imprensa
+   de 27/11/2026 (rastreada 07/12/2026). O §3, "Agregados
+   monetários", diz: "Os meios de pagamento restritos (M1)
+   alcançaram R$ 650,7 bilhões" — o valor do SGS
+   (650.687.929 mil), não o do TradingEconomics
+   (653.296.000 mil). A nota de imprensa **não** é a fonte
+   da divergência; a hipótese (c), em aberto desde a ronda
+   22, está encerrada.
+2. **O hiato não é constante.** Com os valores de fim de
+   período de jul–ago agora re-verificados, a série
+   TE − SGS (R$ mil) é: jul ≈ 0 (dentro do arredondamento
+   de R$ 10 milhões do Eulerpool); ago **−15.660**; set
+   **+2.607.579**; out **+2.608.071**. A forma "componente
+   fixo somado" da hipótese (b) também cai: um componente
+   fixo não aparece entre agosto e setembro. A divergência
+   nasceu entre as observações de agosto e setembro de
+   2026 e ficou estável desde então (quarta verificação
+   seguida sem alteração: out 653.296.000, set 654.222.000).
+3. **Descartadas outras explicações simples.** O TE não é
+   a média mensal (27788: jul 643.819.315; ago
+   639.887.951; set 640.094.652; out 638.228.514 — muito
+   abaixo dos valores do TE) nem o M1 com ajuste sazonal
+   (27841: set 650.724.890). O Eulerpool reproduz a série
+   divergente do TE (jul 644,05; ago 652,9; set 654,22;
+   out 653,3 B BRL) — é uma safra secundária partilhada,
+   não um erro de digitação do TE.
+
+Restam, como hipóteses: mudança de safra do lado do
+agregador entre ago e set/2026, ou uma tabela diferente do
+BCB que o TE passou a ler nessa altura. Nenhuma das duas
+foi verificada; o registo fica para rondas futuras.
+
+### Taxas de crescimento da nota de imprensa, verificadas contra o SGS
+
+A nota de 27/11/2026 afirma, para outubro: base +0,7% no
+mês; M1 −0,1%; M2 +0,4%; M3 +0,1%; M4 +0,7%. Todas
+conferem com as razões fim de período set→out do SGS
+(base 434.922.566 → 438.019.276: +0,712%; M1 651.614.421
+→ 650.687.929: −0,142%; M2 +0,436%; M3 +0,096%; M4
++0,704%). A nota detalha ainda: papel-moeda em circulação
+−0,1% e reservas bancárias +6,5% no mês; PMPP −0,4% e DV
++0,1%; M1 dessazonalizado +2,3% no mês. Esse último número
+implica um nível dessazonalizado de outubro de ≈ R$ 665,7
+bilhões (650.724.890 × 1,023) — **estimativa derivada**,
+não valor publicado: o SGS 27841 continua parado em
+setembro, por isso o nível não é registado como facto.
+Contexto da mesma nota (lado do crédito, não verificado
+contra o SGS nesta ronda): crédito do SFN R$ 7,5 trilhões
+(+7,8% em 12 meses); inadimplência total 5,1% — recorde
+desde o início da série em 2011; juro médio das concessões
+32,9% a.a.; spread 22,1 p.p.; Selic 13,75% a.a.
+
+### O que continua por verificar
+
+- Origem da divergência TE: nasceu entre ago e set/2026;
+  hipóteses restantes — mudança de safra do agregador ou
+  leitura de outra tabela do BCB.
+- Causa da quebra de regime em R2 (jan–mar vs abr–out).
+- Citação directa de um documento do BCB com as fórmulas
+  de R1/R2 por extenso: por localizar (em aberto desde a
+  ronda 13); a fonte didáctica publicada confirma a
+  formulação, mas não é do BCB.
+- Próxima divulgação (dados de nov/2026): esperada
+  28/12/2026 (MQL5, TradingEconomics, svmuu; for-ex.news
+  discorda); nenhuma confirmação nova nesta ronda.
+- "Selected Economic Indicators" do BCB
+  (aprendervalor.bcb.gov.br): tentativa de leitura em
+  08/12/2026 devolve só o chrome da página (JavaScript);
+  tabela não recuperável por leitura de texto.
+- Nenhum dado real de banco, nenhuma afirmação de
+  solvência sobre banco nomeado — conforme as regras.
+
+### Leituras para o projeto
+
+- A divergência TE ganhou uma cronologia: um agregador
+  secundário pode estar certo durante meses e depois
+  divergir ~R$ 2,6 bilhões e ficar divergido — e nada no
+  seu próprio sítio denuncia o erro. Só a comparação
+  directa com a fonte primária o detecta, e a nota de
+  imprensa foi o desempate que ilibou a fonte primária.
+  Uma prova de passivos que dependesse de agregadores
+  herdaria esse erro sem o saber.
+- A quebra em R2 é o segundo aviso do mesmo tipo, do lado
+  da fonte primária: K passou de ~1,40 para ~1,51 num mês
+  por movimento das reservas. Uma especificação que trate
+  o multiplicador como parâmetro estável leria mal o
+  sistema; K é um resultado, não uma constante.
+
+### Referências desta secção
+
+- Banco Central do Brasil, SGS — API consultada em
+  08/12/2026: fim de período 27791 (M1), 27810 (M2),
+  27813 (M3), 27815 (M4), 1788 (base), 7534 (K); médias
+  mensais 27788 (M1), 1785 (base), 27786 (PMPP), 27787
+  (DV), 1783 (circulação), 1784 (reservas), 7530–7534
+  (C, D, R1, R2, K); 27841 (M1 com ajuste sazonal).
+- Banco Central do Brasil, "Estatísticas monetárias e de
+  crédito", nota para a imprensa de 27/11/2026 — texto
+  integral lido via
+  `bcb.gov.br/estatisticas/estatisticasmonetariascredito`
+  (página rastreada 07/12/2026): §3 "Agregados monetários"
+  (M1 R$ 650,7 bi; base R$ 438 bi; M2 R$ 7,9 tri; M3
+  R$ 14,3 tri; M4 R$ 16,2 tri; taxas mensais); §2 crédito
+  (SFN R$ 7,5 tri; inadimplência 5,1%, recorde desde 2011;
+  juro médio 32,9% a.a.; spread 22,1 p.p.).
+- TradingEconomics, "Brazil Money Supply M1/M2/M3/M0"
+  (rastreio de 06/12/2026): out 653.296.000; set
+  654.222.000 — inalterados desde as rondas 13, 22 e 30.
+- Eulerpool, "Money Supply M1 of Brazil" (rastreio de
+  30/11/2026): out 653,3; set 654,22; ago 652,9; jul
+  644,05 (B BRL) — reproduz a série do TE.
+- Banco Central do Brasil, "Selected Economic Indicators"
+  (aprendervalor.bcb.gov.br) — tentativa de leitura em
+  08/12/2026: só o chrome da página; tabela não
+  recuperável por leitura de texto.
+
+## 10.21 Quinta volta MED/SPI (dez/2026): nenhum mês novo — quarta coleta seguida idêntica; primeira revisão da série diária; IN BCB 766/767 com vigências e TransactionDepth; regras de março de 2027; o REF mede o Pix em 31% do varejo
+
+**Resultado em resumo:** nenhum mês novo e nenhuma
+revisão na série mensal — **quarta coleta seguida
+idêntica** (rondas 14, 23, 31 e 41). O valor da ronda
+está em quatro pontos: **(1)** a **primeira revisão
+detectada na série diária** do SPI: 06/12/2026 foi
+revisto em alta (+34.520 transações; +R$ 11,99 mi) entre
+a coleta da ronda 31 e esta — a série diária mexe
+depois de publicada, a mensal não; **(2)** a IN BCB 766
+ganhou precisão normativa — **IN BCB 767/2026**,
+vigências por seção (01/09 e 26/10/2026) e a camada
+**TransactionDepth** (a profundidade de cada movimento
+no grafo de rastreamento); **(3)** duas datas futuras
+distintas agora documentadas: comunicação sobre
+marcações de fraude em **01/02/2027** (item em aberto
+desde a ronda 31) e melhorias de contestação +
+comprovantes exclusivamente transacionais em
+**01/03/2027** (Shipay, 02/12/2026); **(4)** o
+**REF de outubro de 2026** (fonte primária, lido nesta
+ronda) mede o Pix: **31,0% dos pagamentos de varejo** no
+1º semestre de 2026, +19,3% em 12 meses, 99% das
+transações processadas pelo SPI em até **0,364
+segundos**. Adicionado este §10.21 ao doc 10; §11.5 do
+doc 11 actualizado (quinta verificação; jan–jun/2026 a
+100%; parcial de dezembro; REF).
+
+### Nenhum mês novo — quarta coleta seguida idêntica
+
+- **BCB Olinda API, `EstatisticasFraudesPix`**,
+  consultada em 08/12/2026 ~14:36 -03: 58 meses,
+  jan/2022–out/2026, **byte-idêntica** ao arquivo da
+  ronda 31 (comparação campo a campo, zero diferenças).
+  Arquivo bruto salvo em `hidden_files/
+  med_fraudes_2026-12-08_round41.json` (goal workspace).
+- **BCB Olinda API, serviço SPI**: `PixDisponibilidadeSPI`
+  (69 meses, fev/2021–out/2026, idêntica);
+  `PixInterrupcaoSPI` (só o evento de 22/08/2026,
+  10m55s, mais a linha TOTAL — idêntica). Arquivos brutos
+  em `hidden_files/` (`spi_disponibilidade_2026-12-08_
+  round41.json`, `spi_interrupcoes_2026-12-08_round41.json`).
+- Dados de nov/2026 do MED e da disponibilidade do SPI:
+  aguardar a divulgação do fim de dezembro de 2026
+  (~31/12/2026, pela regra dos 30 dias; nota de imprensa
+  esperada 28/12/2026).
+
+### A série diária: um dia novo e a primeira revisão
+
+**BCB Olinda API, `PixLiquidadosAtual`**, consultada em
+08/12/2026 ~14:36 -03: 2.226 dias, 03/11/2020–
+07/12/2026 (arquivo bruto completo em `hidden_files/
+pix_liquidados_spi_diario_2026-12-08_round41_full.json`).
+
+- Dia novo: **07/12/2026 — 292.318.058 Pix,
+  R$ 187.595.221,40 mil (R$ 187,6 bi)**.
+- **Revisão de 06/12/2026** (primeira detectada nesta
+  série em todas as rondas que a coletam — 23, 31, 41):
+
+| Campo (06/12/2026) | Ronda 31 | Ronda 41 | Diferença |
+|---|---|---|---|
+| Quantidade | 218.088.064 | 218.122.584 | +34.520 |
+| Canal primário | 217.371.183 | 217.405.703 | +34.520 |
+| Total (R$ mil) | 32.409.137,28 | 32.421.124,40 | +11.987,12 |
+| Média (R$) | 148,61 | 148,64 | +0,03 |
+
+  O canal secundário não mudou (716.881): a revisão é
+  toda no canal primário. Nenhum outro dia foi revisto.
+- Totais mensais re-verificados contra a série completa:
+  **nov/2026: 7.278.057.906** transações, R$ 3.263,35 bi
+  (+12,65% vs nov/2025 — confirma os "+12,6%" do §11.5);
+  **jan–nov/2026: 76.297.896.803** vs 64.221.482.620 em
+  jan–nov/2025 (**+18,80%** — confirma os "+18,8%" do
+  §11.5); **dez/2025: 7.098.633.064** (confirma os
+  "7,10 bilhões" do Relatório Anual do SPI 2025);
+  **01–07/12/2026 (parcial): 1.987.036.883** transações,
+  R$ 907,31 bi.
+- O recorde de 04/12/2026 (330.506.576; R$ 188,19 bi)
+  continua a ser o máximo da série; 05/12 (300.465.484)
+  e 07/12 (292.318.058) não o superam.
+
+### Disponibilidade: janeiro–junho de 2026 a 100%
+
+Cálculo directo sobre a série primária
+(`PixDisponibilidadeSPI`, 69 meses):
+
+- **Jan–jun/2026: 100,00000% nos seis meses** — confirma
+  a compilação secundária (opservices, consulta de
+  08/08/2026) com a fonte primária.
+- **27 meses a exactamente 100%** em toda a série
+  (fev/2021–out/2026).
+- Média de 2025: **99,99407%**; os "99,98%" do
+  Relatório Anual do SPI 2025 correspondem ao índice
+  mensal de dezembro (99,98138%), como o §11.5 já
+  regista — não à média anual.
+- Pior mês continua a ser **mai/2021 (99,90812%)**;
+  nenhum mês abaixo do mínimo normativo de 99,90%.
+
+### IN BCB 766: vigências por seção, IN 767 e TransactionDepth
+
+O texto directo da **Instrução Normativa BCB nº 766**
+continua por ler, mas a ronda fechou a sua cronologia
+normativa com fontes secundárias convergentes:
+
+- **IN BCB nº 766, de 27/07/2026** — divulga a versão
+  8.5 do Manual Operacional do DICT, parte integrante do
+  Regulamento do Pix (jusdocs; cryptoid; blog Ailos).
+- **IN BCB nº 767/2026 (DECEM), de 30/07/2026** —
+  alterou o art. 3º, I, da IN 766 e fixou
+  **01/09/2026** para a vigência das alterações nas
+  seções **20.1.1, 20.1.9 e 20.2** do manual (jusdocs;
+  cryptoid). É a norma que faltava para fechar a data de
+  01/09/2026 registada desde a ronda 23.
+- **Seções 10.1 e 20.1.5** (notificação de infração e
+  análise) tinham vigência original em **10/08/2026** e
+  foram **adiadas para 26/10/2026** (Gazeta Mercantil,
+  ~23/11/2026). A capa do manual vigente (v8.4)
+  confirma: a v8.5 tem vigências em **1º de setembro e
+  26 de outubro de 2026**.
+- A camada de 26/10/2026 é a **TransactionDepth**: a
+  informação que identifica **em qual camada da
+  sequência de transferências está cada movimentação**
+  relacionada ao dinheiro contestado — a profundidade da
+  transação dentro do grafo (Gazeta Mercantil). O manual
+  já trabalha com parâmetros de número máximo de
+  transações, janela de tempo entre movimentações e
+  profundidade máxima do grafo.
+- **§20.1.9** disciplina a contestação de transação de
+  devolução por fraude — a janela de 80 dias do
+  recebedor, contados da devolução (jusdocs). As seções
+  20.1.1 e 20.2 cobrem a janela de 80 dias da vítima,
+  contados da transação.
+- Detalhes operacionais do manual, via fonte secundária
+  (maicontech): o manual define fraude incluindo
+  expressamente os **golpes de engenharia social**; as
+  causas declaradas ao abrir o processo são golpe ou
+  estelionato, transação não autorizada, coerção, e
+  acesso e autorização fraudulenta; o próprio sistema do
+  BCB valida se a transação está dentro do prazo de 80
+  dias; a abertura deve ocorrer de forma imediata, logo
+  após a reclamação do cliente.
+- **Resolução BCB nº 103/2021, art. 41-A**: qualquer
+  devolução no Pix deve ser iniciada em até **90 dias**
+  da transação original (investidorinvest; maicontech).
+- Registos de fonte secundária única, a confirmar na
+  fonte primária: **Resolução BCB nº 559/2026** alterou
+  o art. 41-D, §1º (o bloqueio completa-se à medida que
+  entra dinheiro na conta — investidorinvest); a
+  instituição recebedora tem **sete dias corridos**
+  para analisar o caso (ccmadvocacia).
+
+### Regras anunciadas para 01/03/2027 — e a data de 01/02/2027
+
+**Shipay (02/12/2026)**, "MED 2.0: Como As Novas Regras
+Do Pix Reforçam A Segurança Contra Fraudes?":
+
+- Em setembro de 2026 o BC anunciou melhorias na
+  experiência de contestação, com regras em vigor em
+  **1º de março de 2027**: identificação mais clara do
+  tipo de golpe ou fraude sofrido; campos para
+  contextualizar e detalhar o ocorrido; possibilidade de
+  anexar documentos e comprovantes; orientações para
+  situações fora dos critérios do MED.
+- A partir de **1º de março de 2027** os comprovantes de
+  Pix deverão ter finalidade **exclusivamente
+  transacional** — sem propagandas, ofertas comerciais,
+  hiperlinks ou outros conteúdos sem relação com o
+  pagamento — para evitar que sejam usados para
+  disseminar links fraudulentos.
+- **Não confundir com 01/02/2027**: a comunicação sobre
+  marcações de suspeita de fraude prevista para
+  01/02/2027 (item em aberto desde a ronda 31, via blog
+  Plano na Web a partir da agenda do Fórum Pix) é outra
+  entrega, com outra data. São duas datas futuras
+  distintas; ambas seguem sem texto primário.
+
+### O REF de outubro de 2026 mede o Pix — fonte primária
+
+**Banco Central do Brasil, *Relatório de Estabilidade
+Financeira*, v. 25, n. 2, outubro de 2026, §1.4
+"Sistemas do mercado financeiro"** (texto integral lido
+nesta ronda, `bcb.gov.br/content/publicacoes/ref/202610/
+RELESTAB202610-refPub.pdf`):
+
+- "No semestre, essa ferramenta de pagamento instantâneo
+  chegou a representar **31,0% do total de pagamentos de
+  varejo**." O Sumário Executivo repete "cerca de 31%".
+- "O crescimento no volume de transações foi de **19,3%
+  nos últimos doze meses** (Gráfico 1.4.3), e a maior
+  parte das transações ocorreu entre pessoas e empresas
+  (**P2B**) (Gráfico 1.4.4)."
+- "Ainda no semestre, o SPI manteve disponibilidade
+  **acima de 99,9%** em todo o período, e **99% das
+  transações foram processadas pelo SPI em até 0,364
+  segundos**."
+- Leitura do projeto: o p99 observado (0,364 s) está
+  ~12,6× abaixo do tecto do ANS (99% < 4,6 s, Manual de
+  Tempos do Pix §5.1 — ver §11.5): a latência não é a
+  restrição activa do trilho; o tecto é folga, não
+  limite. O gráfico 1.4.4 mostra a P2B a subir de ~36%
+  (dez/23) para ~46% (jun/26), coerente com os 44,62%
+  de dez/2025 do Relatório Anual do SPI 2025 (§11.5).
+
+### Leituras para o projeto
+
+- A primeira revisão da série diária é um aviso pequeno
+  e útil: até a série primária diária mexe depois de
+  publicada (+34.520 transações num domingo). Uma prova
+  que fixe um agregado diário tem de registar a data da
+  coleta e tolerar revisões tardias; a série mensal, pelo
+  contrário, está congelada há quatro coletas seguidas.
+- A TransactionDepth torna o grafo de rastreamento
+  explícito no próprio protocolo: a maquinaria de fraude
+  do BCB já carrega a profundidade de cada salto. Uma
+  camada de prova de passivos que referencie fluxos
+  contestados deveria poder nomear a profundidade do
+  salto também — o vocabulário já existe no manual do
+  DICT.
+- O REF dá ao projeto a sua primeira medida primária de
+  escala relativa: o Pix é 31% do varejo. O estoque que
+  o BankProof prova é o estoque por trás de quase um
+  terço dos pagamentos de varejo do país — e o trilho
+  que o move processa 99% em menos de 0,4 segundos.
+  A prova tem de ser tão rápida de verificar quanto o
+  trilho é de liquidar, ou será ignorada.
+
+### Referências desta secção
+
+- Banco Central do Brasil, Olinda — `EstatisticasFraudesPix`
+  (58 meses, jan/2022–out/2026), `PixDisponibilidadeSPI` (69
+  meses, fev/2021–out/2026), `PixInterrupcaoSPI`,
+  `PixLiquidadosAtual` (2.226 dias, 03/11/2020–07/12/2026);
+  coletadas via API em 08/12/2026; arquivos brutos em
+  `hidden_files/` (goal workspace).
+- Banco Central do Brasil, *Relatório de Estabilidade
+  Financeira*, v. 25, n. 2, outubro de 2026, §1.4 e Sumário
+  Executivo (bcb.gov.br) — Pix 31,0% do varejo; +19,3% em
+  12 meses; 99% das transações em até 0,364 s; SPI acima de
+  99,9% no semestre.
+- Gazeta Mercantil (~23/11/2026), "Pix: Banco Central adia
+  para 26 de outubro nova camada de rastreamento contra
+  fraudes" — adiamento de 10/08 para 26/10/2026; seções
+  10.1 e 20.1.5; TransactionDepth; Manual DICT v8.4/v8.5
+  (fonte secundária).
+- jusdocs.com, "Nova regra do Pix MED e Sisbajud: prazos
+  para o advogado" — IN BCB 766 (27/07/2026); IN BCB
+  767/2026 (30/07/2026) e o art. 3º, I; §20.1.9 e os 80
+  dias do recebedor; 26/10/2026 para §§10.1 e 20.1.5
+  (fonte secundária).
+- cryptoid.com.br, "Pix avança em maturidade regulatória
+  com novo MED" — IN 766 e IN DECEM 767 (30/07/2026);
+  paridade de prazos (fonte secundária).
+- maicontech.com, "Fui vítima de golpe no WhatsApp e no
+  Pix: o que fazer agora" — definição de fraude no manual
+  (engenharia social incluída); causas declaradas;
+  validação do prazo de 80 dias pelo sistema do BCB;
+  art. 41-A e os 90 dias (Res. BCB 103/2021)
+  (fonte secundária).
+- investidorinvest.com.br, "Caí em um golpe: o que fazer
+  agora" — Manual do DICT 8.5, seções 20.1.1 e 20.2;
+  Res. BCB 559/2026 e o art. 41-D, §1º (fonte secundária
+  única para a 559/2026).
+- ccmadvocacia.com.br, "Caí em golpe na Black Friday, o
+  que fazer agora" — sete dias corridos para análise pela
+  instituição recebedora (fonte secundária).
+- Shipay (02/12/2026), "MED 2.0: Como As Novas Regras Do
+  Pix Reforçam A Segurança Contra Fraudes?" — melhorias de
+  contestação e comprovantes exclusivamente transacionais
+  a partir de 01/03/2027 (fonte secundária).
+- O Banco Digital (11/11/2026), "Pix ganha peso no varejo
+  e chega a 31% dos pagamentos no Brasil" — cobertura do
+  REF de outubro de 2026 (fonte secundária; números
+  confirmados no texto primário do REF nesta ronda).
+
+### O que continua por verificar
+
+- **Texto directo da IN BCB 766** (segue por ler
+  directamente; agora com os ponteiros exactos: IN 766
+  de 27/07/2026, IN 767 de 30/07/2026, Manual do DICT
+  v8.5 §§10.1, 20.1.1, 20.1.5, 20.1.9, 20.2).
+- **Res. BCB 501/2025, Res. BCB 546/2026 e IN BCB 746**
+  por confirmar na fonte primária. A 546/2026 ganhou
+  segunda corroboração secundária (Cristiano Emidio,
+  05/12/2026, lista-a como alteração à Res. BCB 1/2020
+  juntamente com as Res. 103/2021 e 493/2025).
+- **Res. BCB 559/2026** (art. 41-D, §1º) e os **sete dias
+  corridos de análise** — fonte secundária única cada.
+- Dados de **nov/2026** do MED e da disponibilidade do
+  SPI: aguardar ~31/12/2026.
+- **Comunicação sobre marcações de suspeita de fraude
+  (01/02/2027)** e **regras de contestação/comprovantes
+  (01/03/2027)**: textos primários pendentes.
+- Causa do evento de indisponibilidade do SPI de outubro
+  de 2025 (~25 min): não verificável pelo endpoint de
+  eventos (só retém 3 meses) nem pelo Relatório Anual do
+  SPI 2025.
+- O Povo+ (R$ 24,52 bi / 8,9% para jan/2022–abr/2026) não
+  reproduzido exactamente (directo: R$ 24,49 bi / 9,01%)
+  — possivelmente dados pré-revisão; fica como não
+  verificado.
+- No real bank data, no solvency claim about any named bank
+  — per the rules.
+
+## 10.22 Quinta volta Drex (dez/2026): a contradição da página oficial sumiu entre as duas leituras do dia; a CVM admite as redes e o registro avança por outra via (CNJ/SERP)
+
+**Resultado em resumo:** a página oficial do Piloto Drex foi
+re-verificada ao vivo nesta ronda (08/12/2026, 15h37–15h39
+-03) e **mudou desde a leitura das 05h38 do mesmo dia**:
+a frase "a segunda fase do Piloto Drex está em execução
+desde setembro de 2024" — a contradição interna registrada
+na §10.19 — **desapareceu da página**; "setembro" não
+ocorre mais e "execução" aparece uma só vez, no parágrafo
+do CEG. Fases 1 e 2 seguem "Encerrada", o relatório da
+fase 2 segue "em construção" sem link, e a página continua
+sem "gravame", sem "2026" e sem qualquer data de
+lançamento. Na adjacência, três pontos novos: **(1)** o
+artigo da Inovativos foi lido integralmente — os R$ 10 bi
+e o "50×" continuam sem segunda fonte, e o artigo exagera
+ao dizer que o BCB "anunciou" o desligamento, o que nenhuma
+fonte primária confirma; **(2)** a admissão das redes da
+ABToken no piloto DLT da CVM foi confirmada por várias
+fontes secundárias, mas a FCM.law precisa o alcance: a
+admissão é automática, só confere requisitos, e **não é
+juízo de mérito** sobre a tecnologia — e a divergência
+09/11 vs 05/11 para o início dos testes resolve-se
+parcialmente, porque a CVM não divulgou data de início;
+**(3)** a reconciliação de gravames ganhou uma **via
+paralela com calendário publicado**: o CNJ, pelo Provimento
+242/2026, organizou a base nacional de RTDPJ no SERP, e a
+Portaria ON-RTDPJ 1/2026 colocou em produção a Central
+Nacional de Garantias (CNG), com lotes de dados a partir
+de 24/05/2027. Nada de novo sobre o relatório semestral ao
+TCU (quarta busca sem registro público) nem sobre o PL
+3.341/2024 (API da Câmara indisponível pela terceira vez).
+
+### 1. A página oficial, re-verificada ao vivo — a contradição desapareceu
+
+A página `bcb.gov.br/estabilidadefinanceira/piloto-drex`
+foi lida diretamente pelo navegador em 08/12/2026,
+15h37–15h39 -03 (tarefa do navegador
+`browser-task:ab25fcc5-f9f6-5210-8f75-18f97521b66c`:
+primeira abertura em branco, como na ronda 32; um único
+recarregamento renderizou o corpo por completo; o banner
+de cookies aparece no rodapé e não impede a leitura; as
+seções sanfonadas da Fase 2 foram expandidas para ler o
+conteúdo oculto).
+
+- **Fases:** os títulos exatos são "Fase 2 (Encerrada)" e
+  "Fase 1 (Encerrada)". Texto de abertura: "O Piloto Drex
+  é a fase de testes para operações com a moeda digital
+  brasileira, o Drex, anteriormente chamada de Real
+  Digital."
+- **A frase em execução sumiu.** A frase "a segunda fase
+  do Piloto Drex está em execução desde setembro de 2024",
+  registrada nas rondas 24 e 32 e na §10.19, **não aparece
+  em nenhum lugar da página**. A palavra "setembro" não
+  ocorre no texto, e "execução" ocorre uma só vez, no
+  parágrafo do Comitê Executivo de Gestão (CEG): "O CEG do
+  Piloto RD possui natureza deliberativa e atribuições
+  específicas para a governança e execução dos trabalhos do
+  Piloto RD." **Não há mais contradição** entre o título
+  "Fase 2 (Encerrada)" e o corpo do texto.
+- **Relatório da fase 2:** segue "em construção", sem
+  link. O título exato é "Relatório do Piloto Drex fase 2
+  (em construção)", exibido apenas como cabeçalho. Em
+  contraste, o relatório da fase 1 ("Relatório do Piloto
+  Drex fase 1") tem link para download.
+- **Termos buscados:** "gravame" e "gravames" não aparecem
+  em nenhum lugar da página. "2026" também não aparece em
+  nenhum lugar do corpo. As buscas por "lançamento",
+  "2025", "2026" e "segundo semestre" não retornaram nenhum
+  resultado — **nenhuma menção a data de lançamento nem ao
+  segundo semestre de 2026**.
+- **Notícias relacionadas:** a seção "Notícias" lista 4
+  itens, mas **a página não exibe datas de publicação ao
+  lado deles** (nem no texto, nem na renderização visual,
+  nem nos endereços dos links, que contêm apenas códigos
+  numéricos): a) "Inscrições para a segunda fase do Piloto
+  Drex estão abertas até 29 de novembro"; b) "BC publica
+  regulamento para segunda fase do Piloto Drex. Inscrições
+  serão de 14/10 a 29/11"; c) "Banco Central inicia segunda
+  fase do Piloto Drex"; d) "BC divulga as diretrizes do
+  projeto-piloto do Real Digital." A seção vizinha "Notas à
+  imprensa" traz 3 itens, também sem datas exibidas, exceto
+  o ano "– 2023" dentro do título "Banco Central divulga
+  diretrizes atualizadas do Projeto-Piloto do Real Digital
+  – 2023". (Na ronda 32 as notícias relacionadas foram
+  datadas uma a uma — 18/10/2024, 10/10/2024, 23/09/2024,
+  08/03/2023 — o que indica que **o bloco de notícias
+  também mudou** entre as leituras, ou que as datas então
+  registradas vieram dos destinos dos links; fica
+  registrado como divergência entre leituras, não como
+  fato resolvido.)
+- **Conteúdo das seções expandidas da Fase 2:** a "Etapa 1:
+  Iniciada — Divulgação da lista dos 13 temas selecionados
+  para a segunda fase do Piloto Drex" lista os 13 temas
+  (cessão de recebível; crédito colateralizado em CDB;
+  crédito colateralizado em títulos públicos; trade finance;
+  otimização do mercado de câmbio; piscina de liquidez para
+  títulos públicos; CCB; debêntures; ativos do agronegócio;
+  CBIO; automóveis; imóveis; ativos em redes públicas) e a
+  seção "Participantes" lista dezesseis consórcios ou
+  empresas participantes.
+
+**O que isto corrige:** a §10.19 registrava a contradição
+interna como o estado da página. Entre as leituras ao vivo
+das 05h38 e das 15h37 de 08/12/2026 a página foi alterada
+— sem comunicado do BCB sobre a edição — e a contradição
+deixou de existir. Duas leituras são possíveis e ficam
+registradas: (a) o BCB editou silenciosamente a página
+hoje; (b) a renderização anterior captou um texto que já
+não é servido. Em qualquer dos casos, **o achado da §10.19
+não é mais o estado atual da página**, e a correção está
+anotada na §10.19 (§5 e "Leituras").
+
+### 2. Inovativos, lido integralmente — R$ 10 bi e "50×" continuam sem segunda fonte; o artigo exagera sobre o desligamento
+
+O artigo "O Brasil tem a infraestrutura. Falta o arcabouço
+e a tokenização pode ser o caminho para juros mais baixos"
+(Inovativos; rastreado em 08/12/2026, 13:32 UTC; sem
+autoria ou data no texto extraído; âncoras internas: Copa
+do Mundo de 2026 e reunião do Copom de junho de 2026, com
+a Selic a 14,25% ao ano) foi lido integralmente nesta
+ronda. É o mesmo artigo citado na §10.19 §5 — e a leitura
+integral **não o promove a segunda fonte**:
+
+- **R$ 10 bi/ano:** "A estimativa do próprio Banco Central
+  é que as ineficiências no registro e verificação de
+  garantias custam ao sistema financeiro nacional cerca de
+  R$ 10 bilhões anuais." O valor é **atribuído** a uma
+  estimativa do BCB, sem documento do BCB citado — e nenhum
+  documento do BCB com esse número foi encontrado em cinco
+  rondas. Continua **não verificado como fato**; citar
+  apenas como "atribuído pelo Inovativos a uma estimativa
+  do BCB".
+- **"50×":** "A criptografia homomórfica testada nos
+  pilotos aumenta a complexidade computacional em 50 vezes,
+  tornando-a inviável para operações em tempo real."
+  Continua **fonte única (o mesmo artigo)**, sem segunda
+  fonte.
+- **Exagero registrado:** o artigo afirma que "Em novembro
+  de 2025, o Banco Central anunciou o desligamento da
+  plataforma original do Drex". Isso **conflita com o
+  apurado**: segundo a Vault Capital (lido 25/11/2026), o
+  BCB não comentou nem publicou nota sobre o desligamento —
+  foram reportagens que noticiaram. Fontes secundárias
+  estão a transformar reportagem em "anúncio do BCB"; é
+  mais um caso para a disciplina da tabela "quem diz / data"
+  da §10.10.
+- **Outros números do artigo** (mercado de ativos
+  tokenizados acima de R$ 2,8 bi em janeiro de 2026; XDC
+  Network com R$ 2,68 bi em emissões; spread médio de 61,5%
+  ao ano; rotativo acima de 428% ao ano): fonte única,
+  contexto apenas — **não usados como fatos** nesta ronda.
+
+### 3. Adjacência: o piloto DLT da CVM entra em execução — admissão confirmada, mas admissão não é juízo de mérito
+
+A admissão das duas redes de teste da ABToken, registrada
+na §10.19 a partir do BitNotícias (06/12/2026), foi
+**confirmada por várias fontes secundárias independentes**:
+Portal do Bitcoin (04/12/2026, via Mundo das Fintechs),
+Livecoins (05/12/2026), BitNotícias (06/12/2026, 20h00
+UTC), Brasil Inovador, LetsMoney e Cripto.press. Detalhes
+novos ou precisados:
+
+- **Data exata da decisão: segue sem comunicado oficial.**
+  O Mundo das Fintechs registra: "até a publicação desta
+  matéria, a admissão foi informada pelo Portal do Bitcoin;
+  não localizamos comunicado da CVM ou da ABToken com a
+  data exata da decisão." A data "06/12/2026" da §10.19 é
+  a data da reportagem do BitNotícias, não a data de uma
+  decisão publicada.
+- **Participantes:** Itaú, Inter, Mercado Bitcoin e Parfin
+  participam das propostas da ABToken (Mundo das Fintechs;
+  protocolo de 06/11/2026). A CertiK confirmou
+  participação no projeto em 28/11/2026 (TechCripto).
+- **Alcance da admissão (FCM.law):** a admissão das redes
+  de teste pelo Comitê Gestor é **automática e sem limite
+  de número**, restrita à conferência de requisitos de
+  entrada (legitimidade do proponente, tempestividade,
+  conteúdo mínimo, requisitos técnicos de acesso do
+  regulador). A própria Resolução CVM 249 registra que o
+  ingresso no piloto **não implica manifestação da CVM
+  sobre a conformidade, a viabilidade, a segurança ou a
+  adequação regulatória** das tecnologias ou dos modelos
+  testados. Não há juízo de mérito sobre a tecnologia nem
+  sobre o modelo de negócio — é conferência de requisitos,
+  não validação de produto. A frente Regulatória e
+  Normativa do GTT cumpriu sua missão e se encerrou, tendo
+  produzido o regime experimental que virou a Resolução
+  249.
+- **Início dos testes — divergência parcialmente
+  resolvida:** a FCM.law registra que "a CVM não divulgou,
+  na comunicação das 11 propostas, data de início" dos
+  testes. Logo, **nenhuma das duas datas é data publicada
+  pelo regulador**: 09/11/2026 (Mattos Filho) e 05/11/2026
+  (Livecoins, "Projeto Vértice" da BEE4 e Núclea) são
+  inferências secundárias divergentes. A janela de 60 dias,
+  prorrogável por 30, conta-se do fim do prazo para
+  propostas (LetsMoney). A data exata de início segue sem
+  fonte primária.
+- **O que os testes vão medir:** DvP com verificação de
+  saldos antes e depois da liquidação e rejeições por
+  insuficiência de fundos; chave de auditoria gerada pela
+  CVM para consultar saldos cifrados; relatórios
+  quinzenais; distinção explícita entre o verificável
+  direto na rede e o dependente de cadastro off-chain
+  (LetsMoney; Cripto.press; Brasil Inovador).
+
+### 4. A outra via para os gravames: CNJ Provimento 242/2026 e a CNG entram em produção com calendário publicado
+
+Enquanto a entrega de gravames do Drex segue sem comunicado
+do BCB, **o problema que ela deveria resolver já tem uma
+via paralela em andamento, com calendário publicado** — no
+sistema de registros públicos, não no BCB:
+
+- **CNJ, Provimento n. 242, de 21 de julho de 2026** (texto
+  integral lido via `atos.cnj.jus.br` — fonte primária):
+  altera o Código Nacional de Normas da Corregedoria
+  Nacional de Justiça (Foro Extrajudicial) para dispor
+  sobre a organização da **base de dados nacional do
+  Registro de Títulos e Documentos e Civil de Pessoas
+  Jurídicas** no âmbito do SERP (Sistema Eletrônico dos
+  Registros Públicos), disciplinar o fluxo informacional
+  registral, instituir os **identificadores nacionais dos
+  atos registrais (NNP e MN-RTDPJ)** e estabelecer
+  diretrizes de publicidade, monitoramento, fiscalização e
+  governança de dados. A base fica sob responsabilidade do
+  Operador Nacional do RTDPJ (ON-RTDPJ), com a Central
+  RTDPJ Brasil como infraestrutura tecnológica operacional.
+- **ON-RTDPJ, Portaria n. 1, de 27 de novembro de 2026**
+  (publicada em 30/11/2026; IRTDPJ Brasil): oficializa a
+  disponibilização do **ambiente de produção da plataforma
+  nacional, inclusive da Central Nacional de Garantias e de
+  Direitos sobre Bens Móveis (CNG)**, com especificações
+  técnicas, manuais operacionais e calendário de adequação:
+  sistemas adaptados até **23/05/2027** (extratos
+  eletrônicos e NNP obrigatório); declaração inicial dos
+  acervos até **26/05/2027**; envio dos lotes de dados a
+  partir de **24/05/2027**, começando pelos atos de
+  01/01/2020 a 23/05/2027 e recuando em intervalos de cinco
+  anos (2015–2019, 2010–2014, 2005–2009...).
+- **Contexto (Migalhas, Emílio Guerra, 26/11/2026; também
+  Cartório Gaúcho, 26/11/2026):** a Lei 14.382/2022 deu aos
+  registros públicos a infraestrutura nacional do SERP e
+  incluiu entre seus objetivos a consulta aos gravames
+  incidentes sobre bens móveis e imóveis; a CNG deve reunir
+  indisponibilidades, ônus, gravames e constrições sobre
+  bens móveis, por indicador pessoal e por indicador real.
+  A tese do artigo — de que o registro público já é o
+  concentrador oficial dos ônus — é **opinião do autor**,
+  não fato; o que é fato é o calendário normativo acima.
+
+### 5. O que continua não verificado
+
+- **Relatório da fase 2 do Piloto Drex:** segue "em
+  construção" desde pelo menos nov/2026; quando publicado,
+  é a próxima fonte primária a ler para este tópico.
+- **Primeiro relatório semestral do BCB ao TCU** (Acórdão
+  288/2026-Plenário): **quarta busca sem registro público**
+  (rondas 15, 24, 32 e 42). A ficha-síntese do acórdão
+  confirma a determinação; nenhum envio ou publicação foi
+  encontrado.
+- **PL 3.341/2024:** sem movimentação nova encontrada; a
+  ficha oficial continua por ler — a **API de dados abertos
+  da Câmara está indisponível pela terceira vez** (rondas
+  24, 32 e 42; tentativa desta ronda: `curl` devolveu
+  HTTP 000, falha de conexão). As buscas devolvem apenas
+  material de 2024/2025. O PL 4.212/2025 também não teve
+  movimentação nova localizada (segue pendente de CFT e
+  CCJ, conforme a ronda 32).
+- **Número da PEC** (Zanatta, 03/11/2024): em branco no
+  próprio documento; segue por verificar na ficha oficial.
+- **R$ 10 bi/ano e "50×"** (Inovativos): fonte única,
+  opinião — não citar como fato (ver §2).
+- **Início exato dos testes do piloto DLT da CVM:**
+  parcialmente resolvido (ver §3) — nenhuma data publicada
+  pelo regulador; as duas datas secundárias divergem.
+- **Data exata da admissão das redes da ABToken:** sem
+  comunicado da CVM ou da ABToken localizado.
+- **Texto da IN BCB 766** (segue por ler diretamente;
+  ponteiros exatos na ronda 41: IN 766 de 27/07/2026, IN
+  767 de 30/07/2026, Manual do DICT v8.5). **Actualização
+  na sexta volta (§10.25):** conteúdo confirmado por seis
+  fontes secundárias convergentes com detalhe por seção
+  (vigências 10/08, 01/09 e 26/10/2026; prazo de 80 dias;
+  revoga a IN 752); texto primário do DOU segue por
+  localizar.
+- **Datas de 2027/2028 para o Drex** (SoftPog, setembro de
+  2026: primeira operação comercial para instituições em
+  2027, acesso público por aplicativos bancários a partir de
+  2028): **fonte única, sem documento do BCB — não
+  verificado, não citar como fato**. O próprio artigo
+  adverte que qualquer data específica deve ser tratada
+  como estimativa.
+- No real bank data, no solvency claim about any named bank
+  — per the rules.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 08/12/2026 15h37–15h39) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; frase "em execução desde setembro de 2024" **desapareceu**; sem "gravame", sem "2026", sem "lançamento", sem "segundo semestre"; notícias sem datas exibidas | BCB, lida diretamente (tarefa `browser-task:ab25fcc5-f9f6-5210-8f75-18f97521b66c`) |
+| 13 temas da fase 2; 16 consórcios participantes | Confirmados nas seções expandidas da página | BCB, lida diretamente |
+| R$ 10 bi/ano; "50×" (criptografia homomórfica) | Atribuído a "estimativa do próprio Banco Central", sem documento citado; fonte única — **não verificado** | Inovativos, lido integralmente (rastreado 08/12/2026 13:32 UTC) |
+| Desligamento da plataforma | Inovativos diz que o BCB "anunciou"; nenhuma fonte primária confirma — **exagero da fonte secundária** | Inovativos vs Vault Capital (25/11/2026) |
+| CVM Piloto DLT — admissão ABToken | Confirmada por Portal do Bitcoin (04/12), Livecoins (05/12), BitNotícias (06/12); **sem comunicado oficial com a data exata** | Várias fontes secundárias; Mundo das Fintechs |
+| CVM Piloto DLT — alcance da admissão | Automática, só requisitos; sem juízo de mérito; Res. 249 afasta manifestação sobre conformidade/viabilidade/segurança/adequação | FCM.law |
+| CVM Piloto DLT — início dos testes | CVM não divulgou data de início; 09/11 vs 05/11 são inferências secundárias | FCM.law; Mattos Filho; Livecoins |
+| CVM Piloto DLT — participantes | Itaú, Inter, Mercado Bitcoin, Parfin; CertiK desde 28/11/2026 | Mundo das Fintechs; TechCripto |
+| CNJ Provimento 242/2026 | 21/07/2026; base nacional de RTDPJ no SERP; identificadores NNP e MN-RTDPJ | CNJ, texto integral (`atos.cnj.jus.br`) |
+| ON-RTDPJ Portaria 1/2026 | 27/11/2026; CNG em produção; adaptação até 23/05/2027; lotes a partir de 24/05/2027 | IRTDPJ Brasil (30/11/2026) |
+| TCU Acórdão 288/2026 | Quarta busca sem registro público do primeiro relatório semestral do BCB | TCU, ficha-síntese |
+| PL 3.341/2024 | Sem movimentação nova; API da Câmara indisponível (3ª vez) | Buscas; `dadosabertos.camara.leg.br` (HTTP 000) |
+| Previsão de 2º sem/2026 para gravames | Veio de declarações a jornalistas em 2025, não de cronograma publicado pelo BCB | Blog do Bitcoin (12/11/2026); Topaz (out/2026: até 06/10/2026 nenhum comunicado oficial com novo cronograma) |
+
+### Leituras para o projeto (não são fatos do BCB)
+
+- **A edição silenciosa é um ruído novo, pior que a
+  contradição.** A página oficial muda sem aviso, sem
+  comunicado e sem registro de versão: de manhã dizia uma
+  coisa, à tarde diz outra. A regra do projeto — registrar
+  a contradição, não escolher um lado — estende-se agora a
+  **registrar a mudança, com os dois horários**. Uma prova
+  que cite páginas ao vivo está a citar um alvo móvel; a
+  prova tem de assentar em capturas datadas e compromissos
+  publicados, não em páginas. É por isso que cada ronda
+  registra a hora exata da leitura.
+- **A via do registro compete com a via do Drex.** A CNG
+  entra em produção com calendário publicado para concentrar
+  exatamente os gravames que a primeira entrega do Drex
+  deveria reconciliar. Se a entrega do Drex chegar, chegará
+  a uma paisagem onde o concentrador oficial já existe — e a
+  pergunta passa a ser de interoperabilidade, não de
+  construção do zero. Para o objeto de prova, "gravame
+  reconciliado" é uma afirmação verificável contra o
+  registro público, não só contra uma plataforma do BCB.
+- **Admissão não é verificação.** A precisão da FCM.law
+  sobre o piloto DLT vale para o BankProof: participar de
+  um piloto (ou ser admitido nele) é passar numa conferência
+  de requisitos, não receber um atestado de mérito. A prova
+  de passivos tem de distinguir as duas coisas com a mesma
+  clareza — "admitido/participante" nunca pode ser lido como
+  "solvente verificado". É o mesmo erro de categoria que o
+  artigo da Inovativos comete ao transformar reportagem em
+  "anúncio do BCB".
+- **O contraste Drex–CVM agudiza-se noutra direção.** O
+  piloto que existe (CVM) já admite redes, publica prazos e
+  promete relatório público; o projeto que não entrega
+  (Drex) nem sequer mantém a própria página estável ao longo
+  de um dia. E o terceiro ator — o registro público — avança
+  com calendário. O BankProof assenta em compromissos
+  publicados e verificáveis; neste momento, o melhor exemplo
+  vivo desse padrão no Brasil continua a ser o piloto DLT da
+  CVM — e agora também a CNG.
+
+### Referências desta seção
+
+- Banco Central do Brasil, página oficial do Piloto Drex
+  (`bcb.gov.br/estabilidadefinanceira/piloto-drex`) — lida
+  diretamente pelo navegador em 08/12/2026, 15h37–15h39
+  -03 (tarefa `browser-task:ab25fcc5-f9f6-5210-8f75-18f97521b66c`;
+  primeira abertura em branco, recarregamento resolveu;
+  seções da Fase 2 expandidas). Fases 1 e 2 "Encerrada";
+  relatório da fase 2 "em construção" sem link; sem
+  "gravame", "2026", "lançamento" ou "segundo semestre";
+  notícias sem datas exibidas; 13 temas e 16 consórcios.
+- Inovativos, "O Brasil tem a infraestrutura. Falta o
+  arcabouço e a tokenização pode ser o caminho para juros
+  mais baixos" — lido integralmente (rastreado em
+  08/12/2026, 13:32 UTC). R$ 10 bi atribuído a "estimativa
+  do próprio Banco Central"; criptografia homomórfica "50
+  vezes"; "o Banco Central anunciou o desligamento" (sem
+  fonte primária); mercado tokenizado acima de R$ 2,8 bi em
+  jan/2026; XDC R$ 2,68 bi (contexto, fonte única).
+- FCM.law, "Programa Piloto DLT: CVM recebe 11 propostas
+  de teste" — admissão automática e sem limite de número;
+  sem juízo de mérito; Res. 249 afasta manifestação da CVM
+  sobre conformidade, viabilidade, segurança ou adequação;
+  frente Regulatória e Normativa do GTT encerrada; "a CVM
+  não divulgou, na comunicação das 11 propostas, data de
+  início".
+- Portal do Bitcoin (04/12/2026, via Mundo das Fintechs),
+  Livecoins (05/12/2026), BitNotícias (06/12/2026, 20h00
+  UTC), "CVM admite redes de teste da ABToken para testar
+  liquidação de ativos tokenizados e operações
+  confidenciais" — admissão das duas redes (multichain e
+  Stellar; XDC e ZKsync); DvP; chave de auditoria da CVM;
+  relatórios quinzenais.
+- Mundo das Fintechs, "CVM admite redes de teste da ABToken
+  e piloto de tokenização vai à execução" — "não localizamos
+  comunicado da CVM ou da ABToken com a data exata da
+  decisão"; participantes Itaú, Inter, Mercado Bitcoin e
+  Parfin; protocolo de 06/11/2026.
+- TechCripto, "CVM admite ABToken no piloto de tokenização
+  com redes Stellar e ZKsync" — CertiK confirmou
+  participação em 28/11/2026; CVM dialogou com Ripple,
+  Stellar, Solana e B3 antes de definir as regras.
+- LetsMoney, "Redes da ABToken entram no piloto de
+  tokenização da CVM" — janela de 60 dias contada do fim do
+  prazo para propostas; distinção entre o verificável na
+  rede e o dependente de cadastro off-chain.
+- Brasil Inovador, "ABToken entra no Programa Piloto DLT da
+  CVM com testes para liquidação no mercado de capitais" —
+  admissão em dezembro de 2026; relatórios quinzenais.
+- Conselho Nacional de Justiça, **Provimento n. 242, de 21
+  de julho de 2026** — texto integral lido via
+  `atos.cnj.jus.br` (PDF): base nacional de dados do RTDPJ
+  no SERP; identificadores NNP e MN-RTDPJ; Central RTDPJ
+  Brasil; governança de dados.
+- Operador Nacional do RTDPJ, **Portaria n. 1, de 27 de
+  novembro de 2026** (IRTDPJ Brasil, 30/11/2026) —
+  ambiente de produção da plataforma nacional, inclusive a
+  CNG; adaptação até 23/05/2027; declaração inicial dos
+  acervos até 26/05/2027; lotes a partir de 24/05/2027.
+- Migalhas, Emílio Guerra (26/11/2026), "Quem garante o
+  lastro? O Registro de Títulos e Documentos" — Lei
+  14.382/2022 e SERP; CNG reúne indisponibilidades, ônus,
+  gravames e constrições sobre bens móveis; tese do autor
+  (opinião) de que o registro público é o concentrador
+  oficial dos ônus. Também em Cartório Gaúcho (26/11/2026).
+- Tribunal de Contas da União, Acórdão 288/2026-Plenário
+  (sessão 11/02/2026, TC 008.229/2024-4, relator Min.
+  Jhonathan de Jesus) — ficha-síntese; determinação de
+  relatórios semestrais; quarta busca sem registro público
+  de envio (rondas 15, 24, 32 e 42).
+- Blog do Bitcoin (12/11/2026), "Drex: o que é o real
+  digital e o que mudou em 2026" — nenhum comunicado do BCB
+  anunciando o início da fase de gravames nem novo prazo
+  oficial; a previsão de 2º sem/2026 veio de declarações a
+  jornalistas em 2025.
+- Topaz (blog, ~out/2026), "Blockchain: o que é e usos no
+  setor financeiro" — "Até 6 de outubro de 2026, o BC não
+  havia publicado comunicado oficial com o novo cronograma";
+  entrevista de Fábio Araújo (Convergência Digital, ago/2025)
+  como origem da previsão de gravames para o 2º sem/2026.
+- SoftPog (setembro de 2026), "Drex in 2026: Why Brazil's
+  Digital Currency Changed Direction" — operação comercial
+  para instituições em 2027, acesso público a partir de 2028
+  (fonte única, sem documento do BCB; o próprio artigo
+  adverte que as datas são estimativas) — **não verificado**.
+- CBDC Resources, "The State of CBDCs in 2026" — Fase 3
+  (2026) sem blockchain nem tokenização, só instituições,
+  foco em gravames; contagens de consórcios divergem do
+  documentado (14 vs 16) — usado só para o escopo.
+- Vault Capital (lido 25/11/2026), "Drex: o que é e o que
+  mudou no projeto do Banco Central" — o BCB não comentou
+  nem publicou nota sobre o desligamento da plataforma.
+- Checked, not used: PaidPiper.News (25/11/2026), "Drex
+  Wholesale CBDC Pilot Status Update 2026" — afirma que o
+  relatório da fase 2 estava "previsto para o início de
+  2026" (desatualizado, sem corroboração); CoinStats
+  (20/03/2026), painel com Bruno Grossi (Inter) sobre
+  privacidade — confirma a leitura das rondas anteriores,
+  sem fato novo; Tecflow (19/08/2025) e profrodrigovic.com.br
+  — reciclagem já documentada, sem fato novo; busca da API
+  da Câmara (`dadosabertos.camara.leg.br`) — terceira falha
+  consecutiva (HTTP 000).
+
+## 10.23 Sexta volta SGS (dez/2026): nenhum mês novo; a identidade da base de outubro não é exacta — correcção ao §10.11; a data de 28/12 confirmada pelo próprio BCB
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas diretamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados`) em
+08/12/2026. Log completo:
+`docs/research/2026-12-08-round-50.md`. Esta ronda abre a
+**sexta volta** da fila original (a quinta volta esgotou-se
+na ronda 49).
+
+### Nenhum mês novo — e nenhuma revisão
+
+A última observação continua sendo **outubro de 2026** em
+todas as séries verificadas: fim de período (27791 M1,
+27810 M2, 27813 M3, 27815 M4, 1788 base restrita, 7534 K)
+e médias nos dias úteis (27788 M1, 1785 base, 27786 PMPP,
+27787 DV, 1783 circulação, 1784 reservas). Os valores de
+outubro são **idênticos** aos das rondas 02, 13, 22, 30 e
+40 — nenhuma revisão desde a nota de imprensa de
+27/11/2026. Fim de período, out/2026 (sem alteração): base
+438.019.276; M1 650.687.929; M2 7.910.949.081; M3
+14.266.116.876; M4 16.173.898.265; K 1,47 (R$ mil, exceto
+K). A série M1 com ajuste sazonal (SGS 27841) continua um
+mês atrás das demais: última observação setembro de 2026
+(R$ 650.724.890 mil), sem avanço desde a ronda 13.
+
+### Correcção: a identidade da base de outubro de 2026 tem +R$ 1 mil
+
+Verificação exacta (R$ mil) das médias de outubro de 2026:
+
+- Papel-moeda em circulação 382.353.711 + reservas
+  bancárias 53.194.581 = **435.548.292**, contra base média
+  **435.548.291** — diferença de **+1 (R$ 1 mil)**.
+- A identidade do M1 é exacta em outubro: PMPP 336.231.701
+  + DV 301.996.813 = 638.228.514 = M1 média.
+
+O §10.11 afirmou que ambas as consistências de outubro
+eram "exatas a R$ 1 mil de arredondamento" — **corrigido**:
+só a do M1 o é; a da base desvia-se de R$ 1 mil. A
+correcção está assinalada no próprio §10.11. A ronda 13
+trabalhou com os valores arredondados a R$ 10 milhões
+(382,35 + 53,19 = 435,54), nível em que o desvio é
+invisível; só a soma exacta o revela.
+
+### Re-verificação completa de maio–outubro de 2026
+
+Todos os coeficientes publicados de mai–out/2026 foram
+recalculados a partir das médias exactas (R$ mil) e
+arredondam para os valores do SGS (7530–7534), sem
+excepção — 30 acertos em 30:
+
+| Mês | C | D | R1 | R2 | K (identidade = razão directa) |
+|---|---|---|---|---|---|
+| Mai | 0,5190 → 0,52 | 0,4810 → 0,48 | 0,1468 → 0,15 | 0,1676 → 0,17 | 1,4919 |
+| Jun | 0,5214 → 0,52 | 0,4786 → 0,48 | 0,1433 → 0,14 | 0,1691 → 0,17 | 1,4906 |
+| Jul | 0,5252 → 0,53 | 0,4748 → 0,47 | 0,1477 → 0,15 | 0,1679 → 0,17 | 1,4813 |
+| Ago | 0,5245 → 0,52 | 0,4755 → 0,48 | 0,1504 → 0,15 | 0,1717 → 0,17 | 1,4757 |
+| Set | 0,5254 → 0,53 | 0,4746 → 0,47 | 0,1496 → 0,15 | 0,1747 → 0,17 | 1,4721 |
+| Out | 0,5268 → 0,53 | 0,4732 → 0,47 | 0,1527 → 0,15 | 0,1761 → 0,18 | 1,4653 |
+
+Somadas às rondas 13, 22, 30 e 40, a reconstrução cobre
+agora **dez meses consecutivos (jan–out/2026), 50 acertos
+a duas casas**, com a identidade K exacta a quatro casas
+em todos os meses.
+
+Balanço das discrepâncias de R$ 1 mil no conjunto de dez
+meses (2 identidades × 10 meses = 20 verificações): ago/2026
+M1 −1 e base +1 (ronda 22); jun/2026 M1 −1 (ronda 30);
+abr/2026 base +1 (ronda 40); **out/2026 base +1 (esta
+ronda)**. São 5 resultados em 20 que se desviam de
+exactamente R$ 1 mil, 15 exactos — nenhum desvio maior que
+R$ 1 mil em dez meses. Leitura: ruído de arredondamento na
+publicação (os componentes são arredondados
+independentemente antes de somar), não erro de fórmula. A
+reconstrução continua válida, com a ressalva agora
+quantificada: cerca de 1 em cada 4 identidades mensais
+desvia-se de R$ 1 mil.
+
+### A deriva do R2, maio–outubro de 2026
+
+Valores exactos de R2 (reservas / DV): mai 0,1676; jun
+0,1691; jul 0,1679; ago 0,1717; set 0,1747; out 0,1761.
+As reservas subiram de R$ 51,1 bi para R$ 53,2 bi no
+período enquanto os depósitos à vista caíram de R$ 304,8 bi
+para R$ 302,0 bi — a subida do R2 vem dos dois lados. A
+leitura de 0,18 em outubro já estava no §10.11; o novo é
+a série de seis meses, que mostra uma **deriva gradual**,
+não um degrau — ao contrário da quebra de regime de abril
+(0,26 → 0,17), que foi um degrau num só mês. A deriva é
+coerente com a descida do K no mesmo período (1,49 →
+1,47): mais reservas por depósito, menos multiplicação.
+Nada disto altera a decomposição; regista-se como série
+de referência para a próxima volta.
+
+### A data da próxima divulgação, confirmada pelo próprio BCB
+
+A página oficial **Banco Central do Brasil, "Statistics
+release schedule"** (`bcb.gov.br/en/statistics/
+pressreleasesschedule`, rastreada em 06/12/2026) lista:
+"Monetary and credit statistics — 2026 — Reference
+November 2026 — **event 12/28 - 03:30**". É a **primeira
+confirmação da data de 28/12/2026 pela fonte primária** —
+resolve o item em aberto das rondas 22, 30 e 40, em que
+três calendários secundários (MQL5, TradingEconomics,
+svmuu) diziam 28/12 e um quarto (for-ex.news) dizia não
+haver agendamento. O dissenso fica agora superado pelo
+próprio BCB. A mesma página lista a referência dezembro de
+2026 para **28/01/2027** (event 01/28 - 03:30). O horário
+"03:30" é registado tal como listado; o fuso não foi
+estabelecido a partir do excerto e **não** foi reconciliado
+com as 11:30 UTC dos calendários secundários — fica como
+pergunta em aberto, sem efeito sobre a data. A ronda do
+fim de dezembro actualiza o §10.8 com os valores de
+novembro.
+
+### A divergência do TradingEconomics, re-checada e inalterada
+
+Re-checagem (páginas TE "Brazil Money Supply M1/M2/M3",
+rastreadas em 07/12/2026): out/2026 R$ 653.296 mi;
+set/2026 R$ 654.222 mi — inalterados desde as rondas 13,
+22, 30 e 40. Hiatos exactos face ao SGS 27791 mantêm-se:
+**out +R$ 2.608.071 mil; set +R$ 2.607.579 mil**. O M0, o
+M2 e o M3 do TE continuam a coincidir exactamente com o
+SGS; só o M1 diverge. A divergência persiste há pelo menos
+quatro rondas sem qualquer movimento — um erro estável,
+não um erro em correcção.
+
+### Leituras para o projeto
+
+- A correcção de outubro é o segundo aviso do mesmo tipo
+  em duas rondas seguidas de que verificar a duas casas
+  decimais não basta: os coeficientes arredondam bem, mas
+  as identidades de soma só se testam com os valores
+  exactos. A regra "soma exacta a R$ 1 mil" passa a
+  significar soma dos valores exactos, não dos valores
+  arredondados a biliões — e o §10.11 fica corrigido nesse
+  sentido.
+- A confirmação da data pelo próprio BCB fecha a última
+  divergência de calendário do projecto neste tema: a
+  próxima volta SGS tem data e hora oficiais, não
+  inferidas. Se a divulgação de 28/12 atrasar, isso mesmo
+  será o facto da ronda.
+- Dez meses, 50 acertos, 5 desvios de R$ 1 mil: a
+  decomposição C/D/R1/R2 é a referência metodológica mais
+  testada do documento — sólida o suficiente para citar
+  como referência no desafio formal, com a ressalva
+  quantificada de que 1 em cada 4 identidades mensais
+  desvia-se de R$ 1 mil por arredondamento.
+
+### Referências desta seção
+
+- Banco Central do Brasil, SGS — séries 27791, 27810, 27813,
+  27815, 1788, 7534, 27788, 1785, 27786, 27787, 1783, 1784,
+  7530–7534 (consultadas via API em 08/12/2026; última
+  observação 01/10/2026, sem revisão); série 27841 (M1 com
+  ajuste sazonal, última observação 01/09/2026).
+- Banco Central do Brasil, "Statistics release schedule"
+  (bcb.gov.br/en/statistics/pressreleasesschedule, rastreio
+  de 06/12/2026): "Monetary and credit statistics — 2026 —
+  Reference November 2026 — event 12/28 - 03:30"; "2027 —
+  Reference December 2026 — event 01/28 - 03:30".
+- TradingEconomics, "Brazil Money Supply M1/M2/M3" (páginas
+  rastreadas em 07/12/2026): out/2026 R$ 653.296 mi;
+  set/2026 R$ 654.222 mi (fonte secundária; diverge do SGS
+  só no M1 — ver acima).
+
+## 10.24 Sexta volta MED/SPI (dez/2026): nenhum mês novo — mas a série mensal foi revisada em 56 dos 58 meses; a comunicação de 01/02/2027 ganha âncora normativa (Res. BCB 587); IN 746 e Res. 597 confirmadas por fontes secundárias convergentes
+
+Fonte primária: Banco Central do Brasil, séries de dados
+abertos (Olinda), coletadas diretamente da API do BCB em
+09/12/2026 ~00:40 -03 — `EstatisticasFraudesPix` (58 meses,
+jan/2022–out/2026), `PixDisponibilidadeSPI` (69 meses,
+fev/2021–out/2026), `PixInterrupcaoSPI` e
+`PixLiquidadosAtual` (série diária, 03/11/2020–07/12/2026,
+2.226 dias). Log completo:
+`docs/research/2026-12-09-round-51.md`. Arquivos brutos em
+`hidden_files/` (goal workspace).
+
+### Nenhum mês novo — e a série mensal mexeu
+
+A última observação continua a ser **outubro de 2026**; os
+dados de novembro de 2026 só são esperados para o fim de
+dezembro (nota de imprensa a 28/12/2026, confirmada pelo
+próprio BCB — ver §10.23). O que mudou, desta vez, foi a
+própria série mensal: comparada campo a campo com a coleta
+da ronda 41 (08/12/2026), há **141 campos revistos em 56 dos
+58 meses** — a primeira revisão da série mensal desde a
+ronda 14, e a maior já detectada. Só out/2022 e mai/2023
+ficaram intactos.
+
+A revisão tem dois blocos distintos:
+
+- **Marcações de fraude (o grosso: 111 dos 141 campos).**
+  As contagens de usuários e de chaves com marcações de
+  fraude foram revistas **para baixo em quase toda a série**:
+  55 meses em usuários (total −7.419) e 56 meses em chaves
+  (total −8.852). As maiores revisões concentram-se em
+  meados de 2024 e no início de 2025: usuários jun/2024
+  −591, mai/2025 −571, nov/2024 −539; chaves nov/2024 −894,
+  dez/2024 −811, jun/2024 −782. Nos meses recentes a revisão
+  é pequena (out/2026: usuários −22, chaves −18), mas existe
+  — o que significa que nenhum valor de marcações citado
+  antes desta ronda deve ser lido como definitivo.
+- **Contestações de 2026 (30 campos, só em jan–out/2026).**
+  Contestados revistos em jan, fev, jul, ago, set e out/2026
+  (−1 a −4 casos por mês); aceitas em ago (−1), set (−1) e
+  out (+5); rejeitadas em jan, fev, jul, set e out. Os
+  valores em reais mexeram apenas em ago–out/2026: o valor
+  aceito de out/2026 subiu **R$ 24.324,64** (R$ 775.727.322,94
+  → R$ 775.751.647,58) e o de set/2026 subiu R$ 13.600,00;
+  o de ago/2026 caiu R$ 1.280,00. Direcção global da
+  revisão: 133 campos para baixo, 8 para cima.
+
+Valores de **outubro de 2026 (revistos)**: 4.072.787 Pix
+contestados; 350.170 contestações aceitas (8,6%); 3.722.617
+rejeitadas; R$ 775.751.647,58 aceitos como fraude; 97.190
+usuários e 100.305 chaves com marcações de fraude;
+`PercentualdeDevolucao` 11,38% (campo não revisto).
+
+Totais de **jan–out/2026 (revistos)**: 31.665.295 contestados
+(eram 31.665.306, −11); 2.876.401 aceitas (+3); 28.788.901
+rejeitadas (−14); R$ 6.488.463.091,11 aceitos (+R$ 36.644,64);
+R$ 0,86 bi devolvidos (inalterado a duas casas); taxa de
+rejeição **90,92%**; valor médio por contestação aceita
+**R$ 2.256** (inalterado). Os valores arredondados da tabela
+do §10.9 não mudam; os totais exactos e os três trios de
+marcações citados no §10.9 foram **corrigidos nesta ronda**
+(ver as notas de revisão no §10.9).
+
+As identidades contabilísticas **sobrevivem à revisão**:
+"contestados = aceitos + rejeitados" continua exacta em 55
+dos 58 meses, com as mesmas três excepções de sempre —
+fev/2026 (−1), abr/2026 (−4) e mai/2026 (−2) — e a soma dos
+componentes do valor aceito (devolvido integral + parcial +
+residual + saldo insuficiente + conta encerrada + motivos
+diversos) continua exacta ao cêntimo nos 58 meses. A janela
+jan/2022–abr/2026 do O Povo+ também não muda: **R$ 24,49 bi**
+aceitos e **9,01%** devolvidos (R$ 2,21 bi).
+
+### O SPI: nada novo — e a revisão diária estabilizou
+
+- Série diária (`PixLiquidadosAtual`): continua a terminar
+  em **07/12/2026** (292.318.058 Pix; R$ 187.595.221,40;
+  média R$ 641,75) — o dia 08/12 ainda não foi publicado
+  nesta coleta, feita às 00:40. Comparação dos 2.226 dias
+  com a coleta da ronda 41: **zero diferenças**. A revisão
+  de 06/12/2026 detectada na quinta volta (+34.520
+  transações; +R$ 11,99 mi) mantém-se estável — foi uma
+  revisão única, não o início de uma deriva diária.
+- Disponibilidade (`PixDisponibilidadeSPI`): 69 meses,
+  idêntica; continua a terminar em out/2026 (**99,99176%**).
+- Interrupções (`PixInterrupcaoSPI`): continua só o evento
+  de **22/08/2026, 23h44–23h55, 10m55s**, mais a linha
+  TOTAL. Nenhuma interrupção nova.
+- Totais mensais re-verificados (soma directa da série
+  diária): nov/2026, 7.278.057.906 Pix, R$ 3.263,35 bi;
+  jan–nov/2026, 76,30 bi; parcial de dezembro (01–07/12):
+  1.987.036.883 Pix, R$ 907,31 bi — todos idênticos aos da
+  ronda 41.
+
+### Checagem cruzada: os "31,7 milhões / 91% negados" conferem
+
+- **ecarts.com.br (05/12/2026)**, "Devolução do Pix Dobra
+  em 2026, Mas 91% dos Pedidos São Negados": 31,7 milhões de
+  pedidos MED em jan–out/2026 contra 15 milhões no mesmo
+  período de 2025. Soma directa da série revista: **31.665.295**
+  contra 14.957.077 — **2,12×** (o artigo diz "mais que o
+  dobro"); taxa de rejeição **90,92%** ("91%"). Verificado
+  contra a fonte primária. O número exacto que o próprio
+  ecarts cita (31.665.351) está agora 56 casos acima da
+  coleta actual — compilações secundárias herdam o retrato
+  do dia em que foram feitas, e a revisão da série alarga a
+  distância com o tempo.
+- **lexlegal.com.br (07/12/2026)**: os mesmos 31,7 milhões
+  contra 15 milhões, "um aumento de 111%" — 2,117× medido
+  acima; verificado.
+- **SAVIS Group (03/12/2026, actualizado 04/12/2026)**,
+  "Pix MED 2.0, ten months on": balanço dos dez meses do MED
+  2.0 — **154 milhões de usuários Pix em outubro de 2026,
+  cerca de 89% dos adultos** (fonte secundária; não verificado
+  contra fonte primária — o REF 2023–2025 registava 148
+  milhões, ~86% dos adultos, em 2025); grafos de transacção
+  mais profundos em produção desde **11/05/2026**; agenda
+  2026–2027: critérios para suspeita fundada de fraude,
+  alertas de fraude e um indicador de probabilidade de fraude
+  por aprendizagem automática. O artigo cita ainda o
+  levantamento do O Povo+ (R$ 2,2 bi devolvidos contra pelo
+  menos R$ 24,5 bi perdidos, jan/2022–abr/2026) — os valores
+  directos desta ronda (R$ 2,21 bi / R$ 24,49 bi) continuam
+  a 0,1% desses números.
+
+### 01/02/2027 ganha âncora normativa — e um subgrupo com prazo
+
+A comunicação sobre marcações de suspeita de fraude prevista
+para **01/02/2027** (item em aberto desde a ronda 31) ganhou
+nesta ronda a sua âncora normativa: segundo o Trio
+(blog, dez/2026), tanto a **cobrança híbrida** (boleto com QR
+Code do Pix) como o **aviso obrigatório ao cliente marcado
+por suspeita de fraude** constam da **Resolução BCB nº 587,
+de 18/09/2026**, com vigência em 01/02/2027. A data é
+corroborada por duas fontes secundárias independentes —
+ecarts (29/11/2026), que lista as quatro regras com vigência
+definida, e Gazeta Mercantil (26/11/2026), que cobre a 29ª
+Reunião Plenária do Fórum Pix. A mesma apresentação do Fórum
+cria um **subgrupo de trabalho** para propor critérios
+objectivos mínimos para marcar e cancelar marcações,
+comunicação activa com o cliente e um relatório da marcação
+no Registrato, com proposta final prevista para
+**31/01/2027**. Registo honesto: a atribuição à Res. 587 vem
+de uma única fonte secundária (Trio); o texto primário da
+resolução continua por ler directamente — o item passa de
+"data sem norma identificada" a "norma identificada por
+fonte secundária; texto primário pendente".
+
+O calendário de 2027 fica assim, com o que já tem norma e o
+que é só agenda (fontes secundárias convergentes — Trio,
+ecarts 29/11/2026, Gazeta Mercantil, Portal do Comércio,
+blog Plano na Web):
+
+| Data | Medida | Situação |
+|---|---|---|
+| 01/02/2027 | Cobrança híbrida (boleto + QR Code Pix) | norma (Res. BCB 587) |
+| 01/02/2027 | Aviso ao cliente marcado por suspeita de fraude | norma (Res. BCB 587, a confirmar no texto primário) |
+| 01/03/2027 | Melhorias de contestação do MED + comprovantes só transacionais | norma (Manual v7.4, IN BCB 774) |
+| 01/07/2027 | Pix Automático a partir de conta-salário | norma (Res. BCB 587) |
+| 01/07/2027 | Crédito oferecido na hora de pagar um Pix | norma (a confirmar no texto primário) |
+| ao longo de 2027 | Indicador de probabilidade de fraude (ML, em tempo real) | agenda, sem data |
+| 2º sem/2027 | Mascaramento de mensagens ofensivas no campo de descrição | agenda |
+| 2º sem/2027 | Melhorias no bloqueio cautelar | agenda |
+| sem data | Devolução de Pix enviado por engano | agenda, em estudo |
+
+As regras de **01/03/2027** foram re-confirmadas por três
+fontes secundárias independentes desde a ronda 41 (NC News,
+06/12/2026; blog Plano na Web; paranashop, 06/12/2026): a
+contestação passa a ter triagem guiada, com tipo de golpe
+identificado, contexto e anexos; os comprovantes ficam
+limitados à finalidade transacional. O prazo de 80 dias para
+contestar e o de até 11 dias para a instituição responder
+permanecem.
+
+### IN BCB 746 e Resolução BCB 597 — confirmadas por fontes secundárias convergentes
+
+Item em aberto desde a ronda 41 ("por confirmar na fonte
+primária"): a **IN BCB nº 746, de 16/06/2026** (publicada em
+17/06/2026, em vigor desde **01/10/2026**) é agora confirmada
+por quatro fontes secundárias convergentes (blog do Nubank;
+Renova Invest; GoRedirect; CL3): o pagador pode pedir aumento
+ou redução do limite diário do **Pix Automático** e cadastrar
+recebedores com limites diários próprios (o aumento fica a
+critério do banco); a mesma IN **extinguiu o tecto de R$ 500
+por transacção do Pix por aproximação**, que passou a seguir
+os limites gerais do Pix definidos pelo cliente. A
+**Resolução BCB nº 597, em vigor desde 02/10/2026**, que
+obriga as instituições a monitorizar e agir contra
+recebedores que enviem instruções de pagamento indevidas ou
+pedidos de autorização em excesso (o "spam de cobrança"), é
+confirmada por duas fontes secundárias (CL3; fiibrasil). Os
+textos primários das duas normas continuam por ler
+directamente — o item passa de "não confirmado" a
+"confirmado por fontes secundárias convergentes; texto
+primário pendente".
+
+### Leituras para o projeto
+
+- **A série mensal também é um retrato vivo — e a revisão
+  desta ronda é a maior de sempre.** A ronda 14 já tinha
+  detectado uma revisão mensal pequena (−4 contestações);
+  esta revisou 141 campos, incluindo valores em reais de
+  três meses de 2026. A lição da ronda 41 (a série diária
+  mexe) estende-se à mensal: quem espelhar o MED num painel
+  tem de re-buscar a série inteira, não de acrescentar o mês
+  novo — e tem de registar a data da coleta junto a cada
+  número, porque o mesmo mês tem valores diferentes em
+  coletas diferentes.
+- **As marcações são o campo mais instável da série.** 111
+  dos 141 campos revistos são contagens de usuários e chaves
+  marcadas, quase sempre para baixo, com as maiores revisões
+  em 2024–2025. Uma prova que referencie marcações de fraude
+  (por exemplo, para excluir chaves marcadas de um conjunto
+  de prova) deve tratar a contagem como uma estimativa com
+  tolerância de centenas de casos, não como um inventário
+  exacto.
+- **A revisão não tocou nas identidades.** Contestados =
+  aceitos + rejeitados e a soma dos componentes do valor
+  aceito continuam exactas sob os valores revistos. A
+  revisão foi de contagem e de classificação, não de
+  estrutura — o que reforça a leitura do §10.18 de que a
+  identidade contabilística do MED é um invariante sólido
+  para o desafio formal.
+- **2027 traz o primeiro escore de fraude do regulador.**
+  O indicador de probabilidade de fraude (ML, em tempo real,
+  partilhado com bancos e instituições) é a peça da agenda
+  2027 com mais implicações para o BankProof: se o BCB
+  passar a publicar um escore por transacção, a camada de
+  disputa da prova pode referenciá-lo como evidência
+  estruturada — mas um escore proprietário, sem
+  reprodutibilidade pública, não pode entrar numa prova
+  verificável por terceiros. Acompanhar o desenho do
+  indicador (o que é publicado, o que fica interno) é tarefa
+  das próximas voltas.
+- **A comunicação de 01/02/2027 cria um direito de
+  saber.** Quando o cliente passar a ser avisado de que foi
+  marcado por suspeita de fraude, a marcação deixa de ser
+  um facto interno dos bancos e passa a ser um facto
+  comunicável ao titular — com prazo (proposta final do
+  subgrupo a 31/01/2027) e registo no Registrato. Uma prova
+  de passivos que exclua contas marcadas terá de dizer como
+  trata um facto que o próprio titular pode contestar.
+
+### Referências desta seção
+
+- Banco Central do Brasil, Olinda — `EstatisticasFraudesPix`
+  (58 meses, coleta direta em 09/12/2026);
+  `PixDisponibilidadeSPI` (69 meses) e `PixInterrupcaoSPI`
+  (serviço SPI); `PixLiquidadosAtual` (série diária,
+  03/11/2020–07/12/2026, 2.226 dias).
+- Banco Central do Brasil (2026), *Relatório de Gestão do
+  Pix 2023–2025* (ago/2026) — 148 milhões de indivíduos,
+  ~86% dos adultos, em 2025.
+- Banco Central do Brasil, Resolução nº 587, de 18/09/2026
+  (Pix Automático em contas-salário; cobrança híbrida e aviso
+  ao cliente marcado a partir de 01/02/2027 — atribuição
+  segundo fonte secundária, texto primário por ler).
+- Banco Central do Brasil, Instrução Normativa nº 746, de
+  16/06/2026 (Pix Automático: limites diários; fim do teto
+  de R$ 500 do Pix por aproximação — confirmada por fontes
+  secundárias convergentes, texto primário por ler).
+- Banco Central do Brasil, Resolução nº 597 (em vigor desde
+  02/10/2026; monitorização de recebedores — confirmada por
+  fontes secundárias convergentes, texto primário por ler).
+- Banco Central do Brasil (set/2026), *Manual de Requisitos
+  Mínimos para a Experiência do Usuário do Pix*, versão 7.4
+  (vigência 01/03/2027); Instrução Normativa BCB nº 774/2026.
+- SAVIS Group (03/12/2026, actualizado 04/12/2026), "Pix
+  MED 2.0, ten months on" (savis-group.com).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados"; ecarts.com.br
+  (29/11/2026), "Pix em 2027: Banco Central Vai Ocultar
+  Mensagens e Detectar Fraudes".
+- lexlegal.com.br (07/12/2026), "Golpes do Pix: pedidos de
+  devolução dobram, mas quando o banco deve indenizar?".
+- Trio (blog, dez/2026), "Novas regras do Pix em 2027"
+  (trio.com.br).
+- Gazeta Mercantil (26/11/2026), "Pix 2027 terá novas
+  ferramentas contra golpes e mensagens ofensivas".
+- NC News (06/12/2026), "Pix terá novas regras de segurança
+  e devolução em 2027"; NC News (07/12/2026), "Pedidos de
+  devolução do Pix mais que dobram em 2026".
+- blog Plano na Web, "Pix em 2027: novas regras, segurança
+  e o que muda para você"; paranashop.com.br (06/12/2026),
+  "Pix terá novas regras em 2027; veja o que muda".
+- blog do Nubank, "Pix: tudo sobre o meio de pagamentos
+  instantâneos"; Renova Invest, "Pix por aproximação sem
+  teto de R$ 500"; GoRedirect, "Pix Automático: limite
+  editável por recebedor"; CL3, "Pix Automático para empresa:
+  como funciona em 2026".
+
+### O que continua por verificar
+
+- Texto directo da **IN BCB 766** (segue por ler
+  directamente; ponteiros: IN 766 de 27/07/2026, IN 767 de
+  30/07/2026, Manual do DICT v8.5 §§10.1, 20.1.1, 20.1.5,
+  20.1.9, 20.2).
+- Textos primários da **Res. BCB 587** (atribuição da
+  cobrança híbrida e do aviso de 01/02/2027), da **Res. BCB
+  597**, da **IN BCB 746**, da **Res. BCB 501/2025**, da
+  **Res. BCB 546/2026** e da **Res. BCB 559/2026** (art. 41-D,
+  §1º).
+- Dados de **nov/2026** do MED e da disponibilidade do SPI:
+  aguardar a divulgação do fim de dezembro de 2026 (nota de
+  imprensa esperada **28/12/2026**).
+- Causa do evento de indisponibilidade do SPI de outubro de
+  2025 (~25 min): não verificável pelo endpoint de eventos
+  (só retém 3 meses) nem pelo Relatório Anual do SPI 2025.
+- O desenho do **indicador de probabilidade de fraude**
+  (2027): o que o BCB publica vs. o que fica interno — se
+  for um escore proprietário sem reprodutibilidade pública,
+  não pode entrar numa prova verificável por terceiros.
+- No real bank data, no solvency claim about any named bank —
+  per the rules.
+
+## 10.25 Sexta volta Drex (dez/2026): a página oficial segue imóvel; o desligamento de novembro de 2025 ganha datas e vozes — 04/11, 10/11 e 12/11; a retomada só em 2027; a ABToken comunica a execução do piloto DLT
+
+**Resultado em resumo:** a página oficial do Piloto Drex
+foi re-verificada ao vivo nesta ronda (09/12/2026,
+01h37–01h40 -03) e está **imóvel desde a leitura de
+08/12/2026, 15h37**: fases 1 e 2 "Encerrada", relatório da
+fase 2 "em construção" sem link, sem "gravame", sem "2026",
+sem "2025", sem "lançamento" e sem "segundo semestre"; a
+única divergência é a contagem da seção "Notas à imprensa"
+(3 itens na ronda 42, 2 itens agora — registada, não
+resolvida). O avanço da ronda está fora da página: o
+desligamento de novembro de 2025 **ganha cronologia
+datada** — o BCB comunicou a decisão aos consórcios do
+piloto em **04/11/2025** (InfoMoney), a plataforma foi
+desligada na segunda-feira **10/11/2025** (InvestNews) e o
+presidente Gabriel Galípolo afirmou em **12/11/2025** que
+a tecnologia estudada "não se revelou viável" (CNN Brasil),
+tudo via Central do Varejo (09/10/2026), lido
+integralmente. A retomada do piloto só é esperada para
+**2027**, segundo fontes de mercado ouvidas pelo Valor
+Econômico (Let's Money, 31/08/2026; Silverbullet,
+02/12/2026) — expectativa de mercado, não documento do
+BCB; o piloto reuniu **55 participantes** desde 2023 e 13
+casos de uso. Na adjacência, o piloto DLT da CVM entra em
+execução e a **própria ABToken comunica** o início da fase
+operacional (Brasil Inovador) — o comunicado da associação,
+não localizado na ronda 42, existe agora; a janela de
+testes é de 60 dias, prorrogável por 30. A **IN BCB 766**
+tem o conteúdo confirmado por seis fontes secundárias
+convergentes com detalhe por seção (vigências 10/08, 01/09
+e 26/10/2026; prazo de 80 dias; revoga a IN 752); o texto
+primário do DOU segue por localizar. Nada de novo sobre o
+primeiro relatório semestral ao TCU (quinta busca sem
+registo público) nem sobre o PL 3.341/2024 (API da Câmara
+indisponível pela quarta vez).
+
+### 1. A página oficial, re-verificada ao vivo — imóvel desde 08/12, com uma divergência de contagem
+
+A página `bcb.gov.br/estabilidadefinanceira/piloto-drex`
+foi lida diretamente pelo navegador em 09/12/2026,
+01h37–01h40 -03 (tarefa do navegador
+`browser-task:cf6b96a5-1d6c-506a-a7c2-7ede02d93811`:
+primeira abertura em branco, como nas rondas 32 e 42;
+cookies rejeitados e um único recarregamento renderizou o
+corpo por completo; sem login, sem alteração).
+
+- **Fases:** os títulos exatos continuam "Fase 2
+  (Encerrada)" e "Fase 1 (Encerrada)". Texto de abertura:
+  "O Piloto Drex é a fase de testes para operações com a
+  moeda digital brasileira, o Drex, anteriormente chamado
+  de Real Digital."
+- **Relatório da fase 2:** continua "Relatório do Piloto
+  Drex fase 2 (em construção)", sem link — o título é um
+  cabeçalho sem link aninhado. O relatório da fase 1 tem
+  link de download (o título é clicável).
+- **Termos buscados:** "gravame", "gravames", "2026",
+  "2025", "lançamento", "segundo semestre" e "setembro"
+  ausentes; "execução" ocorre uma só vez, no parágrafo do
+  CEG. Verificado também: **"2027" ausente** e **"Fase 3"
+  ausente**. O único ano no texto visível é "2023", no
+  título de uma nota à imprensa.
+- **Notícias:** os mesmos 4 itens, sem datas exibidas.
+- **Notas à imprensa: divergência de contagem.** A ronda
+  42 registou 3 itens; esta leitura lista **2 itens**, sem
+  datas exibidas: "BC publica regulamento do projeto-piloto
+  do Real Digital" e "Banco Central divulga diretrizes
+  atualizadas do Projeto-Piloto do Real Digital – 2023".
+  Fica registado como divergência entre leituras, não como
+  facto resolvido — pode ser nova edição silenciosa, ou
+  contagem diferente na ronda anterior.
+- **Conteúdo das seções expandidas da Fase 2:** os 13
+  temas continuam os mesmos, agora com a atribuição por
+  consórcio registada ("Cessão de recebível: ABC e Inter";
+  "Crédito colateralizado em CDB: BB, Bradesco e Itaú";
+  "Crédito colateralizado em títulos públicos: ABBC, ABC e
+  MB"; "Trade Finance: Inter"; "Otimização do mercado de
+  câmbio: XP-Visa e NuBank"; "Piscina de liquidez para
+  títulos públicos: ABC, Inter e MB"; "CCB: ABBC";
+  "Debêntures: B3, BTG e Santander"; "Agronegócio: TecBan
+  e XP-Visa"; "CBIO: Santander"; "Automóveis: B3, BV e
+  Santander"; "Imóveis: BB, Caixa e SFCoop"; "Ativos em
+  redes públicas: MB") e a escolha feita pelo CEG "a partir
+  de 42 propostas recebidas". Nota da página: os temas 8 e
+  9 (debêntures e agronegócio) foram selecionados pela CVM
+  em parceria com o BC no âmbito do Piloto Drex. Os
+  participantes continuam dezesseis consórcios ou empresas:
+  ABBC, ABC, B3, BB, Bradesco, BTG, BV, Caixa, Inter, Itaú,
+  MB, Nubank, Santander, SFCoop, TecBan e XP-Visa.
+- **Novidades: nenhuma.** Sem nova seção, banner, nova
+  fase, novo cronograma ou data de 2027. As demais seções
+  são as já conhecidas ("Participantes", "Inscrições
+  encerradas", "Regulamentação", CEG, "Fale conosco",
+  "Coletiva de Imprensa", "Workshop").
+
+### 2. O desligamento ganha cronologia — 04/11, 10/11 e 12/11/2025
+
+O artigo "Drex: o que é e em que fase está o real digital
+do BC" (Central do Varejo, publicado 09/10/2026, lido
+integralmente nesta ronda) é a primeira fonte secundária
+nesta fila a datar o desligamento dia a dia, com o veículo
+de origem de cada facto:
+
+- **04/11/2025:** o BCB comunicou aos consórcios do
+  piloto a decisão de desligar a plataforma (InfoMoney).
+  A data coincide com a da reportagem do Finsiders Brasil
+  já registada na §10.10 — a comunicação aos participantes
+  e a notícia saíram no mesmo dia.
+- **10/11/2025 (segunda-feira):** aposentadoria da
+  tecnologia a partir desta data (InvestNews). Confirma a
+  data já registada na §10.10.
+- **12/11/2025:** o presidente do BCB, Gabriel Galípolo,
+  afirmou que a tecnologia estudada se mostrou inviável
+  (CNN Brasil); a reportagem regista que o BCB seguirá com
+  uma infraestrutura para transações seguras com ativos
+  digitais, sem data para a substituta. Data a
+  reportagem da CNN — a §10.10 registava a declaração sem
+  data (WB3News).
+- **Motivo:** segundo o InvestNews, o BCB ainda não
+  resolveu as questões de privacidade e segurança; a Folha
+  de S.Paulo, citada pelo Olhar Digital, relatou que os
+  testes deixaram sem solução o equilíbrio entre
+  privacidade e integração dos serviços.
+- **Leituras contraditórias sobre o fim:** segundo fontes
+  ouvidas pelo InfoMoney, o projeto segue ativo e o BCB
+  dará início a uma terceira fase; o Valor Investe chegou
+  a noticiar o fim do projeto, enquanto a Folha de S.Paulo
+  descreveu uma reestruturação (Olhar Digital). As três
+  versões ficam registadas; nenhuma é facto do BCB.
+- **Febraban** (via Portal Infodot): o desligamento
+  demonstra compromisso do BCB com a segurança e a
+  estabilidade da infraestrutura futura.
+
+**O que isto corrige:** a §10.10 dizia que "o BCB não
+comentou nem publicou nota" sobre o desligamento. Isso
+continua verdadeiro no sentido estrito — não há nota
+pública do BCB — mas está agora incompleto: houve
+comunicação aos consórcios em 04/11/2025 e declaração do
+presidente em 12/11/2025. As duas linhas de nov/2025 da
+tabela da §10.10 foram corrigidas com as datas e as
+fontes. A distinção "nota pública" vs "comunicação aos
+participantes" vs "declaração à imprensa" passa a ser
+explícita na tabela.
+
+### 3. A retomada em 2027 e os 55 participantes — expectativa de mercado, não documento do BCB
+
+Duas fontes independentes convergem agora para o mesmo
+quadro, ambas remontando ao Valor Econômico:
+
+- **Silverbullet Research, "Relatório 01: dinheiro em
+  2026" (02/12/2026, atualizado 06/12/2026, lido
+  integralmente):** linha datada de 31/08/2026 — "Drex
+  segue parado. A fase 2 terminou em novembro de 2025, com
+  55 participantes e 13 casos de uso, e nenhuma fase nova
+  foi aberta. A retomada só é esperada para 2027." Fonte
+  indicada: Let's Money (Valor Econômico). A data da linha
+  é a da reportagem do Let's Money (31/08/2026), não a da
+  retrospectiva. A mesma retrospectiva lista, em "O que
+  acompanhar" em 2027: "Drex. A retomada do piloto é
+  esperada para 2027 (Let's Money)".
+- **Central do Varejo (09/10/2026):** "O piloto reuniu 55
+  participantes desde 2023, entre empresas de criptoativos
+  e bancos, e trabalhou 13 casos de uso, segundo o Valor."
+  E: "Fontes do mercado ouvidas pelo Valor indicam que
+  nenhuma etapa seguinte foi aberta desde novembro de 2025
+  e que a retomada é esperada para 2027."
+- **Reconciliação de contagens:** 55 participantes (Valor)
+  vs 16 consórcios ou empresas (página oficial do BCB) não
+  é contradição — são métricas diferentes: participantes
+  individuais vs consórcios. A página oficial continua a
+  listar 16 consórcios.
+- **Enquanto o BCB não define a próxima etapa** (Valor,
+  via Central do Varejo), Anbima, B3, Núclea e Cerc avançam
+  com projetos próprios de tokenização: a Núclea afirma ter
+  tokenizado mais de R$ 1 bilhão em duplicatas mercantis; a
+  Cerc lançou em julho de 2026 uma plataforma de
+  interoperabilidade; a Anbima testa com cerca de 50
+  instituições fundos e debêntures representados em
+  blockchain; a B3 desenvolve uma tokenizadora e a
+  stablecoin de real B3RL. "Com o Drex sem etapa em
+  andamento, essas iniciativas respondem hoje pela
+  tokenização no Brasil, conforme o Valor."
+- **Não usado como facto:** a linha do tempo do Boletim
+  Bitcoin data o fim da fase 2 do "1º sem/2025" — conflita
+  com o Valor (nov/2025) e com a página oficial; fica
+  registado como inconsistência da fonte, não como facto.
+
+A expectativa de 2027 **não** promove as datas de 2027/2028
+do SoftPog (operação comercial para instituições em 2027,
+acesso público a partir de 2028) a facto verificado: o
+SoftPog continua fonte única para essas datas específicas,
+e a expectativa do Valor é de "retomada do piloto", não de
+operação comercial. As duas coisas ficam separadas.
+
+### 4. Adjacência: o piloto DLT da CVM entra em execução — a ABToken comunica
+
+- **O comunicado da ABToken existe agora.** O Brasil
+  Inovador (atualizado há 2 dias) escreve: "A informação
+  foi divulgada pela própria associação, que comunicou o
+  início da fase de execução operacional voltada a avaliar
+  aplicações da tecnologia de registro distribuído (DLT) no
+  mercado de capitais brasileiro." Na ronda 42, o Mundo
+  das Fintechs registava que não se localizava comunicado
+  da CVM ou da ABToken com a data exata da decisão — o
+  comunicado da associação passa a existir; a **data exata
+  da decisão da CVM** continua sem fonte primária.
+- **Âmbito confirmado por várias fontes** (Brasil
+  Inovador, Cripto.press, Mundo das Fintechs, LetsMoney,
+  BitNotícias): admissão das redes de teste das Propostas 1
+  e 2 da ABToken no Programa Piloto DLT (Res. CVM
+  249/2026); testes de entrega contra pagamento (DvP) com
+  validação de saldos e simulação de rejeições por
+  insuficiência de fundos; chave de auditoria gerada pela
+  CVM para inspeção de saldos e valores cifrados;
+  relatórios quinzenais à autarquia.
+- **Não é autorização comercial.** A Cripto.press precisa:
+  ambiente experimental, sem investidores reais, sem
+  valores mobiliários efetivamente emitidos, sem
+  movimentação de dinheiro de verdade. Reforça a leitura
+  da §10.22: admissão não é juízo de mérito.
+- **Janela de testes:** 60 dias, prorrogável por até 30
+  dias (LetsMoney; Cripto.press). A LetsMoney precisa que
+  a janela é contada do fim do prazo para propostas.
+- **As 11 propostas** (BitNotícias): ABBC; ABCripto;
+  ABFintechs; ABToken multichain; ABToken em Stellar;
+  ANBIMA; B3; BEE4 e Núclea; CSD; Liqi; Real Price e
+  Registro de Imóveis do Brasil. Os experimentos podem
+  envolver ações, debêntures, certificados de recebíveis e
+  cotas de fundos.
+- **Início exato dos testes:** continua sem data publicada
+  pelo regulador (FCM.law, ronda 42).
+
+### 5. IN BCB 766 — conteúdo confirmado por fontes secundárias convergentes
+
+O item em aberto da §10.22 ("texto da IN BCB 766 por ler
+directamente") avança sem o texto primário: o conteúdo
+está agora confirmado por **seis fontes secundárias
+convergentes** (CryptoID, Jusdocs, CiberLATAM,
+ThePaymentsCorner, Patentiq, Celcoin), com detalhe por
+seção:
+
+- **IN BCB 766, de 27/07/2026:** divulga a versão 8.5 do
+  Manual Operacional do DICT, que compõe o Regulamento do
+  Pix; **revoga a IN BCB 752** (CiberLATAM).
+- **Prazo de 80 dias** (era 30): o recebedor que sofreu
+  devolução indevida pelo MED passa a ter 80 dias corridos,
+  contados da devolução, para contestá-la — o mesmo prazo
+  que já valia para a vítima de fraude (CryptoID; Jusdocs;
+  Patentiq). O prazo de 80 dias para notificação de
+  infração por fraude e os sete dias de análise pela
+  instituição são confirmados pela Pardi Morais.
+- **Vigências escalonadas** (IN 767, de 30/07/2026,
+  ajustou o calendário): **10/08/2026** para parte dos
+  dispositivos; **01/09/2026** para as alterações nas
+  seções 20.1.1, 20.1.9 e 20.2; **26/10/2026** para as
+  seções 10.1 e 20.1.5, que tratam da notificação de
+  infração e da análise (Jusdocs, com o art. 3º, I, da IN
+  766 na redação da IN 767; CiberLATAM).
+- **Etapa de "cancelamento de devolução"** criada (Pardi
+  Morais).
+- **MED 2.0** (Res. BCB 493/2025): rastreamento em cadeia
+  — a devolução alcança as contas por onde o valor passou
+  depois da conta receptora original; reporte contínuo das
+  transações intra-banco; o BCB gera e encaminha
+  automaticamente, via DICT, as notificações de infração
+  ao longo do rastreio; contas da cadeia são marcadas no
+  DICT como envolvidas em fraude quando a notificação é
+  aceita (ThePaymentsCorner; CryptoID). Obrigatório para
+  todos os participantes desde 02/02/2026; em produção
+  desde maio de 2026, segundo esclarecimentos citados pela
+  imprensa (CiberLATAM).
+- **Contexto:** Res. BCB 507/2025 aprovou o Manual de
+  Penalidades do Pix, aplicável a infrações a partir de
+  30/09/2025 (ThePaymentsCorner); IN BCB 774 publica a
+  versão 7.4 dos Requisitos Mínimos para a Experiência do
+  Usuário, com vigência em 01/03/2027 (já registado na
+  §10.24).
+- **Texto primário do DOU segue por localizar:** as
+  buscas pelo texto da IN 766 no DOU devolvem outras
+  instruções normativas (709, 715, 717, 783, 784, 785), não
+  a 766. O item passa a "conteúdo confirmado; texto
+  primário por localizar".
+
+### 6. O que continua não verificado
+
+- **Relatório da fase 2 do Piloto Drex:** segue "em
+  construção" na verificação ao vivo desta ronda
+  (09/12/2026, 01h37–01h40); quando publicado, é a
+  próxima fonte primária a ler para este tópico.
+- **Primeiro relatório semestral do BCB ao TCU** (Acórdão
+  288/2026-Plenário): **quinta busca sem registo público**
+  (rondas 15, 24, 32, 42 e 52). Novo nesta ronda: o
+  Investidor10 (consulta de 20/11/2026) regista que o
+  próprio acórdão relaciona a suspensão momentânea de
+  novembro de 2025 — a suspensão está no registo de um
+  documento primário, embora o BCB não tenha publicado
+  nota.
+- **PL 3.341/2024:** sem movimentação nova encontrada; a
+  ficha oficial continua por ler — a **API de dados abertos
+  da Câmara está indisponível pela quarta vez** (rondas 24,
+  32, 42 e 52; tentativa desta ronda: `browser.open`
+  devolveu `destination_unavailable`, não repetida). As
+  buscas devolvem apenas material de 2024/2025; o artigo
+  da Coinstats de 27/05/2026 é o mesmo já resolvido por
+  cronologia na ronda 42. O PL 4.212/2025 também não teve
+  movimentação nova localizada (segue pendente de CFT e
+  CCJ, conforme a ronda 32).
+- **Número da PEC** (Zanatta, 03/11/2024): em branco no
+  próprio documento; segue por verificar na ficha oficial.
+- **R$ 10 bi/ano e "50×"** (Inovativos): fonte única,
+  opinião — não citar como fato (ver §10.22 §2).
+- **Início exato dos testes do piloto DLT da CVM** e
+  **data exata da admissão das redes da ABToken:** sem
+  comunicado da CVM com a data; o comunicado da ABToken
+  existe (ver §4), mas sem data exata citada nas fontes
+  lidas.
+- **Texto primário da IN BCB 766** (DOU): conteúdo
+  confirmado por fontes secundárias convergentes (ver §5);
+  texto primário segue por localizar.
+- **Datas de 2027/2028 para o Drex** (SoftPog, setembro de
+  2026: primeira operação comercial para instituições em
+  2027, acesso público por aplicativos bancários a partir de
+  2028): **fonte única, sem documento do BCB — não
+  verificado, não citar como fato**. A expectativa de
+  "retomada do piloto em 2027" (Valor) é outra afirmação,
+  de outra fonte, e não a promove.
+- **Divergência de contagem** nas "Notas à imprensa" da
+  página oficial (3 itens na ronda 42, 2 itens nesta
+  ronda): por resolver numa próxima leitura.
+- **Adjacente, para uma próxima volta de cibersegurança:**
+  o BCB atualizou em 03/12/2026 o regulamento do SPB para
+  reforçar a segurança — passa a exigir relatórios de
+  auditorias independentes para autorizar novos sistemas
+  financeiros; vigência em março de 2027 (UOL, 03/12/2026).
+  Não adicionado ao doc 11 nesta ronda (tópico da ronda:
+  Drex).
+- No real bank data, no solvency claim about any named bank
+  — per the rules.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 09/12/2026 01h37–01h40) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; sem "gravame", "2026", "2025", "lançamento", "segundo semestre", "setembro", "2027" ou "Fase 3"; "execução" só no parágrafo do CEG; 13 temas com atribuições e 16 consórcios; "Notas à imprensa" com 2 itens (eram 3 na ronda 42) | BCB, lida diretamente (tarefa `browser-task:cf6b96a5-1d6c-506a-a7c2-7ede02d93811`) |
+| Desligamento: comunicação aos consórcios | 04/11/2025 | InfoMoney, via Central do Varejo (09/10/2026), lido integralmente |
+| Desligamento: plataforma desligada | Segunda-feira 10/11/2025 | InvestNews, via Central do Varejo |
+| Desligamento: declaração do presidente | 12/11/2025 — Galípolo: tecnologia "não se revelou viável"; BCB seguirá com infraestrutura para transações seguras com ativos digitais, sem data para a substituta | CNN Brasil, via Central do Varejo |
+| Retomada do piloto | Esperada só para 2027; nenhuma etapa nova aberta desde nov/2025 | Fontes de mercado ouvidas pelo Valor Econômico (Let's Money, 31/08/2026; Silverbullet, 02/12/2026; Central do Varejo) |
+| Piloto 2023–2025 | 55 participantes, 13 casos de uso | Valor Econômico (via Let's Money; via Central do Varejo) |
+| Tokenização sem o Drex | Núclea >R$ 1 bi em duplicatas tokenizadas; Cerc com plataforma de interoperabilidade (jul/2026); Anbima testa com ~50 instituições; B3 com tokenizadora e stablecoin B3RL | Valor Econômico, via Central do Varejo (09/10/2026) |
+| CVM Piloto DLT — execução | ABToken comunicou o início da fase de execução operacional; DvP; chave de auditoria; relatórios quinzenais; janela de 60 dias prorrogável por 30 | Brasil Inovador; Cripto.press; LetsMoney; Mundo das Fintechs; BitNotícias |
+| CVM Piloto DLT — 11 propostas | ABBC; ABCripto; ABFintechs; ABToken multichain; ABToken em Stellar; ANBIMA; B3; BEE4 e Núclea; CSD; Liqi; Real Price e Registro de Imóveis do Brasil | BitNotícias (06/12/2026) |
+| IN BCB 766 | DICT Manual v8.5; 80 dias (era 30) para contestar devolução; vigências 10/08, 01/09 e 26/10/2026; revoga IN 752; etapa "cancelamento de devolução"; 7 dias de análise | CryptoID; Jusdocs; CiberLATAM; ThePaymentsCorner; Patentiq; Pardi Morais |
+| MED 2.0 | Res. BCB 493/2025; obrigatório desde 02/02/2026; rastreio em cadeia; notificações automáticas via DICT | ThePaymentsCorner; CryptoID; CiberLATAM |
+| TCU Acórdão 288/2026 | Quinta busca sem registo público do primeiro relatório semestral do BCB; o acórdão regista a suspensão momentânea de nov/2025 | TCU, ficha-síntese; Investidor10 (consulta 20/11/2026) |
+| PL 3.341/2024 | Sem movimentação nova; API da Câmara indisponível (4ª vez) | Buscas; `dadosabertos.camara.leg.br` (`destination_unavailable`) |
+| Não usado como facto | Boletim Bitcoin data o fim da fase 2 do "1º sem/2025" — conflita com Valor (nov/2025) | Boletim Bitcoin |
+
+### Leituras para o projeto (não são fatos do BCB)
+
+- **A cronologia do desligamento muda o estatuto do
+  silêncio do BCB.** Até esta ronda, o registo era "o BCB
+  não comentou nem publicou nota". Agora há três factos
+  datados: comunicação aos consórcios (04/11), desligamento
+  (10/11) e declaração presidencial (12/11). O silêncio
+  era de nota pública, não de comunicação — e a prova tem
+  de distinguir os três canais (nota pública, comunicação
+  aos participantes, declaração à imprensa), porque cada um
+  tem peso probatório diferente. Uma prova que cite "o BCB
+  não disse nada" estaria errada a partir desta ronda.
+- **A segunda fonte independente para 2027 não é um
+  documento.** Let's Money e Central do Varejo convergem
+  para "retomada em 2027", mas ambas remontam ao Valor
+  Econômico e a fontes de mercado — é uma expectativa com
+  duas testemunhas, não uma confirmação. O contraste com o
+  piloto DLT da CVM mantém-se: lá há norma, prazo e
+  relatório quinzenal; aqui há expectativa.
+- **A tokenização avança sem o Drex — e isso é um dado
+  para o objeto de prova.** Núclea, Cerc, Anbima e B3
+  constroem infraestrutura de tokenização com ou sem o
+  piloto do BCB. Se o BankProof um dia precisar de
+  registos de garantias tokenizadas, o fornecedor
+  verificável pode não ser o BCB — e a prova tem de aceitar
+  fontes heterogéneas com o mesmo rigor, não esperar por
+  uma fonte única.
+- **A contagem das "Notas à imprensa" é o terceiro
+  comportamento de edição silenciosa registado nesta fila:**
+  contradição interna (ronda 32), frase que some entre
+  duas leituras do mesmo dia (ronda 42) e agora uma seção
+  que encolhe de 3 para 2 itens. A página oficial é um alvo
+  móvel em três dimensões — texto, contagem e estrutura.
+  Cada ronda tem de registar a hora exata da leitura e a
+  contagem das seções, não só o texto.
+
+### Referências desta seção
+
+- Banco Central do Brasil, página oficial do Piloto Drex
+  (`bcb.gov.br/estabilidadefinanceira/piloto-drex`) — lida
+  diretamente pelo navegador em 09/12/2026, 01h37–01h40
+  -03 (tarefa `browser-task:cf6b96a5-1d6c-506a-a7c2-7ede02d93811`;
+  primeira abertura em branco, cookies rejeitados,
+  recarregamento resolveu; seções da Fase 2 expandidas).
+  Fases 1 e 2 "Encerrada"; relatório da fase 2 "em
+  construção" sem link; sem "gravame", "2026", "2025",
+  "lançamento", "segundo semestre", "setembro", "2027" ou
+  "Fase 3"; "execução" só no parágrafo do CEG; 13 temas com
+  atribuições por consórcio; temas 8 e 9 selecionados pela
+  CVM com o BC; 16 consórcios; "Notas à imprensa" com 2
+  itens.
+- Central do Varejo (09/10/2026), "Drex: o que é e em que
+  fase está o real digital do BC" — lido integralmente
+  (rastreado em 09/12/2026, 04:38 UTC). Comunicação aos
+  consórcios em 04/11/2025 (InfoMoney); desligamento a
+  partir de 10/11/2025 (InvestNews); Galípolo em 12/11/2025
+  (CNN Brasil); 55 participantes e 13 casos de uso, retomada
+  esperada para 2027 (Valor Econômico); Núclea, Cerc, Anbima
+  e B3 (Valor); terceira fase segundo fontes do InfoMoney;
+  Valor Investe noticiou o fim; Folha descreveu
+  reestruturação (Olhar Digital); Febraban (Portal Infodot).
+- Silverbullet Research (02/12/2026, atualizado
+  06/12/2026), "Relatório 01: dinheiro em 2026" — lido
+  integralmente. Linha de 31/08/2026: fase 2 terminou em
+  novembro de 2025, 55 participantes, 13 casos de uso,
+  nenhuma fase nova aberta, retomada esperada para 2027
+  (Let's Money, Valor Econômico).
+- Let's Money (31/08/2026), via Silverbullet e Central do
+  Varejo — fontes de mercado ouvidas pelo Valor: nenhuma
+  etapa seguinte aberta desde novembro de 2025; retomada
+  esperada para 2027.
+- Brasil Inovador (atualizado há 2 dias), "ABToken entra no
+  Programa Piloto DLT da CVM com testes para liquidação no
+  mercado de capitais" — comunicado da própria ABToken
+  sobre o início da fase de execução operacional; DvP;
+  relatórios quinzenais.
+- Cripto.press, "ABToken entra no piloto DLT da CVM para
+  testar liquidação de ativos tokenizados" — ambiente
+  experimental, sem investidores reais; janela de 60 dias
+  prorrogável por 30; 11 propostas (06/11/2026).
+- Mundo das Fintechs, "CVM admite redes de teste da ABToken
+  e piloto de tokenização vai à execução" — admissão
+  informada pelo Portal do Bitcoin (04/12/2026); sem
+  comunicado da CVM ou da ABToken com a data exata da
+  decisão (à data da matéria).
+- LetsMoney, "Redes da ABToken entram no piloto de
+  tokenização da CVM" — janela de 60 dias contada do fim do
+  prazo para propostas; distinção entre o verificável na
+  rede e o dependente de cadastro off-chain.
+- BitNotícias (06/12/2026), "CVM admite redes de teste da
+  ABToken para testar liquidação de ativos tokenizados e
+  operações confidenciais" — lista das 11 propostas.
+- CryptoID, "Pix avança em maturidade regulatória com novo
+  MED" — IN BCB 766 (27/07/2026), DICT v8.5; prazo de 80
+  dias; IN 767 ajustou vigências; MED 2.0 (Res. BCB
+  493/2025).
+- Jusdocs, "Nova regra do Pix MED e Sisbajud: prazos para o
+  advogado" — art. 3º, I, da IN 766 na redação da IN 767:
+  01/09/2026 para §§20.1.1, 20.1.9 e 20.2; 26/10/2026 para
+  §§10.1 e 20.1.5; MED 2.0 obrigatório desde 02/02/2026.
+- CiberLATAM, "Brazil's BCB 766 updates Pix MED" — IN 766
+  revoga a IN 752; vigências 10/08, 01/09 e 26/10/2026; MED
+  2.0 em produção desde maio de 2026.
+- ThePaymentsCorner, "The Regulator Writes the Screen" —
+  IN BCB 774 (v7.4, vigência 01/03/2027); MED 2.0: reversão
+  em cadeia, reporte intra-banco, notificações automáticas
+  via DICT; Res. BCB 507/2025 (Manual de Penalidades).
+- Patentiq, "The double Pix scam" — IN BCB 766 (27/07/2026),
+  80 dias a partir de 01/09/2026.
+- Pardi Morais, "Golpe do falso estorno: a conta da Black
+  Friday vem em fevereiro" — 80 dias para notificação de
+  infração; sete dias de análise; etapa "cancelamento de
+  devolução".
+- Tribunal de Contas da União, Acórdão 288/2026-Plenário
+  (sessão 11/02/2026, TC 008.229/2024-4, relator Min.
+  Jhonathan de Jesus) — ficha-síntese; determinação de
+  relatórios semestrais; quinta busca sem registo público
+  de envio (rondas 15, 24, 32, 42 e 52).
+- Investidor10, "O que é Drex, como funciona e qual o
+  impacto nos investimentos?" (consulta de 20/11/2026) —
+  página oficial então com fases encerradas e relatório da
+  fase 2 "em construção"; o acórdão regista a suspensão
+  momentânea de novembro de 2025.
+- UOL Economia (03/12/2026), "BC atualiza regras do Sistema
+  de Pagamentos para reforçar segurança" — relatórios de
+  auditorias independentes para autorizar novos sistemas;
+  vigência em março de 2027 (adjacente, para uma próxima
+  volta de cibersegurança).
+- Checked, not used: Boletim Bitcoin, "Drex: What is the
+  Digital Real and What has changed" — linha do tempo data
+  o fim da fase 2 do "1º sem/2025", em conflito com o Valor
+  (nov/2025); SoftPog (setembro de 2026) — datas de
+  2027/2028 continuam fonte única; busca da API da Câmara
+  (`dadosabertos.camara.leg.br`) — quarta falha consecutiva
+  (`destination_unavailable`); busca do texto da IN BCB 766
+  no DOU — devolve outras instruções normativas, não a 766.
+
+## 10.26 Sétima volta SGS (dez/2026): nenhum mês novo — sétima coleta seguida idêntica; a página de lista do TE atrasa-se um mês em relação à própria página do Brasil
+
+- Última observação continua a ser **01/10/2026** em todas
+  as séries de fim de período (27791 M1, 27810 M2, 27813 M3,
+  27815 M4, 1788 base restrita, 7534 K), consultadas
+  directamente na API SGS em 09/12/2026. Valores de outubro
+  **idênticos** aos das rondas 02, 13, 22, 30, 40 e 50 —
+  **sétima coleta seguida idêntica**; nenhuma revisão. Fim
+  de período, out/2026: base 438.019.276; M1 650.687.929;
+  M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265;
+  K 1,47 (R$ mil, salvo K).
+- Médias nos dias úteis do mês mai–out/2026 (27788 M1,
+  1785 base, 27786 PMPP, 27787 DV, 1783 circulação,
+  1784 reservas) e coeficientes 7530–7534 (C/D/R1/R2/K)
+  **sem qualquer revisão**: todos os valores idênticos aos
+  registados na ronda 50. A reconstrução cobre dez meses
+  consecutivos e soma agora **sete verificações completas
+  sem divergência** (rondas 02, 13, 22, 30, 40, 50, 60):
+  30 coeficientes e 20 identidades, 50 acertos, 5 desvios
+  de R$ 1 mil — balanço inalterado desde a ronda 50.
+- M1 com ajuste sazonal (27841) continua um mês atrás:
+  última observação 01/09/2026 (650.724.890).
+- Divergência TradingEconomics **inalterada**: M1
+  out/2026 653.296.000 − SGS 650.687.929 = **+2.608.071**;
+  set/2026 654.222.000 − SGS 651.614.421 = **+2.607.579**;
+  M0/M2/M3 do TE coincidem com o SGS (consulta de
+  09/12/2026).
+- Observação nova, menor: a **página de lista por país** do
+  TradingEconomics (`country-list/money-supply-m1`,
+  rastreio de 26 dias) ainda apresenta set/26 (654.222)
+  como último mês do Brasil, enquanto as páginas
+  específicas do Brasil já apresentam out/26 (653.296). As
+  páginas do próprio agregador actualizam-se a cadências
+  diferentes — o que é compatível com a hipótese (a) da
+  divergência (mudança de safra do agregador), sem a
+  confirmar: a discrepância de +2,6 mil milhões persiste
+  nas páginas actualizadas, não nas atrasadas.
+- Data de divulgação de novembro (**28/12/2026**): **não
+  re-confirmada nesta ronda**. A página oficial do BCB
+  (`bcb.gov.br/en/statistics/pressreleasesschedule`)
+  devolveu apenas o invólucro JavaScript na leitura de
+  09/12/2026 (12:38 UTC) — sem conteúdo legível — e a
+  busca web de re-confirmação falhou com erro da
+  ferramenta (não repetida, por regra). A confirmação
+  primária da ronda 50 mantém-se válida; a re-verificação
+  fica pendente para a próxima volta SGS (ronda 70) ou
+  para a semana da divulgação.
+- Próxima divulgação (nov/2026): **28/12/2026**;
+  referência dezembro de 2026: **28/01/2027** (ronda 50,
+  fonte primária).
+
+## 10.27 Sétima volta MED/SPI (dez/2026): nenhum mês novo — mas a segunda revisão em massa em 9 horas (186 campos, todos para baixo); a série diária revê-se pela segunda vez; Silverguard projeta ~39 milhões de contestações em 2026
+
+- Nenhum mês novo: a série mensal continua a terminar em
+  **out/2026** (58 meses, jan/2022–out/2026). Mas a série
+  foi **revisada pela segunda vez em 9 horas** — e a segunda
+  onda é maior que a primeira: **186 campos revistos em
+  todos os 58 meses** (ronda 51: 141 campos em 56 meses),
+  **todos para baixo, nenhum para cima**. As marcações de
+  fraude são outra vez o campo mais revisto: usuários
+  −55.523 no total e chaves −60.608 no total, com revisão em
+  **todos os 58 meses** nos dois campos (ronda 51: −7.419 /
+  −8.852). Maiores quedas mensais: usuários dez/2025 −3.061,
+  out/2025 −2.803, nov/2025 −2.647; chaves dez/2025 −3.137,
+  out/2025 −2.943, nov/2025 −2.826. Contestações revistas em
+  12 meses (contestados −238 em jan–out/2026) e valores em 8
+  meses. Arquivo bruto em
+  `hidden_files/med_fraudes_2026-12-09_round61.json` (goal
+  workspace); comparação campo a campo com a ronda 51.
+- Totais de **jan–out/2026 (revistos pela segunda vez)**:
+  contestados 31.665.295 → **31.665.057** (−238); aceitas
+  2.876.401 → **2.876.366** (−35); rejeitadas 28.788.901 →
+  **28.788.698** (−203); valor aceito
+  R$ 6.488.463.091,11 → **R$ 6.488.387.531,41**
+  (−R$ 75.559,70). Os valores arredondados do §10.9 não
+  mudam; a taxa de rejeição continua **90,92%** e o múltiplo
+  vs jan–out/2025 continua **2,117×**. Valor médio por
+  aceita: R$ 2.255,76 (ainda R$ 2.256 arredondado).
+- **Out/2026 (revisto):** contestados 4.072.787 →
+  **4.072.685** (−102); aceitas 350.170 → **350.152** (−18);
+  rejeitadas 3.722.617 → **3.722.533** (−84); valor aceito
+  R$ 775.751.647,58 → **R$ 775.703.441,68** (−R$ 48.205,90);
+  usuários marcados 97.190 → **95.914**; chaves marcadas
+  100.305 → **98.638**; devolvido parcial
+  R$ 37.317.398,69 → R$ 37.316.790,94; residual
+  R$ 230.487.522,26 → R$ 230.467.668,11;
+  `PercentualdeDevolucao` **11,38%** e aceitas por 100 mil
+  **4,753** não revistos. Os três trios de marcações do
+  §10.9 foram corrigidos (dez/2022: 50.272 / 55.375;
+  dez/2025: 112.846 / 111.146; out/2026: 95.914 / 98.638).
+- As identidades contabilísticas **sobrevivem à segunda
+  revisão**: contestados = aceitos + rejeitados continua
+  exacta em 55/58 meses (mesmas três excepções: fev/2026 −1,
+  abr/2026 −4, mai/2026 −2); a identidade do valor aceito
+  continua exacta ao cêntimo nos 58 meses — com a
+  decomposição agora fixada por escrito: valor aceito =
+  devolvido integralmente + devolvido parcialmente + não
+  devolvido por saldo insuficiente + conta encerrada +
+  motivos diversos + **residual não devolvido** (o residual é
+  o sexto componente, não um resto fora da soma; a
+  formulação da ronda 51, "soma dos componentes", fica
+  assim precisada). A identidade das quantidades mantém as
+  mesmas excepções da ronda 51 (fev/2026 +1, **mar/2026
+  +31**, abr/2026 +1) — o +31 de março já existia nos dados
+  da ronda 51, não é novo. A janela O Povo+ (jan/2022–
+  abr/2026) não muda (R$ 24,49 bi aceitos, R$ 2,21 bi
+  devolvidos, **9,01%**); o período inteiro fica em
+  R$ 28,32 bi / R$ 2,67 bi, **9,44%**.
+- **SPI — dia novo e segunda revisão diária.** Série diária
+  até **08/12/2026** (2.227 dias): dia novo 08/12, 262.983.149
+  Pix, R$ 137,37 bi, média R$ 522,36. E **07/12/2026 foi
+  revisto em alta** — Quantidade 292.318.058 → 292.350.878
+  (+32.820); Total R$ 187.595.221,40 → R$ 187.602.126,52
+  (+R$ 6.905,12); média R$ 641,75 → R$ 641,70. É a **segunda
+  revisão da série diária** (a primeira foi 06/12, na ronda
+  41): a série diária também se move em ondas, como a
+  mensal. Dez/2026 parcial (1–8 dez): 2,25 bilhões de Pix,
+  R$ 1,04 tri. Nov/2026 inalterado (7.278.057.906 Pix,
+  R$ 3.263,35 bi). Disponibilidade inalterada (69 meses, até
+  out/2026, 99,99176%); interrupções: só 22/08/2026.
+- Checagem cruzada — os números do **ecarts** (05/12/2026)
+  reproduzem-se exactamente contra a série revista: saldo
+  insuficiente R$ 3,04 bi / 46,91% (directo: R$
+  3.043.547.665,67 / 46,91%); bloqueio cautelar devolvido
+  R$ 1,47 bi (directo: R$ 1.470.127.699,81); devolvido pelo
+  MED 13,18% (directo: R$ 855.104.340,00 /
+  R$ 6.488.387.531,41). Mas os seus números exactos
+  (31.665.351 contestados; 2.876.409 aceitas; 28.788.949
+  rejeitadas) estão agora **294 / 43 / 251 acima** da coleta
+  actual — um instantâneo pré-revisão (na ronda 51 estavam
+  56 acima). **Pardi e Morais** (25/11/2026, jan–set/2026):
+  devolvido R$ 766,8 mi / 13,4%, conta encerrada R$ 139 mi
+  e motivos diversos R$ 476,7 mi reproduzem-se exactamente;
+  o seu aceito (R$ 5,74 bi) e saldo insuficiente (R$ 2,77 bi
+  / 48,2%) ficam acima da série revista (R$ 5,7127 bi /
+  R$ 2,7436 bi / 48,03%) — também um instantâneo
+  pré-revisão (consulta de 25/11). Três instantâneos da
+  mesma série divergem agora em até 578 casos (ver
+  Silverguard abaixo): **toda a citação secundária de
+  contagens exactas do MED precisa da data da coleta**.
+- **Silverguard, "Golpes com Pix", 4ª edição (via Agência O
+  Globo, 07/12/2026; reproduzido por Guardar Dinheiro e NC
+  News)** — projeção para 2026: **38.997.082** pedidos de
+  MED, **3.468.282** aceitos, ~**R$ 7,9 bilhões**, taxa de
+  aceite **8,9%** (contra 72,5% em 2022). É uma projeção de
+  empresa privada, não dado do BCB. O seu número jan–out
+  (31.665.635) fica **578 acima** da coleta actual do BCB
+  (31.665.057) e 329 acima até da coleta da ronda 41 — não
+  se reproduz exactamente; fica registado como terceiro
+  instantâneo divergente, não como facto do BCB. Detalhes
+  da pesquisa (não verificáveis contra o BCB): prejuízo
+  médio por vítima R$ 1.960 em 2026 (média por caso aceito
+  projectada em R$ 2.278, +15% vs 2025); vítimas com 60+
+  perdem ~3× mais que as de 18–24; pessoa jurídica R$ 3.400
+  vs pessoa física R$ 1.890; contas CNPJ receberam 66,4%
+  dos destinos informados em 2026 (41,5% em 2024) —
+  "empresas de fachada"; golpes mais comuns: falsas compras
+  e serviços 46,3%, falsas vagas/renda extra 11,8%,
+  promessas de empréstimo/benefício/indenização 9,2%; ~80%
+  dos processos MED são legítimos (Marcia Netto,
+  Silverguard); quem nunca ouviu falar do MED caiu de 68%
+  (2024) para 44% (2026). O recorde diário de 04/12 citado
+  pela mesma reportagem (330,5 mi; R$ 188,2 bi) **confere
+  exactamente** contra o SPI (330.506.576; R$
+  188.188.204,21; média R$ 569,39).
+- **Res. BCB 587 — datas precisadas e novos detalhes.**
+  Aprovada pela Diretoria Colegiada em **17/09/2026**,
+  datada de **18/09/2026** e publicada no DOU em
+  **21/09/2026** (ossucci / jlscontabil / lmfcontabil,
+  18/11/2026 — texto sindicado; o Trio citava 18/09, que é
+  a data da resolução, não da aprovação nem da publicação).
+  Novos detalhes registados: a instituição que marca um CNPJ
+  deve **rejeitar todo Pix** em que ele apareça como pagador
+  ou recebedor, salvo devoluções; a marcação fica **cinco
+  anos no DICT**; a instituição deve recusar o registo de
+  nova chave Pix do cliente marcado e a **portabilidade de
+  chave** (análise do Cescon Barrieu, via Trio); a exclusão
+  do Pix produz efeitos assim que a decisão definitiva é
+  comunicada; na cobrança híbrida, a instituição deve
+  cancelar a via não usada e **devolver em 24 horas** o
+  pagamento em duplicidade. O prazo de sete dias para
+  decidir o pedido de cancelamento da marcação já vigora
+  desde a publicação.
+- **Pardi e Morais** regista ainda um compromisso de
+  divulgação do BCB — publicar trimestralmente, por
+  participante do Pix na condição de recebedor, a quantidade
+  e o valor das notificações de infração recebidas, a
+  quantidade e o valor devolvidos pelo MED, o valor não
+  devolvido por saldo insuficiente ou conta encerrada e os
+  índices por 100 mil transações recebidas. A norma de
+  origem não foi identificada nesta ronda; o item fica em
+  aberto e é a peça de transparência por participante que o
+  §10.18 já pedia.
+- Leituras para o projeto (interpretação, não factos novos):
+  a segunda revisão em massa em 9 horas, depois de quatro
+  coletas idênticas, confirma o padrão de **ondas** — as
+  revisões chegam em vagas, não gota a gota — e agora
+  estende-o à série diária (duas revisões em dois dias
+  seguidos de coleta). Um painel que re-busca a série
+  inteira a cada coleta absorve as ondas; um painel que só
+  acrescenta o mês novo acumula erro silencioso — e isso
+  vale também para o dia novo. A revisão sempre para baixo
+  (186/186 campos nesta ronda; 133/141 na anterior) continua
+  a sugerir limpeza de marcações, não descoberta de fraude
+  nova — mas o BCB não publica o motivo, por isso continua
+  a ser inferência. O facto de três instantâneos
+  independentes da mesma série divergirem em centenas de
+  casos torna a **data da coleta um metadado obrigatório**
+  de qualquer número do MED citado no projeto.
+
+
+## 10.28 Sétima volta Drex (dez/2026): a página oficial segue imóvel pela terceira leitura seguida; a divergência de contagem das "Notas à imprensa" resolve-se como artefacto de contagem; a janela do 2º sem/2026 fecha sem entrega; o PL 3.341/2024 ganha o seu registo legislativo completo em fontes secundárias; a admissão da ABToken no piloto DLT fixa-se em dezembro de 2026
+
+**Resultado em resumo:** a página oficial do Piloto Drex foi
+re-verificada ao vivo nesta ronda (09/12/2026, 11h37–11h39 -03)
+e está **imóvel desde a leitura de 08/12/2026, 15h37** — a
+terceira leitura seguida sem qualquer alteração de texto, contagem
+ou estrutura (rondas 42, 52 e 62). A ronda vale por cinco pontos:
+**(1)** a divergência de contagem das "Notas à imprensa" (3 itens
+na ronda 42, 2 nas rondas 52 e 62) **resolve-se**: a secção tem
+4 elementos de ligação, mas 2 não têm texto e repetem o endereço
+da primeira nota — a contagem visível é 2, e a terceira unidade
+da ronda 42 era quase certamente um desses duplicados vazios;
+**(2)** a data de cabeçalho de **19 de novembro de 2026**
+atribuída à página oficial pelo JornalBits (leitura de
+22/11/2026) **não se confirma** na leitura ao vivo de hoje — a
+página não exibe nenhuma data de publicação ou actualização, em
+nenhuma parte visível; **(3)** a janela do **2º semestre de
+2026** para a primeira entrega de gravames **fechou-se sem
+entrega** — nenhum comunicado do BCB anuncia o início da fase
+nem um novo prazo oficial (Blog do Bitcoin, nov/2026; Jusdocs,
+29/06/2026, lido integralmente nesta ronda); **(4)** o
+**PL 3.341/2024** ganha o seu registo legislativo mais completo
+até agora em fontes secundárias lidas integralmente (Jusdocs,
+29/06/2026): aprovado na CDE em 2026, com supressão do trecho
+que limitava o acesso do BCB a dados de transacções, e com uma
+PEC anunciada no mesmo debate — mas a **ficha oficial continua
+por ler** (API da Câmara indisponível pela **quinta vez**);
+**(5)** a admissão das redes da ABToken no piloto DLT da CVM
+**fixa-se em dezembro de 2026** (Brasil Inovador; Portal do
+Bitcoin, 04/12/2026) e ganha participantes e tecnologias
+(Itaú, Inter, Mercado Bitcoin, Parfin; multichain e Stellar,
+com XDC Network e ZKsync) — a data exacta da decisão segue sem
+comunicado primário da CVM ou da ABToken. Nenhum documento novo
+criado; nada enviado ao GitHub (conforme as regras do round).
+
+### 1. Página oficial do Piloto Drex — leitura ao vivo, 09/12/2026, 11h37–11h39 -03
+
+- Tarefa do navegador
+  `browser-task:18c2ab50-1169-549b-8d89-6121148949d4`
+  (11h37–11h39 -03, medido pelo runtime). Primeira carga em
+  branco; um único recarregamento renderizou o corpo por
+  completo; sem login, sem alteração. Todas as secções
+  recolhidas foram abertas para a verificação.
+- **Fases:** "Fase 2 (Encerrada)" e "Fase 1 (Encerrada)". O
+  relatório da fase 2 continua apenas como texto sem link:
+  "Relatório do Piloto Drex fase 2 (em construção)". O
+  relatório da fase 1, por contraste, é apresentado como link
+  ("Relatório do Piloto Drex fase 1").
+- **Termos procurados no texto visível** (com todas as secções
+  expandidas): "gravame" / "gravames" — não aparecem; "2026" —
+  não aparece; "2025" — não aparece; "lançamento" — não
+  aparece; "segundo semestre" — não aparece; "setembro" — não
+  aparece; "2027" — não aparece; "Fase 3" — não aparece.
+  "Novembro" aparece apenas nos títulos de "Notícias"
+  ("Inscrições para a segunda fase do Piloto Drex estão abertas
+  até 29 de novembro" e "Inscrições serão de 14/10 a 29/11"),
+  sem ano. Os únicos anos no texto visível são **2023**
+  ("O BC iniciou a incorporação dos participantes à plataforma
+  do Piloto Drex em julho de 2023"; Resolução BCB 315, de
+  27/04/2023; "Banco Central divulga diretrizes atualizadas do
+  Projeto-Piloto do Real Digital – 2023") e **2024** (Resolução
+  BCB 423, de 10/10/2024; Resolução BCB 382, de 22/05/2024).
+- **"Notas à imprensa": 2 itens com título visível** —
+  1. "BC publica regulamento do projeto-piloto do Real Digital";
+  2. "Banco Central divulga diretrizes atualizadas do
+  Projeto-Piloto do Real Digital – 2023". Igual à ronda 52,
+  diferente da ronda 42 (3). **Resolução da divergência:** na
+  estrutura da página há **4 elementos de ligação** nessa
+  secção, mas **2 deles não têm texto e repetem o mesmo
+  endereço da primeira nota**; a contagem visível é, portanto,
+  2. A terceira unidade contada na ronda 42 era quase
+  certamente um desses duplicados vazios — a divergência era
+  um artefacto de contagem, não uma edição da página. (A
+  inferência é assinalada como tal; o facto estrutural — 4
+  elementos, 2 vazios — é da leitura ao vivo desta ronda.)
+- **"Notícias": 4 itens**, os mesmos das rondas anteriores:
+  1. "Inscrições para a segunda fase do Piloto Drex estão
+  abertas até 29 de novembro"; 2. "BC publica regulamento para
+  segunda fase do Piloto Drex. Inscrições serão de 14/10 a
+  29/11"; 3. "Banco Central inicia segunda fase do Piloto
+  Drex"; 4. "BC divulga as diretrizes do projeto-piloto do
+  Real Digital."
+- **Temas e consórcios — inalterados.** Temas da Fase 2, Etapa 1:
+  13, seleccionados pelo CEG a partir de 42 propostas (cessão
+  de recebível; crédito colateralizado em CDB; crédito
+  colateralizado em títulos públicos; Trade Finance; optimização
+  do mercado de câmbio; piscina de liquidez para títulos
+  públicos; CCB; debêntures; agronegócio; CBIO; automóveis;
+  imóveis; activos em redes públicas). Os temas 8 e 9 continuam
+  anotados como seleccionados pela CVM com o BC. Consórcios ou
+  empresas da Fase 2: 16 — ABBC, ABC, B3, BB, Bradesco, BTG, BV,
+  Caixa, Inter, Itaú, MB, Nubank, Santander, SFCoop, TecBan e
+  XP-Visa. Na Fase 1, o BC recebeu 36 propostas e o CEG
+  seleccionou 16.
+- **Secções presentes:** introdução e "Participantes" (BCB, CVM,
+  STN e instituições autorizadas; "Usuários finais não serão
+  participantes, sendo suas operações simuladas"), "Fase 2
+  (Encerrada)", "Fase 1 (Encerrada)", "Regulamentação", "Comitê
+  Executivo de Gestão — CEG" (10 titulares e 5 alternos),
+  "Notas à imprensa", "Notícias", "Fale conosco"
+  (piloto.drex@bcb.gov.br), "Coletiva de Imprensa" e "Workshop".
+  **Nenhuma secção, banner, data, linha do tempo ou menção a
+  2027 novos.**
+- Texto literal da introdução: "O Piloto Drex é a fase de testes
+  para operações com a moeda digital brasileira, o Drex,
+  anteriormente chamada de Real Digital. Na plataforma do Piloto
+  Drex, transações com ativos digitais são simuladas e liquidadas
+  em Drex de varejo ou Drex de atacado, dependendo de sua
+  natureza."
+
+### 2. A data de cabeçalho de 19 de novembro de 2026 não se confirma — correcção de uma fonte secundária
+
+- O JornalBits (22/11/2026, lido integralmente nesta ronda)
+  afirma ter lido a página oficial em 22/11/2026 "com data de
+  publicação de 19 de novembro de 2026 no cabeçalho". A leitura
+  ao vivo desta ronda (09/12/2026, 11h37–11h39) **não encontra
+  nenhuma data de publicação ou actualização no cabeçalho nem
+  em qualquer parte visível da página**: não há "Publicado em",
+  "Atualizado em", "19 de novembro" nem "19 November 2026".
+- Registo cuidadoso: a discrepância **não** prova que o
+  JornalBits estivesse errado em 22/11 — a página pode ter
+  perdido o cabeçalho datado entre as duas leituras, ou a data
+  pode ter sido um metadado de rastreio e não do documento.
+  O que fica registado é que, **nesta leitura, a página oficial
+  não exibe data nenhuma** — e que nenhuma data pode, portanto,
+  ser citada a partir dela. A próxima ronda deve voltar a
+  procurar uma data no cabeçalho, porque uma data que aparece e
+  desaparece é o quarto comportamento de edição silenciosa
+  desta página (depois da contradição interna, da frase que
+  sumiu e da contagem que encolheu — ver §10.25).
+- O mesmo artigo do JornalBits traz duas confirmações úteis:
+  a **Forbes Brasil** informou em **04/11/2025** que o BC
+  comunicou aos participantes a desactivação da infraestrutura
+  — segunda testemunha para a data de 04/11, até agora apoiada
+  só no InfoMoney — e regista que um participante criticou o
+  modelo como caro e inseguro; e o JornalBits **não encontrou
+  alerta específico do BC ou da Febraban sobre "Drex"** numa
+  busca de 22/11/2026.
+
+### 3. A página oficial não avisa contra o golpe do falso "Drex" — e não há alerta oficial localizado
+
+- A leitura ao vivo procurou "golpe", "falso", "fraude",
+  "alerta", "venda" e "cuidado" no texto visível, com todas as
+  secções abertas: **nenhuma ocorrência**. A página oficial não
+  traz nenhum aviso sobre venda falsa de "Drex" nem sobre
+  golpes.
+- O JornalBits (22/11/2026) também não encontrou alerta
+  específico do BC ou da Febraban sobre "Drex" (busca de
+  22/11/2026) e conclui pelo raciocínio: como o Drex não está
+  à venda, quem vende "Drex" está a mentir. A Febraban e o BC
+  avisam, em geral, que não pedem dados, senha ou transferência
+  por WhatsApp, SMS, ligação ou redes sociais (alerta sobre
+  falso gerente noticiado pela Agência Brasil em março de 2026).
+- Para o projecto, o ponto é de desenho de prova: o vector de
+  fraude mais directo associado ao nome "Drex" — a venda de um
+  activo que não existe — **não tem, até 09/12/2026, nenhum
+  aviso oficial específico localizado**, nem na página do
+  projecto nem nas buscas do JornalBits. É material para a
+  próxima volta de cibersegurança (§11), não um facto novo
+  sobre o piloto. Não se afirma que não exista alerta em
+  nenhum canal — apenas que nenhum foi localizado nas buscas
+  feitas.
+
+### 4. A janela do 2º semestre de 2026 fechou-se sem entrega
+
+- O Jusdocs (29/06/2026, lido integralmente nesta ronda)
+  repete a previsão então corrente — "o lançamento dessa fase
+  está previsto para o segundo semestre de 2026, em adoção
+  gradual e sem substituição do dinheiro físico" — e a
+  reafirmação do novo desenho no **LIFT Day, março de 2026,
+  Brasília**: primeira entrega sem blockchain, foco na
+  reconciliação de gravames, restrita a instituições.
+- O Blog do Bitcoin (nov/2026, via busca) é explícito sobre o
+  desfecho: **"não encontramos comunicado do Banco Central
+  anunciando o início da fase de gravames nem um novo prazo
+  oficial"**; a previsão de segundo semestre de 2026 "veio de
+  declarações a jornalistas em 2025, e não de um cronograma
+  publicado pelo BC". Em 09/12/2026, o segundo semestre de 2026
+  está a três semanas do fim e a página oficial continua sem
+  "gravame", sem "2026" e sem qualquer data — a janela fechou
+  sem entrega e sem novo prazo.
+- O mesmo artigo acrescenta um facto de contexto novo para o
+  registo: o **planeamento estratégico do BCB para 2026–2029,
+  divulgado em dezembro de 2025, ainda cita o desenvolvimento
+  do Drex** — o projecto mantém-se no plano estratégico do
+  banco mesmo sem entrega no prazo anunciado à imprensa.
+- O Jusdocs dá ainda o enquadramento jurídico que faltava ao
+  §10.10: o Drex **não nasce de uma lei específica** que o crie
+  ou autorize; apoia-se na competência da União para emitir
+  moeda, exercida com exclusividade pelo BCB (**art. 164 da
+  Constituição Federal** e **Lei nº 4.595/1964**). A
+  **Lei nº 14.478/2022** (marco legal dos activos virtuais)
+  exclui expressamente as moedas nacionais, estrangeiras e
+  electrónicas do conceito de activo virtual — pelo que o Drex
+  não se enquadra no regime dos criptoactivos nem na
+  competência regulatória atribuída ao BCB pelo
+  **Decreto nº 11.563/2023**. O sigilo bancário
+  (**Lei Complementar nº 105/2001**) e a **LGPD
+  (Lei nº 13.709/2018)** são o quadro aplicável; durante os
+  testes foram avaliadas tecnologias de preservação de
+  privacidade, como as **provas de conhecimento zero**. O
+  Jusdocs regista a controvérsia doutrinária em aberto — de um
+  lado, a emissão caberia na competência monetária já existente
+  sem lei nova; do outro, parte da doutrina e do Congresso
+  defende autorização legislativa específica — "ainda não tem
+  resposta consolidada".
+
+### 5. PL 3.341/2024 — o registo legislativo mais completo até agora; a ficha oficial continua por ler (5ª falha da API)
+
+- **Jusdocs (29/06/2026), lido integralmente nesta ronda:**
+  em 2026, a **Comissão de Desenvolvimento Econômico (CDE) da
+  Câmara aprovou o PL nº 3.341/2024**, que proíbe a extinção do
+  papel-moeda em substituição à moeda digital e determina que o
+  BCB garanta a disponibilidade e a acessibilidade do
+  papel-moeda aos operadores do Sistema Financeiro Nacional que
+  queiram trabalhar com dinheiro físico. Na tramitação foi
+  **suprimido o trecho que limitava o acesso do BCB a dados de
+  transacções e contas particulares** — a relatora justificou a
+  supressão pela necessidade de preservar esse acesso para a
+  supervisão e a fiscalização do sector financeiro. O projecto
+  ainda será analisado, **em carácter conclusivo**, pelas
+  comissões de **Finanças e Tributação** e de **Constituição e
+  Justiça e de Cidadania**. No mesmo debate foi **anunciada uma
+  proposta de emenda à Constituição** para condicionar a criação
+  de moeda digital de banco central à aprovação por maioria
+  qualificada do Congresso — **o número da PEC continua por
+  identificar** (ver §6).
+- **Coinstats (27/05/2026), via busca:** a relatora é a deputada
+  **Bia Kicis (PL-DF)**, que apresentou parecer na quinta-feira
+  (21) — 21 de maio de 2026 — rejeitando o plano de extinguir
+  as cédulas físicas; a contraproposta é o **PL 4.068/2020**,
+  do deputado Reginaldo Lopes (PT-MG), que previa a adopção de
+  um formato apenas digital, com extinção das transacções em
+  espécie no prazo máximo de cinco anos. O texto passaria então
+  por avaliação na CDE. (A data de 27/05/2026 e a cronologia já
+  estavam resolvidas na ronda 42; o que esta ronda acrescenta
+  são a relatora, a data do parecer e a identificação do PL
+  4.068/2020 como a contraproposta.)
+- **Zanatta (via DoTheySupportIt, citação de 06/04/2026):** "Meu
+  projeto que proíbe o fim do dinheiro físico foi aprovado na
+  Comissão de Desenvolvimento Econômico. Agradeço à relatora,
+  deputada @biakicis, pela aprovação do meu PL 3341/2024, que
+  agora segue em tramitação" — terceira testemunha independente
+  da aprovação na CDE, pela própria autora.
+- **Ficha oficial — quinta falha:** a tentativa de leitura da
+  ficha de tramitação via API de dados abertos da Câmara
+  (`dadosabertos.camara.leg.br`, consulta por PL 3341/2024)
+  falhou de novo (`browser.open` devolveu
+  `destination_unavailable`) e não foi repetida — **quinta
+  falha registada** (rondas 24, 32, 42, 52 e 62). Sem a ficha,
+  não se pode confirmar a data exacta da aprovação na CDE nem
+  o estado actual nas comissões seguintes; o registo acima é de
+  fontes secundárias convergentes (Jusdocs, Coinstats e a
+  própria autora), não de documento primário da Câmara.
+
+### 6. Piloto DLT da CVM — a admissão das redes da ABToken fixa-se em dezembro de 2026
+
+- **Brasil Inovador (actualizado há 2 dias), via busca:** "Em
+  **dezembro de 2026**, a Comissão de Valores Mobiliários (CVM)
+  admitiu as redes de teste das Propostas 1 e 2, sob gestão da
+  ABToken, no Programa Piloto DLT, estruturado sob as diretrizes
+  da **Resolução CVM nº 249/2026**" — a informação foi divulgada
+  pela própria associação, que comunicou o início da fase de
+  execução operacional. **Cripto.press:** a admissão foi
+  "divulgada no fim de semana" — o fim de semana de 05–06/12/2026.
+  **Mundo das Fintechs:** a admissão foi informada pelo
+  **Portal do Bitcoin, em reportagem publicada em
+  04/12/2026**. A janela da decisão fica assim delimitada a
+  **início de dezembro de 2026**; a data exacta da decisão segue
+  sem comunicado da CVM ou da ABToken com a data (o Mundo das
+  Fintechs é explícito: "não localizamos comunicado da CVM ou
+  da ABToken com a data exata da decisão").
+- **Novos detalhes desta ronda:** as duas propostas, protocoladas
+  em 06/11/2026, envolvem uma infraestrutura **multichain**
+  (Proposta 1, com operações simuladas de debêntures e FIDCs) e
+  outra baseada na rede **Stellar** (Proposta 2); entre as
+  tecnologias associadas estão a **XDC Network** e a **ZKsync**;
+  participantes citados: **Itaú, Inter, Mercado Bitcoin e
+  Parfin**. Os testes: DvP com validação de saldos e simulação
+  de rejeições por insuficiência de fundos; chave de auditoria
+  gerada pela CVM para inspecção de saldos e valores sob
+  camadas criptográficas; relatórios quinzenais ao regulador;
+  janela de 60 dias prorrogável por 30. Ambiente experimental,
+  sem investidores reais, sem valores mobiliários efectivamente
+  emitidos, sem movimentação de dinheiro de verdade; não é
+  autorização para operar comercialmente.
+- O contraste com o Drex mantém-se e aperta-se: o piloto DLT
+  da CVM tem norma (Res. CVM 249/2026), admissão datada em
+  dezembro de 2026, prazo e relatórios quinzenais; o Drex tem
+  uma página oficial imóvel há três leituras e uma janela de
+  entrega que fechou sem comunicado.
+
+### 7. IN BCB 766 — texto primário continua por localizar; dois prazos de 80 dias distintos; mudanças de 03/09/2026 em vigor em 01/03/2027
+
+- O texto primário da **IN BCB 766** no DOU **segue por
+  localizar** (buscas devolvem apenas fontes secundárias; as
+  mesmas seis fontes convergentes da ronda 52 continuam a
+  sustentar o conteúdo — ver §10.25 §5).
+- **Novo detalhe de conteúdo (Ailos, blog, via busca):** há
+  **dois prazos de 80 dias distintos** no MED, e confundi-los é
+  um erro fácil: (i) a vítima de fraude tem 80 dias, contados
+  da transferência, para pedir o MED; (ii) quem **recebeu** um
+  Pix legítimo e teve o valor devolvido por um MED fraudulento
+  tem 80 dias para contestar a devolução, contados **da
+  devolução** — este segundo prazo é a novidade da IN 766
+  (antes 30 dias). A IN 766 divulga a versão 8.5 do Manual
+  Operacional do DICT e revoga a IN 752; vigências 10/08,
+  01/09 e 26/10/2026 (ajustadas pela IN 767).
+- **Adjacente (ProtegaConta, via busca):** mudanças anunciadas
+  pelo BCB em **03/09/2026**, em vigor em **01/03/2027**:
+  comprovantes do Pix sem publicidade nem links; no MED, o
+  usuário poderá explicar o que aconteceu e anexar documentos e
+  comprovantes. A data de 01/03/2027 coincide com a vigência da
+  **IN BCB 774** (v7.4) já registada na ronda 52
+  (ThePaymentsCorner) — convergência de duas fontes secundárias
+  para a mesma data, sem texto primário lido.
+
+### 8. TCU — sexta busca sem registo público do primeiro relatório semestral
+
+- Sexta busca (rondas 15, 24, 32, 42, 52 e 62) **sem registo
+  público** do envio do primeiro relatório semestral do BCB ao
+  TCU, determinado pelo **Acórdão 288/2026-Plenário** (sessão
+  de 11/02/2026, relator Min. Jhonathan de Jesus, TC
+  008.229/2024-4). A ficha-síntese do acórdão
+  (`portal.tcu.gov.br`) confirma a determinação: relatórios
+  semestrais de andamento e cópias dos relatórios de fim de
+  cada fase. Nada de novo sobre o envio.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 09/12/2026 11h37–11h39) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; sem "gravame", "2026", "2025", "lançamento", "segundo semestre", "setembro", "2027" ou "Fase 3"; "Notas à imprensa" com 2 itens visíveis (4 elementos de ligação, 2 sem texto, repetindo o endereço da 1ª nota); "Notícias" com 4 itens; 13 temas, 16 consórcios; sem data de publicação/atualização em parte visível nenhuma; sem aviso sobre golpes | BCB, lida diretamente (tarefa `browser-task:18c2ab50-1169-549b-8d89-6121148949d4`) |
+| Data de cabeçalho de 19/11/2026 (JornalBits) | **Não confirmada** na leitura ao vivo de 09/12/2026 — a página não exibe data nenhuma | JornalBits (22/11/2026) vs BCB (leitura ao vivo, 09/12/2026) |
+| Desligamento: comunicação aos consórcios | 04/11/2025 — segunda testemunha: Forbes Brasil (antes só InfoMoney); um participante criticou o modelo como caro e inseguro | Forbes Brasil, via JornalBits (22/11/2026), lido integralmente |
+| Janela do 2º sem/2026 (gravames) | **Fechada sem entrega**; nenhum comunicado do BCB anuncia o início da fase nem novo prazo oficial | Blog do Bitcoin (nov/2026); Jusdocs (29/06/2026) |
+| Plano estratégico BCB 2026–2029 | Ainda cita o desenvolvimento do Drex (divulgado dez/2025) | BCB, via Blog do Bitcoin (nov/2026) |
+| Base legal do Drex | Sem lei específica; art. 164 CF + Lei 4.595/1964; Lei 14.478/2022 exclui moedas nacionais do conceito de activo virtual; Decreto 11.563/2023; LC 105/2001 + LGPD 13.709/2018; ZKP avaliadas nos testes | Jusdocs (29/06/2026), lido integralmente |
+| PL 3.341/2024 | Aprovado na CDE em 2026 (relatora Bia Kicis, parecer 21/05/2026); trecho que limitava o acesso do BCB a dados suprimido; segue para CFT e CCJC (carácter conclusivo); PEC anunciada no mesmo debate, número por identificar; contraproposta PL 4.068/2020 (fim do numerário em 5 anos) | Jusdocs (29/06/2026); Coinstats (27/05/2026); Zanatta (06/04/2026) |
+| CVM Piloto DLT — admissão ABToken | **Dezembro de 2026** (Portal do Bitcoin 04/12/2026; "fim de semana" 05–06/12); Proposta 1 multichain (debêntures, FIDCs), Proposta 2 Stellar; XDC Network, ZKsync; Itaú, Inter, Mercado Bitcoin, Parfin; DvP; chave de auditoria; relatórios quinzenais; janela de 60 dias + 30 | Brasil Inovador; Cripto.press; Mundo das Fintechs; BitNotícias |
+| IN BCB 766 | Dois prazos de 80 dias distintos (vítima: da transferência; recebedor contestando devolução fraudulenta: da devolução); texto primário segue por localizar | Ailos (blog); CryptoID; CiberLATAM; Jusdocs |
+| Mudanças Pix de 03/09/2026 | Em vigor 01/03/2027: comprovantes sem publicidade/links; MED com explicação e anexos | ProtegaConta; ThePaymentsCorner (IN BCB 774) |
+| TCU Acórdão 288/2026 | Sexta busca sem registo público do primeiro relatório semestral do BCB | TCU, ficha-síntese; buscas |
+| PL 3.341/2024 — ficha oficial | API da Câmara indisponível (5ª falha) | `dadosabertos.camara.leg.br` (`destination_unavailable`) |
+| Não usado como facto | Datas de 2027/2028 para o Drex (SoftPog, fonte única); R$ 10 bi/ano e "50×" (Inovativos, fonte única, opinião) | SoftPog; Inovativos |
+
+### Leituras para o projecto (não factos novos, interpretação)
+
+- A página oficial é agora um alvo imóvel em texto, contagem e
+  estrutura há três leituras seguidas — mas continua a ser um
+  alvo móvel em **metadados**: a data de cabeçalho que o
+  JornalBits diz ter visto em 22/11 não está lá em 09/12. Uma
+  prova que cite a página oficial tem de registar, para cada
+  leitura, não só o texto e as contagens, mas também a
+  **ausência ou presença de data** — porque a ausência de data
+  é, ela própria, um dado: um documento oficial sem data de
+  publicação não permite datar o seu próprio conteúdo.
+- A resolução da divergência de contagem ensina uma lição de
+  método para o resto do projecto: **contar elementos de
+  ligação não é contar itens visíveis**. A ronda 42 contou 3
+  onde havia 2 títulos e 2 duplicados vazios. Qualquer contagem
+  futura de secções de páginas oficiais tem de distinguir
+  elementos estruturais de itens com conteúdo — e registar os
+  dois números.
+- A janela do 2º semestre de 2026 é o primeiro **prazo
+  anunciado à imprensa que expira sem entrega e sem novo
+  prazo**. Até aqui, os prazos do Drex eram expectativas sem
+  data de expiração observável; agora há uma: a primeira entrega
+  de gravames não aconteceu no semestre prometido. Para o
+  objecto de prova, isto muda o estatuto das previsões de
+  "2027" — a retomada esperada em 2027 (Valor) é uma expectativa
+  de mercado sobre um projecto que já falhou um prazo
+  anunciado, não uma data num cronograma.
+- O contraste institucional aperta-se a favor da CVM: o piloto
+  DLT tem norma, admissão datada, prazo e relatórios
+  quinzenais; o Drex tem silêncio. Se o BankProof um dia
+  precisar de registos de garantias tokenizadas, o fornecedor
+  verificável com cadência de publicação pode não ser o BCB —
+  e a prova tem de aceitar fontes heterogéneas com o mesmo
+  rigor, como já se concluiu na ronda 52.
+- O enquadramento jurídico do Jusdocs (sem lei específica;
+  art. 164 CF) é um dado para o objecto de prova: a existência
+  do Drex repousa numa competência monetária genérica, não num
+  acto que o crie. Uma prova de solvência que um dia cite o
+  Drex como infra-estrutura tem de citar a base — e a base é
+  interpretativa, não legislativa. A PEC anunciada, se algum dia
+  ganhar número e tramitação, é o sinal a acompanhar: ela
+  transformaria a base interpretativa em autorização
+  condicionada.
+
+### O que continua não verificado
+
+- **Relatório da fase 2 do Piloto Drex:** segue "em
+  construção" na verificação ao vivo desta ronda
+  (09/12/2026, 11h37–11h39); quando publicado, é a próxima
+  fonte primária a ler para este tópico.
+- **Data de cabeçalho da página oficial:** o JornalBits afirma
+  19/11/2026 (leitura de 22/11); a leitura ao vivo de 09/12
+  não encontra data nenhuma. Por resolver numa próxima leitura
+  — procurar de novo uma data no cabeçalho.
+- **Entrega de gravames:** aguardar comunicado oficial do BCB;
+  a janela do 2º sem/2026 fechou-se sem entrega; sem novo
+  prazo oficial. A CNG (CNJ/SERP) avança em paralelo com
+  calendário publicado — acompanhar a interoperabilidade
+  entre as duas vias.
+- **Primeiro relatório semestral do BCB ao TCU** (Acórdão
+  288/2026): nenhum registo público encontrado (**6ª busca**);
+  verificar novamente numa próxima ronda.
+- **PL 3.341/2024:** ficha oficial continua por ler — a **API
+  de dados abertos da Câmara está indisponível pela quinta
+  vez** (rondas 24, 32, 42, 52 e 62; tentativa desta ronda:
+  `browser.open` devolveu `destination_unavailable`, não
+  repetida). Data exacta da aprovação na CDE e estado actual
+  nas comissões seguintes por confirmar em documento primário.
+- **Número da PEC** (Zanatta): anunciada no debate do PL
+  3.341/2024 (Jusdocs, 29/06/2026); número segue por
+  identificar na ficha oficial.
+- **PL 4.212/2025:** sem movimentação nova localizada (segue
+  pendente de CFT e CCJ, conforme a ronda 32).
+- **Início exacto dos testes do piloto DLT da CVM** e **data
+  exacta da admissão das redes da ABToken:** a admissão
+  delimita-se agora a início de dezembro de 2026 (Portal do
+  Bitcoin 04/12/2026); a data exacta segue sem comunicado da
+  CVM ou da ABToken.
+- **Texto primário da IN BCB 766** (DOU): conteúdo confirmado
+  por fontes secundárias convergentes (ver §7); texto primário
+  segue por localizar.
+- **Datas de 2027/2028 para o Drex** (SoftPog, setembro de
+  2026: primeira operação comercial para instituições em 2027,
+  acesso público por aplicativos bancários a partir de 2028):
+  **fonte única, sem documento do BCB — não verificado, não
+  citar como fato**. A expectativa de "retomada do piloto em
+  2027" (Valor) é outra afirmação, de outra fonte, e não a
+  promove.
+- **R$ 10 bi/ano e "50×"** (Inovativos): fonte única,
+  opinião — não citar como fato (ver §10.22 §2).
+- **Alerta oficial sobre o golpe do falso "Drex":** nenhum
+  localizado até 09/12/2026 (página oficial sem aviso; busca
+  do JornalBits de 22/11/2026 sem resultado). Material para a
+  próxima volta de cibersegurança (§11).
+
+### Referências
+
+- Banco Central do Brasil, página oficial do Piloto Drex
+  (`bcb.gov.br/estabilidadefinanceira/piloto-drex`) — lida
+  directamente pelo navegador em 09/12/2026, 11h37–11h39 -03
+  (tarefa `browser-task:18c2ab50-1169-549b-8d89-6121148949d4`).
+- JornalBits (22/11/2026), "O que é o Drex e quando começa:
+  real digital do BC segue sem data" — lido integralmente
+  (`jornalbits.com.br/criptomoedas/o-que-e-drex-real-digital-banco-central/`).
+- Jusdocs (29/06/2026), "DREX em 2026: o que mudou e as
+  implicações jurídicas" — lido integralmente
+  (`jusdocs.com/blog/drex-2026-mudancas-implicacoes-juridicas`).
+- Blog do Bitcoin (nov/2026), "Drex: o que é o real digital e
+  o que mudou em 2026" — via busca
+  (`blogdobitcoin.com.br/artigos/drex-o-que-e-real-digital`).
+- Central do Varejo (09/10/2026), "Drex: o que é e em que fase
+  está o real digital do BC" — via busca (reciclagem; valores
+  já registados na ronda 52).
+- Boletim Bitcoin, "Drex: What is the Digital Real and What has
+  changed" — via busca (linha do tempo data o fim da fase 2 do
+  "1º sem/2025", em conflito com o Valor, nov/2025 — não usado
+  como facto, como na ronda 52).
+- Coinstats (27/05/2026), "Relatora rejeita fim do dinheiro
+  impresso e quer blindar notas físicas contra projeto digital
+  Drex" — via busca.
+- DoTheySupportIt, página de Júlia Zanatta — citação de
+  06/04/2026 ("Meu projeto que proíbe o fim do dinheiro físico
+  foi aprovado na Comissão de Desenvolvimento Econômico") — via
+  busca.
+- Brasil Inovador (actualizado há 2 dias), "ABToken entra no
+  Programa Piloto DLT da CVM com testes para liquidação no
+  mercado de capitais" — via busca.
+- Cripto.press, "ABToken entra no piloto DLT da CVM para testar
+  liquidação de ativos tokenizados" — via busca.
+- Mundo das Fintechs, "CVM admite redes de teste da ABToken e
+  piloto de tokenização vai à execução" — via busca.
+- BitNotícias (06/12/2026), "CVM admite redes de teste da
+  ABToken para testar liquidação de ativos tokenizados e
+  operações confidenciais" — via busca.
+- Ailos (blog), "Nova regra do Pix: o que muda para você em
+  2026" — via busca (`blog.ailos.coop.br`).
+- ProtegaConta, "MED 2.0: o golpe do Pix errado e do Pix
+  agendado" — via busca (`protegaconta.com`).
+- CiberLATAM, "Brazil's BCB 766 updates Pix MED" — via busca
+  (reciclagem; valores já registados na ronda 52).
+- CryptoID, "Pix avança em maturidade regulatória com novo MED"
+  — via busca (reciclagem; valores já registados na ronda 52).
+- TCU, Acórdão 288/2026-Plenário — ficha-síntese
+  (`portal.tcu.gov.br`) — via busca (6ª busca sem registo
+  público do primeiro relatório semestral).
+- Câmara dos Deputados, API de dados abertos
+  (`dadosabertos.camara.leg.br`) — tentativa de leitura da
+  ficha do PL 3.341/2024 falhou (`destination_unavailable`),
+  5ª falha; não repetida.
