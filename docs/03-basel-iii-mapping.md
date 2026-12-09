@@ -336,7 +336,10 @@ payloads. Retest of the IBM URL on 8 December 2026 (round
 35): the declared address now serves the Banco IBM S.A.
 institutional page (directors, LGPD, data-protection officer)
 as HTML — still no JSON file, and no republication at another
-address was found. The catalogue proves declarations, not delivery —
+address was found. Retested again on 8 December 2026 (round
+45, ~18:37 -03): unchanged — the declared address still
+serves the institutional page as HTML, no JSON (third
+confirmation). The catalogue proves declarations, not delivery —
 and a 200 with an empty body passes any naive availability
 check. A BankProof deployment should treat the DASFN Pilar 3
 feed as its first ingestion source and log coverage gaps per
@@ -467,10 +470,115 @@ CP 126/2025 still has no final rule as of 8 December 2026,
 with the draft's full-effect date (1 January 2027) 24 days
 away; the Basel cryptoasset-standard (SCO60) review update
 remains promised for Q1 2027. The chapter-by-chapter diff of
-the DIS version effective 1 January 2027 is still partial:
-the BIS timeline page lists nine framework changes, but the
-list is not extractable as text; DIS75 and SCO40 were
-verified directly in round 27.
+the DIS version effective 1 January 2027 was completed in
+round 45 (see the update below): the BIS timeline page for
+the DIS standard lists 52 items in total, four of them
+effective 1 January 2027; DIS75 and SCO40 were verified
+directly in round 27.
+
+**Pipeline 2026–2027 — update of 8 December 2026 (round
+45).** The G-SIB methodology-review consultation was read in
+full (Basel Committee, consultative document, 16 October
+2026, 10 pp., ISBN 978-92-9259-994-2; comments until
+**14 January 2027**): it would write the Committee's May 2022
+agreement into SCO40 as new §§40.30–40.31 — a parallel set of
+G-SIB scores for EBU-headquartered banks recognising 66% of
+the score reduction from treating intra-EBU exposures as
+domestic, with any downward bucket adjustment capped at one
+bucket and no effect on G-SIB classification — and update the
+GSIB1 disclosure template (DIS75) with the EUR 350 billion
+threshold and the parallel-score items; the revisions would
+apply with immediate effect once finalised, the methodology
+from 2027 on end-2026 data, the corresponding higher loss
+absorbency from 1 January 2029. The window-dressing final
+standard was also read in full (Basel Committee, 16 October
+2026, ISBN 978-92-9259-995-9): at a minimum all banks average
+stock G-SIB indicators over quarter-end values in the year;
+G-SIBs and near-G-SIBs (prior-year score above 100 bp) use
+higher frequencies per Table 1 — daily for OTC-derivatives
+notional and on-balance-sheet items containing SFTs and
+derivatives, monthly for total exposures, intra-financial-system
+assets and liabilities, securities outstanding, assets under
+custody and trading/AFS securities, quarterly for
+cross-jurisdictional claims and liabilities and Level 3 assets;
+flow indicators are unaffected; a transitional period runs
+from 1 January 2028 (best-efforts higher-frequency data for
+the end-2028 exercise, published 2029, reported alongside
+year-end values, supervisors to apply judgement on material
+differences), with higher-frequency data required from
+1 January 2029 for the assessment published in 2030. The
+FSB's 2026 G-SIB list (25 November 2026) was confirmed
+against the primary source: 29 banks, the same as 2025; BNP
+Paribas bucket 2 → 3 (1.5% → 2.0%), MUFG 2 → 1 (1.5% →
+1.0%); JPMorgan Chase sole occupant of bucket 4 (2.5%);
+bucket 5 empty; the new buffers apply from 1 January 2028;
+next list November 2027. The consolidated guidelines were
+finalised on 5 November 2026 without change (the February
+2026 consultation drew eight responses); the consultation on
+consequential amendments to the Basel Framework stays open
+until 21 December 2026. A new Pillar 2 item joined the
+pipeline: a consultation on additional IRRBB guidance
+(9 November 2026, comments until 9 February 2027) keeps the
+15% of Tier 1 outlier test and the six prescribed shock
+scenarios, amending SRP31 and rewriting SRP98. CP 126/2025
+still has no final rule as of 8 December 2026. The DIS
+version effective 1 January 2027 is now fully mapped: the BIS
+timeline page for the DIS standard lists 52 items in total,
+of which four are effective 1 January 2027 — DIS10
+(forthcoming, published 17 July 2024), DIS51 (forthcoming,
+CVA risk), DIS75 (forthcoming, macroprudential — the
+window-dressing version) and a removed DIS10 version; DIS20,
+DIS55 (crypto, current since 1 January 2026) and DIS85
+(liquidity, current since 15 December 2019) carry no 2027
+version. The DIS75 forthcoming text still needs checking
+against the EUR 350 billion threshold: the G-SIB
+consultation's Annex 2 writes EUR 350 billion into GSIB1,
+but the consultation closes 14 January 2027, after the
+effective date. DIS51's 2027 changes are not yet read —
+open item for a future round. The IBM Pillar 3 endpoint
+(ova/2022) was retested on 8 December 2026 and still serves
+the bank's institutional page with no JSON (third
+confirmation).
+
+**Pipeline 2026–2027 — update of 9 December 2026 (round
+54).** The final standard for **machine-readable Pillar 3
+disclosure** — approved 1 October 2026, publication expected
+"around the end of the year" (BIS media release, 1 October
+2026) — is **still unpublished as of 9 December 2026**:
+a live check of the BCBS publications list on 9 December
+2026, 03h37–03h41 -03, filtered to December 2026, returns a
+single item, the liquidity-principles consultation of
+8 December 2026, and a search for "machine-readable Pillar 3"
+returns only the December 2025 consultation (d604, ISBN
+978-92-9259-913-3, comments closed 5 March 2026). The
+publication window is now three weeks from year-end with no
+text available; the final standard's scope, formats and
+implementation timetable remain unverifiable until it appears.
+The **DIS51 forthcoming version effective 1 January 2027
+was read in full and compared cell by cell** against the
+current version (round 54): §51.1 is identical — same six
+items (Tables CVAA, CVAB; Templates CVA1–CVA4), same
+frequencies and formats, same MAR50 references — and the
+only change in the chapter is in the OV1 linkages for the
+basic CVA approaches: CVA1 moves from "[CVA1:3/b] is equal
+to [OV1:10/a]" to "[OV1:10/c]", and CVA2 from "[CVA2:3/a]
+is equal to [OV1:10/a]" to "[OV1:10/c]"; the SA-CVA
+linkages (CVA3 to OV1:10/a, CVA4 to OV1:10/b and /a) are
+unchanged. The forthcoming text has been published since
+8 November 2023. The DIS 2027 diff is therefore closed
+except for DIS75, whose GSIB1 threshold (EUR 200 billion in
+the forthcoming text vs EUR 350 billion in SCO40.32 and in
+the EBU consultation's Annex 2) can only be settled after
+the EBU consultation closes on 14 January 2027. The
+liquidity-principles consultation's comment deadline is
+confirmed as **8 March 2027** (publication page, read
+directly 9 December 2026) — the BCBS list page's "06 Mar
+2027" rendering does not govern. CP 126/2025 still has no
+final rule as of 9 December 2026, 23 days from its proposed
+full-effect date. The IBM Pillar 3 endpoint (ova/2022) was
+retested on 9 December 2026 and still serves the bank's
+institutional page as HTML with no JSON (fourth
+confirmation; HTTP 200, ~162 kB).
 
 ### 3.4.5 What this means for BankProof (project readings)
 
@@ -504,6 +612,41 @@ verified directly in round 27.
   on internal models. A BankProof deployment should surface
   the pre-floor ratio next to the reported one, and flag any
   institution whose ratio depends heavily on the floor.
+- **Averaging is the regulator's answer to the snapshot
+  problem — and it stops at G-SIB indicators.** The 16 October
+  2026 window-dressing standard makes the Committee say out
+  loud what BankProof's thesis assumes: year-end values
+  understate systemic importance because banks temporarily
+  lower indicators around reference dates. The fix is
+  averaging over the year, with daily frequency for the most
+  gameable items (OTC-derivatives notional, SFT/derivative
+  balance-sheet items). But the fix applies only to the stock
+  G-SIB indicators, only from the 2029 reporting year, and
+  only to the largest banks. Every other Pillar 3 number —
+  KM1, OV1, LIQ1 — is still a quarter-end snapshot. BankProof's
+  daily proof is the generalisation of this fix to all templates
+  and all banks.
+- **Supervisory judgement is now written into the score.** The
+  EBU consultation would codify a 66% parallel-score adjustment
+  into SCO40. A BankProof deployment must treat such judgement
+  overlays as first-class inputs — published, versioned and
+  attributable — because a score that depends on an unpublished
+  judgement is not reproducible from the disclosure alone.
+- **Machine-readable is now the Committee's own direction —
+  but the text is not out yet.** The final standard for
+  machine-readable Pillar 3 disclosure was approved on
+  1 October 2026 and is still unpublished on 9 December 2026.
+  BankProof's ingestion design should therefore track the final
+  text the moment it appears — its formats (the December 2025
+  consultation weighed JSON, CSV, XBRL and SDMX) and its
+  implementation timetable decide whether BankProof can consume
+  disclosures natively or must keep parsing PDFs. The DIS51
+  2027 read carries the same lesson at smaller scale: the only
+  change in the chapter is a column letter in two OV1 linkages
+  (OV1:10/a → /c for the BA-CVA templates). A parser must
+  version its mappings per Basel chapter *and* per column —
+  hard-coding "OV1:10/a is the CVA RWA" reads the wrong
+  approach's figure in the 2027 version.
 - **Watch the 2026–2027 pipeline.** The leverage-ratio
   phase-in (2% → 3% by January 2028), the subconsolidated LCR
   (July 2026), the LCR extension to S2 (January 2027) and the
@@ -553,13 +696,85 @@ verified directly in round 27.
   in SCO40.32, read directly) and DIS75 version effective
   1 January 2027 (GSIB1 scope still EUR 200bn, read directly,
   PDF generated 8 December 2026) — discrepancy recorded in
-  §3.4.4. Consultation on cross-border exposures within the
-  European Banking Union open until 14 January 2027.
+  §3.4.4. Full text read directly in round 45 (ISBN
+  978-92-9259-995-9): Table 1 averaging frequencies (daily for
+  OTC-derivatives notional and SFT/derivative balance-sheet
+  items; monthly for total exposures, intra-financial-system
+  assets and liabilities, securities outstanding, assets under
+  custody, trading/AFS securities; quarterly for
+  cross-jurisdictional claims and liabilities and Level 3
+  assets; flows unaffected); near-G-SIBs defined as prior-year
+  score above 100 bp; transitional best-efforts period from
+  1 January 2028; higher-frequency data from 1 January 2029
+  for the 2030 exercise. Consultation on cross-border exposures
+  within the European Banking Union open until 14 January 2027.
+- Basel Committee, *Global systemically important banks —
+  methodology review*, consultative document, 16 October 2026
+  (10 pp., ISBN 978-92-9259-994-2; comments until 14 January
+  2027) — read directly, round 45. EBU parallel scores
+  (66% recognition, one-bucket cap), SCO40 §§40.30–40.31,
+  GSIB1 template (DIS75) with EUR 350 billion threshold;
+  applies from 2027 on end-2026 data, HLA from 1 January 2029.
 - Financial Stability Board, *2026 List of Global Systemically
   Important Banks (G-SIBs)*, 25 November 2026 (29 banks;
   BNP Paribas bucket 2 → 3, MUFG 2 → 1; buffers from
   1 January 2028); Basel Committee, 2026 G-SIB assessment
-  denominators and bank-level indicators, same day.
+  denominators and bank-level indicators, same day. List
+  confirmed against the primary source (fsb.org, P251126.pdf)
+  in round 45: JPMorgan Chase sole occupant of bucket 4 (2.5%),
+  bucket 5 empty, next list November 2027.
+- Basel Committee, *Consolidated guidelines and sound
+  practices*, finalised 5 November 2026 without change after
+  consultation (February 2026 consultation drew eight
+  responses); consultation on *Consequential amendments to the
+  Basel Framework for the consolidated guidelines* open until
+  21 December 2026 — finalisation date and response count per
+  RegReportingDesk (secondary), November 2026; the
+  consultative document's introduction states the finalisation
+  without change.
+- Basel Committee, *Interest rate risk in the banking book:
+  additional Pillar 2 guidance*, consultative document,
+  9 November 2026 (comments until 9 February 2027) — via
+  secondary summary (RegReportingDesk, November 2026): keeps
+  the 15% of Tier 1 outlier test and the six prescribed shock
+  scenarios; amends SRP31, rewrites SRP98 (which may move to
+  MIR20 of the consolidated guidelines depending on the
+  consequential-amendments consultation).
+- Bank for International Settlements, Basel Framework timeline
+  page for the DIS standard, read via browser 8 December 2026
+  (round 45): 52 items in total; four effective 1 January 2027
+  (DIS10 forthcoming, DIS51 forthcoming, DIS75 forthcoming,
+  one removed DIS10 version); DIS20, DIS55 and DIS85 carry no
+  2027 version. **Update (round 54):** the DIS51 forthcoming
+  version (effective 1 January 2027, published 8 November 2023)
+  was read in full and compared cell by cell with the current
+  version (effective 1 January 2023, last update 27 March
+  2020): §51.1 identical (CVAA, CVA1–CVA4, CVAB; same
+  frequencies and formats); the only change is the OV1 linkage
+  for BA-CVA templates (CVA1: OV1:10/a → /c; CVA2: OV1:10/a →
+  /c), SA-CVA linkages unchanged. The DIS 2027 diff is now
+  closed except for DIS75 (threshold discrepancy pending the
+  EBU consultation, comments until 14 January 2027).
+- Basel Committee, consultative document, *Machine-readable
+  Pillar 3 disclosure*, December 2025 (d604, ISBN
+  978-92-9259-913-3; comments until 5 March 2026); media
+  release, *Basel Committee meets to advance supervisory and
+  regulatory initiatives*, 1 October 2026 (final standard
+  approved; "will be published around the end of the year").
+  **Not published as of 9 December 2026** — live check of the
+  BCBS publications list, 9 December 2026, 03h37–03h41 -03
+  (round 54): December 2026 filter returns only the
+  liquidity-principles consultation (8 December 2026); no final
+  machine-readable standard listed. Old BCBS publication URLs
+  (`/bcbs/publ/`) now return "Page not found"; the current list
+  is `bis.org/committees/bcbs/publications`.
+- Basel Committee, consultative document, *Liquidity —
+  Targeted review of the Principles for Sound Liquidity Risk
+  Management and Supervision*, 8 December 2026 (ISBN
+  978-92-9279-009-7); comments until **8 March 2027** —
+  deadline confirmed on the publication page, read directly
+  9 December 2026 (round 54); the BCBS list page renders
+  "06 Mar 2027", which does not govern.
 - Basel Committee, media release, *Basel Committee discusses
   risks and vulnerabilities faced by global banking system*,
   18 November 2026 (liquidity-principles consultation promised
@@ -649,15 +864,53 @@ verified directly in round 27.
   October 2025 (prudential treatment of cryptoasset
   exposures); final rule not published as of 26 November 2026
   (Vault Capital, "Basileia e cripto", 2026); no final rule
-  found as of 8 December 2026 (rounds 27 and 35) — the
+  found as of 9 December 2026 (rounds 27, 35, 45 and 54) — the
   transitional date (1 July 2026) has lapsed and the full-effect
-  date (1 January 2027) is 24 days away with no rule published. For the separate VASP authorisation framework, see
+  date (1 January 2027) is 23 days away with no rule published.
+  For the separate VASP authorisation framework, see
   Resolução Conjunta nº 18 and Resoluções BCB nº 519, 520 and
   521 (November 2025), Resolução BCB nº 589, de 22 de setembro
   de 2026, and IN BCB nº 713 (February 2026, proof-of-reserves
-  and staking reporting); VASP authorisation numbers (120
-  applications, 24 approved by early December 2026) from press
-  reporting (CoinAligator, 2 December 2026), secondary source.
+  and staking reporting). **Correction (round 45):** the BCB's
+  disclosure of 6 November 2026 listed **120 SPSAV
+  authorisation requests (119 under review, 1 denied —
+  Higherway Tech Soluções)** and, separately, **24
+  already-authorised financial institutions that notified the
+  BCB they will offer virtual-asset services** (8 custody +
+  intermediation, 16 intermediation only, under Res. BCB
+  520/2025). The earlier reading in this document ("24
+  approved" out of the 120) conflated the two lists and is
+  withdrawn; press reporting (Boletim Bitcoin, Token Economy,
+  Webitcoin, November 2026) is concordant on the split,
+  secondary source. At least seven platforms exited or sharply
+  restricted retail operations in 2026 under the new framework
+  (NovaDAX, Digitra, Coinext among them), per the same press
+  reporting. **Update (round 54):** the BCB's own list,
+  consulted 4 December 2026 (Vault Capital SPSAV tracker,
+  reading the BCB page directly — list dated "Última
+  atualização: 06/11/2026"), still shows the same 120 requests
+  (119 under review, 1 denied, **0 authorised**); by modality
+  73 intermediary, 46 broker, 1 custodian (SRM Trust). The
+  art. 22 list grew from 24 to **25** on 11 November 2026
+  (OZ Sociedade CC S.A. joined; 17 intermediation only, 8
+  custody + intermediation). A BCB note of 9 November 2026
+  states that listed SPSAVs may operate while their request
+  is under review; institutions off the list lost access to
+  regulated banks. Resolução BCB nº 552 (March 2026) extended
+  Res. BCB nº 155 (client relations) to authorised SPSAVs.
+- Vault Capital, "Corretoras cripto no Banco Central: pedidos
+  e autorizações" (SPSAV tracker, consulted 4 December 2026;
+  updated weekly): BCB list of 120 SPSAV requests (119 under
+  review, 1 denied — Higherway Tech Soluções Ltda., 0
+  authorised; 73 intermediary / 46 broker / 1 custodian) and
+  25 art. 22 institutions (Res. BCB 520); BCB list page dated
+  "Última atualização: 06/11/2026". Corroborated by CriptoMedios
+  (3 December 2026) and Boletim Bitcoin / BitNotícias
+  (6 November 2026). One secondary source (CriptoMedios) dates
+  Res. BCB 589's signature to 23 September 2026 (DOU
+  25 September) under Voto 108/2026 of 22 September; this
+  document records the resolution as dated 22 September 2026
+  and the difference is unverified against the DOU.
 - Published Pillar 3 reports consulted: UBS Brasil, Pilar III
   3T25; BNDES, Relatório de Pilar 3, 4th quarter 2022; Banco
   Safra, Relatório de Gerenciamento de Riscos — Pilar 3,
@@ -688,7 +941,8 @@ verified directly in round 27.
 > Research log: `docs/research/2026-12-07-round-05.md`,
 > `docs/research/2026-12-07-round-18.md`,
 > `docs/research/2026-12-08-round-27.md`,
-> `docs/research/2026-12-08-round-35.md`.
+> `docs/research/2026-12-08-round-35.md`,
+> `docs/research/2026-12-08-round-45.md`.
 
 ## 3.5 Large exposures and concentration
 

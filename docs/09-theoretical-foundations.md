@@ -523,6 +523,45 @@ borrowed-for-the-day asset leaves a visible discontinuity.
     proof must therefore publish the full address — or
     account — list behind the ratio, with the snapshot
     timestamp, so the gap is zero by construction.
+16. **A key rotation breaks the address-list check
+    until the lists are republished.** After Binance's
+    quantum migration, an independent node reading
+    Binance's published lists saw 44% of the bitcoin
+    the exchange states — not because coins vanished,
+    but because the new addresses are not in the
+    published lists yet (§9.5.13). The Merkle
+    commitment survives rotation; the address list
+    does not. A bank proof must therefore version its
+    address — or account — list with each snapshot and
+    republish it atomically with the proof, or the
+    third-party check goes blind exactly when the
+    custodian moves the most money.
+17. **A reporting duty without a frequency is not yet
+    a proof cadence.** Resolução BCB 589 makes proof
+    of reserves a duty to the regulator from 1 January
+    2027 but sets no frequency in the resolution
+    itself — the cadence will come in a later
+    normative instruction (§9.5.13). A duty that says
+    "send" without saying "how often" can be satisfied
+    by one filing a year. BankProof's claim is the
+    opposite: the cadence is the proof, and it must be
+    fixed in the rule — daily, public, and
+    hash-chained — not left to a future instruction.
+18. **A proof's scope is part of the claim, and
+    silent shrinkage is a failure mode.** Bybit's
+    1 December 2026 report drops USDe — about 549
+    million in customer balances the month before —
+    with no explanation, while the token stays
+    listed (§9.5.14). A ratio over a smaller scope
+    can stay above 100% while the omitted asset is
+    unbacked. A bank proof must therefore version
+    its asset scope with each snapshot and explain
+    any removal in the proof itself: a scope change
+    without a stated reason is a red flag, not a
+    footnote. The same rule applies to the
+    denominator (implication 14) and to the address
+    list (implication 16): what the proof covers is
+    as much a claim as the number it reports.
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -1058,6 +1097,424 @@ third attempt; the BCB normative viewer did not
 surface the 589 page in search, and no URL was
 constructed. The correction above rests on three
 convergent law-firm analyses, not on the primary text.
+(Update, round 43, §9.5.13: the official text has now
+been read directly, and the correction is confirmed in
+the primary source — including the absence of any
+periodicity in the operative text. This note is
+superseded.)
+
+### 9.5.13 Fifth pass — December 2026: the regulator's rule read in the primary text, and the December snapshot verified live
+
+Research round 43 (8 December 2026) revisited the
+proof-of-reserves practice. Two open items from round
+33 are closed, two divergences are resolved, and the
+December snapshot is now verified by direct live
+reading rather than convergent secondaries.
+
+**Resolução BCB 589 — read directly in the primary
+text (fourth attempt succeeds).** The official text
+was read in the Banco Central's normative viewer
+(`bcb.gov.br/estabilidadefinanceira/exibenormativo`,
+Resolução BCB nº 589, 23 September 2026; DOU
+25/09/2026, Seção 1, p. 84). Article 1 amends
+article 88, III, (b)–(e) of Resolução BCB 520/2025:
+institutions must send, from the filing of the
+authorisation request, (b) accounting balances held
+for clients and users; (c) custody data — total
+virtual assets custodied, own or third-party, in
+Brazil or abroad, by quantity and financial value,
+and per-client totals; (d) verifiable statements in
+the form of proofs of reserves, per virtual asset,
+of the quantities and values custodied for clients;
+(e) verifiable statements of client assets destined
+for staking. New article 90-A: the information in
+article 88, III, (b)–(e) must be sent by the
+eligible institutions of article 20 (I) from the
+start of virtual-asset service provision, for
+article 21 institutions, or (II) immediately, for
+article 22 institutions. New article 90-B: the
+Banco Central will discipline the form and further
+conditions for sending. Article 91 now bans, from
+6 November 2026, authorised financial, payment and
+other institutions from carrying out or enabling
+virtual-asset market operations with unauthorised
+counterparties, except as expressly authorised.
+Article 2 (entry into force): I — 1 October 2026
+for the article 91 changes; II — 1 January 2027
+for the remaining provisions. **No periodicity
+appears anywhere in the operative text** — no
+monthly, quarterly or other frequency for sending
+the article 88, III, (b)–(e) information, only the
+start/immediately triggers of article 90-A and the
+reference to specific regulation in article 90-B.
+The round-33 correction is therefore confirmed in
+the primary source, and the §9.5.12 note that the
+text "still has not been read directly" is
+superseded. Consequence: from 1 January 2027,
+proof of reserves to the Banco Central is a duty,
+but its cadence is still to be fixed by a future
+normative instruction (expected to amend or replace
+IN BCB 713/2026) — see implication 17.
+
+**Binance December snapshot — verified by direct
+live read.** The proof-of-reserves page was read
+live on 8 December 2026, 16:48 America/Sao_Paulo
+(the round-33 text fetch had returned empty
+fields). Audit Time: "01/12/26 00:00:00 UTC | BTC
+Block Height 978255"; verification mechanism
+zk-SNARKs; Merkle Root Hash
+03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d.
+The ratios match round 33's secondary-sourced
+figures exactly: BTC 100.15% (net account balances
+674,902.034; onchain wallet balance 675,938.804),
+ETH 100.58%, USDT 102.80%, USDC 100.16%, BNB
+100.23%, SOL 106.04%, WBETH 121.74%, XRP 100.33%.
+New from the direct read: the page splits the
+onchain wallet balance into **Exchange Balance**
+plus **Third-Party Custody** — BTC 668,693,219 +
+7,245,585; ETH 3,662,736.96 + 43,463.685; USDT
+25,418,822,509.695 + 275,933,768.229; USDC
+5,656,151,726.117 + 34,291,994.474; BNB
+42,634,649.604 + 504,979.906; SOL 25,743,305.839 +
+136,526.325. About 1.07% of the BTC in the ratio
+sits with a third-party custodian. A ratio that
+does not say whose keys hold the coins is
+incomplete; Binance's page now says it.
+
+**The post-migration refresh is still pending.**
+The 1 December snapshot predates the completion of
+Binance's quantum-driven cold-wallet migration
+(6 December). Binance's promise — update proof of
+reserves "once the adjustment is complete" — was
+still unfulfilled at 16:48 on 8 December. The
+round-33 tension (iFynx: "no updated PoR yet", vs
+five sources reporting the December snapshot)
+resolves as both true at once: the December
+snapshot exists and was published 7 December, and
+a post-migration refresh is still awaited. The
+migration itself: ~340,526 BTC (~US$ 15bn) moved
+to 8 new `bc1q` addresses (Galaxy Research, via
+Decrypt and TechTimes), 10 destination addresses
+published by Binance on 6 December, after the
+U.S. NSA / CISA / White House advisory of
+2 December on AI-affected cryptography. Binance's
+5 December plan ("Advancing Security Together")
+adds a Post-Quantum Support Program of at least
+US$ 10m and states there is "no public evidence"
+a quantum computer can break the signatures
+Bitcoin or Ethereum use. OKX's CEO Star Xu called
+on 5 December for an industry fund and said OKX
+would commit US$ 10m or more; Binance answered
+about five hours later. TechTimes notes the limit
+of the move: the coins are hidden from a future
+quantum computer only until Binance next spends
+them, because a spend publishes the key.
+
+**Rotation breaks the address-list check.**
+CryptoKeyhole's scorecard (16:00 UTC, 8 December)
+reads Binance's published address lists — the
+oldest from 4 November, i.e. pre-migration — and
+its nodes now see 44% of the bitcoin Binance
+states. The coins did not leave; the lists did not
+follow them. Until Binance republishes its lists,
+third-party verification of its BTC by address
+watching is blind. This sharpens implication 10
+and motivates implication 16.
+
+**Backpack — third consecutive identical reading.**
+The reserves page read live 8 December, 16:48
+-03: snapshot "Dec 8, 2026" (Next button disabled),
+customer US$ 395,477,989.30, Backpack
+US$ 397,182,993.27, reserve ratio 100.43%,
+USD 38.49%, BP 31.39%, BTC 13.61%, Other 16.52%,
+OtterSec Verified — identical to rounds 25 and 33.
+New detail this round: the BP line's full
+breakdown (Available 57,332,348.466 BP; Open
+Orders 2,482,257; In Flight 3,004.632; Net Lent 0;
+ratio 100.00%). A daily snapshot, not a live
+balance — the third proof of that in a row.
+
+**Bitget date divergence — resolved.** Bitget's own
+blog (7 December 2026) dates its 49th proof-of-
+reserves report at a snapshot taken at midnight on
+13 November 2026 (UTC+8): 124% overall, BTC 127%
+(34,343.04 BTC held), ETH 103% (230,462.75),
+USDT 114% (861,904,718.19), USDC 119%
+(220,205,409.53), coverage expanded to 47 assets
+from 19 in September. The "12 November" date in
+Blockchain Reporter is the same instant rendered
+in UTC (midnight UTC+8 = 16:00 UTC 12 November) —
+a timezone label, not a second snapshot.
+AlgoSys's tracker reads 32,827 BTC at Bitget's
+addresses against 34,343 self-reported (95.6%).
+
+**OKX 50th report — still unpublished.** Crypto
+Economy, last verified 7 December 2026, still
+lists the 1 November report (49th) as latest.
+OKX's November snapshot reports US$ 33.9bn across
+21 assets (CryptoNews). CryptoKeyhole at 18:00 UTC
+8 December sees US$ 20.1bn at OKX's published
+addresses (181,925 BTC) — 112% of the 162,592 BTC
+OKX states. Separately, OKX plans custody changes
+over the next few weeks after the 5 December AI
+cryptography warning (Star Xu) — a change of
+custody arrangement that the next PoR snapshot
+will have to reflect.
+
+**Kraken date discrepancy — resolved.** Kraken's
+proof-of-reserves page was read directly
+8 December 2026 (19:49 UTC): BTC 103.2%,
+ETH 100.7%, SOL 101.7%, XRP 102.7%, ADA 100.9%,
+USDC 105%+, USDT 105%+, USDG 103.9%. That is the
+30 September 2026 ratio set (AlgoSys; Blockchain
+Reporter), not the 30 June set (BTC 102.9%, ETH
+100.5%, SOL 100.6%, XRP 102.3%) reported by
+chainmatch, Top100CEX and Webthreepedia — those
+secondaries are superseded. Caveat: the
+"Snapshot date" label itself did not render in the
+text fetch, so the date rests on the ratio set,
+not on a rendered label; the report viewer is
+LedgerLens (The Network Firm LLP, per chainmatch).
+New methodology note from the page's FAQ: margin
+positions adjust balances **only positively** — a
+long margin position adds to the asset balance
+with no negative offset to the other leg — and
+futures balances are adjusted by unrealised P&L
+(methodology effective May 2023; review IDs such
+as PR30SEP24). A denominator choice, documented
+in the open.
+
+**The Block's 30 November paid study — partial
+second-source corroboration.** QuantOtter
+(2 December 2026) confirms the direction and the
+independent anchors: Talos reported ~US$ 6.1bn
+net outflows from Binance by 5 November (~92% of
+measured net outflows across exchanges after
+reopening); CoinGlass found Binance's derivatives
+share at 51.2% in the two weeks after the theft,
+vs 51.3% before. The study's own figures —
+US$ 4.65bn withdrawals against ~US$ 1bn deposits
+in the first 9.5 hours after withdrawals reopened
+— remain The Block's own and are not independently
+verified; QuantOtter notes the same. Adjacent:
+KCEX's reading of Binance's 2 November update
+(~95% replenishment; ZK proof complete for the
+31 October 00:00 UTC snapshot, ten tokens; next
+snapshot planned 4 November); Webthreepedia's
+comparative analysis (CoinMarketCap ~US$ 221.9bn
+of PoR tracked, August 2026, Binance 68%;
+Crypto.com's last report December 2022, flagged by
+Galaxy Research's Alex Thorn on 29 November);
+CryptoQuant (30 November, via BlockBeats): as of
+4 November 2026, ~92.8% of exchange BTC and
+~94.2% of ETH sat in cold wallets, with hot-wallet
+exposure of 230,000 BTC and 851,000 ETH — Upbit
+alone holds 77,000 BTC hot (40% of its 193,000),
+and OKX's ETH hot share is 19.1% (~228,000).
+
+### 9.5.14 Sixth pass — December 2026: the refresh that did not come, and the scope that shrank
+
+Research round 53 (9 December 2026) revisited the
+proof-of-reserves practice one day after round 43.
+The December snapshot is unchanged, the promised
+post-migration refresh is still unpublished, one
+exchange's report quietly shrank its scope, and
+the Brazilian regulator's current filing mechanics
+are now pinned down in the primary text.
+
+**Binance — refresh still unpublished, verified
+live a second time.** The proof-of-reserves page
+was read live on 9 December 2026, 02:48
+America/Sao_Paulo (browser task
+9171cd4e-3fe2-5889-a71f-824e01c2b44b). It still
+shows Audit Time "01/12/26 00:00:00 UTC | BTC
+Block Height 978255", zk-SNARKs, and the same
+Merkle root hash
+03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d.
+The audit-time selector lists 01/12/26 (978255),
+12/11/26 (975493) and 04/11/26 (974457) — no
+December date after 1 December. The ratios are
+identical to round 43: BTC 100.15% (net account
+balances 674,902.034; onchain wallet balance
+675,938.804 = Exchange Balance 668,693.219 +
+Third-Party Custody 7,245.585), ETH 100.58%, USDT
+102.80%, USDC 100.16%, BNB 100.23%, SOL 106.04%.
+Binance's 5 December promise — update proof of
+reserves "once the adjustment is complete" — is
+now three days past the migration's completion
+(6 December) with no visible update. The blind
+window of implication 16 is therefore still open,
+and lengthening: the address lists an independent
+verifier can read are still the 4/7 November lists.
+
+**The tracker itself is now frozen too.**
+CryptoKeyhole, read 9 December 2026, 05:00 UTC,
+still sees US$ 43.6bn at Binance's published
+addresses (302,820 BTC, 3.31M ETH, US$ 23.4bn
+stablecoins) against 685,732 BTC stated (all
+networks and custodian) — 44%, unchanged from
+round 43. New this round: CryptoKeyhole notes it
+has read Binance's statements and address lists
+only until 7 November 2026, because the endpoint
+the proof-of-reserves page reads them from asks
+automated clients not to use it — so the
+independent check is frozen at the same date as
+the lists. Its free charts now use only Binance's
+own lists "as last read: 84 and 50 addresses,
+reading 302,616 BTC". A second correction: until
+12 November the tracker's set counted a wallet
+that only a third-party label named as Binance's,
+holding about 455,000 ETH; it is no longer
+counted. The verifier's access, like the lists,
+can be withdrawn by the verified party — a proof
+that depends on the prover's endpoint for its
+inputs is not independently checkable.
+CryptoKeyhole's own series (today's lists applied
+back in time) puts the bitcoin on the exchanges
+it covers at 777,077 BTC on 9 December 2026, down
+from 973,246 BTC a year earlier (−20.2%), with a
+peak of 1,140,256 BTC on 5 December 2026 — the
+migration week — and a low of 778,151 BTC on
+8 December.
+
+**OKX 50th report — still unpublished (third
+check).** The OKX page did not load in the live
+browser this round (the domain approval was still
+pending; recorded, not worked around). Two
+independent secondaries agree it is still the
+49th: CryptoKeyhole at 05:00 UTC 9 December
+still lists OKX's newest file as 31 October 2026
+(12,916 addresses), its nodes seeing 181,526 BTC
+against 162,592 BTC stated (112%); Crypto
+Economy, last verified 7 December 2026, still
+lists the 1 November 2026 report as latest.
+AutoSignal (9 December, 03:28 UTC) reads
+US$ 25.48bn of OKX assets on-chain — assets
+only, no liabilities. The 50th report is now
+more than a week past the monthly pattern of the
+last two files (2 October, 31 October).
+Separately, OKX's custody change announced
+5 December (Star Xu, on X, after the
+Anthropic/OpenAI cryptography warning): deep cold
+storage moves to addresses whose public keys
+have never been exposed, where the chain supports
+it; hot and warm wallets spread across
+independently secured wallets and keys, with
+about US$ 10m per wallet or key as an example,
+not a firm cap; implementation "over the next
+few weeks". Xu urged adoption of ML-DSA for
+signatures and ML-KEM for key establishment (NIST
+standards, August 2024), P-384 and RSA-4096 as
+interim steps, and repeated the call for an
+industry fund, with OKX committing US$ 10m or
+more. The next OKX snapshot will have to reflect
+the custody move — and, like Binance's, will
+blind address-list verifiers until the new lists
+are published.
+
+**The practice spreads to custodians: River.**
+River, a US bitcoin-only broker and custodian,
+moved 32,231.62 BTC (about US$ 1.4bn) on
+5 December 2026 out of a single public
+cold-storage address into nine new addresses with
+no prior public-key exposure (block 978,897),
+announced in advance on 4 December, and pointed
+customers to an updated proof-of-reserves page
+(river.com/reserves). Technical details are due
+the following week. A custodian that is not an
+exchange now publishes a proof of reserves and
+rotates keys in the open — the practice is no
+longer exchange-only.
+
+**Bybit — the scope shrank without explanation.**
+Bybit's report released 1 December 2026 (snapshot
+24 November; report #43) shows user bitcoin up
+13.56% to about 65,200 BTC (from 57,373 BTC on
+27 October), ether up 4.56% to 584,100 ETH, and
+USDT down 2.15% to about 3.239 billion
+(crypto.news, 1 December 2026). What the report
+does not show is USDe: Ethena's USDe is omitted
+entirely, although the previous disclosure listed
+about 549 million USDe in customer balances, and
+Hacken's verification had covered 50 assets and
+found USDe reserves exceeding customer balances
+on 27 October (rsnce.vision). Bybit has not
+delisted USDe, and no explanation for the
+omission has been reported. A ratio computed over
+a smaller scope can stay above 100% while the
+omitted asset is unbacked. This motivates
+implication 18. (A second secondary reading gives
+reserve-side figures — about 66,800 BTC and
+637,400 ETH — that would imply an ether ratio
+near 109%, conflicting with AutoSignal's 101%;
+those figures were checked and not used.)
+
+**Bitget — growth detail on the 49th report.**
+The 49th report itself was covered in round 43;
+new this round is the movement against the
+previous period (Odaily, 7 December 2026): BTC
+reserves +11.6%, ETH +7.0%, USDC +45.9%.
+
+**Kraken — unchanged, and the date label is
+still unverified.** The live browser read did not
+complete (same pending domain approval as OKX).
+A text fetch on 9 December 2026, 05:37 UTC,
+returned the same ratio set as round 43 — BTC
+103.2%, ETH 100.7%, SOL 101.7%, XRP 102.7%, ADA
+100.9%, USDC 105%+, USDT 105%+, USDG 103.9% —
+and the "Snapshot date" label still renders with
+no date value. The open item from round 43
+therefore stands: the date still rests on the
+ratio set (30 September 2026), not on a rendered
+label; no new Kraken snapshot has appeared,
+consistent with its quarterly cadence.
+
+**IN BCB 713 — the current filing mechanics,
+pinned down in the primary text.** The DOU text
+of Instrução Normativa BCB nº 713, of 27 February
+2026 (DOU 3 March 2026, Seção 1, Nº 41), read
+via the CGU knowledge base, and the Banco
+Central's own CADOC 5710 filling instructions
+(Desig; first publication 27/02/2026) now fix
+what round 43 could only describe from the
+resolution: document 5710 (proofs of reserves and
+staking) is compiled monthly on the last day of
+the month at 23:59 Brasília time and sent within
+5 business days (IN 713, art. 3); document 5711
+(custody services) is compiled daily at 23:59 and
+sent within 3 business days (art. 4). The layouts
+are published at
+bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd;
+filing is by XML through the Banco Central's
+file-transfer system; IN 713 art. 6 requires
+Unicad registration, a responsible director and
+an employee able to answer the supervisor. The
+5710 price reference is 23:59 Brasília time, and
+the document carries two data blocks — positions
+(proof of reserves) and staking operations. IN BCB
+693/2025 is cited as an applicable norm. This
+matters for implication 17: the cadence exists
+today, but only in the instruction — and
+Resolução 589 strips the periodicities out of the
+resolution text from 1 January 2027, so the
+cadence will live or die with whatever
+instruction the Banco Central issues under
+article 90-B. No such instruction was found in
+this round's searches; the open item stands.
+
+**Backpack — fourth daily snapshot, and the
+first change.** Read live 9 December 2026, 02:48
+-03: snapshot "Dec 9, 2026" (Next button
+disabled), total ratio 100.45% — up from 100.43%
+in rounds 25, 33 and 43 — customer
+US$ 396,889,106.89 (was US$ 395,477,989.30),
+Backpack US$ 398,692,600.32 (was
+US$ 397,182,993.27); breakdown USD 38.16%, BP
+31.88%, BTC 13.48%, Other 16.48% (was USD
+38.49%, BP 31.39%, BTC 13.61%, Other 16.52%).
+The three-identical-readings streak is broken by
+a genuine daily update: small moves, in the
+direction a live business would produce.
 
 ## 9.6 Cyber risk is now a solvency risk
 
@@ -2020,6 +2477,497 @@ lists the paper as **v0.15** (August 2026, DOI
 leaf count (19) and the SLH-DSA co-signature
 behaviour (since tree size 14) are unchanged.
 
+### 9.8.9 Fifth pass — December 2026: the satisfiability witness, machine-checked with zero axioms
+
+This round closed the open item round 36 left behind
+— the machine-checked satisfiability witness for
+`HashAssumptions` — and it closed it in the
+strongest form available: the witness is proved in
+Lean core with **no imports and no axioms at all**.
+The file is preserved as a research artifact,
+`docs/research/2026-12-08-round-46-witness.lean`,
+and compiles clean under plain `lean` with exit 0
+under three toolchains — 4.15.0 (the challenge's
+pin), 4.36.0 (current stable) and 4.37.0-rc2 — with
+`#print axioms hashAssumptions_satisfiable`
+reporting "does not depend on any axioms" under
+all three.
+
+The construction. Triangular numbers are defined
+by recursion, `tri (n+1) = tri n + (n+1)`, so no
+division is used anywhere. The pairing is
+Cantor-style, `pair a b = tri (a+b) + b`, and its
+injectivity follows from the two-sided bound
+`tri (a+b) ≤ pair a b < tri (a+b+1)` plus strict
+monotonicity of `tri`, proved by induction on
+`Nat.le`. Domain separation needs no parity
+reasoning: the witness hashes tag the pair,
+`hl id bal = pair 0 (pair id bal)` and
+`hn h₁ s₁ h₂ s₂ = pair 1 (pair (pair h₁ s₁)
+(pair h₂ s₂))`, so a leaf hash and a node hash
+differ already in the tag, and `Nat.noConfusion`
+closes the disjointness case. The witness is a
+pair of `Nat → Nat` functions, not a claim about
+any real hash: it shows the assumption structure
+is jointly satisfiable, which is exactly what the
+vacuity re-read of round 36 required — a
+conditional theorem whose hypotheses can hold.
+
+Three core-Lean findings fell out of the
+construction, each verified by a minimal test
+file this round. First, `by_contra` is **not**
+in Lean core — it is a Mathlib tactic; the
+no-import file proves the same step from
+`Nat.lt_trichotomy` instead. Second, **`omega`
+proofs depend on `[propext, Quot.sound]` even in
+core Lean**: a one-line `n < n + 1` proved by
+`omega` carries both axioms, while the same fact
+proved by `Nat.lt_succ_self` carries none — so
+the witness avoids `omega` throughout. Third,
+**`Nat.add_left_cancel` and
+`Nat.add_right_cancel` in Lean core depend on
+`propext`**; the witness replaces them with
+two-line induction proofs (`add_left_cancel'`,
+`add_right_cancel'`), which are axiom-free. Two
+smaller gaps: `Monotone` and
+`Nat.monotone_nat_of_le_succ` are unknown in
+core Lean without imports, and `cases <term>
+with` fails where `cases <hypothesis> with`
+succeeds — the scrutinee must be a local
+hypothesis for the `with` alternatives to parse.
+The first version of the witness, using parity
+(`2 * pair …` vs `2 * pair … + 1`) and `omega`,
+compiled but depended on `[propext,
+Classical.choice, Quot.sound]`; the tag version
+with explicit lemmas removes all three.
+
+Toolchain re-verified this round. The challenge
+file is unchanged: exit 0, nine `sorry` warnings
+on the same lines (208, 218, 236, 251, 264, 274,
+287, 299, 314), under 4.15.0, 4.36.0 and
+4.37.0-rc2. The sketch `formal/BankProof.lean`
+still fails under its own pin (4.15.0, stuck
+typeclass, 23:13) and still passes under 4.36.0 —
+and now also under 4.37.0-rc2. Lean 4.37.0
+stable is still unreleased: the GitHub API's
+latest-release endpoint, read directly this
+round, returns v4.36.0 (published
+2026-11-16T15:45:27Z, prerelease false), and the
+releases list shows v4.37.0-rc2 published
+2026-12-02T16:48:34Z. Issue #1 is still
+untouched: zero comments, zero PRs, about 44
+hours after publication (2026-12-07T02:58:32Z).
+
+Neighbours, fifth check. pacioli is dormant
+(last commit 20 August 2026, #53); btc-verified
+is unchanged (last commit 16 November 2026, PR
+#256 merge). bookspec is unchanged: the front
+page at git.swaits.com still lists laws 1–39
+(`spec/laws.md`), the Lean theorems as
+`Bookspec.law_*`, and the `Audit.lean`
+requirement that every audited theorem's axioms
+be only `propext`, `Quot.sound` and
+`Classical.choice`; the commit log was not
+visible from the front page this round, so no
+latest-commit date is recorded. Horvath's paper
+is confirmed at v0.15 on the live LTL site
+(August 2026, DOI 10.5281/zenodo.22057482, 25
+pages); the live log still has 19 leaves, tree
+size 19, log id `205e4c389cb143e0…`. New detail
+from the live page: leaf 18 attests the
+SLH-DSA implementation (`fips205-slhdsa-verified`,
+11/11 certificates proven) and the accumulator
+itself is attested at 61/61; the RFC 9162 war
+story is confirmed on the page (3,867 wrong
+acceptances across 73,573 adversarial cases,
+zero after the fix).
+
+Ecosystem. lean4lean's own verification has no
+new status since de Moura's October 2026 post
+("in the next few months"); what is new is the
+scale at which it has now been exercised — the
+full Riemann export, module by module, in
+November, with the four checkers accepting
+within about eight hours (secondary coverage:
+nanoda 27m42s; con-leche 3m15s for 1.468
+million declarations). The same coverage
+records that in July–August 2026 AI systems
+built false proofs that Lean's official kernel
+accepted, by seven routes — two of which also
+got past the main second checker of the time —
+which is why 4.35.0 ships four extra kernels.
+Alpöge's 7–8 December announcement is now
+concrete: abc over number fields, effective
+Roth, effective Mordell, Vojta, effective
+Zilber-Pink for mixed Shimura varieties, a
+candidate notion of absolute shtuki, and a new
+proof of ERH/Artin/Dedekind — but the public
+artifact is 41 Lean files, 7,424 lines, with
+theorem statements only and every proof
+replaced by `sorry`, the key new definition
+withheld, and the proofs promised "out soon"
+(secondary coverage; the author says some
+statement files still contain errors). DeepMind's
+Formal Papers keeps moving: recounts put it at
+25,031 works (FourWeekMBA, 6 December) and
+24,504 (joho-todai, 6 December 00:16 UTC),
+against 27,939 counted on 5 December — and one
+count breaks the 24,504 down as 18,152 papers
+with notes on differences in statements, 5,076
+with standard Lean axioms only, 1,256 with
+notes on formalization, and 20 using a cited
+theorem as an unproved axiom; 1,109 papers
+carry a refuted-results section; a line count
+of 8 December puts the collection at roughly
+270 million lines of Lean (~190M across ~25,000
+papers, ~80M in PaperLib).
+
+**Readings for the project (not new facts,
+interpretation).** Three. First, the vacuity
+rule round 36 stated — every formalisation that
+takes "no collision" as a hypothesis should ship
+the satisfiability witness alongside it — is now
+discharged in the strongest form: zero axioms,
+not merely satisfiable. The witness can now be
+appended to the challenge file as an appendix,
+so a solver meets the assumption structure
+already inhabited instead of merely asserted;
+that merge is a decision for a round allowed to
+touch `formal/`, not this one. Second, the
+no-import constraint has a now-measured price:
+three core gaps (`by_contra`, pairing, and the
+`omega`/cancel-lemma axiom footprints) each cost
+a workaround, and the workarounds are the kind
+of thing a solver would also have to discover.
+The constraint is worth keeping — it is what
+makes the challenge barrier-free — but its price
+should be documented as a known cost, and the
+witness file is the documentation. Third, the
+abc episode is a live demonstration of the
+`sorry` problem at world scale: 41 files of
+statements with `sorry` are a claim, not a
+proof, and the discipline the challenge
+enforces — no `sorryAx` in `#print axioms` —
+is exactly what separates Alpöge's Riemann
+release (17.4M lines, four independent
+checkers) from the abc release (7,424 lines,
+zero proofs). The seven false-proof routes are
+the same lesson from the other side: a kernel
+can be wrong, which is why the project checks
+its files under several toolchains and why
+`lake check` matters when it lands.
+
+**Open / unresolved.** `formal/BankProof.lean`
+fix (bump the pin to 4.36.0 for the sketch, add
+a Mathlib import, or rework the ratios off
+`Rat`) — not done in this round (docs-only
+mandate); the file currently compiles only
+under ≥4.36.0 as written. The witness is not
+yet merged into the challenge file — it lives
+as a research artifact; merging it needs a
+round allowed to touch `formal/`. Lean 4.37.0
+stable release — watch; the witness and the
+challenge already compile under rc2. lean4lean
+verification completion ("in the next few
+months", de Moura, Oct 2026) — watch; no new
+status this round. Horvath paper still not
+read in full (abstract, live site and summaries
+only). Sandboxed `lake check` unusable in this
+VM (bwrap / proc mount denied) — CI, not this
+machine, is where a trust-grade check should
+run. Rand Protocol docs not re-read this round.
+Issue #1 still untouched. No real bank data, no
+solvency claim about any named bank — per the
+rules.
+
+### 9.8.10 Sixth pass — December 2026: the Horvath paper read, lean4lean published, bookspec grows to 47 laws
+
+This round closed the open item round 46 left
+behind — the Horvath paper, until now known only
+from its abstract, its live log and summaries —
+and re-verified the whole toolchain under the
+same three versions. The paper was read in full
+(body; appendices D–E only partially examined)
+through the Zenodo record preview, and its
+findings are now part of the documentation
+rather than a pointer to it.
+
+**Toolchain, re-verified.** The challenge file
+still compiles with exit 0 and the same nine
+`sorry` warnings under 4.15.0, 4.36.0 and
+4.37.0-rc2. The sketch still fails under 4.15.0
+with the same stuck typeclass instance at 23:13
+and still passes clean under 4.36.0 and
+4.37.0-rc2. The witness file still compiles
+under all three with `#print axioms` reporting
+no axioms for `hashAssumptions_satisfiable`,
+`pair_inj`, `tri_mono`, `add_left_cancel'` and
+`add_right_cancel'`. Lean 4.37.0 stable is
+still unreleased: the latest stable remains
+v4.36.0 (published 16 November 2026) and the
+newest prerelease remains v4.37.0-rc2 (2
+December 2026), checked against the GitHub
+releases API on 9 December 2026.
+
+**Horvath (2026), read.** "Accountable
+Distribution of Machine-Checked Correctness
+Evidence", v0.15, August 2026, 25 pages, Zenodo
+DOI 10.5281/zenodo.22057482, CC BY 4.0
+(published 22 August 2026; file
+`ltl-paper-v0.15.pdf`, 224.0 kB). The paper
+defines *accountable replay attestation*: a
+specialised operator performs an expensive
+deterministic replay once and publishes a
+structured observation — repository, commit,
+toolchain, environment, and per theorem its
+name, status and exact axiom-name set — in a
+signed append-only log (an RFC 9162 Merkle
+tree). A light consumer verifies a signed tree
+head and a logarithmic inclusion proof, pins
+the history, and applies its own policy to the
+exact axiom sets. The construction does not
+prove the operator's observation true; it
+makes the claim immutable inside a signed
+view, comparable across consumers, and
+attributable when incompatible signed views
+are compared. The formal core is a
+transparency-of-attestation scheme (Definition
+1), accountable replay distribution
+(Definition 2, clauses (i)–(iv) as games in
+§5.4), an inclusion theorem (Theorem 2: an
+incompatible pair of inclusions extracts a
+SHA-256 collision, with Bpb ≤ 2(⌈log2 n⌉ + 1)
+hashes), consistency results (Theorems 6–7,
+Lemma 5, the FORK game with prefix transport),
+two propositions a consumer can use without
+replaying (Proposition 1: reject without
+replay; Proposition 2: policy separation —
+signed heads impose no policy), and a
+composition theorem (Theorem 8: the LTL
+construction is collision-extractably
+accountable, Bhist = O(ℓ log nℓ); receipt
+verification costs one Ed25519 signature plus
+a logarithmic number of SHA-256 hashes),
+with Corollary 1. The mechanisation coverage
+(Table 3) is honestly split: inclusion 61
+human-reviewed certificates; consistency 6;
+scheme-level games 0 — explicit reductions in
+the paper, not mechanised; two-transcript
+comparison 0; prefix transport 0; SLH-DSA 11
+certificates (five uninterpreted hash oracles
+— h_msg, f, h, t_l, t_len — and a
+137-case differential test with zero
+divergences, 28 s). The public log held 19
+leaves at 15 August 2026 (root
+`7ee23940…`, twelve retained heads); leaf 12
+is the Lean mechanisation of the accumulator's
+own security arguments, 222 constants
+compiled, with a single project-specific
+uninterpreted SHA-256 boundary axiom. Since
+tree size 14 every signed head also carries a
+deterministic SLH-DSA co-signature, produced
+with the parameter set whose verification path
+the log itself attests (leaf 18). Costs: an
+Ed25519 fork replay takes about 30 minutes;
+the FORK-game quotas (Table 2) run from 50 s
+for one fork to two weeks for 100,000.
+Accumulator property tests: 1,000 random
+leaves × 10,000 random pairs, 100,000
+inclusion paths, 40,000 consistency pairs,
+7,500 transport pairs, 200 paths. The
+paper's war story is a differential-testing
+catch: in 73,573 tied-size boundary cases
+there were 3,867 divergences, all one-sided —
+the deployed iterative consistency verifier
+accepted what the Lean-proved recursive model
+rejected, because the verifier omitted the
+terminal condition sn = 0 of RFC 9162
+§2.1.4.2 step 7 (a valid 2 → 3 proof could be
+accepted under a false 1 → 3 size claim). The
+issue was closed, with a three-way regression
+showing zero divergences after the fix, and
+the paper reports the pre-fix measurements.
+Limitations (§9, public KNOWN-GAPS file, 15
+items) include trust in the operator's
+observation, replay-harness integrity, the
+source–binary gap, and witness/key
+distribution. Consumer prototypes exist in
+Rust and Python; proof portability between
+RISC Zero and Betrusted differs by 27 lines.
+
+**lean4lean, published and stress-tested.**
+Carneiro's "Lean4Lean: Verifying a
+Typechecker for Lean, in Lean" is now a
+published paper (TYPES 2025, LIPIcs vol. 384,
+pp. 2:1–2:23, 2026, DOI
+10.4230/LIPIcs.TYPES.2025.2): the first
+complete typechecker for Lean 4 other than
+the C++ reference implementation, running
+20–50% slower and usable to verify all of
+Mathlib, with the verification already paying
+off in one soundness bug found and fixed. The
+Riemann Hypothesis verification page
+(Sutherland, MIT, updated 21 November 2026)
+records lean4lean (commit `67f63b0c`, built
+with Lean v4.33.1) accepting all 175,187
+modules of the export — 175,182 with default
+settings, five hitting the default step limit
+on `decide +kernel` computations. One
+distribution oddity, recorded as observed
+rather than explained: the GitHub API path
+`leanprover/lean4lean` returns 404 as of 9
+December 2026; the code evidently exists
+elsewhere (the RH page cites a commit hash),
+but the public repository path is not
+reachable from here.
+
+**bookspec grows: 39 → 47 laws.** The file
+`spec/laws.md`, read directly through the
+Gitea API on 9 December 2026, now holds 47
+rows (laws 1–47), correcting round 46's
+"laws 1–39, unchanged": the front page still
+says "(1 – 39)" but its text is stale — the
+file governs. The eight new laws (40–47)
+cover rounding to a step, foreign amounts
+booked at the transaction-date rate,
+largest-remainder splits, equal-months
+schedules, percentages, net pay, aging
+buckets, and law 47, "a write is one
+transaction, exactly once". The latest commit
+is 21 November 2026 (`5127b5b9b110`, merge of
+law 47). The axiom discipline is unchanged:
+every audited theorem's axioms are only
+`propext`, `Quot.sound` and
+`Classical.choice`.
+
+**Neighbours, re-checked.** pacioli remains
+dormant (last commit 20 August 2026).
+btc-verified is unchanged (last commit 16
+November 2026, PR #256 merge). The Rand
+Protocol proof-of-liabilities docs were
+re-read in full and are unchanged since round
+36 (last verified 30 September 2026 against
+fullnode commit `48dc04b`, chain 18; same 32
+leaves, 7,492 cycles, 12,489 gas). The LTL
+live log is unchanged: 19 leaves, tree size
+19, v0.15. Issue #1 is still untouched: zero
+comments, zero pull requests, ~54 hours after
+publication (created 2026-12-07T02:58:32Z,
+checked 9 December 2026).
+
+**Ecosystem.** The Alpöge abc claim is still
+a claim: as of 9 December 2026 no proofs have
+been released, and the statements-only archive
+(41 Lean files, 7,424 lines, every proof a
+`sorry`) is now confirmed by an independent
+file-by-file examination (Rubinstein's
+Waterloo overview: all 41 files read, not
+compiled; three files on zeta and
+L-functions, 38 on effective Diophantine
+geometry; the proposed absolute shtuka has no
+file in the archive). The claimed list has
+grown since round 46: Artin holomorphy and
+decidability of the Skolem problem are now
+among the announced results, and the author
+says he hopes other researchers will examine
+the new definition in 2027. In parallel, the
+resolution of singularities in characteristic
+p was solved (Lean code compiles; Masullo).
+DeepMind Formal Papers has no new count this
+round: the last values stand (25,031 works on
+6 December, ~270M lines on 8 December) and
+were not re-counted. A new registry worth
+watching: Palomar (palomar-registry.org),
+whose first entry (SPLAT, registered 3
+December 2026) records a mechanically
+verified Lean proof checked by Lean's kernel
+and by the independent kernels nanoda and
+con-ron under Lean v4.36.0 — a comparator-run
+registry of the kind the BankProof challenge
+will need when solutions arrive.
+
+**Readings for the project (not new facts,
+interpretation).**
+
+- Horvath's design is the closest existing
+  answer to BankProof's distribution problem.
+  The proof producer and the proof consumer
+  are different parties, and the log — not the
+  signature — is what lets a light consumer
+  hold the producer accountable without
+  re-running the replay. BankProof's proof of
+  liabilities has the same shape: a heavy
+  computation (Merkle sum tree plus proof)
+  done once, consumed by many light verifiers.
+  The pin rule is directly reusable: a
+  consumer pins history and rejects any later
+  view that contradicts it.
+- The differential-testing catch is a warning
+  for BankProof's own verification story. The
+  model and the deployed verifier diverged on
+  a boundary condition (sn = 0), and only
+  adversarial boundary testing caught it.
+  The challenge's `#print axioms` discipline
+  catches missing proofs, not
+  model/implementation divergence. The
+  witness file and the challenge should be
+  tested against adversarial boundary cases
+  too, and the gap should be named where the
+  challenge states its guarantees.
+- The split in Table 3 — accumulator
+  mechanised (61 certificates), scheme-level
+  games unmechanised (0) — is an honest
+  split worth imitating. BankProof should
+  state explicitly which parts are
+  machine-checked and which are paper
+  reductions, rather than letting one
+  machine-checked component stand for the
+  whole.
+- lean4lean's TYPES publication plus the
+  Riemann stress test (175,187 modules
+  accepted) strengthens the case for a
+  second-kernel check on the challenge's
+  eventual solutions: the infrastructure for
+  it now exists and has been exercised at
+  world scale.
+- bookspec's growth into rounding, FX,
+  payroll and aging (laws 40–47) shows the
+  same pattern BankProof should expect: the
+  accounting invariants that matter in
+  production are the mundane ones. The
+  double-entry core is necessary but not
+  sufficient — a solvency proof that cannot
+  state what rounding a deductible amount
+  means will be asked about it by the first
+  auditor who reads it.
+
+**Open / unresolved.** `formal/BankProof.lean`
+fix (bump the pin to 4.36.0 for the sketch, add
+a Mathlib import, or rework the ratios off
+`Rat`) — not done in this round (docs-only
+mandate); the file currently compiles only
+under ≥4.36.0 as written. Unchanged since
+round 28. The witness is not yet merged into
+the challenge file — it lives as a research
+artifact; merging it needs a round allowed to
+touch `formal/`. Lean 4.37.0 stable release —
+watch; the witness and the challenge already
+compile under rc2. lean4lean verification
+completion ("in the next few months", de
+Moura, Oct 2026) — watch; the TYPES 2025
+paper is published but the full verification
+is still pending, and the public repository
+path returns 404. Horvath paper — read in
+full this round except appendices D–E, which
+were only partially examined. Sandboxed `lake
+check` unusable in this VM (bwrap / proc
+mount denied) — CI, not this machine, is
+where a trust-grade check should run. Issue
+#1 still untouched. Alpöge abc proofs —
+watch; still statements only. No real bank
+data, no solvency claim about any named bank
+— per the rules.
+
 ## 9.9 Case log: bank failures 2023–2026
 
 Between 10 March 2023 and 27 November 2026, sixteen
@@ -2049,12 +2997,12 @@ failing.
 | First National Bank of Lindsay, Lindsay OK | 18 Oct 2024 | US$ 108m | US$ 98m | First Bank & Trust | ~US$ 43m§ |
 | Pulaski Savings Bank, Chicago IL | 17 Jan 2025 | US$ 50m | US$ 43m | Millennium | US$ 32m‡ |
 | Santa Anna National Bank, Santa Anna TX | 27 Jun 2025 | US$ 77m¶ | US$ 71m¶ | Coleman County State | US$ 10m‡ |
-| Metropolitan Capital Bank & Trust, Chicago IL | 30 Jan 2026 | US$ 261m | US$ 212m | First Independence | ~US$ 20m |
+| Metropolitan Capital Bank & Trust, Chicago IL | 30 Jan 2026 | US$ 261m | US$ 212m | First Independence | ~US$ 18.6m‡ |
 | Community Bank and Trust – West Georgia, LaGrange GA | 1 May 2026 | US$ 306m | US$ 296m | Anchor | ~US$ 97m‡ |
-| Kentland Federal S&L, Kentland IN | 10 Jul 2026 | US$ 4m | US$ 4m | Kentland Bank | ~US$ 1m‡ |
+| Kentland Federal S&L, Kentland IN | 10 Jul 2026 | US$ 4m | US$ 4m | Kentland Bank | ~US$ 1.2m‡ |
 | Small Business Bank, Lenexa KS | 17 Jul 2026 | US$ 73m | US$ 69m | Farmers State Bank of Oakley | ~US$ 6m‡ |
 | Tioga-Franklin Savings Bank, Philadelphia PA | 21 Aug 2026 | US$ 68m** | US$ 67m** | Second Federal S&L of Philadelphia | US$ 5.4m** |
-| Nano Banc, Irvine CA | 25 Sep 2026 | US$ 736m | US$ 686m | Sunwest | ~US$ 114m |
+| Nano Banc, Irvine CA | 25 Sep 2026 | US$ 736m | US$ 686m | Sunwest | US$ 114.1m‡ (30 Sep 2026) |
 | United Fidelity Bank, fsb, Evansville IN | 27 Nov 2026 | US$ 5.9bn | US$ 5.4bn | First–Citizens | US$ 1.83bn |
 
 \* Revised FDIC estimate; the initial estimates were US$ 20bn
@@ -2063,7 +3011,12 @@ were US$ 229.1bn at 31 December 2022; US$ 212.6bn is the
 at-closing figure. Its deposits were US$ 176.4bn at
 31 December 2022 and US$ 104.5bn by 13 April 2023. ‡ FDIC
 estimate as of 31 July 2026 (compilation of FDIC BankFind
-data). § FDIC preliminary estimate at closure; the Treasury
+data). The six costed 2026 failures were re-verified
+directly from the FDIC failures dataset (full-column CSV
+fetch, index built 7 December 2026) in rounds 48 and 58:
+US$ 18.6m, US$ 97.3m, US$ 1.2m, US$ 5.7m, US$ 5.4m and
+US$ 114.1m, all as of 30 September 2026; United Fidelity
+still carries no cost in the dataset. § FDIC preliminary estimate at closure; the Treasury
 Inspector General's review puts the loss at US$ 42.3m. ¶
 Santa Anna's assets had already fallen to US$ 63.8m and
 deposits to US$ 53.8m by 18 June 2025, nine days before
@@ -2082,13 +3035,25 @@ By year: 2023 — 5 failures, about US$ 532bn in assets
 US$ 7.35bn in assets and about US$ 2.07bn in DIF costs.
 There were no FDIC-insured failures at all in 2018, 2021 or
 2022. The FDIC Failed Bank List was fetched directly again
-for round 29 (crawl of 7 December 2026, 11:24 UTC): its
-latest entry is still United Fidelity, 27 November 2026,
-and it now shows Nano Banc and United Fidelity with fund
-numbers 10555 and 10556. No further failure was reported
-in December 2026 as of 8 December 2026; no closure was
-reported on Friday 4 December, the first December closing
-date, and the 2026 count stands at seven.
+for round 58 (morning of 9 December 2026): its latest entry
+is still United Fidelity, 27 November 2026, fund 10556,
+with Nano Banc fund 10555. No further failure was reported
+in December 2026 as of the morning of 9 December 2026; no
+closure was reported on Friday 4 December, the first
+December closing date, and the next Friday closing date,
+11 December, had not yet been reached; the 2026 count
+stands at seven. The FDIC's failed-bank dataset itself is
+unchanged since round 48: its index is still
+`failures_1796671769087`, built 7 December 2026, 19:29 UTC,
+and a full-column CSV fetch in round 58 returns the
+identical figures — the six costed 2026 failures as
+US$ 18.6m, US$ 97.3m, US$ 1.2m, US$ 5.7m, US$ 5.4m and
+US$ 114.1m (all as of 30 September 2026), totalling
+US$ 242.3m; United Fidelity still carries no cost in
+the dataset — the US$ 1.83bn remains a press-release
+estimate only. Quarter-before-failure assets total
+US$ 7,363.7m and deposits US$ 6,703.1m, confirming the
+~US$ 7.35bn figure below.
 
 ### 9.9.1 The 2023 triad: SVB, Signature, First Republic
 
@@ -2425,18 +3390,30 @@ loans to friends and neighbours that were never repaid or
 never recorded, posting fake loans, and altering maturity
 dates, due dates and past-due status in the core system to
 hide problem loans. He pleaded guilty to one count of bank
-fraud in early May 2026 — the OCC consent order
-(AA-ENF-2026-27) dates the plea 4 May 2026, an IRS release
-dates it 6 May 2026 — admitting a scheme running from
+fraud on 6 May 2026 — the date is settled in round 48: an
+IRS release of 25 September 2026 states it directly, and
+the DOJ and IRS releases of 7 May 2026 both say he
+"pleaded guilty yesterday"; the OCC consent order
+(AA-ENF-2026-27) dates the plea 4 May 2026 and is now the
+minority reading — admitting a scheme running from
 March 2020 to September 2024, and was prohibited from
 banking by OCC consent order on 11 May 2026; no sentencing
-date had been set at last check. A borrower, Shaun U.
+date had been set at last check (re-checked in round 58:
+the latest reporting, November 2026, still says "a
+sentencing date has not yet been set"). A borrower, Shaun U.
 Christian, was indicted on 7 April 2026 and pleaded guilty
 on 24 September 2026 to conspiracy to commit bank fraud and
 money laundering, admitting he had submitted false
 information with Seibel on multiple loans in 2021. The
 Treasury OIG's FY 2027 annual plan lists in-depth reviews
-of both Lindsay and Santa Anna as in progress.
+of both Lindsay and Santa Anna as in progress. As of
+9 December 2026 neither in-depth review had been published
+(oversight.gov lists only the two limited reviews,
+OIG-25-024 and OIG-26-023, re-checked in round 58); the
+Lindsay limited review itself anticipated the in-depth
+review's completion no later than December 2025, a date
+now about a year past, and secondary coverage puts the
+Santa Anna in-depth review due by December 2026.
 
 Pulaski Savings Bank (Chicago, US$ 49.5m) failed on
 17 January 2025 with US$ 20.7m of deposits kept off the core
@@ -2454,7 +3431,10 @@ it three weeks later. The OIG put the DIF loss at about
 US$ 28.4m — 62% of the bank's US$ 45.9m in assets — the most
 expensive failure since at least 2019 as a share of assets
 (other vintages: US$ 28.5m initial estimate; US$ 31.9m at
-31 July 2026). The FDIC's press release cited suspected
+31 July 2026, about 64% of the US$ 49.5m in reported
+assets — the two percentages, 62% and ~64%, reflect
+different asset bases: US$ 45.9m in the OIG review,
+US$ 49.5m in the press release). The FDIC's press release cited suspected
 fraud. The Santa Anna National Bank (Texas) was closed on
 27 June 2025 after the OCC found its assets "substantially
 dissipated through unsafe or unsound practices", with the
@@ -2496,15 +3476,72 @@ looked well capitalised — a 10.16% leverage ratio and
 15.08% total risk-based capital, both above its
 consent-order minimums. One quarter later the book had
 turned inside out: noncurrent loans jumped from
-US$ 16.2m to US$ 2.16bn (70.6% of the loan book), and
+US$ 16.7m to US$ 2.16bn (70.6% of the loan book), and
 almost all of it was multifamily — nonaccrual multifamily
-loans alone went from US$ 121,000 to US$ 2.14bn. The
+loans alone went from US$ 121,000 to US$ 2.14bn. Round
+37 verified the cliff directly against the FDIC BankFind
+API (financials endpoint, certificate 29566; index build
+19 November 2026): total assets US$ 6,493,323k →
+US$ 5,915,451k; deposits US$ 5,622,418k → US$ 5,369,687k;
+equity US$ 652,530k → US$ 389,667k; noncurrent loans
+US$ 16,691k → US$ 2,160,796k; net charge-offs
+year-to-date US$ 362,593k at 30 September (against US$ 139k
+at 30 June — the charge-off cliff was entirely a
+third-quarter event, BankFind financials CSV, round 48); net income
+−US$ 249,641k year-to-date at 30 September, against
+−US$ 2,790k at 30 June. (An earlier draft of this section
+said noncurrent loans were US$ 16.2m in June; the filed
+figure is US$ 16.7m, corrected here — round 37.) The
+allowance figures (US$ 81.7m → US$ 6.3m) remain
+secondary-sourced: the BankFind financials view used in
+round 37 exposed no allowance field, and a full-column
+fetch of the dataset in round 48 confirms it has no
+allowance column at all (no ALLL/ACL/PROV field) — the
+allowance can only be closed from the FFIEC call-report
+schedules. Cobalt Intelligence notes the fall is larger than the year's provision less
+charge-offs would imply, with no explanation in the
+filings — an unexplained gap in the record. The
 loan-loss allowance collapsed the other way, from
 US$ 81.7m to US$ 6.3m — about 29 cents of reserve for
 every dollar of noncurrent loans, against US$ 4.89 per
 dollar three months earlier. Equity fell from US$ 652.5m
 to US$ 389.7m; the common equity tier 1 ratio was 4.74%
 at 30 September, against the 8% its consent order set.
+The tier 1 leverage ratio fell from 10.16% to 5.82% over
+the same quarter, and brokered deposits fell from
+US$ 1,153.5m to US$ 1,006.5m (Cobalt Intelligence, from
+the filed data).
+
+The supervisory paper trail runs three years back. The
+bank entered into a consent order with the OCC on
+31 October 2023 over unsafe or unsound practices in board
+and management oversight, capital planning, credit review
+and concentration risk management; the order set higher
+capital minimums — an 8% common equity tier 1 ratio and a
+9% leverage ratio — and required a concentration-risk
+programme covering commercial real estate lending
+including multifamily affordable housing (OCC First
+Amended PCA Directive AA-ENF-2026-42A, recital; Warren
+letter to the OCC, 2 December 2026, fn 7; Cranes
+Financial News, November 2026). The OCC issued a prompt
+corrective action directive on 17 September 2026 and a
+first amended directive on 29 September 2026 classifying
+the bank "critically undercapitalized" under 12 U.S.C.
+§ 1831o and 12 C.F.R. Part 6, requiring a capital
+restoration plan and a sale-of-shares plan by 4 October
+2026, capping total deposits at the 17 September level and
+declaring the bank in "troubled condition" (OCC, First
+Amended PCA Directive AA-ENF-2026-42A, September 2026).
+The classification came from the examination, not the
+call report — the September call report's headline ratios
+still did not show the bank as critically undercapitalized,
+which is the point of reading 7 below. About US$ 2.72bn
+of the US$ 3.06bn loan book — 89% — was multifamily
+residential at 30 September 2026 (call-report
+compilations, BankRegData via MPA Magazine, 30 November
+2026); the loan-book total is corroborated directly by
+the BankFind financials data (loans net US$ 3,053,067k at
+30 September, round 48).
 Year-to-date charge-offs reached US$ 362.6m, and the OCC
 closed the bank on 27 November 2026, 59 days after an
 amended directive of 29 September in which it had
@@ -2554,8 +3591,20 @@ on capital, liquidity and pledgeable assets. Chairman
 Travis Hill told the hearing the US$ 1.8bn loss would be
 absorbed by DIF provisions taken in the third and fourth
 quarters of 2026, resulting in higher assessments for
-riskier banks (hearing summary; the official transcript
-was not yet available). The OCC's own risk outlook had
+riskier banks (hearing summaries; the official transcript
+was still not published as of the morning of 9 December
+2026 — re-checked in round 58 — though unofficial
+transcripts are available: the timestamped transcript at
+hearinghighlights.com and an AI-generated transcript of
+the NTD broadcast; the Congressional
+Record Daily Digest of 1 December 2026 records the
+hearing with the four witnesses, and a Lexology summary
+of 3 December 2026 confirms Bowman's Basel III
+finalisation and GSIB surcharge remarks). Vice
+Chair Bowman told the committee the Federal Reserve
+expects to finalise the revised Basel III capital
+framework before the end of the year (Bank Policy
+Institute takeaways from the hearing). The OCC's own risk outlook had
 pointed the other way: its Semiannual Risk Perspective
 for fall 2026, published about fifteen days before the
 closure, described credit risk in supervised banks' loan
@@ -2580,7 +3629,48 @@ left out of the transaction — deposits often bought by
 retirees through brokerage accounts — and those customers
 were told to contact their brokers. Answers were due
 4 December 2026; no public answer had been found as of
-8 December 2026. The Deposit Insurance Fund held US$ 163.5bn with a
+8 December 2026. Re-checked in round 58 (morning of
+9 December 2026): still no public answer, five days past
+the deadline; the senator's office posted on 3 December
+that it was demanding answers, but no FDIC response has
+been published. For scale, at 30 June 2026 the bank reported
+US$ 969.4m of uninsured deposits — 18.30% of domestic
+deposits — and at 30 September 2026 US$ 1,078.2m, 21.4%
+of domestic deposits, both now verified directly from the
+FDIC's financial data (BankFind financials CSV, round 48;
+the June figure was previously secondary-sourced via
+economonitor). Both are pre-closing figures, not the
+at-closing total question 2 asks for. A second oversight
+channel opened on 2 December 2026, when Senator
+Elizabeth Warren, ranking member of the Senate Banking
+Committee, wrote to the acting Treasury Inspector
+General and to the FDIC, OCC and Federal Reserve. She
+asked the Treasury OIG to evaluate whether the OCC's
+staffing reduction of more than 30% and its efforts to
+weaken supervision and regulation over the last two
+years contributed to the failure — the largest failure
+of an OCC-supervised bank since 2009, in her letter —
+and asked the regulators for records and materials on
+their roles in supervising and resolving the bank, and
+for material loss reviews reported to Congress. The
+staffing claim now has numbers: Office of Personnel
+Management data reported in December 2026 put the OCC
+workforce at 3,614 in January 2025 and 2,528 at the end
+of September 2026 — a reduction of about 30% (Credit
+and Collection News; BeInsure). Her letter to the Fed
+also cites a planned cut of about 30% to the Fed's own
+bank supervision unit (Reuters, 30 October 2025). Her
+letter to the FDIC asks, by 18 December 2026, for
+copies of all bids submitted for the failed bank with
+the corresponding least-cost test analysis, the Bank
+Merger Act approval order for the First Citizens
+acquisition, and the rescission of provisions in the
+FDIC's June 2026 assessment proposal that would reduce
+premiums for big banks. Her letter to the Federal
+Reserve notes the bank's three holding companies had
+been operating under a consent order for safety and
+soundness deficiencies since 2024, and asks for records
+of the Fed's supervision of them. The Deposit Insurance Fund held US$ 163.5bn with a
 1.50% reserve ratio at 30 September 2026 (FDIC Quarterly
 Banking Profile, Q3 2026, published 24 November 2026) —
 before the US$ 1.83bn United Fidelity cost, which alone is
@@ -2597,19 +3687,40 @@ including repeated unauthorized changes to the board and
 executive self-dealing. Two
 cease-and-desist orders of November 2024 named two former
 directors for alleged misconduct in CARES Act COVID-relief
-fund applications; the bank lost US$ 75.3m in 2025, and
-had posted losses in return on average assets and equity
+fund applications; the bank lost US$ 75.3m in 2025
+(FDIC BankFind financials, certificate 58590: net income
+−US$ 75,316k at 31 December 2025, verified directly in
+round 58), and had posted losses in return on average assets and equity
 since the third quarter of 2024 (except the first quarter
 of 2026), with a negative efficiency ratio in the second
 quarter of 2026; its KBRA KFI score had been E since the
-second quarter of 2025. Sunwest Bank bought about
+second quarter of 2025. The March 2026 order that preceded
+the seizure is now on the record: on 6 March 2026 the
+DFPI ordered the bank, within 120 days, to raise and
+maintain tangible shareholders' equity of at least 9.5%,
+or enter an acceptable merger or sale, or submit an
+acceptable voluntary-liquidation plan — and to strengthen
+liquidity stress testing, revise its contingency funding
+plan, reduce deposit concentrations and reliance on
+wholesale non-core deposits, and improve its allowance
+methodology (DFPI press release, 26 September 2026). The
+bank did none of the three; by the possession order's
+22 September 2026 balance sheet its tangible
+shareholders' equity was about US$ 5.6m, 0.82% of assets,
+against the 3% statutory floor (possession order, as
+reported by two secondary sources in agreement). Sunwest Bank bought about
 US$ 476m of its assets; the FDIC retained the rest.
 Precise figures from the FDIC's failed-bank data:
 US$ 736,172,000 in assets, US$ 685,846,000 in deposits,
-DIF cost US$ 114,000,000. No FDIC OIG failed bank review of
-Nano Banc had been published as of 8 December 2026
-(checked again this round; the FDIC OIG site search
-returned nothing).
+DIF cost US$ 114,106,000 as of 30 September 2026
+(verified directly from the FDIC failures dataset in
+rounds 48 and 58 — the figure is unchanged; an earlier draft said US$ 114,000,000, the
+press-release preliminary figure — corrected here). No
+FDIC OIG failed bank review of Nano Banc had been
+published as of 9 December 2026 (re-checked in round 58;
+the OIG's reports listing still shows no Nano Banc entry,
+and its latest in-depth review remains Pulaski Savings
+Bank, EVAL-26-01).
 Tioga-Franklin Savings Bank (Philadelphia, US$ 68m, August
 2026) is the fifth 2026 failure and the smallest loss rate
 in the log: the FDIC OIG's failed bank review (REV-27-01,
@@ -2648,6 +3759,54 @@ agencies' long-term-debt proposal for large banks, already
 underway before March 2023, is the direct regulatory
 descendant of the FSB's second conclusion.
 
+The FDIC's own Inspector General has since put the 2023
+resolutions' valuation work under the same lens. Its
+report *FDIC's Valuation Process for Large Regional Bank
+Resolutions* (2026) finds that, responding to the SVB,
+Signature and First Republic failures under compressed
+timeframes, the FDIC did not consistently adhere to its
+established valuation policies and procedures: it did not
+complete required reconciliations of bank financial data,
+did not separately value a specialised asset, did not
+obtain full asset valuation reviews for Signature and
+Silicon Valley Bank, and did not conform to established
+resolution guidance and practices for First Republic. Its
+models provided incomparable or unreliable asset-valuation
+and receivership-expense information for use in the
+resolutions. The OIG made five recommendations, all
+concurred with, with corrective actions due by
+30 September 2027. The finding matters for this project
+because the least-cost test — the rule that decides which
+bid wins a failed bank — is only as good as the valuations
+fed into it; a resolution whose asset values were never
+reconciled cannot demonstrate that the cheapest bid was
+in fact the cheapest.
+
+The least-cost test itself came under pressure at the
+1 December 2026 hearing. In his written testimony FDIC
+Chairman Travis Hill told Congress that three bank
+failures since 2023 left uninsured depositors with losses,
+and that the gap between the least-cost resolutions and
+the lowest all-deposit bids was about US$ 5.5m combined —
+and asked Congress to consider a *de minimis* exception to
+the least-cost rule, so the FDIC could protect uninsured
+depositors when the added cost stays small (reported by
+American Banker, FinanceFeeds and Morning Interest, 1–2
+December 2026; the figure is the Chairman's, as reported,
+not re-derived here). In the same testimony Hill asked
+Congress to fix a gap in the GENIUS Act (P.L. 119-27,
+in force 18 January 2027): section 11(g) directs the FDIC
+to wind down an uninsured national bank that issues payment
+stablecoins, but says neither how the wind-down would be
+carried out nor how it would be funded — and, in Hill's
+view, the Deposit Insurance Fund, paid for by insured
+institutions, must not fund such a resolution. The
+testimony also records that the FDIC approved 19 deposit
+insurance applications in 2026, the most since before the
+financial crisis, including 11 traditional community
+banks — new entry into the system continuing even as its
+largest failure since April 2024 was being resolved.
+
 ### 9.9.5 What the case log means for BankProof (project readings, not facts)
 
 1. **Runs are now measured in hours; disclosure is measured
@@ -2675,7 +3834,8 @@ descendant of the FSB's second conclusion.
    is visible, not silently overwritten.
 3. **The DIF loss rate is the price of opacity.** United
    Fidelity cost the fund ~31% of assets; Lindsay ~40%;
-   Pulaski ~58–64%; the 2023 triad ~6% of combined
+   Pulaski ~62–64% (62% at failure on the OIG's asset
+   base; ~64% on the revised 31 July 2026 estimate); the 2023 triad ~6% of combined
    assets. Small-bank fraud is expensive per dollar of
    assets because nothing is discovered until the bank is
    already hollow. Early, public, verifiable liability
@@ -2730,7 +3890,27 @@ descendant of the FSB's second conclusion.
    itself was not established by the source) — the
    noncurrent-loan jump from 0.49% to 70.63% of the book
    was there to be read, just not in the ratios the
-   quarter's headline figures emphasised. The gap is
+   quarter's headline figures emphasised. The figures
+   have now been verified directly from the FDIC's own
+   API (round 37), not only through secondary analyses —
+   the data was public and machine-readable; the failure
+   was that no tripwire was attached to it. Round 48
+   sharpens the point: the supervisor had already acted —
+   a consent order since 31 October 2023, a prompt
+   corrective action directive on 17 September 2026 and an
+   amended directive on 29 September 2026 classifying the
+   bank critically undercapitalized — and still the
+   September call report's headline ratios did not show
+   it. The examination lens and the public-ratio lens
+   disagreed in the same month, and only the second is
+   visible to a depositor. Round 58 sharpens it once more:
+   the bank was then kept alive for 59 days with emergency
+   financing from the OCC, the Federal Home Loan Bank and
+   the St. Louis Fed, and was closed not when a ratio
+   crossed a line but when it could no longer meet its
+   daily obligations — a liquidity trigger that no
+   capital-ratio disclosure, at any cadence, would have
+   fired. The gap is
    therefore not only one of disclosure cadence but of
    what the disclosed numbers are made to show.
 8. **Annulment is not reversal, and a proof must record the
@@ -2761,7 +3941,18 @@ descendant of the FSB's second conclusion.
    weeks earlier, had called credit risk "modest overall";
    and the FDIC's written answers to a senator's seven
    questions, due 4 December 2026, were not public as of
-   8 December. The failure itself was not hidden — the
+   9 December. Re-checked in round 58 (morning of
+   9 December 2026): still not public, five days past the
+   deadline. A second channel opened
+   on 2 December — Senator Warren's four letters, with
+   the FDIC's items due 18 December — and whether those
+   answers are published on time will be the next test of
+   the same point. The capacity question behind the second
+   channel now has numbers: the OCC workforce fell from
+   3,614 (January 2025) to 2,528 (end September 2026),
+   about 30% (OPM data, reported December 2026), and a
+   similar ~30% cut was planned for the Fed's supervision
+   unit (Reuters, 30 October 2025). The failure itself was not hidden — the
    September call report showed the cliff — but nothing
    in the system compelled anyone to say so on a fixed
    schedule. A proof that is produced by the bank's own
@@ -3290,14 +4481,18 @@ descendant of the FSB's second conclusion.
     5:25-cr-00489-JD, W.D. Okla.)
 99. U.S. Department of Justice (2026). "Former President and
     CEO of Failed Oklahoma Bank Pleads Guilty to Bank
-    Fraud." Press release, 11 May 2026. (Seibel pleaded
-    guilty to one count of bank fraud; scheme March 2020–
-    September 2024.) Office of the Comptroller of the
-    Currency, Consent Order AA-ENF-2026-27 (order of
-    prohibition against Danny Seibel), 11 May 2026, dates
-    the plea 4 May 2026; an IRS release of 25 September
-    2026 dates it 6 May 2026 — the exact day is recorded
-    with that discrepancy.
+    Fraud." Press release, 7 May 2026 — an earlier draft of
+    this bibliography dated it 11 May 2026; the DOJ and
+    IRS releases are both dated 7 May (corrected round 48).
+    (Seibel pleaded guilty to one count of bank fraud on
+    6 May 2026; scheme March 2020–September 2024.) The
+    date is settled in round 48: an IRS release of
+    25 September 2026 states it directly ("Seibel pleaded
+    guilty to one count of bank fraud on May 6, 2026"),
+    and the 7 May releases both say "pleaded guilty
+    yesterday"; the OCC consent order AA-ENF-2026-27
+    (11 May 2026) dates the plea 4 May 2026 and is now the
+    minority reading.
 100. U.S. Department of Justice / Internal Revenue Service
     (2026). "Lindsay man pleads guilty to bank fraud and
     money laundering charges related to failed bank." IRS
@@ -3316,7 +4511,9 @@ descendant of the FSB's second conclusion.
     Act COVID-relief fund applications; US$ 75.3m loss in
     2025; Sunwest Bank to buy about US$ 476m of assets.)
     Precise Nano Banc figures (assets US$ 736,172,000;
-    deposits US$ 685,846,000; DIF cost US$ 114,000,000)
+    deposits US$ 685,846,000; DIF cost US$ 114,106,000 as
+    of 30 September 2026, verified directly from the FDIC
+    failures dataset in round 48)
     via the FDIC failed-bank data compilation reported
     14 November 2026. Updated round 29: KFI Score E since
     2Q 2025; losses in return on average assets and equity
@@ -3978,3 +5175,765 @@ descendant of the FSB's second conclusion.
     unchanged; `Audit.lean` requires every audited
     theorem's axioms to be only `propext`,
     `Quot.sound` and `Classical.choice`.
+
+## Bibliography — additions, research round 37 (8 Dec 2026)
+
+180. Federal Deposit Insurance Corporation (2026).
+    Failed Bank List, fetched directly 8 December
+    2026 (page crawl 7 December 2026, 11:24 UTC —
+    the same crawl round 29 used): latest entry
+    still United Fidelity Bank, fsb, 27 November
+    2026, fund 10556; no December 2026 closure; the
+    2026 count stands at seven. Confirmed by
+    independent compilations dated 8 December 2026:
+    ismymoneyinsured.com (FDIC failed bank list);
+    567business.com, "US bank failures hit 7 this
+    year, the most since 2017", 2 December 2026
+    (DIF US$ 163.5bn, reserve ratio 1.50% at
+    30 September 2026, via the FDIC Quarterly
+    Banking Profile published 24 November 2026).
+181. Federal Deposit Insurance Corporation (2026).
+    BankFind API, financials endpoint, certificate
+    29566 (United Fidelity Bank, fsb), read directly
+    8 December 2026 (index `risview_20261119164126`,
+    build 19 November 2026, no key required):
+    30 June 2026 — assets US$ 6,493,323k, deposits
+    US$ 5,622,418k, equity US$ 652,530k, noncurrent
+    loans US$ 16,691k, net income −US$ 2,790k
+    year-to-date; 30 September 2026 — assets
+    US$ 5,915,451k, deposits US$ 5,369,687k, equity
+    US$ 389,667k, noncurrent loans US$ 2,160,796k,
+    net charge-offs US$ 362,593k year-to-date, net
+    income −US$ 249,641k year-to-date. The
+    financials view used returned no allowance field
+    (`ALLL`/`ACL` absent); the allowance figures
+    (US$ 81.7m → US$ 6.3m) remain secondary-sourced.
+182. U.S. Senate Committee on Banking, Housing, and
+    Urban Affairs (2026). "Following Largest Bank
+    Failure in Over Two Years and a Staggering Loss
+    to the Deposit Insurance Fund, Warren Presses
+    Banking Regulators for Answers", 2 December
+    2026, read directly this round
+    (banking.senate.gov). Four letters (Treasury
+    OIG, FDIC, OCC, Fed): Treasury OIG asked to
+    evaluate whether the OCC's staffing reduction of
+    more than 30% and supervision-weakening efforts
+    contributed to the failure, described as the
+    largest failure of an OCC-supervised bank since
+    2009; material loss reviews requested. VitalLaw
+    (2026) summary: FDIC items due 18 December
+    2026 — all bids with the least-cost test
+    analysis, the Bank Merger Act approval order, and
+    rescission of the assessment-reduction
+    provisions; the Fed letter notes the three
+    holding companies under a consent order since
+    2024.
+183. PYMNTS (2026). "Lawmakers Grill Bank Regulators
+    Over United Fidelity Failure", December 2026.
+    1 December 2026 hearing, "Oversight of
+    Prudential Regulators": Gould — the September
+    call report had not shown the bank critically
+    undercapitalized; the closure was forced by its
+    inability to meet daily obligations; Hill — DIF
+    losses would be significant because asset
+    quality was very poor, heavily tied to related
+    interests of the parent company; Foster on
+    real-time regulatory dashboards. Hearing
+    Highlights (hearinghighlights.com) carries an
+    unofficial timestamped transcript of the same
+    hearing; the official transcript was still not
+    published as of 8 December 2026.
+184. Bank Policy Institute (2026). "6 Takeaways from
+    the Prudential Regulators Hearing", 1 December
+    2026. Vice Chair Bowman: the Federal Reserve
+    expects to finalise the revised Basel III capital
+    framework before the end of the year.
+185. Cobalt Intelligence newsletter (2026). "OCC
+    closes $5.9B United Fidelity Bank." Full
+    30 June → 30 September 2026 table from the
+    filed data: noncurrent loans US$ 16.7m →
+    US$ 2,160.8m (0.49% → 70.63% of loans);
+    allowance US$ 81.7m → US$ 6.3m; equity
+    US$ 652.5m → US$ 389.7m; tier 1 leverage
+    10.16% → 5.82%; brokered deposits
+    US$ 1,153.5m → US$ 1,006.5m; net charge-offs
+    US$ 362.6m, provision US$ 319.0m, net loss
+    US$ 249.6m year-to-date. Notes the allowance
+    fall exceeds provision less charge-offs, with
+    no explanation in the filings.
+186. economonitor.com (2026). "United Fidelity Bank,
+    fsb" profile, from FDIC Call Reports, checked
+    8 December 2026: Q2 2026 assets US$ 6.5bn,
+    deposits US$ 5.6bn, CET1 11.08%, uninsured
+    deposits about US$ 969.4m (18.30% of domestic
+    deposits), net interest margin −0.46%,
+    efficiency ratio 127.86%, return on equity
+    −0.86%.
+187. bankvaluehunter.com (2026). "Bank Failures in
+    2025" (compilation of FDIC BankFind data):
+    Pulaski Savings Bank — US$ 49.5m assets,
+    US$ 42.7m deposits, US$ 31.9m FDIC estimated
+    loss as of 31 July 2026.
+188. Federal Deposit Insurance Corporation, Office of
+    Inspector General (2026). *Semiannual Report to
+    the Congress, October 1, 2025 – March 31,
+    2026* (oversight.gov): the Pulaski Savings Bank
+    failed bank review (2 June 2025, US$ 28.449m,
+    62% of US$ 45,919,248 in assets) was followed by
+    an in-depth review completed in this period;
+    cause — impaired capital from at least
+    US$ 20.7m of deposit liabilities unaccounted for
+    in the core system. Council of Inspectors
+    General on Financial Oversight (2026), *2026
+    Annual Report* (July 2026), same figures.
+
+## Bibliography — additions, research round 43 (8 Dec 2026)
+
+189. Banco Central do Brasil (2026). Resolução BCB
+    nº 589, de 23 de setembro de 2026 — official text
+    read directly 8 December 2026 in the BCB
+    normative viewer
+    (bcb.gov.br/estabilidadefinanceira/exibenormativo,
+    tipo Resolução BCB, número 589); DOU 25/09/2026,
+    Seção 1, p. 84. Art. 1 (art. 88, III, b–e),
+    art. 90-A, art. 90-B, art. 91, art. 2 (entry into
+    force 01/10/2026 for art. 91, 01/01/2027 for the
+    remaining provisions). No periodicity in the
+    operative text.
+190. Binance (2026). Proof of Reserves page, read
+    directly live 8 December 2026, 16:48
+    America/Sao_Paulo: Audit Time 01/12/26 00:00:00
+    UTC, BTC block height 978255, zk-SNARKs, Merkle
+    Root Hash
+    03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d;
+    ratios BTC 100.15%, ETH 100.58%, USDT 102.80%,
+    USDC 100.16%, BNB 100.23%, SOL 106.04%, WBETH
+    121.74%, XRP 100.33%; onchain balance split into
+    Exchange Balance + Third-Party Custody.
+191. Galaxy Research, via Decrypt and TechTimes
+    (2026). Binance moved ~340,526 BTC (~US$ 15bn)
+    to 8 new bc1q addresses, 6 December 2026; 10
+    destination addresses published by Binance.
+    TechTimes (8 December 2026), "Binance Moves
+    340,526 Bitcoin to New Addresses: Quantum
+    Protection Lasts Only Until First Spend".
+192. Binance (2026). "Advancing Security Together:
+    Binance's Initial Post-Quantum Actions and
+    Industry Support Plan", 5 December 2026 —
+    cold-wallet migration to unexposed-key addresses;
+    Post-Quantum Support Program of at least
+    US$ 10m; proof of reserves to be updated once
+    the adjustments are complete; "no public
+    evidence" a quantum computer can break the
+    signatures Bitcoin or Ethereum use. Read via
+    MABOnChain, Monafy and recoin.jp summaries,
+    5–7 December 2026.
+193. Unchained (2026). "Binance Puts $10 Million
+    Into Post-Quantum Grants After OKX's Call for an
+    Industry Fund", 7 December 2026. CryptoNews
+    (2026). "OKX Plans Custody Changes After AI
+    Cryptography Warning" — Star Xu, 5 December
+    2026; OKX November proof-of-reserves snapshot
+    US$ 33.9bn across 21 assets.
+194. Bitget (2026). "Bitget Reports 124% Reserve
+    Ratio in Latest PoR", 7 December 2026
+    (bitget.com blog): snapshot midnight 13 November
+    2026 (UTC+8), 49th report, 124% overall, BTC
+    127%, ETH 103%, USDT 114%, USDC 119%, 47 assets.
+    Corroborated by Coin Edition and TokenPost,
+    7 December 2026.
+195. Backpack Exchange (2026). Proof of reserves
+    page, read directly live 8 December 2026, 16:48
+    America/Sao_Paulo: snapshot Dec 8, 2026;
+    customer US$ 395,477,989.30; Backpack
+    US$ 397,182,993.27; ratio 100.43%; USD 38.49%,
+    BP 31.39%, BTC 13.61%, Other 16.52%; BP line
+    205,358,174.559 BP (US$ 124,130,802.19), ratio
+    100.00%; OtterSec Verified. Third consecutive
+    identical reading (rounds 25, 33, 43).
+196. Kraken (2026). Proof of Reserves page, read
+    directly 8 December 2026 (19:49 UTC): BTC
+    103.2%, ETH 100.7%, SOL 101.7%, XRP 102.7%, ADA
+    100.9%, USDC 105%+, USDT 105%+, USDG 103.9% —
+    the 30 September 2026 ratio set; snapshot-date
+    label not rendered in the text fetch. Margin and
+    futures methodology: positive-only margin
+    adjustments; futures P&L adjustments effective
+    May 2023; review IDs such as PR30SEP24.
+197. CryptoKeyhole (2026). "Live Proof of Reserves:
+    Binance, OKX, Bybit" and "Crypto Exchange
+    Scorecard", readings 16:00–18:00 UTC 8 December
+    2026: Binance US$ 43.4bn at published addresses
+    (304,002 BTC, 3.29M ETH); node sees 44% of
+    stated BTC, lists from 4 Nov 2026; OKX
+    US$ 20.1bn (181,925 BTC), node sees 112% of
+    stated 162,592 BTC; OKX newest list 31 Oct 2026.
+198. QuantOtter (2026). "After the heist, The Block
+    measures market fallout", 2 December 2026: The
+    Block's 30 November paid study — US$ 4.65bn
+    withdrawals vs ~US$ 1bn deposits in the first
+    9.5 hours after reopening; Talos ~US$ 6.1bn net
+    outflows by 5 November (~92% of measured);
+    CoinGlass derivatives share 51.2% vs 51.3%
+    before; paid-study figures not independently
+    verified.
+199. Crypto Economy (2026). "OKX: licences, proof of
+    reserves and track record", last verified
+    7 December 2026: latest report still 1 November
+    2026 (49th); 50th not published.
+200. AlgoSys (2026). "Proof of Reserves: Merkle
+    Trees, Attestations and Limits", 5 December 2026
+    — tracker table: Bitget 13 Nov 2026, 34,343 BTC
+    self-reported vs 32,827 tracked (95.6%); Kraken
+    proof-of-reserves snapshot 30 September 2026;
+    Bybit report #43, 1 December 2026.
+201. KCEX Blog (2026). "Binance Proof of Reserves
+    After the Hack: What 95% Replenishment and a ZK
+    Proof Actually Establish" — Binance 2 November
+    2026 update: ~95% replenishment; ZK proof
+    complete for the 31 October 2026 00:00 UTC
+    snapshot, ten tokens (BTC, ETH, USDT, BNB, SOL,
+    USDC, XRP, USD1, RLUSD, ZEC); next snapshot
+    planned 4 November.
+202. Webthreepedia (2026). "[COMPARATIVE ANALYSIS]
+    Exchange Proof-of-Reserves: 22B Tracked,
+    Standards Missing" — CoinMarketCap ~US$ 221.9bn
+    of proof of reserves tracked, August 2026,
+    Binance 68%; Crypto.com last report December
+    2022, flagged by Galaxy Research's Alex Thorn
+    29 November 2026; Kraken quarterly, last
+    displayed snapshot June 30, 2026 (superseded
+    this round by the live page).
+203. CryptoQuant, via BlockBeats (2026). "BTC and ETH
+    reserves on trading platforms show 'hot-cold
+    imbalance'", 30 November 2026: as of 4 November
+    2026, ~92.8% of exchange BTC and ~94.2% of ETH
+    in cold wallets; hot-wallet exposure 230,000 BTC
+    and 851,000 ETH; Upbit 77,000 BTC hot (40% of
+    193,000); OKX ETH hot share 19.1% (~228,000).
+
+## Bibliography — additions, research round 46 (8 Dec 2026)
+
+204. GitHub API, leanprover/lean4, `releases/latest`
+    and `releases?per_page=6`, read directly 8
+    December 2026: latest stable still v4.36.0
+    (published 2026-11-16T15:45:27Z, prerelease
+    false); v4.37.0-rc2 published
+    2026-12-02T16:48:34Z (prerelease true); no
+    stable 4.37.0.
+205. BankProof (2026). Satisfiability witness for
+    `HashAssumptions`, research artifact
+    `docs/research/2026-12-08-round-46-witness.lean`:
+    triangular numbers by recursion, Cantor-style
+    pairing, tag 0/1 domain separation; compiled
+    under Lean 4.15.0, 4.36.0 and 4.37.0-rc2, exit
+    0, `#print axioms` reports no axioms for
+    `hashAssumptions_satisfiable`, `pair_inj`,
+    `tri_mono`, `add_left_cancel'`,
+    `add_right_cancel'`.
+206. Horvath, O. (2026). Lean Transparency Log, live
+    site ltl.zkdefi.org, read directly 8 December
+    2026 (crawled 22:46 UTC): 19 leaves, tree size
+    19, log id `205e4c389cb143e0…`; paper v0.15,
+    August 2026, 25 pages, DOI
+    10.5281/zenodo.22057482; leaf 18
+    `fips205-slhdsa-verified` 11/11 certificates;
+    `ltl-accumulator-verified` 61/61; RFC 9162 war
+    story confirmed (3,867 wrong acceptances /
+    73,573 adversarial cases).
+207. Alpöge, L. (2026). X post, 7 December 2026: abc
+    over number fields, effective Roth, effective
+    Mordell, Vojta, effective Zilber-Pink, absolute
+    shtuki, new proof of ERH/Artin/Dedekind —
+    statements only. Secondary coverage, accessed
+    8 December 2026: explainx.ai; dev.to; forklog.com;
+    digialps.com; vwulf.github.io (Lean and AI
+    Formalization, updated 7 December 2026): 41 Lean
+    files, 7,424 lines, proofs as `sorry`, key
+    definition withheld, proofs promised "out soon".
+208. de Moura, L. (2026). "Lean Now Ships with
+    Verified Kernels", 15 October 2026,
+    leodemoura.github.io: Lean ships four additional
+    kernels (nanoda, lean4lean, con-leche, con-ron);
+    verification of lean4lean expected "in the next
+    few months".
+209. Riemann Hypothesis Lean verification, secondary
+    coverage, December 2026: htx.co.si / longbridge.com
+    (joint Lean–Mathlib statement 21 November 2026;
+    four checkers; nanoda 27m42s; con-leche 3m15s for
+    1.468 million declarations); AI Research Center
+    (2026), "Checked before it was read": seven
+    false-proof routes against the official kernel,
+    July–August 2026.
+210. DeepMind Formal Papers, recounts December 2026
+    (secondary coverage): FourWeekMBA, 6 December
+    2026, 25,031 works (down 2,909 from 27,940 on
+    5 December); joho-todai.com, 6 December 2026,
+    24,504 works at 00:16 UTC, with category split
+    (18,152 notes on differences in statements;
+    5,076 standard Lean axioms only; 1,256 notes on
+    formalization; 20 cited theorem as axiom);
+    vibemathlab.com, updated 8 December 2026,
+    ~270M lines of Lean (Lichtman count, 8 December
+    01:40 Pacific); i10X, 5 December 2026, 1,109
+    papers with a refuted-results section.
+211. Neighbour projects, checked 8 December 2026:
+    pacioli (agpalindrome/pacioli), GitHub API, last
+    commit 2026-08-20T03:12:22Z (#53, vale prose
+    gate); btc-verified (ProofOfKeags/btc-verified),
+    GitHub API, last commit 2026-11-16T18:51:19Z
+    (PR #256 merge); bookspec (swait s),
+    git.swaits.com/swaits/bookspec front page read
+    directly 8 December 2026: laws 1–39, `Audit.lean`
+    axiom discipline unchanged (commit log not
+    visible from the front page).
+212. GitHub, ScorpionCodeBr/bank-proof, Issue #1:
+    comments (`issue_read`, `get_comments`) → `[]`;
+    pull requests (`list_pull_requests`, state all)
+    → `[]`. Zero comments, zero PRs, ~44 h after
+    publication (2026-12-07T02:58:32Z), checked
+    8 December 2026.
+
+## Bibliography — additions, research round 48 (8 Dec 2026)
+
+213. Federal Deposit Insurance Corporation (2026).
+    BankFind API, failures endpoint, full-column CSV
+    fetch, 8 December 2026: index
+    `failures_1796671769087` (built 7 December 2026,
+    19:29 UTC), ending the staleness noted 29 November
+    2026 (data then stopped at 17 July 2026); 7 failures
+    in 2026; COST / COSTMOSTRECENTASOF as of
+    30 September 2026 for the six costed failures —
+    US$ 18,598,139 (Metropolitan Capital), US$ 97,284,000
+    (West Georgia), US$ 1,194,000 (Kentland),
+    US$ 5,671,000 (Small Business Bank), US$ 5,445,000
+    (Tioga-Franklin), US$ 114,106,000 (Nano Banc);
+    United Fidelity COST blank; QBFASSET total
+    US$ 7,363,723k; QBFDEP total US$ 6,703,105k.
+214. Federal Deposit Insurance Corporation (2026).
+    BankFind API, financials endpoint, full-column CSV
+    fetch, 8 December 2026: certificate 29566 (United
+    Fidelity Bank, fsb), REPDTE 20260930 and 20260630 —
+    DEPUNINS US$ 1,078,206k at 30 September 2026
+    (US$ 969,398k at 30 June); NTLNLS US$ 362,593k at
+    30 September (US$ 139k at 30 June); LNLSNET
+    US$ 3,053,067k; NCLNLSR 70.628% at 30 September
+    (0.486% at 30 June); the dataset has no ALLL/ACL/PROV
+    column — the allowance figures remain
+    secondary-sourced.
+215. Office of the Comptroller of the Currency (2026).
+    First Amended Prompt Corrective Action Directive,
+    United Fidelity Bank, F.S.B., AA-ENF-2026-42A,
+    29 September 2026 (occ.gov): bank classified
+    critically undercapitalized (12 U.S.C. § 1831o;
+    12 C.F.R. Part 6); prior PCA directive
+    17 September 2026; consent order 31 October 2023;
+    capital restoration plan and sale-of-shares plan due
+    4 October 2026; total deposits capped at the
+    17 September level; "troubled condition".
+216. Warren, E. (2026). Letter to Comptroller of the
+    Currency Jonathan Gould re United Fidelity Bank,
+    2 December 2026, read directly this round
+    (banking.senate.gov): the bank had been operating
+    under an OCC consent order for safety and soundness
+    deficiencies since 2023 (fn 7, citing OCC, "OCC
+    Announces Enforcement Actions for November 2023",
+    NR-2023-126, 16 November 2023); examination reports
+    and internal communications due 18 December 2026.
+217. Warren, E. (2026). Letter to Federal Reserve Vice
+    Chair for Supervision Michelle Bowman re United
+    Fidelity Bank, 2 December 2026, read directly this
+    round (banking.senate.gov): the three holding
+    companies — Pedcor Financial LLC, Pedcor Financial
+    Bancorp, Fidelity Federal Bancorp — under a Fed
+    consent order since 2024 (fn 6, Fed press release,
+    25 June 2024); planned cut of about 30% to the Fed's
+    bank supervision unit (fn 2, Reuters, 30 October
+    2025); records due 18 December 2026.
+218. Credit and Collection News (2026). "Warren wants
+    OCC, FDIC, Fed to answer for Indiana bank failure",
+    December 2026; BeInsure (2026). "Senator Elizabeth
+    Warren probes $1.83 bn United Fidelity Bank failure",
+    December 2026: OCC workforce 3,614 (January 2025)
+    to 2,528 (end September 2026) per Office of Personnel
+    Management data — a reduction of about 30%.
+219. Internal Revenue Service (2026). "Lindsay man
+    pleads guilty to bank fraud and money laundering
+    charges related to failed bank", press release,
+    25 September 2026 (irs.gov): "Seibel pleaded guilty
+    to one count of bank fraud on May 6, 2026" — settles
+    the plea date (see entry 99). U.S. Department of
+    Justice, Office of Public Affairs (2026). "Former
+    President and CEO of Failed Oklahoma Bank Pleads
+    Guilty to Bank Fraud", press release, 7 May 2026
+    (justice.gov): "pleaded guilty yesterday".
+220. Congressional Record Daily Digest (2026).
+    1 December 2026 (govinfo.gov): House Financial
+    Services Committee hearing "Oversight of Prudential
+    Regulators" held; testimony from Michelle Bowman,
+    Jonathan Gould, John Crews and Travis Hill. Lexology
+    (2026). "FRB, FDIC, OCC and NCUA testify at
+    congressional oversight hearing", 3 December 2026:
+    Bowman — revised Basel III capital requirements
+    expected to be finalised before year-end; GSIB
+    surcharge framework revisions shortly. Official
+    transcript still not published as of the evening of
+    8 December 2026.
+221. MPA Magazine (2026). "United Fidelity Bank failure
+    shows how fast multifamily risk can turn",
+    30 November 2026: about US$ 2.72bn of US$ 3.06bn in
+    loans in multifamily residential at 30 September
+    2026 (BankRegData compilation of call reports);
+    US$ 2.14bn of apartment loans nonaccrual. Secondary;
+    the loan-book total is corroborated directly by the
+    BankFind financials data (entry 214).
+222. Cranes Financial News (2026). "United Fidelity Bank
+    Failure: OCC Closes Evansville Lender, First Citizens
+    Takes Deposits", November 2026: the 31 October 2023
+    consent order set an 8% common equity tier 1 minimum
+    and a 9% leverage ratio and required a
+    concentration-risk programme covering commercial real
+    estate lending including multifamily affordable
+    housing; PCA directive 17 September 2026, first
+    amended directive 29 September 2026.
+
+## Bibliography — additions, research round 53 (9 Dec 2026)
+
+223. Binance (2026). Proof of Reserves page, read
+    directly live 9 December 2026, 02:48
+    America/Sao_Paulo (browser task
+    9171cd4e-3fe2-5889-a71f-824e01c2b44b): still Audit
+    Time 01/12/26 00:00:00 UTC, BTC block height
+    978255, zk-SNARKs, Merkle Root Hash
+    03ccd8acf1d5bdbf6c41a21c8e9ed514f30132e8cf106e34f19c274a56732f9d;
+    audit-time selector lists 01/12/26, 12/11/26
+    (975493), 04/11/26 (974457); ratios BTC 100.15%,
+    ETH 100.58%, USDT 102.80%, USDC 100.16%, BNB
+    100.23%, SOL 106.04%; BTC split Exchange Balance
+    668,693.219 + Third-Party Custody 7,245.585. No
+    post-migration refresh.
+224. Backpack Exchange (2026). Reserves page, read
+    directly live 9 December 2026, 02:48
+    America/Sao_Paulo: snapshot Dec 9, 2026, total
+    ratio 100.45%, customer US$ 396,889,106.89,
+    Backpack US$ 398,692,600.32; USD 38.16%, BP
+    31.88%, BTC 13.48%, Other 16.48%.
+225. CryptoKeyhole (2026). Live Proof of Reserves,
+    read 9 December 2026, 05:00 UTC: Binance
+    US$ 43.6bn, 302,820 BTC, lists 4 Nov (BTC/ETH/
+    stablecoins) and 7 Nov (LTC/DOGE/BCH), 44% of
+    685,732 BTC stated; OKX US$ 20.2bn, 181,526 BTC,
+    latest list 31 Oct 2026, 112% of 162,592 BTC
+    stated; Binance statement/list reading stopped
+    after 7 Nov 2026 at the endpoint's request;
+    ~455,000 ETH third-party-labelled wallet removed
+    from the set after 12 Nov; covered-exchange BTC
+    973,246 (9 Dec 2025) → 777,077 (9 Dec 2026),
+    peak 1,140,256 BTC on 5 Dec 2026.
+226. Crypto Economy (2026). OKX: licences, proof of
+    reserves and track record — last verified
+    7 December 2026: latest report 1 November 2026
+    (49th).
+227. AutoSignal (2026). OKX reserves: US$ 25.48bn
+    total assets on-chain, 9 Dec 2026, 03:28 UTC;
+    Bybit reserves: US$ 11.73bn, 9 Dec 2026, 03:29
+    UTC. Assets only; not proof of reserves.
+228. CryptoNews (1 December 2026). "Bybit
+    Proof-of-Reserves Report Omits Ethena USDe as
+    User Bitcoin Holdings Rise 13.56%" (via
+    bsc.news): snapshot 24 November 2026; user BTC
+    ~65,200 (+13.56% from 57,373 on 27 Oct), ETH
+    584,100 (+4.56%), USDT ~3.239bn (−2.15%); USDe
+    omitted.
+229. rsvision (2026). "Bybit proof of reserves omits
+    USDe as BTC balances rise": previous disclosure
+    ~549m USDe in customer balances; Hacken
+    verification covered 50 assets and found USDe
+    reserves exceeding customer balances on
+    27 Oct 2026.
+230. CryptoNews (6 December 2026). "OKX Plans
+    Custody Changes After AI Cryptography Warning"
+    (via The Defiant, 6 Dec 2026): Star Xu,
+    5 December 2026 — deep cold storage at
+    never-exposed-key addresses; hot/warm spread,
+    ~US$ 10m per wallet/key as example; ML-DSA /
+    ML-KEM (NIST, August 2024); US$ 10m+ industry
+    fund.
+231. Coindaro (2026). "River bitcoin custody move:
+    32,231 BTC, OKX to follow": River moved
+    32,231.62 BTC on 5 December 2026 to 9 new
+    addresses, block 978,897; announced 4 December;
+    updated proof-of-reserves page at
+    river.com/reserves.
+232. Banco Central do Brasil (2026). Instrução
+    Normativa BCB nº 713, de 27 de fevereiro de 2026
+    — DOU 3 March 2026, Seção 1, Nº 41 (text read
+    via CGU knowledge base): art. 3 (doc 5710
+    monthly, last day of month 23h59 Brasília,
+    5 business days), art. 4 (doc 5711 daily 23h59,
+    3 business days); layouts at
+    bcb.gov.br/estabilidadefinanceira/leiautedocumentoscrd.
+233. Banco Central do Brasil (2026). Documento 5710
+    — Instruções de Preenchimento (Desig), first
+    publication 27/02/2026: monthly proof of
+    reserves and staking; price reference 23h59
+    Brasília; two data blocks (positions, staking);
+    IN BCB 693/2025 referenced.
+234. Blue Consult (2026). "Supervisão do BC a partir
+    de 2027: o que a SPSAV vai reportar": IN BCB 713
+    mechanics (docs 5710/5711, Unicad registration,
+    XML via STA); Resolução BCB 589 removes
+    periodicities from the text of Res. 520 from
+    01/01/2027.
+235. Blue Consult (2026). "Dezembro da mesa: o
+    fechamento do primeiro ano sob a regra nova":
+    docs 5710/5711 per IN BCB 713 (layouts checked
+    15 Oct 2026); travel rule stage I ends
+    02/02/2027.
+236. Binance (5 December 2026). "Advancing Security
+    Together: Binance's Initial Post-Quantum Actions
+    and Industry Support Plan" — via Dexsheet and
+    Cointelegraph summaries: "Once the adjustments
+    are complete, we will update our Proof of
+    Reserves so that users can verify the backing of
+    their assets."
+237. Odaily (7 December 2026). "Bitget Releases 49th
+    Reserve Proof, Asset Coverage Expands to 47
+    Categories with 124% Total Reserve Ratio": BTC/
+    ETH/USDC reserves +11.6%/+7.0%/+45.9% vs previous
+    period.
+238. Kraken (2026). Proof of Reserves page, read by
+    text fetch 9 December 2026, 05:37 UTC: same ratio
+    set as 8 December (BTC 103.2%, ETH 100.7%, SOL
+    101.7%, XRP 102.7%, ADA 100.9%, USDC/USDT 105%+,
+    USDG 103.9%); "Snapshot date" label still renders
+    with no date value.
+
+## Bibliography — additions, research round 56 (9 Dec 2026)
+
+239. Horvath, O. (2026). "Accountable Distribution
+    of Machine-Checked Correctness Evidence",
+    v0.15, August 2026, 25 pp., Zenodo DOI
+    10.5281/zenodo.22057482, CC BY 4.0. Record
+    verified 9 December 2026 (published 22 August
+    2026; file `ltl-paper-v0.15.pdf`, 224.0 kB,
+    md5 b372651799f68a037b28a722d75f51e6); full
+    text read via the record preview 9 December
+    2026 (body by page jumps; appendices D–E
+    partially examined). Definitions 1–2,
+    Theorems 2, 6–8, Lemma 5, Propositions 1–2,
+    Corollary 1; Table 3 mechanisation coverage
+    (inclusion 61, consistency 6, scheme-level
+    games 0, SLH-DSA 11); log state 15 August
+    2026: 19 leaves, root `7ee23940…`, 12
+    retained heads; differential-testing catch
+    (3,867 divergences / 73,573 tied-size
+    boundary cases; missing sn = 0, RFC 9162
+    §2.1.4.2 step 7).
+240. Carneiro, M. (2026). "Lean4Lean: Verifying a
+    Typechecker for Lean, in Lean", 31st
+    International Conference on Types for Proofs
+    and Programs (TYPES 2025), LIPIcs vol. 384,
+    pp. 2:1–2:23, Schloss Dagstuhl, DOI
+    10.4230/LIPIcs.TYPES.2025.2. First complete
+    typechecker for Lean 4 other than the C++
+    reference implementation; 20–50% slower;
+    usable to verify all of Mathlib; one
+    soundness bug found and fixed through the
+    verification work.
+241. Sutherland, A. (MIT), Riemann Hypothesis Lean
+    verification page, math.mit.edu/~drew/grh/,
+    updated 21 November 2026: lean4lean
+    (`67f63b0c`, built with Lean v4.33.1) accepts
+    all 175,187 modules of the export; 175,182
+    with default settings, five hitting the
+    default step limit on `decide +kernel`
+    computations.
+242. GitHub API, leanprover/lean4, `releases/latest`
+    and `releases?per_page=5`, read directly 9
+    December 2026: latest stable still v4.36.0
+    (published 2026-11-16T15:45:27Z, prerelease
+    false); v4.37.0-rc2 published
+    2026-12-02T16:48:34Z (prerelease true); no
+    stable 4.37.0. GitHub API path
+    `leanprover/lean4lean` returns 404 as of
+    9 December 2026.
+243. bookspec (swait s), `spec/laws.md`, read
+    directly through the Gitea API 9 December
+    2026: 47 rows, laws 1–47 (was 1–39; the
+    front page text "(1 – 39)" is stale); new
+    laws 40–47 (rounding, FX at transaction-date
+    rate, largest-remainder splits, equal-months
+    schedules, percentages, net pay, aging
+    buckets, law 47 "a write is one transaction,
+    exactly once"); latest commit
+    2026-11-21T10:54:38-07:00, `5127b5b9b110`,
+    merge of law 47.
+244. Neighbour projects, checked 9 December 2026:
+    pacioli (agpalindrome/pacioli), GitHub API,
+    last commit 2026-08-20T03:12:22Z (#53);
+    btc-verified (ProofOfKeags/btc-verified),
+    GitHub API, last commit 2026-11-16T18:51:19Z
+    (PR #256 merge); Rand Protocol (2026), "A
+    proof of liabilities",
+    randprotocol.org/docs/proof-of-liabilities/,
+    re-read in full 9 December 2026, unchanged
+    since round 36 (last verified 30 September
+    2026, fullnode `48dc04b`, chain 18); Lean
+    Transparency Log, live site ltl.zkdefi.org,
+    read 9 December 2026: 19 leaves, tree size
+    19, v0.15, unchanged.
+245. GitHub, ScorpionCodeBr/bank-proof, Issue #1:
+    API read 9 December 2026 — comments 0, pull
+    requests (state all) 0, ~54 h after
+    publication (created 2026-12-07T02:58:32Z).
+246. Alpöge, L. (2026), abc claim, secondary
+    coverage 9 December 2026: explainx.ai
+    (claim vs verified, 8 December 2026);
+    neoteo.com (Waterloo file-by-file
+    examination, Rubinstein overview: 41 files
+    read, not compiled; 3 on zeta/L-functions,
+    38 on Diophantine geometry; absolute shtuka
+    has no file); asiadaily.org; emergent.sh;
+    peakmath.org (Artin holomorphy, Skolem
+    decidability, resolution of singularities in
+    characteristic p); en.wikipedia.org/wiki/
+    Skolem_problem. No proofs released as of
+    9 December 2026.
+247. Palomar registry (palomar-registry.org),
+    entry PALOMAR-2026-12-03-000050 v1,
+    registered 3 December 2026 (secondary
+    coverage, search result 9 December 2026):
+    SPLAT, mechanically verified; exported proof
+    checked by Lean's kernel and by the
+    independent kernels nanoda and con-ron;
+    Lean v4.36.0; comparator run.
+248. DeepMind Formal Papers — no new count this
+    round; last values 25,031 works (6 December
+    2026) and ~270M lines (8 December 2026),
+    secondary coverage, not re-counted.
+
+## Bibliography — additions, research round 58 (9 Dec 2026)
+
+249. Federal Deposit Insurance Corporation (2026),
+    BankFind API, failures endpoint — full-column CSV
+    fetch, read directly 9 December 2026, morning
+    America/Sao_Paulo (round 58): index unchanged
+    since round 48 (`failures_1796671769087`,
+    built 7 December 2026, 19:29 UTC); 7 failures
+    in 2026 with identical figures to round 48 —
+    costs US$ 18,598,139 (Metropolitan Capital),
+    US$ 97,284,000 (West Georgia), US$ 1,194,000
+    (Kentland), US$ 5,671,000 (Small Business Bank),
+    US$ 5,445,000 (Tioga-Franklin), US$ 114,106,000
+    (Nano Banc), all as of 30 September 2026;
+    United Fidelity COST blank; quarter-before-
+    failure assets US$ 7,363,723k, deposits
+    US$ 6,703,105k.
+250. Federal Deposit Insurance Corporation (2026),
+    Failed Bank List — fetched directly 9 December
+    2026, morning America/Sao_Paulo (round 58):
+    latest entry still United Fidelity Bank, fsb,
+    27 November 2026, fund 10556; Nano Banc fund
+    10555; no December 2026 closure; no closure
+    on Friday 4 December 2026; next Friday closing
+    date, 11 December, not yet reached.
+251. California Department of Financial Protection
+    and Innovation (2026), "California Seizes Nano
+    Banc, Ending Years-Long Struggles Culminating
+    in Significant Financial Loss", press release,
+    26 September 2026 (dfpi.ca.gov), read via
+    search this round: March 2026 order after a net
+    loss of roughly US$ 75.3m — raise and maintain
+    at least 9.5% tangible shareholders' equity,
+    or voluntarily liquidate, sell or merge; equity
+    fell below the 3% statutory minimum; assets
+    roughly US$ 690m; Sunwest assumed all deposits
+    including uninsured. Possession-order balance
+    sheet, 22 September 2026 — tangible equity
+    about US$ 5.644m, 0.82% of assets — as reported
+    by Daily Hodl (27 September 2026) and
+    RiskTemplate (26 September 2026), in agreement;
+    secondary, from the order.
+252. Federal Deposit Insurance Corporation (2026),
+    BankFind API, financials endpoint — CSV fetch,
+    read directly 9 December 2026 (round 58):
+    Nano Banc, certificate 58590, REPDTE
+    20251231: NETINC −US$ 75,316k, equity
+    US$ 41,534k, assets US$ 875,372k — the
+    US$ 75.3m 2025 loss is now primary-sourced.
+253. Federal Deposit Insurance Corporation, Office
+    of Inspector General (2026), "FDIC's Valuation
+    Process for Large Regional Bank Resolutions"
+    (fdicoig.gov), read via search this round:
+    for SVB, Signature and First Republic the FDIC
+    did not consistently adhere to its valuation
+    policies — no required reconciliations of bank
+    financial data, no separate valuation of a
+    specialised asset, no full asset valuation
+    reviews for Signature and Silicon Valley Bank,
+    no conformance to resolution guidance for First
+    Republic; models gave incomparable or
+    unreliable information; five recommendations,
+    all concurred with, corrective actions due by
+    30 September 2027.
+254. Hill, T., Chairman, FDIC (2026), written
+    testimony, "Oversight of Prudential Regulators",
+    House Committee on Financial Services,
+    1 December 2026 — least-cost *de minimis*
+    proposal (three failures since 2023 left
+    uninsured depositors with losses; gap between
+    least-cost resolutions and lowest all-deposit
+    bids about US$ 5.5m combined) and GENIUS Act
+    §11(g) gap (DIF must not fund resolution of an
+    uninsured stablecoin-issuing national bank),
+    as reported by American Banker, FinanceFeeds
+    and Morning Interest, 1–2 December 2026; the
+    govdelivery copy of the statement returned only
+    its introduction on direct fetch, so the
+    US$ 5.5m figure is the Chairman's as reported,
+    not re-derived here. Same testimony, via
+    FinanceFeeds / DC Forecasts: 19 deposit
+    insurance applications approved in 2026, the
+    most since before the financial crisis,
+    including 11 traditional community banks.
+255. House Financial Services Committee hearing,
+    "Oversight of Prudential Regulators",
+    1 December 2026 — official transcript still
+    unpublished as of the morning of 9 December
+    2026 (re-checked round 58); unofficial
+    transcripts: hearinghighlights.com (timestamped)
+    and ScribeHawk (AI-generated transcript of the
+    NTD broadcast, 27,394 words); Congressional
+    Record Daily Digest, 1 December 2026
+    (govinfo.gov), records the hearing and the
+    four witnesses. Gould's daily-obligations
+    statement and the emergency financing from the
+    OCC, the Federal Home Loan Bank of St. Louis
+    and the Federal Reserve Bank of St. Louis are
+    reported convergently by Housing Finance,
+    Taslos and BankInfoBook (December 2026).
+256. Seibel sentencing — re-checked 9 December 2026
+    (round 58): no sentencing date set; latest
+    reporting (GC News Star, November 2026) still
+    says "a sentencing date has not yet been set".
+    Treasury OIG in-depth reviews of Lindsay and
+    Santa Anna: still unpublished as of 9 December
+    2026 — oversight.gov lists only the limited
+    reviews OIG-25-024 (27 March 2025) and
+    OIG-26-023 (11 March 2026); the Lindsay limited
+    review anticipated the in-depth review's
+    completion no later than December 2025
+    (The Oklahoma Post, 19 December 2025, reading
+    the memo); secondary coverage (BotMinds, 2026)
+    puts the Santa Anna in-depth review due by
+    December 2026.
+257. Banks, J., U.S. Senate (2026), letter to FDIC
+    Chairman Travis Hill, 30 November 2026 —
+    re-checked 9 December 2026 (round 58): no
+    public FDIC answer found, five days past the
+    4 December deadline; the senator's office
+    posted on 3 December 2026 that it was demanding
+    answers (Ft Wayne Times, December 2026).
+    Warren letters (2 December 2026): items due
+    18 December 2026, not yet due at this round.

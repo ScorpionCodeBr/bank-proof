@@ -37,6 +37,39 @@ def test_merkle_total_and_inclusion():
     assert tree.inclusion_proof("missing") is None
 
 
+def test_merkle_proof_verifies_hash_and_sum():
+    tree = MerkleSumTree({"a1": 100, "a2": 200, "a3": 300, "a4": 400, "a5": 50})
+    for account, balance in tree.leaves:
+        proof = tree.inclusion_proof(account)
+        assert proof is not None
+        assert tree.verify_inclusion(account, balance, proof) is True
+        # the sibling sums along the path plus the leaf balance are the total
+        assert balance + sum(e[1] for e in proof if e is not None) == tree.total
+
+
+def test_merkle_tampered_balance_fails_verification():
+    tree = MerkleSumTree({"a1": 100, "a2": 200, "a3": 300})
+    proof = tree.inclusion_proof("a2")
+    assert tree.verify_inclusion("a2", 201, proof) is False
+
+
+def test_merkle_tampered_sibling_sum_fails_verification():
+    tree = MerkleSumTree({"a1": 100, "a2": 200, "a3": 300})
+    proof = tree.inclusion_proof("a2")
+    assert proof is not None
+    tampered = [None if e is None else (e[0], e[1] + 1) for e in proof]
+    assert tree.verify_inclusion("a2", 200, tampered) is False
+
+
+def test_merkle_total_is_bound_to_root():
+    # Same leaf set, one balance changed: different root, old proof fails.
+    tree = MerkleSumTree({"a1": 100, "a2": 200, "a3": 300})
+    other = MerkleSumTree({"a1": 100, "a2": 200, "a3": 301})
+    assert other.root != tree.root
+    assert other.total == 601
+    assert other.verify_inclusion("a2", 200, tree.inclusion_proof("a2")) is False
+
+
 def test_negative_liability_rejected():
     with pytest.raises(ValueError):
         MerkleSumTree({"a1": -5})

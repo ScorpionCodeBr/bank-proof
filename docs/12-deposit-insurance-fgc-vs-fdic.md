@@ -151,6 +151,30 @@ data. O quadro mantém-se estável: elegíveis de R$ 5,53 tri
 (dez/2025) para R$ 5,74 tri (jun/2026) e R$ 5,79 tri
 (ago/2026); a parcela coberta se mantém em ~48%.
 
+**Actualização dezembro de 2026 — o censo continua parado em
+agosto (round 55; verificação ao vivo da página de publicações
+do FGC em 09/12/2026, 04h37–04h38 -03, terceira confirmação
+consecutiva):** o balancete mensal mais recente continua a ser
+agosto/2026 (ficheiro "202608-demonstracoes-financeiras_eng")
+e o censo mensal continua na base **08/2026** (elegíveis
+R$ 5,788 tri; cobertos R$ 2,774 tri; 179 instituições) — não
+há balancete nem censo de setembro, outubro ou novembro de
+2026. O atraso de publicação é agora de **três meses** e
+cresce: em 08/12/2026 já faltavam os mesmos três meses. Sem
+publicação nova do FGC, a divergência R$ 2,4 bi vs R$ 923,5 mi
+(§12.6) continua sem poder ser fechada. **Metodologia do
+censo (FGC, *Guia de uso do Censo de Depósitos*, lido neste
+round):** as associadas apuram a posição do último dia útil
+de cada mês e enviam-na ao FGC até ao décimo dia útil do mês
+seguinte; o saldo coberto é uma medida estatística na data de
+referência (soma das faixas até R$ 250 mil + R$ 250 mil ×
+clientes das faixas acima); e a classificação de titularidade
+muda a partir de **1º de novembro de 2026** — a próxima base
+publicada não será estritamente comparável com as anteriores
+na decomposição por titularidade. O atraso de três meses, num
+painel que por desenho fecha no décimo dia útil, é um atraso
+de publicação, não de apuramento.
+
 A cauda não segurada é onde as corridas começam: no fim de
 2022, 94% dos depósitos do Silicon Valley Bank não eram
 segurados (IADI, 2025, p. 18, citando a revisão do Inspetor
@@ -413,7 +437,46 @@ provisionado parte da perda no 3º tri e o restante seria
 contabilizado no 4º tri — ou seja, o DIF de US$ 163,5 bi em
 30 set 2026 ainda não reflete o custo total. Para escala: o
 custo é cerca de 1,1% do saldo do DIF e equivale a cerca de
-61% das *assessments* de um trimestre (US$ 3,0 bi no 3º tri). a FDIC pode tomar emprestado do Tesouro dos EUA até
+**Custos das falências americanas de 2026 — registados no
+conjunto de dados da FDIC (round 55; FDIC, *BankFind Suite:
+failures*, API `api.fdic.gov/banks/failures`, consultada
+directamente em 09/12/2026; índice criado em 07/12/2026):**
+as seis primeiras falências de 2026 já têm custo estimado
+para o DIF, com data de referência **30 set 2026**; o
+United Fidelity, a 7ª, ainda não tem custo no conjunto de
+dados — a estimativa de US$ 1,83 bi existe apenas no press
+release PR-94-2026. Valores em US$ milhões (activos e
+depósitos na última informação trimestral antes da falência,
+campo QBF da FDIC):
+
+| Instituição | Fecho | Activos | Depósitos | Custo estimado p/ o DIF |
+|---|---|---|---|---|
+| Metropolitan Capital B&T (Chicago) | 30 jan 2026 | 261,2 | 212,2 | 18,6 |
+| Community Bank and Trust – West Georgia | 1 mai 2026 | 305,7 | 296,4 | 97,3 |
+| Kentland FS&LA (Indiana) | 10 jul 2026 | 3,8 | 3,7 | 1,2 |
+| Small Business Bank (Kansas) | 17 jul 2026 | 72,9 | 68,8 | 5,7 |
+| Tioga-Franklin Savings Bank (Filadélfia) | 21 ago 2026 | 68,4 | 66,6 | 5,4 |
+| Nano Banc (Irvine, CA) | 25 set 2026 | 736,2 | 685,8 | 114,1 |
+| United Fidelity Bank, fsb (Evansville, IN) | 27 nov 2026 | 5.915,5 | 5.369,7 | sem estimativa no registo (PR-94-2026: US$ 1,83 bi) |
+
+**Total das seis com estimativa: US$ 242,3 milhões.**
+Leitura: as seis falências pequenas juntas custam ao DIF
+cerca de um oitavo do custo estimado de uma só falência
+grande (United Fidelity, US$ 1,83 bi) — e cerca de 8% das
+*assessments* de um trimestre. O custo por dólar de activo
+varia muito: Nano Banc 15,5% dos activos; Community Bank
+and Trust 31,8%; Metropolitan 7,1%; Kentland 31,4%; Small
+Business 7,8%; Tioga-Franklin 8,0%. A dispersão mostra que
+o custo de uma falência não é função do tamanho — é função
+da qualidade dos activos que ficam para trás. Nenhuma
+falência em dezembro de 2026 até 09/12/2026 (o conjunto de
+dados da FDIC regista 7 falências em 2026, a última a 27
+nov). A página pública "Failed Bank List" da FDIC, lida
+neste round, está desactualizada (última actualização
+21 ago 2026; não lista Nano Banc nem United Fidelity) — o
+conjunto de dados da API é a fonte que governa.
+
+a FDIC pode tomar emprestado do Tesouro dos EUA até
 **US$ 100 bilhões** em aberto a qualquer momento, sujeito à
 aprovação do Secretário do Tesouro, para fins de seguro —
 12 U.S.C. § 1824(a)(1). O aumento temporário para até
@@ -774,6 +837,134 @@ extrajudiciais.
   somando FGC, BRB, regimes de previdência e empresas — o
   número não é oficial e não é usado como facto neste
   documento.
+  **Actualização dezembro de 2026 — a onda de liquidações
+  continua, fora do perímetro do FGC (round 44; BCB, nota de
+  4 dez 2026, lida directamente):** em 4 de dezembro de 2026 o
+  BC decretou a liquidação extrajudicial das duas entidades do
+  conglomerado prudencial BMP — BMP SCMEPP e BMP SCD (Atos do
+  Presidente nº 1.395 e 1.396/2026; liquidante José Eduardo
+  Victória) — e, no mesmo dia, da Conta Pronta Instituição de
+  Pagamento. O total de 2026 sobe de 21 para **24 liquidações**,
+  igualando o recorde de 2002. As três instituições **não
+  tinham captações por instrumentos cobertos pelo FGC** (BCB,
+  nota de 4 dez 2026) — a onda continua, mas os casos novos
+  estão fora do perímetro do fundo. A BMP, segmento S5,
+  respondia por 0,012% dos activos do SFN; era a infra-estrutura
+  de *banking as a service* por trás de contas digitais, Pix,
+  cartões e crédito de cerca de 800 empresas (Folha de S.Paulo,
+  via PSNA). Um dia antes, a Polícia Federal indiciou sete
+  sócios e administradores (Operação Cliente Fantasma; fase
+  ostensiva em fev/2026) por gestão fraudulenta, lavagem de
+  dinheiro, sonegação de informações ao BC e embaraço à
+  investigação — indiciamento não é condenação. Os bens dos
+  controladores e ex-administradores ficaram indisponíveis (Lei
+  nº 6.024/1974, art. 36).
+  **A cauda não coberta do caso Master (round 44; JusConsulta,
+  17 nov 2026, com dados do BC):** em junho de 2025 o BC
+  registava um passivo total de R$ 91,2 bilhões no conglomerado
+  Master e instituições vinculadas, dos quais R$ 82,4 bilhões
+  em dívidas e compromissos com credores. O FGC pagou R$ 54,8
+  bi dentro do teto de cobertura; segundo a matéria, cerca de
+  **R$ 50 bilhões em dívidas do conglomerado seguem sem
+  ressarcimento** — credores acima do teto de R$ 250 mil
+  (fundos de investimento, empresas, regimes próprios de
+  previdência — RPPS), que dependem da liquidação e da
+  realização dos activos. O número de R$ 50 bi é uma estimativa
+  da matéria, não um total oficial, e a aritmética não fecha
+  exactamente com os âncoras do BC (91,2 e 82,4 bi) — é
+  registado como estimativa de imprensa. O risco fiscal: se os
+  RPPS não recuperarem os valores, os governos poderão precisar
+  de aportes para pagar aposentadorias e pensões. Sobre quem
+  paga a conta do FGC, a matéria regista o debate: Alexandre
+  Chaia (Insper) — na prática quem sustenta o seguro são os
+  investidores, que aceitam rendimentos menores; Roberto
+  Troster — os bancos repassam o custo ao crédito; "todos nós
+  pagamos um pouquinho".
+  **Correcção de leitura (round 44):** o valor de R$ 1,37 bi
+  para o Will Bank, registado no round 34 como "≤ R$ 1 mil" e
+  assinalado como provável erro decimal (10x os R$ 136,8 mi do
+  round 26), foi lido directamente no artigo do iamonitormews
+  (16 nov 2026): a faixa é **"até R$ 1 milhão"** — "os
+  pagamentos aos credores com valores acima de R$ 1 milhão
+  somam R$ 5,9 bilhões, enquanto os clientes com valores de
+  até R$ 1 milhão receberam R$ 1,37 bilhão". A hipótese de
+  erro decimal do round 34 **retira-se**. Mas as duas faixas
+  somam R$ 7,27 bi, acima do total pago ao Will Bank (R$ 6,03
+  bi, Times Brasil/CNBC) — a repartição por faixa continua sem
+  reconciliar e **não é usada como facto** neste documento.
+  Nota de qualidade da fonte: o artigo é conteúdo com curadoria
+  de IA ("IA MonitorNews"), o que limita o seu peso.
+  **Reconciliação parcial da divergência R$ 2,4 bi vs R$ 923,5 mi
+  (round 44):** as duas itemizações independentes do pendente
+  convergem. O Times Brasil/CNBC itemiza R$ 923,5 mi (R$ 600 mi
+  Master + Master Inv + Letsbank + Will; R$ 416,5 mi da primeira
+  leva; Simpala R$ 120,4 mi). O iamonitormews dá o Master
+  sozinho em R$ 324,7 mi pendentes — e a soma fecha com a
+  primeira leva: Master R$ 324,7 mi + Master de Investimento
+  ~R$ 78 mi (0,70% de R$ 11,2 bi) + Letsbank ~R$ 12,4 mi
+  (6,71% de R$ 172,4 mi) ≈ R$ 415 mi, contra R$ 416,5 mi do
+  Times. O peso da evidência passa a favorecer os R$ 923,5 mi
+  como o total pendente a credores identificados. Os R$ 2,4 bi
+  do SBT News continuam sem itemização e sem reconciliação — a
+  divergência fica em aberto, mas agora como *outlier* de uma
+  única fonte, não como empate.
+  **Actualização dezembro de 2026 — a divergência continua em
+  aberto (round 55):** nenhuma publicação nova do FGC desde a
+  ronda 44 — balancete e censo continuam parados em agosto/2026
+  (ver §12.3.3) — por isso não há dado novo para fechar a
+  divergência; fica em aberto até ao próximo relatório do FGC.
+  **Governação do FGC sob investigação — o caso Master chega
+  ao topo do fundo (round 55; FGC, nota de 04/12/2026, via
+  g1; revista *piauí*, 02/12/2026, via g1/Investidor10):** a
+  2 de dezembro de 2026 a revista *piauí* (reportagem de
+  Consuelo Dieguez, a partir de mensagens recuperadas pela
+  Polícia Federal no telemóvel de Daniel Vorcaro) revelou que
+  Daniel Lima, diretor-presidente do FGC desde 2019 (mandato
+  2025–2028), manteve contacto frequente com Daniel Vorcaro,
+  fundador do Banco Master, entre 2023 e novembro de 2025:
+  **452 mensagens de WhatsApp, 52 chamadas telefónicas (39
+  atendidas) e cerca de dez encontros privados** nas
+  dependências do banco ou em restaurantes. Segundo a
+  reportagem, Lima teria orientado Vorcaro sobre questões
+  estratégicas e sobre operações de assistência financeira em
+  meio ao agravamento da crise do Master, dado sugestões sobre
+  a comunicação pública do banco durante a crise, indicado
+  contactos para aquisição de activos e nomes para o conselho
+  do banco — e partilhado informação interna, entre ela um
+  informe da XP a alertar os assessores sobre o risco de
+  crédito do Master e uma nota confidencial de entidades
+  bancárias a criticar uma emenda parlamentar de interesse do
+  Master. A 4 de dezembro o Conselho de Administração do FGC
+  determinou a abertura de uma **investigação interna, sob a
+  supervisão de profissionais externos independentes e com o
+  apoio de assessores especializados**, e recomendou que Lima
+  se afastasse do cargo até à conclusão da investigação; Lima
+  aceitou, e o conselheiro **Genaro Dueire Lins** assumiu
+  interinamente a presidência. Segundo o FGC, a medida "tem
+  caráter preventivo e busca preservar a independência da
+  apuração"; não há prazo anunciado para a conclusão. Em
+  manifestação após a decisão, Lima afirmou que a sua gestão
+  foi sempre pautada pelo compromisso com os interesses da
+  instituição, dos bancos associados e da estabilidade do
+  sistema financeiro; antes, dissera à *piauí* que a
+  interlocução com dirigentes de instituições em dificuldades
+  faz parte da actuação do FGC. Nada disto é uma conclusão de
+  irregularidade: a investigação está em curso e o afastamento
+  é preventivo. **Contexto criminal (novembro de 2026):** a
+  28 de novembro a Polícia Federal prendeu Augusto Lima,
+  ex-director-geral do Banco Master; a 30 de novembro indiciou
+  14 pessoas, entre elas Vorcaro, o pai Henrique Vorcaro e o
+  cunhado Fabiano Zettel, por suspeita de participação numa
+  estrutura clandestina de monitorização e intimidação
+  ("A Turma"), no âmbito da Operação Compliance Zero. Indiciamento
+  e prisão não são condenação. Para o BankProof, o episódio é
+  o teste de governação do próprio segurador: a operação de
+  assistência de abril de 2025 (§12.6) foi decidida pela
+  direcção agora sob investigação, e foi precisamente a
+  assistência — a decisão discricionária de injectar dinheiro
+  público-privado numa instituição em dificuldade, antes do
+  decreto — que a proximidade revelada pode ter afectado. Ver
+  implicação 12 (§12.8).
 - **Resposta de funding:** antecipação de 60 contribuições
   (R$ 32,2 bilhões, §12.4.3). Mesmo após o choque, o FGC
   afirma manter reservas robustas para cenários severos de
@@ -926,6 +1117,48 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
     uma infra-estrutura paralela, mas a publicação
     verificável da infra-estrutura que o regulador já está a
     construir.
+11. **A liquidação fora do perímetro do FGC também precisa de
+    prova.** As três liquidações de dezembro de 2026 (BMP
+    SCMEPP, BMP SCD, Conta Pronta) não tinham captações cobertas
+    pelo FGC — o fundo não paga nada, mas os clientes dessas
+    instituições continuam sem saber onde está o seu dinheiro:
+    a BMP era a infra-estrutura por trás de ~800 empresas. O
+    seguro de depósitos protege quem está dentro do perímetro;
+    a prova de passivos protege quem está fora dele também,
+    porque o passivo existe quer haja garantia, quer não. Num
+    regime em que a liquidação se torna rotina (24 em 2026,
+    recorde de 2002 igualado), a lista de credores provada faz
+    falta mesmo quando não há fundo a pagar — sobretudo quando
+    a instituição liquidada é infra-estrutura de outras
+    empresas. E a cauda não coberta do Master (~R$ 50 bi de
+    dívidas sem ressarcimento, contra R$ 54,8 bi pagos pelo
+    FGC) mostra o limite do desenho: o fundo resolve metade do
+    problema de credores de um conglomerado; a outra metade
+    depende da liquidação — e de saber o que há para
+    liquidar.
+12. **O segurador também precisa de prova — de independência.**
+    O afastamento do diretor-presidente do FGC em dezembro de
+    2026 (§12.6) mostra que o risco de governação não está só
+    nos bancos segurados: está no próprio fundo. A assistência
+    financeira — a decisão discricionária de socorrer uma
+    instituição antes do decreto — é o ponto do regime em que
+    a confiança depende de pessoas, não de regras: não há
+    fórmula que diga quando assistir e quando liquidar, e a
+    decisão é tomada com informação privada, em conversas
+    privadas. Uma prova de passivos pública e contínua não
+    impede contactos privados, mas muda o que eles podem
+    decidir: se o passivo, a cobertura e o preço do risco
+    estivessem publicados e verificados, a assistência teria
+    de ser justificada contra números públicos — e a
+    proximidade entre segurador e segurado deixaria de ser o
+    canal por onde a informação circula. O episódio também
+    mostra o outro lado: a investigação interna foi aberta
+    pelo próprio Conselho do FGC, com supervisão externa
+    independente — a governação do fundo funcionou como
+    desenhada, ainda que tarde. A prova pública é o complemento
+    dessa governação, não o substituto: ela dá ao Conselho, ao
+    regulador e ao depositante os mesmos números, ao mesmo
+    tempo, sem depender de quem fala com quem.
 
 ## Bibliografia — adições, round 10 (7 dez 2026)
 
@@ -1268,3 +1501,161 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
   5.295/2026 (Ativo de Referência); a partir de novembro de
   2026, informações mais detalhadas às associadas sobre
   investidores e aplicações cobertas.
+
+## Bibliografia — adições, round 44 (8 dez 2026)
+
+- Banco Central do Brasil. Nota: "Banco Central decreta
+  Liquidação Extrajudicial de Sociedade de Crédito ao
+  Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP)
+  e de Sociedade de Crédito Direto (SCD)", 4 dez 2026.
+  bcb.gov.br/detalhenoticia/21344/nota. Texto lido
+  directamente neste round: liquidação das duas entidades do
+  conglomerado prudencial BMP em 4 dez 2026 (Atos do
+  Presidente nº 1.395 e 1.396/2026); segmento S5; 0,012% do
+  activo total do SFN; "As entidades liquidadas não possuem
+  captações por intermédio de instrumentos cobertos pelo
+  Fundo Garantidor de Créditos (FGC)"; violações graves,
+  reiteradas e persistentes de deveres legais e
+  regulamentares; bens dos controladores e ex-administradores
+  indisponíveis.
+- PSNA (2026). "BMP liquidation: what changes for fintechs,
+  FIDCs and…" psna.com.br, 4 dez 2026. No mesmo dia o BC
+  liquidou também a Conta Pronta Instituição de Pagamento;
+  total de 2026: 24 liquidações; BMP como infra-estrutura de
+  *banking as a service* por trás de contas digitais, Pix,
+  cartões e crédito de cerca de 800 empresas (Folha de
+  S.Paulo); PF indiciou sete sócios e administradores em
+  3 dez 2026 (Operação Cliente Fantasma) por gestão
+  fraudulenta, lavagem de dinheiro, sonegação de informações
+  ao BC e embaraço à investigação; liquidante José Eduardo
+  Victória.
+- JusConsulta (17 nov 2026). "Banco Master: R$ 50 bilhões em
+  dívidas ainda não foram pagas". jusconsulta.com.br. Texto
+  lido directamente neste round: BC registava em jun/2025
+  passivo total de R$ 91,2 bi no conglomerado Master e
+  instituições vinculadas, dos quais R$ 82,4 bi em dívidas e
+  compromissos com credores; FGC estimou inicialmente
+  R$ 40,6 bi para ~800 mil credores (Master, Master de
+  Investimento, Letsbank); até jul/2026 pagou ~R$ 40,03 bi a
+  722 mil investidores (~93% dos beneficiários previstos
+  dentro do teto); ~R$ 50 bi em dívidas seguem sem
+  ressarcimento (estimativa da matéria); credores acima do
+  teto (fundos, empresas, RPPS) dependem da liquidação;
+  risco fiscal para os RPPS; debate sobre quem paga a conta
+  do FGC (Alexandre Chaia, Insper; Roberto Troster).
+- iamonitormews.com.br (16 nov 2026). "FGC ainda tem
+  R$ 324,7 milhões a pagar após um ano da liquidação do Banco
+  Master". Texto lido directamente neste round: Master
+  R$ 28,8 bi (98,89%); Master de Investimento R$ 11,2 bi
+  (99,30%); Pleno R$ 4,6 bi (96,23%); Will Bank: credores
+  com valores acima de R$ 1 milhão somam R$ 5,9 bi,
+  clientes com valores de até R$ 1 milhão receberam
+  R$ 1,37 bi; Letsbank R$ 172,4 mi (93,29%); Simpala
+  R$ 514,9 mi (81,05%). Nota: artigo com curadoria de IA
+  ("IA MonitorNews"); a repartição por faixa do Will Bank
+  (R$ 1,37 bi + R$ 5,9 bi = R$ 7,27 bi) excede o total pago
+  ao Will Bank (R$ 6,03 bi) e não é usada como facto.
+- Fundo Garantidor de Créditos (FGC). Página "Publications
+  and statistics", verificada ao vivo em 8 dez 2026
+  (17h39 -03): balanço mensal mais recente continua a ser
+  agosto/2026 ("202608-demonstracoes-financeiras_eng"); não
+  há balanço de set/out/nov 2026; censo mensal mais recente
+  continua a ser a base 08/2026 (elegíveis R$ 5,788 bi;
+  cobertos R$ 2,774 bi; 179 instituições informantes).
+- Federal Deposit Insurance Corporation (FDIC). Press
+  release PR-94-2026, 27 nov 2026: United Fidelity Bank,
+  fsb (Evansville, Indiana) fechado pelo OCC; First-Citizens
+  Bank & Trust assume substancialmente todos os depósitos e
+  compra substancialmente todos os activos; activos
+  ~US$ 5,9 bi e depósitos ~US$ 5,4 bi em 30 set 2026; custo
+  estimado para o DIF de US$ 1,83 bi (~31% dos activos);
+  22 agências; 7ª falência de 2026; maior desde abril de
+  2024. Já documentado no doc 12 (rounds 26/29); registado
+  aqui apenas como confirmação da fonte primária.
+
+## Bibliografia — adições, round 55 (9 dez 2026)
+
+- Fundo Garantidor de Créditos (FGC). Nota à imprensa, 4 dez
+  2026 (via g1). Texto lido directamente neste round
+  (frontebrasil.com.br, reprodução da nota): a 2 dez 2026 o
+  Conselho de Administração tomou conhecimento de notícias
+  sobre conversas entre Daniel Vorcaro e o diretor-presidente
+  Daniel Lima; determinou investigação interna sob supervisão
+  de profissionais externos independentes e com apoio de
+  assessores especializados; recomendou o afastamento de Lima
+  até à conclusão da investigação; Lima aceitou; o conselheiro
+  Genaro Dueire Lins exerce interinamente as funções de
+  diretor-presidente. Medida "preventiva", sem prazo anunciado.
+- Revista *piauí* (Consuelo Dieguez), reportagem de 2 dez 2026
+  (via g1, Investidor10, Brasil Confidencial, Mercado&Consumo).
+  A partir de mensagens recuperadas pela Polícia Federal no
+  telemóvel de Daniel Vorcaro: 452 mensagens de WhatsApp, 52
+  chamadas telefónicas (39 atendidas) e cerca de dez encontros
+  privados entre Daniel Lima (FGC) e Daniel Vorcaro (Master)
+  entre 2023 e novembro de 2025; alegada orientação sobre
+  questões estratégicas e operações de assistência financeira,
+  sugestões de comunicação pública, contactos para aquisição de
+  activos e nomes para o conselho do banco; partilha de
+  informação interna (informe da XP sobre o risco de crédito
+  do Master; nota confidencial sobre emenda parlamentar).
+  Lima no FGC desde 2019, mandato 2025–2028; também conselheiro
+  da Anbima e da IADI. Posição de Lima: a interlocução com
+  dirigentes de instituições em dificuldades faz parte da
+  actuação do FGC; após o afastamento, afirmou que a sua gestão
+  foi pautada pelo compromisso com a instituição, os associados
+  e a estabilidade do sistema.
+- Brasil Confidencial (dez 2026). "FGC afasta presidente Daniel
+  Lima após revelação de diálogos com Daniel Vorcaro".
+  Contexto: prisão de Augusto Lima, ex-director-geral do Master,
+  pela PF a 28 nov 2026; indiciamento de 14 pessoas a 30 nov
+  2026 (Vorcaro, Henrique Vorcaro, Fabiano Zettel) por suspeita
+  de participação na estrutura clandestina "A Turma", no âmbito
+  da Operação Compliance Zero.
+- Federal Deposit Insurance Corporation (FDIC). *BankFind
+  Suite: failures* — conjunto de dados de falências,
+  `api.fdic.gov/banks/failures`, **consultado directamente
+  neste round (09/12/2026; índice criado em 07/12/2026)**:
+  7 falências em 2026; custos estimados para o DIF com data de
+  referência 30 set 2026 — Metropolitan Capital B&T US$ 18,598
+  mil (activos US$ 261,185 mil; depósitos US$ 212,152 mil);
+  Community Bank and Trust – West Georgia US$ 97,284 mil
+  (US$ 305,716 mil; US$ 296,420 mil); Kentland FS&LA US$ 1,194
+  mil (US$ 3,808 mil; US$ 3,656 mil); Small Business Bank
+  US$ 5,671 mil (US$ 72,947 mil; US$ 68,773 mil); Tioga-Franklin
+  Savings Bank US$ 5,445 mil (US$ 68,444 mil; US$ 66,571 mil);
+  Nano Banc US$ 114,106 mil (US$ 736,172 mil; US$ 685,846 mil);
+  United Fidelity Bank FSB: activos US$ 5,915,451 mil,
+  depósitos US$ 5,369,687 mil, custo **nulo** no registo (a
+  estimativa de US$ 1,83 bi existe apenas no PR-94-2026).
+  Total das seis com estimativa: US$ 242,298 mil.
+- Federal Deposit Insurance Corporation (FDIC). Página
+  "Failed Bank List" (`fdic.gov/resources/resolutions/
+  bank-failures/failed-bank-list`), lida neste round: última
+  actualização 21 ago 2026; não lista Nano Banc (25 set 2026)
+  nem United Fidelity (27 nov 2026) — a página está
+  desactualizada; o conjunto de dados da API é a fonte que
+  governa.
+- Fundo Garantidor de Créditos (FGC). Página "Publications and
+  statistics", **verificada ao vivo em 9 dez 2026
+  (04h37–04h38 -03)**: balanço mensal mais recente continua a
+  ser agosto/2026 ("202608-demonstracoes-financeiras_eng");
+  não há balanço de set/out/nov 2026; censo mensal mais recente
+  continua a ser a base 08/2026 (elegíveis R$ 5,788 bi;
+  cobertos R$ 2,774 bi; 179 instituições informantes); o
+  selector do painel "EAD — Censo Mensal" lista apenas
+  01/2026–08/2026. Terceira confirmação consecutiva do atraso
+  de publicação (rounds 34, 44, 55).
+- Fundo Garantidor de Créditos (FGC). *Guia de uso do Censo de
+  Depósitos*. fgc.org.br. Lido neste round: as associadas
+  apuram a posição do último dia útil de cada mês e enviam-na
+  ao FGC até ao décimo dia útil do mês seguinte; saldo coberto
+  = soma das faixas até R$ 250 mil + R$ 250 mil × clientes das
+  faixas acima; mudança da classificação de titularidade a
+  partir de 1º de novembro de 2026.
+- BrandComparisons (8 dez 2026). "Irvine's Nano Banc left the
+  FDIC a $114 million loss when it failed" (leitura secundária
+  do conjunto de dados da FDIC, **confirmada neste round
+  directamente na API da FDIC**): seis falências de 2026 com
+  estimativa de custo, total US$ 242 milhões; United Fidelity
+  sem estimativa no registo. Usada apenas como pista para a
+  verificação primária.

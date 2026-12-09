@@ -119,7 +119,7 @@ BankProof v0.1 — synthetic demo (NOT a real bank)
 Verdict: PASS — all invariants hold on the REPORTED data
 
 Liabilities proven: $920,000,000 over 12,400 accounts
-Merkle root: d28d711a4deaa0b0441820353b1493904b03023075a70296d19a52e21b780da9
+Merkle root: bd4d91703b20cc67d1d72169a3f4af47fd80fecfd59b0fa7f0e8c442f8adadc2
 Committed total == published liabilities: True
 Inclusion proof for account acct-00000: 14 sibling hashes
 ```
