@@ -197,6 +197,30 @@ Paga"), cujos valores não puderam ser lidos nesta ronda
 como item em aberto para leitura directa numa ronda futura.
 Sem balancete novo, a divergência R$ 2,4 bi vs R$ 923,5 mi
 (§12.6) continua sem poder ser fechada.
+**Actualização dezembro de 2026 — quinta confirmação
+consecutiva (round 75; verificação ao vivo da página de
+publicações do FGC em 09/12/2026, 23h37–23h43 -03):**
+balancete e censo **continuam parados em agosto/2026** —
+ficheiro "202608-demonstracoes-financeiras_eng" (publicado no
+sítio a 27 out 2026) e censo base **08/2026** (elegíveis
+R$ 5,788 tri; cobertos R$ 2,774 tri; 179 instituições); o
+selector do painel lista apenas 01/2026–08/2026. Nenhum
+documento novo em 9 de dezembro de 2026 e nenhuma nota desde
+8 de dezembro de 2026. Os documentos de indemnizações de
+7 dez 2026, 14h22, continuam sem pré-visualização; o padrão
+de versões mensais está identificado (_082026, _092026,
+"P (1)" de 13 nov 2026, versões de 7 dez 2026) e um valor de
+trecho ("Indenizações Pagas e Recuperadas": 61.108.595,
+contra 60.530.049 na versão de 13 nov) foi visto mas **não
+pode ser atribuído a uma coluna e não é usado como facto**.
+**Ressalva de método:** a busca do sítio ordena por
+relevância e não oferece ordenação por data, e as datas são
+metadados não indexados como texto — a conclusão de ausência
+baseia-se nas várias buscas realizadas, não numa listagem
+ordenada por data. O atraso continua de três meses e meio.
+
+Sem publicação nova do FGC, este parágrafo
+não muda por passagem do tempo — só por re-coleta.
 
 A cauda não segurada é onde as corridas começam: no fim de
 2022, 94% dos depósitos do Silicon Valley Bank não eram
@@ -503,6 +527,12 @@ Bank List" da FDIC, lida
 neste round, está desactualizada (última actualização
 21 ago 2026; não lista Nano Banc nem United Fidelity) — o
 conjunto de dados da API é a fonte que governa.
+**Reverificado via API em 09/12/2026, ~23h40 -03 (round 75):
+sem alteração** — as sete falências, os mesmos custos, a
+mesma data de referência (30 set 2026); o custo do United
+Fidelity continua *null* no registo e o índice da API é o
+criado em 07/12/2026; nenhuma falência em dezembro de 2026
+até 09/12/2026.
 
 a FDIC pode tomar emprestado do Tesouro dos EUA até
 **US$ 100 bilhões** em aberto a qualquer momento, sujeito à
@@ -887,6 +917,51 @@ extrajudiciais.
   investigação — indiciamento não é condenação. Os bens dos
   controladores e ex-administradores ficaram indisponíveis (Lei
   nº 6.024/1974, art. 36).
+  **Actualização dezembro de 2026 — a cauda da BMP ganha
+  números (round 75; UOL, 7 dez 2026, levantamento com
+  documentos enviados à CVM entre 4 e 7 dez; The Startup
+  Journal, 8 dez 2026, a mesma pesquisa Vitrify, com detalhe;
+  Finsiders Brasil, ~8 dez 2026):** ao menos **54 fundos ou
+  classes de fundos** manifestaram-se à CVM sobre o caso em
+  três dias; nove carteiras informaram **R$ 1,26 bilhão em
+  créditos endossados pela BMP em 30 de novembro** (já
+  descontadas as provisões para possíveis perdas); a BMP
+  participava de ao menos **105 operações de securitização que
+  somavam R$ 8,1 bilhões** em saldo devedor (~US$ 1,424
+  bilhão): **80 CRI (~US$ 1,16 bilhão), 22 CRA (~US$ 228
+  milhões) e 3 debêntures de securitização (~US$ 35
+  milhões)**; por papel, em 63 operações (~US$ 527 milhões)
+  a BMP detém as contas vinculadas, de arrecadação ou escrow,
+  ou é banco depositário; em 33 (~US$ 756 milhões) actuou
+  como bancarizadora; nas 9 restantes (~US$ 147 milhões) é
+  cedente, agente de garantias ou credora. Os dois fundos da
+  **Solfácil** concentram **R$ 805,4 milhões** em créditos
+  endossados (quase dois terços do total das nove carteiras;
+  seis CRI de ~US$ 422 milhões com a BMP como endossante
+  inicial); o **TKO I** tem a maior concentração individual
+  (**R$ 162,9 milhões**). A BMP era **cedente de CCBs de 157
+  FIDCs**. Quatro securitizadoras publicaram factos relevantes
+  até às 9h de 7 de dezembro (Vert, Canal e Leverage
+  detalharam; Riza ainda apurava). Os fundos suspenderam
+  compras de créditos, interromperam pagamentos a cotistas e
+  avaliam encerrar actividades; o fundo JP MM consultou os
+  cotistas sobre a continuidade ou a liquidação (voto até 22
+  dez, apuração a 23 dez). Os dados do BC apontam **450
+  tomadores de BaaS (280 ligados à SCD, 170 à SCMEPP)** —
+  denominador distinto das ~800 empresas atendidas (Folha via
+  PSNA, round 65); ambos ficam registados. Nenhuma das duas
+  licenças pode captar recursos do público, pelo que ficam
+  fora do FGC; os CRI e CRA também não têm a garantia do
+  fundo. **Ressalva da fonte:** a Vitrify revistou 15.138
+  documentos de emissões de 18 securitizadoras e adverte que
+  o saldo devedor não equivale ao depositado na BMP e que o
+  total é um piso. **Nota de leitura:** a leitura directa do
+  artigo do UOL falhou nesta ronda (`browser.open` devolveu
+  `destination_unavailable`); os valores vêm dos excertos da
+  busca, corroborados pelo Startup Journal. A cauda não
+  coberta da segunda onda mede-se agora nos dois perímetros:
+  zero custo para o FGC, R$ 8,1 bi em títulos e R$ 1,26 bi em
+  créditos endossados fora dele.
   **A cauda não coberta do caso Master (round 44; JusConsulta,
   17 nov 2026, com dados do BC):** em junho de 2025 o BC
   registava um passivo total de R$ 91,2 bilhões no conglomerado
@@ -1862,3 +1937,75 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
   (R$ 136,8 mi + R$ 5,9 bi); conteúdo com curadoria de IA,
   peso limitado. Registado apenas como a fonte do erro
   corrigido.
+
+## Bibliografia — adições, round 75 (9 dez 2026)
+
+- Fundo Garantidor de Créditos (FGC). Página "Publications and
+  statistics", **verificada ao vivo em 9 dez 2026, 23h37–23h43
+  -03** (fgc.org.br): balanço mensal mais recente continua
+  agosto/2026 (ficheiro "202608-demonstracoes-financeiras_eng",
+  publicado no sítio a 27 out 2026, 15h48); censo mensal
+  continua na base 08/2026 (elegíveis R$ 5,788 bi; cobertos
+  R$ 2,774 bi; 179 instituições); nenhum documento novo em 9
+  dez 2026; documentos de indemnizações de 7 dez 2026, 14h22,
+  confirmados na busca do sítio, pré-visualização indisponível
+  (padrão de versões mensais identificado; valor de trecho
+  61.108.595 sem atribuição de coluna, não usado). Quinta
+  confirmação consecutiva do atraso de publicação (rondas 34,
+  44, 55, 65, 75). Ressalva: a busca do sítio ordena por
+  relevância e não oferece ordenação por data.
+- UOL Economia. "Liquidação da BMP trava operações de fundos e
+  põe pagamentos em risco", 7 de dezembro de 2026 (excertos da
+  busca; a leitura directa falhou com
+  `destination_unavailable`): levantamento com documentos
+  enviados à CVM entre 4 e 7 de dezembro — ao menos 54 fundos
+  ou classes de fundos manifestaram-se; nove carteiras
+  informaram R$ 1,26 bilhão em créditos endossados pela BMP em
+  30 de novembro (já descontadas as provisões); BMP em ao
+  menos 105 operações de securitização, R$ 8,1 bilhões em saldo
+  devedor (Vitrify); Solfácil R$ 805,4 milhões; TKO I
+  R$ 162,9 milhões; quatro securitizadoras com factos
+  relevantes até às 9h de 7 dez (Vert, Canal, Leverage;
+  Riza a apurar); voto dos cotistas do JP MM até 22 dez,
+  apuração a 23 dez.
+- UOL Economia. "Riza avalia impacto da liquidação do Banco BMP
+  em operações securitizadas", 7 de dezembro de 2026 (excertos
+  da busca): BMP cedente de CCBs de 157 FIDCs; fluxo de
+  pagamentos de securitizações passava pela infra-estrutura da
+  BMP; clientes sem protecção do FGC; Operação Cliente
+  Fantasma: mais de R$ 1 bilhão em depósitos em espécie entre
+  2021 e 2024.
+- The Startup Journal. "BMP, liquidada por el Banco Central de
+  Brasil, figura en títulos de deuda por US$1.424M", 8 de
+  dezembro de 2026 (excertos da busca): a mesma pesquisa
+  Vitrify — 105 operações, ~US$ 1.424 milhões; 80 CRI
+  (~US$ 1.160 milhões), 22 CRA (~US$ 228 milhões), 3
+  debêntures (~US$ 35 milhões); 63 operações (~US$ 527
+  milhões) com contas vinculadas/escrow ou BMP como banco
+  depositário; 33 (~US$ 756 milhões) como bancarizadora; 9
+  (~US$ 147 milhões) como cedente/agente/credora; Solfácil
+  seis CRI de ~US$ 422 milhões; Vitrify revistou 15.138
+  documentos de 18 securitizadoras; total é um piso e saldo
+  devedor não equivale ao depositado na BMP; CRI e CRA sem
+  garantia do FGC.
+- Finsiders Brasil. "Caso BMP acende alerta sobre riscos para
+  empresas que usam o BaaS", ~8 de dezembro de 2026 (excertos
+  da busca): dados do BC apontam 450 tomadores de BaaS (280
+  SCD, 170 SCMEPP); nenhuma das duas licenças pode captar
+  recursos do público, pelo que ficam fora do FGC; prazo de
+  adaptação dos contratos antigos termina a 31 de dezembro de
+  2026.
+- Federal Deposit Insurance Corporation (FDIC). *BankFind
+  Suite: failures*, API consultada directamente em 9 dez 2026,
+  ~23h40 -03: 7 falências em 2026, nenhuma em dezembro; custos
+  com referência a 30 set 2026 (seis falências, total
+  US$ 242,3 mi); United Fidelity Bank FSB sem custo no registo
+  (activos US$ 5.915,5 mi; depósitos US$ 5.369,7 mi); índice da
+  API criado em 07/12/2026.
+- Times Brasil | CNBC. "FGC ainda tem R$ 600 milhões a pagar a
+  credores do Banco Master e outras instituições", ~19 nov 2026,
+  **relido directamente neste round**: o detalhamento (Simpala
+  R$ 514,5 mi a 15,5 mil; R$ 923,5 mi pendentes; 53,3 mil
+  clientes da primeira leva; R$ 416,5 mi; 4,9 milhões de
+  clientes do Will Bank sem resgatar R$ 40,2 mi) já constava do
+  doc 12 desde a ronda 34 — re-verificação, não facto novo.
