@@ -40,7 +40,14 @@ de 2027, relê o rastreador ethproofs e os benchmarks CSP ao vivo à
 noite (75,3% abaixo de 10 s; tabela inalterada, com a coluna de
 auditoria agora registada), fecha o registo do RISC Zero 3.1.0 (a
 falsificação de recibos Groth16 e o remendo como migração) e dá
-local de publicação à LPOR (IEEE ICBC 2026). Nenhum
+local de publicação à LPOR (IEEE ICBC 2026). Actualizado na ronda 90
+(10 dez 2026), décima volta do tópico #1 (SGS) com verificação
+suplementar do tópico #10: a discrepância da Pethoa fica **resolvida**
+— a página do ePrint foi lida directamente após o fim do cooldown e
+confirma o registo existente (autores, datas e resumo DPoA), refutando
+uma afirmação divergente relatada numa ronda anterior; o PDF continua
+por ler (bloqueado), mas o resumo verificado basta para fechar o item.
+Nenhum
 dado real de banco, nenhuma afirmação sobre a solvência de um banco
 nomeado.*
 
@@ -351,7 +358,30 @@ banco.
   NVIDIA RTX 5090**, enquanto a actualização dinâmica precisa
   de **apenas alguns segundos por bloco e corre inteiramente
   num CPU de 14 núcleos**. Citado aqui via o resumo do ePrint;
-  o artigo completo não foi lido directamente nesta ronda. Para
+  o artigo completo não foi lido directamente nesta ronda.
+  **Actualização da ronda 90 — discrepância resolvida; registo
+  existente confirmado.** A página do artigo
+  (`eprint.iacr.org/2026/2982`) foi lida directamente pelo navegador
+  ao vivo em 10 dez 2026, 17:38–17:40 UTC (após o fim do cooldown das
+  17:01 UTC; a primeira tentativa devolveu apenas o texto "Your
+  request was blocked.", sem widget de Turnstile; a página completa
+  carregou depois de a aba mudar para um novo navegador/rota). O que a
+  página mostra confirma o registo existente em todos os pontos:
+  autores Yangrui Zhou, Dongliang Cai, Yuxuan Chen (Fudan), Liang
+  Zhang (HKUST) e Haibin Kan (Fudan); History 2026-11-22 received,
+  2026-11-23 approved, sem data separada de publicação ("Preprint.");
+  resumo DPoA — prova estática convencional de vários minutos numa GPU
+  NVIDIA RTX 5090, actualização dinâmica de apenas alguns segundos por
+  bloco num CPU de 14 núcleos — sem menção a árvore de Merkle esparsa
+  nem a compromissos de Pedersen. A afirmação divergente relatada na
+  ronda anterior (Jintao Zhou et al.; recebido 7 dez, publicado 8 dez;
+  resumo com Merkle esparsa e Pedersen) fica **refutada** e é retirada
+  dos itens em aberto: tratava-se de um relato de segunda mão não
+  verificado, não de um segundo registo da fonte. O item em aberto
+  fecha-se nesta ronda. O PDF continua por ler (não foi descarregado
+  nesta ronda; o bloqueio do PDF mantém-se como facto separado), por
+  isso os detalhes internos da construção além do resumo continuam por
+  verificar. Para
   o BankProof, é o complemento do Notus no lado dos activos: a
   cadência diária exige provas que se actualizam, não provas
   que se refazem (§13.5, ponto 12).
