@@ -6329,3 +6329,56 @@ golpe do falso "Drex" (nenhum localizado até 09/12/2026).
   algoritmos quânticos com sucesso e CVM admite rede em piloto"
   (adenda; confirmação da admissão ABcripto).
 - Log da ronda: `docs/research/2026-12-09-round-72.md`.
+
+## 10.36 Décima volta SGS (dez/2026): nenhum mês novo nos agregados — décima coleta seguida idêntica; séries diárias da poupança paradas em 13/11, remuneração avança um dia
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas directamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados`) em
+10/12/2026, ~14h40 -03. Log completo da ronda:
+`docs/research/2026-12-10-round-90.md`.
+
+### 1. Agregados — nenhum mês novo, nenhuma revisão
+
+A última observação de todas as séries de agregados continua
+a ser **out/2026**, com os valores **idênticos aos da ronda 70** (décima coleta seguida idêntica):
+
+| Agregado | SGS | Out/2026 (R$ mil) |
+|---|---|---|
+| Base monetária restrita (fim de período) | 1788 | 438.019.276 |
+| M1 (fim de período) | 27791 | 650.687.929 |
+| M2 (fim de período) | 27810 | 7.910.949.081 |
+| M3 (fim de período) | 27813 | 14.266.116.876 |
+| M4 (fim de período) | 27815 | 16.173.898.265 |
+| Multiplicador K | 7534 | 1,47 |
+
+Médias nos dias úteis (mai–out/2026), componentes e
+coeficientes C/D/R1/R2/K — todos idênticos às coletas anteriores. A
+última divulgação do BCB continua a ser a de 27/11/2026
+(dados de outubro); nenhuma nota de imprensa nova sobre
+Estatísticas Monetárias e de Crédito foi localizada nesta
+ronda. A data da próxima divulgação (novembro) continua sem
+confirmação oficial — a expectativa de 28/12 continua por confirmar.
+
+### 2. M1 com ajuste sazonal — continua um mês atrás
+
+A série 27841 continua parada em 01/09/2026 (650.724.890),
+como nas rondas anteriores.
+
+### 3. Séries diárias da poupança — 23 e 24 paradas em 13/11; a 25 avança um dia
+
+As séries diárias 23 (saldo) e 24 (fluxo líquido diário)
+continuam a parar em **13/11/2026**, sem dia novo e sem
+revisão. A série 25 (remuneração diária) avançou um dia desde a coleta anterior: última observação agora **09/12/2026
+(0,6697)**, contra 08/12/2026 na coleta anterior — avanço
+rotineiro de uma série diária, não um facto novo sobre os
+agregados.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), Sistema Gerenciador de
+  Séries Temporais (SGS) — séries 1788, 27791, 27810, 27813,
+  27815, 7534, 27788, 1785, 27786, 27787, 1783, 1784, 27789,
+  27790, 27841, 23, 24 e 25 — consultadas directamente na API
+  do BCB em 10/12/2026, ~14h40 -03.
+- Log da ronda: `docs/research/2026-12-10-round-90.md`.
