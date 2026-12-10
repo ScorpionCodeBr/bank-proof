@@ -283,14 +283,18 @@ appeared by 8 December 2026. Do not confuse this
 prudential-capital consultation with the separate VASP
 authorisation framework (Resolução Conjunta nº 18 and
 Resoluções BCB nº 519, 520 and 521, November 2025;
-Resolução BCB nº 589, 22 September 2026, barring regulated
+Resolução BCB nº 589, 23 September 2026, barring regulated
 institutions from dealing with unauthorised VASPs from
 6 November 2026), which governs who may provide cryptoasset
 services, not how banks must capitalise crypto exposures.
 That framework did advance in 2026: 120 platforms had filed
-for authorisation by the 30 October 2026 deadline and 24 had
-been approved by early December (reported in the press,
-secondary source), and since February 2026 VASPs must report
+for authorisation by the 30 October 2026 deadline and none
+had been authorised (0 authorised, 119 under review, 1 denied,
+per the BCB list consulted 4 December 2026); 25
+already-authorised institutions had separately notified the
+BCB of virtual-asset activity under art. 22 of Res. BCB 520
+— see the correction note in §3.4.6 — and since February 2026
+VASPs must report
 proof-of-reserves and staking information under IN BCB
 nº 713 — proof of reserves arrived first through the conduct
 door, while the capital rule is still missing.
@@ -650,6 +654,70 @@ institutional page as HTML with no JSON (fifth confirmation;
 HTTP 200, 312,765 bytes — the page is live and its size
 changes; the absence of JSON does not).
 
+**Pipeline 2026–2027 — update of 9 December 2026 (round
+74).** The final standard for **machine-readable Pillar 3
+disclosure** is **still unpublished as of 9 December 2026**:
+a third live check of the BCBS publications list on
+9 December 2026, 22h37–22h42 -03, filtered to December 2026,
+returns a single item, the liquidity-principles consultation
+of 8 December 2026, and a search for "Machine-readable"
+returns only the December 2025 consultation (d604). The list
+still holds 819 items in total. The publication window is now
+21 days from year-end with no text available. **The d604
+comment deadline is now disputed:** the re-check finds the
+d604 HTML page shows no deadline date at all (no "April"
+string on the page), while the related media release of
+5 December 2025 says "Comments on the proposals are requested
+by 5 March 2026" — the 5 March 2026 recorded in round 54.
+The "30 April 2026" recorded in round 64 from a live read of
+the page could not be re-confirmed on the page; whether it
+appears in the 52-page consultation PDF was not checked (no
+download). The deadline is therefore recorded as disputed
+until the PDF is read. The most recent BCBS media release is
+now **8 December 2026** (announcing the targeted liquidity
+review); the **liquidity consultation's comment deadline of
+8 March 2027 is confirmed a third time**, this round from the
+media release itself, which states the four themes of the
+review: short-term acute liquidity shocks; the role of central
+bank liquidity facilities; operational readiness to access
+them; and banks' capacity to monetise assets. **Resolução BCB
+nº 609, de 25 de novembro de 2026** — a BCB prudential rule
+missed by rounds 54 and 64 — amends Res. BCB nº 229/2022 on
+the prudential treatment of exposures to FIDCs, securitisation
+and structured credit, effective **1 July 2027**: single-tranche
+FIDCs are equated to securitisation securities for due
+diligence and underlying-asset assessment (art. 16 §2);
+underlying assets must be continuously identified "as if
+originated by the institution" (art. 19 §4); if the necessary
+information is unknown for more than 5% of the nominal value
+of the underlying assets, the exposure takes the treatment of
+art. 62, I of Res. BCB 229/2022 (art. 19 §5); commitments to
+acquire or originate present or future assets, including fund
+quotas, count as exposures, with a 10% credit conversion factor
+in certain cases. It is part of a coordinated 25 November 2026
+package against household over-indebtedness (Res. CMN 5.349
+and 5.350; Res. BCB 608 and 610; Res. Conjunta 22).
+**Resolução BCB nº 589 is dated 23 September 2026** (DOU
+25 September 2026, Seção 1, p. 84) — corrected in this round
+in §3.4.2 and §3.4.6; the 22 September date was that of Voto
+108/2026. CP 126/2025 still has no final rule as of
+9 December 2026, 22 days from its proposed full-effect date,
+with no source newer than 26 November 2026. The SPSAV
+tracker is unchanged: 120 requests (119 under review,
+1 denied, 0 authorised), art. 22 list at 25; the BCB list
+page still carries "Última atualização: 06/11/2026".
+Res. BCB 613 (3 December 2026, SPB infrastructures, adjacent)
+gives authorised institutions until 31 March 2027 to adapt
+and followed a public consultation with 87 contributions.
+The IBM Pillar 3 endpoint (ova/2022) was retested on
+9 December 2026 and still serves the bank's institutional
+page as HTML with no JSON (sixth confirmation; HTTP 200,
+312,801 bytes). Countdowns unchanged: consequential
+amendments close 21 December 2026; technical amendments
+(CCR/LCR) and the G-SIB methodology review close
+14 January 2027; IRRBB Pillar 2 closes 9 February 2027;
+liquidity closes 8 March 2027.
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
@@ -753,11 +821,28 @@ changes; the absence of JSON does not).
   that promises the revised crypto treatment on 1 January 2027
   is building on a date, not a rule. The same lesson applies
   to metadata: round 54 recorded the d604 comment deadline as
-  5 March 2026 from a secondary source, and the official page
-  says 30 April 2026. Consultation metadata (deadlines, series,
-  status) changes without notice and secondary sources freeze
-  the first version — BankProof must read the publication page,
-  not the summary.
+  5 March 2026 from a secondary source, round 64 recorded
+  30 April 2026 from a live read of the official page, and
+  round 74 re-checked the page live and found no deadline date
+  on it at all — while the related media release says
+  5 March 2026. Consultation metadata (deadlines, series,
+  status) changes without notice, secondary sources freeze the
+  first version, and even a live read can fail to reproduce —
+  BankProof must read the publication page, and when the page
+  and the release disagree, the underlying document (here the
+  52-page consultation PDF) before it asserts a date.
+- **Look-through is now a BCB rule, not just a Basel idea.**
+  Res. BCB 609 (25 November 2026, effective 1 July 2027)
+  requires a bank investing in FIDC quotas or securitisation
+  to know the underlying assets "as if originated by the
+  institution" — and punishes opacity (more than 5% unknown)
+  with the harshest treatment in Res. BCB 229/2022. That is
+  the same principle BankProof applies to liabilities: a proof
+  that stops at the fund or the aggregate is not a proof. The
+  rule also shows the BCB moving first on securitisation
+  transparency while the crypto capital rule (CP 126) still
+  has no final text — national implementation does not wait
+  for the international clock on every front.
 - **The G-SIB list is a yearly snapshot with fourteen months
   of latency.** The 2026 list scores banks on end-2025 data,
   was published in November 2026 and takes effect in January
@@ -854,27 +939,40 @@ changes; the absence of JSON does not).
   EBU consultation, comments until 14 January 2027).
 - Basel Committee, consultative document, *Machine-readable
   Pillar 3 disclosure*, December 2025 (d604, ISBN
-  978-92-9259-913-3; comments until 30 April 2026 — corrected
-  in round 64: the d604 page, read live 9 December 2026, says
-  "comments by 30 April 2026"; round 54 recorded 5 March 2026
-  from a secondary source); media
+  978-92-9259-913-3; comments until 30 April 2026 — as
+  recorded in round 64 from a live read of the d604 page;
+  round 54 recorded 5 March 2026 from a secondary source).
+  **Disputed (round 74):** a live re-check of the d604 HTML
+  page on 9 December 2026, 22h37–22h42 -03, finds no deadline
+  date on the page (no "April" string), while the related
+  media release of 5 December 2025 says comments were
+  requested by 5 March 2026; whether "30 April 2026" appears
+  in the 52-page consultation PDF was not checked. Do not
+  cite either date as settled until the PDF is read. Media
   release, *Basel Committee meets to advance supervisory and
   regulatory initiatives*, 1 October 2026 (final standard
   approved; "will be published around the end of the year").
   **Not published as of 9 December 2026** — live check of the
-  BCBS publications list, 9 December 2026, 03h37–03h41 -03
-  (round 54): December 2026 filter returns only the
-  liquidity-principles consultation (8 December 2026); no final
-  machine-readable standard listed. Old BCBS publication URLs
-  (`/bcbs/publ/`) now return "Page not found"; the current list
-  is `bis.org/committees/bcbs/publications`.
+  BCBS publications list, 9 December 2026, 22h37–22h42 -03
+  (round 74, third check; rounds 54 and 64 agree): December
+  2026 filter returns only the liquidity-principles
+  consultation (8 December 2026); no final machine-readable
+  standard listed; list total still 819 items. Old BCBS
+  publication URLs (`/bcbs/publ/`) now return "Page not
+  found"; the current list is
+  `bis.org/committees/bcbs/publications`.
 - Basel Committee, consultative document, *Liquidity —
   Targeted review of the Principles for Sound Liquidity Risk
   Management and Supervision*, 8 December 2026 (ISBN
   978-92-9279-009-7); comments until **8 March 2027** —
   deadline confirmed on the publication page, read directly
-  9 December 2026 (round 54); the BCBS list page renders
-  "06 Mar 2027", which does not govern.
+  9 December 2026 (round 54), and in the media release of the
+  same day, read directly 9 December 2026 (round 74), which
+  states the four themes (short-term acute liquidity shocks;
+  role of central-bank liquidity facilities; operational
+  readiness to access them; banks' capacity to monetise
+  assets); the BCBS list page renders "06 Mar 2027", which
+  does not govern.
 - Basel Committee, media release, *Basel Committee discusses
   risks and vulnerabilities faced by global banking system*,
   18 November 2026 (liquidity-principles consultation promised
@@ -974,7 +1072,20 @@ changes; the absence of JSON does not).
 - Banco Central do Brasil, Resolução BCB nº 229, de 12 de maio
   de 2022 (RWACPAD); Resolução BCB nº 356, de 28 de novembro
   de 2023 (RWAOPAD); Resolução BCB nº 448, de 23 de dezembro
-  de 2024 (IFRS 9 transition).
+  de 2024 (IFRS 9 transition); Resolução BCB nº 609, de 25 de
+  novembro de 2026, amending Res. BCB 229/2022 (FIDC /
+  securitisation prudential treatment — single-tranche FIDCs
+  equated to securitisation securities, art. 16 §2;
+  continuous identification of underlying assets, art. 19 §4;
+  >5% unknown information → art. 62, I treatment, art. 19 §5;
+  acquisition/origination commitments count as exposures with
+  a 10% credit conversion factor in certain cases; effective
+  1 July 2027) — text as reproduced by Okai (resolution text)
+  and analysed by Barcellos Tucunduva (4 Dec 2026), Lefosse
+  and Pinheiro Neto via AmFi (secondary); part of the
+  coordinated 25 November 2026 package (Res. CMN 5.349 and
+  5.350; Res. BCB 608 and 610; Res. Conjunta 22). Added in
+  round 74; missed by rounds 54 and 64.
 - Conselho Monetário Nacional, Resolução nº 4.553, de 30 de
   janeiro de 2017 (segmentation S1–S5); Resolução nº 4.557, de
   23 de fevereiro de 2017, art. 56 (disclosure policy);
@@ -993,12 +1104,13 @@ changes; the absence of JSON does not).
   October 2025 (prudential treatment of cryptoasset
   exposures); final rule not published as of 26 November 2026
   (Vault Capital, "Basileia e cripto", 2026); no final rule
-  found as of 9 December 2026 (rounds 27, 35, 45 and 54) — the
-  transitional date (1 July 2026) has lapsed and the full-effect
-  date (1 January 2027) is 23 days away with no rule published.
+  found as of 9 December 2026 (rounds 27, 35, 45, 54, 64 and
+  74) — the transitional date (1 July 2026) has lapsed and
+  the full-effect date (1 January 2027) is 22 days away with
+  no rule published.
   For the separate VASP authorisation framework, see
   Resolução Conjunta nº 18 and Resoluções BCB nº 519, 520 and
-  521 (November 2025), Resolução BCB nº 589, de 22 de setembro
+  521 (November 2025), Resolução BCB nº 589, de 23 de setembro
   de 2026, and IN BCB nº 713 (February 2026, proof-of-reserves
   and staking reporting). **Correction (round 45):** the BCB's
   disclosure of 6 November 2026 listed **120 SPSAV
@@ -1037,9 +1149,17 @@ changes; the absence of JSON does not).
   (3 December 2026) and Boletim Bitcoin / BitNotícias
   (6 November 2026). One secondary source (CriptoMedios) dates
   Res. BCB 589's signature to 23 September 2026 (DOU
-  25 September) under Voto 108/2026 of 22 September; this
-  document records the resolution as dated 22 September 2026
-  and the difference is unverified against the DOU.
+  25 September) under Voto 108/2026 of 22 September.
+  **Correction (round 74):** the resolution is dated
+  **23 September 2026** (DOU 25 September 2026, Seção 1,
+  p. 84) — confirmed by five convergent sources (log.law,
+  24 Nov 2026; FCM Law; VPBG, 19 Oct 2026; GSGA;
+  esquerdacripto, citing the BCB norm search, last verified
+  09/12/2026 08:16; Vault Capital timeline, updated
+  04/12/2026). The 22 September date was that of Voto
+  108/2026, the Board vote, not the resolution. This document
+  previously recorded 22 September; corrected in round 74 in
+  §3.4.2 and here.
 - Published Pillar 3 reports consulted: UBS Brasil, Pilar III
   3T25; BNDES, Relatório de Pilar 3, 4th quarter 2022; Banco
   Safra, Relatório de Gerenciamento de Riscos — Pilar 3,
