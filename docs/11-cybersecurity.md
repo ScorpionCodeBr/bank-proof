@@ -886,6 +886,12 @@ estabelecido. A UOL (Fábio Serapião, 01/12/2026) dá o
 detalhe adicional, por "interlocutores", de que os
 ataques miraram os sistemas internos das instituições
 **sem atingir directamente as contas dos clientes**.
+Verificado no round 77 (10/12/2026): **continua sem
+desdobramento público novo** — a nota da PF de 01/12
+continua a ser a fonte primária mais recente; o prejuízo
+identificado continua em cerca de R$ 3 milhões e não há
+registo público de denúncia, novas prisões ou revisão do
+valor.
 
 ### 11.6.5 Novembro de 2026: o mês em que o alvo passou a ser o cadastro
 
@@ -997,7 +1003,15 @@ verificada**. O caso fecha o item em aberto do round 57 —
 e é, a par do caso do certificado do REF §2.5 (§11.6.1), o
 segundo caso de 2026 em que o vector é uma credencial
 válida, não uma invasão: a credencial comprometida é o
-padrão do ano, não a excepção.
+padrão do ano, não a excepção. Verificado no round 77
+(10/12/2026): o número de clientes atingidos continua sem
+divulgação oficial; um rastreador gerado por IA (Privacy
+Unpacked, actualizado a 08/12/2026) apresenta agora os
+22,7 milhões como "confirmados" — isso **não é uma
+confirmação**, porque a página repete a alegação do
+vendedor e a data da primeira notícia; a fonte primária
+continua a ser a alegação, nem confirmada nem negada pelo
+banco.
 
 **Pluxee (benefícios, não é banco) — 25 de novembro de
 2026.** A Pluxee (antiga Sodexo Benefícios, ~156 mil empresas
@@ -1628,6 +1642,258 @@ exigência do BCB de migração pós-quântica para o Pix ou o
 SPB foi localizada até 09/12/2026** — o item em aberto do
 round 47 continua em aberto.
 
+### 11.6.10 10 de dezembro de 2026: a oitava volta — duas operações da PF contra a Caixa, a instabilidade do app, e o pós-aviso BN254
+
+A oitava volta não traz um caso novo de novembro: traz
+dois casos novos de dezembro com a Caixa Econômica Federal
+como alvo, um caso de novembro que o round 67 não tinha
+registado, e o desfecho medido do aviso da BN254 — com as
+respostas dos projectos afectados e a avaliação
+independente do achado de reticulados.
+
+**Operação Escudo Financeiro — 8 de dezembro de 2026.**
+A Polícia Federal deflagrou a **Operação Escudo
+Financeiro** para apurar a prática de furto mediante fraude
+electrónica contra instituição financeira pública federal
+— a **Caixa Econômica Federal**. Foram cumpridos dois
+mandados de busca e apreensão no município de
+Silvanópolis/TO, em endereços urbano e rural vinculados ao
+investigado, por determinação da 4ª Vara da Justiça Federal
+de Palmas/TO. A investigação começou a partir de
+comunicação da Caixa sobre movimentações fraudulentas
+realizadas numa conta bancária de cliente, por meio de
+aplicativo electrónico, com um prejuízo financeiro de
+**R$ 40 mil** à empresa pública; as diligências e as
+análises técnicas permitiram identificar indícios de
+autoria relacionados com a utilização de dispositivos
+electrónicos e conexões de internet empregues na execução
+das fraudes. Os investigados poderão responder, em tese,
+pelo crime de furto mediante fraude praticada por meio
+electrónico, cuja pena pode alcançar até 8 anos de
+reclusão. Caso distinto da operação de 04/11 (§11.6.5) e
+da Operação Black Token (§11.6.4): aqui o vector é a fraude
+electrónica contra a conta de um cliente, não o ataque
+coordenado a sistemas internos (nota da PF, gov.br,
+08/12/2026, 07h45).
+
+**Operação Chave Mestra — 5 de novembro de 2026
+(correcção de omissão).** A Polícia Federal deflagrou a
+**Operação Chave Mestra** para combater fraudes bancárias
+supostamente praticadas por **empregado da Caixa Econômica
+Federal** no município de Canarana/MT. Foram cumpridos dois
+mandados de busca e apreensão, expedidos pela Justiça
+Federal em Barra do Garças/MT, em endereços vinculados ao
+investigado. As investigações começaram após comunicação da
+própria instituição financeira, que identificou
+movimentações suspeitas em contas de clientes, associadas à
+utilização indevida de credenciais e a procedimentos
+operacionais internos; o investigado teria aproveitado as
+facilidades do exercício das suas funções para cadastrar e
+solicitar senhas e vincular e desbloquear cartões bancários
+sem autorização dos titulares, seguindo-se movimentações
+não reconhecidas pelas vítimas, incluindo saques, compras e
+transferências. Há indícios de múltiplos clientes
+potencialmente lesados, com a extensão dos danos ainda por
+apurar; a investigação identificou ainda indícios de
+tentativa de dificultar a apuração mediante interferência
+no sistema de videomonitoramento da agência. Os factos são
+investigados, em tese, como peculato, furto e inserção de
+dados falsos em sistema de informações (nota da PF, gov.br,
+05/11/2026). Datada antes do round 67 e não registada nele
+— regista-se agora como correcção de omissão. É o segundo
+caso de 2026 com vector interno numa instituição financeira
+(a par do funcionário da C&M no ataque ao Pix, §11.6.2) e
+o terceiro caso do mês de novembro com a Caixa como vítima
+ou palco (CVP, 06/11; esta operação, 05/11; operação de
+04/11) — três casos distintos, sem ligação pública entre
+eles.
+
+**A instabilidade do app da Caixa — fim de semana de
+28–30 de novembro de 2026.** A Caixa confirmou
+instabilidade em alguns sistemas e aplicações — Caixa Tem,
+sistemas de FGTS e INSS, o aplicativo e o internet banking
+— e disse que as equipas técnicas trabalhavam para
+restabelecer os serviços, **sem explicar a causa**. Segundo
+o Portal Salvador FM, os problemas começaram no fim de
+semana e intensificaram-se na segunda-feira, 30 de
+novembro; o Downdetector chegou a cerca de 500 notificações
+no pico de queixas. O ataque hacker aparece nestas notas
+como suspeita, não como facto — e **não há ligação pública
+entre a instabilidade e a Operação Black Token** (01/12),
+nem com o vazamento da CVP (06/11): as notícias misturaram
+as duas histórias porque chegaram juntas, mas as fontes
+não as ligam (locodigital, 07/12/2026). Regista-se como
+indisponibilidade de serviço de causa por esclarecer, não
+como incidente de segurança confirmado — e como exemplo do
+risco de conflação que o §11.7 já assinala: "não consegue
+publicar porque foi atacada" e "não consegue publicar porque
+está indisponível" e "não quer publicar" são três estados
+distintos, e o público não os distingue sem evidência.
+
+**O pós-aviso BN254: as retiradas e as respostas
+(07–09 de dezembro de 2026).** As quatro pools de ETH do
+Tornado Cash detinham ~306.483 ETH, ~US$ 444 milhões, no
+domingo do aviso (§11.6.9). Até à noite de segunda-feira,
+07/12, os utilizadores tinham retirado cerca de **US$ 48
+milhões em ~1.270 transacções** (ETHBEAT, via CoinDesk,
+08/12/2026) — e **mais de US$ 400 milhões, cerca de 90%
+dos fundos, permaneciam** nas pools (~US$ 422 milhões
+restantes). As retiradas são fuga de utilizadores, não
+perdas: nenhuma prova forjada, nenhum roubo relatado até
+esta data. Os dois projectos nomeados no aviso responderam
+no próprio dia 06/12, na rede X. A **RAILGUN** disse que
+nenhuma vulnerabilidade específica foi detalhada ou provada
+e que, se um ataque prático for verificado, há um caminho
+de actualização por governação — um voto pode passar em
+sete dias, segundo Drake — e que a v3, com arquitectura
+modular, pode adoptar novos sistemas de prova à medida que
+amadurecem (Kieran Mesquita, contribuidor); cerca de **US$
+1,7 milhão** saiu da RAILGUN desde o aviso (ETHBEAT, via
+Cointelegraph, 07/12/2026), num total detido de ~US$ 100
+milhões (Drake). Os **Privacy Pools** disseram que não há
+pressa em retirar — nenhum ataque publicado, nenhum fundo
+tocado, um ataque prático continua fora de alcance — e que,
+mesmo que a BN254 fosse quebrada, os depósitos e
+levantamentos passados manter-se-iam privados; o projecto
+trabalha já na actualização criptográfica da V2 e recomenda
+aos utilizadores que migrem da V1 imutável quando lhes for
+conveniente. A **Linea** confirmou que usa a BN254 para
+verificar as suas provas no Ethereum (seedcrypt). A
+verificação final on-chain do **ZKsync** também corre
+sobre BN254 (PandaSecurity, via dev.to, 09/12/2026). A
+proposta de Buterin de acelerar a EIP-8288 e o leanPCS
+para junho de 2027 e o arranque da pq-devnet-2 a 08/12
+estão registados em docs/13 (entradas 58–59) — aqui fica o
+apontamento de que o aviso produziu respostas
+operacionais, não só reacção de mercado.
+
+**O evento de dezembro ganha a sua avaliação independente
+e o seu travão (07–09 de dezembro de 2026).** O
+**Cryptography Incident Review Group (CIRG)** — painel de
+21 criptógrafos — publicou a 30 de novembro a sua
+avaliação inicial dos achados da Anthropic sobre
+reticulados: o algoritmo quântico quase-polinomial contra
+certos problemas de reticulados exige, aplicado aos
+padrões ML-KEM e ML-DSA do NIST, "vastly more
+computation" do que os melhores ataques conhecidos — que
+já estão muito além do alcance prático — e a escala do novo
+ataque é "galactic"; mesmo 2^1000 operações quânticas
+ficariam muito abaixo do custo do ataque para os menores
+conjuntos de parâmetros, e o significado do ataque é
+assintótico, não prático. O CIRG regista ainda que a
+Anthropic não encontrou melhoria em ataques clássicos a
+criptossistemas de reticulados nem em ataques quânticos a
+reticulados não estruturados. A avaliação está registada em
+docs/13 (entrada 60) — aqui fica o apontamento, porque é a
+primeira fonte independente a confirmar a leitura do
+§11.6.6: os artigos de 30/11 não quebram os padrões
+pós-quânticos. A síntese da Kaspersky (07/12/2026) data o
+início da sequência: a 23–24 de novembro, a Anthropic e a
+OpenAI publicaram quase em simultâneo provas do problema
+VP≠VNP — primo algébrico do P≠NP, relevante para a
+criptografia assimétrica. A **Anthropic** bloqueou a
+criptoanálise assistida por IA nos seus modelos — Claude
+Opus 5.5, Fable 5.2 e Mythos 5.2 — proibindo o
+desenvolvimento de novos ataques contra algoritmos
+amplamente implantados e os seus fundamentos matemáticos
+(Aviatrix, 09/12/2026). A curva (ou curvas) do achado de
+outubro/novembro **continua por nomear oficialmente** —
+o NYT de 08/12 (via The Block; Unchained) confirma a ECC
+apenas por fontes, a secp256k1 continua por confirmar, e
+nenhum laboratório confirmou a ECC; ver §11.6.8, sem
+novidade oficial desde então.
+
+**O padrão do fornecedor, fora do Brasil — 19 de novembro
+de 2026 (correcção de omissão).** No mesmo dia,
+**JPMorgan Chase, Visa e Mastercard** confirmaram a
+exposição de dados de clientes por um **prestador de
+serviços terceiro** — nenhum dos três nomeou o fornecedor
+nem divulgou quantos clientes foram atingidos: a Chase
+disse que os atacantes acederam a dados de marketing
+detidos por fornecedores, possivelmente nomes e e-mails de
+clientes; a Mastercard, que um prestador expôs e-mails de
+um pequeno subconjunto de titulares de um programa de
+benefícios específico; a Visa, que o incidente ocorreu num
+prestador na Ásia-Pacífico e que nenhum dado de pagamento,
+como números de cartão, foi afectado. O grupo de extorsão
+**n0n** — activo desde setembro de 2026 — listou as três
+empresas no seu sítio de fugas a 16 de novembro, com um
+prazo de 48 horas, e publicou os dados a 19 de novembro; a
+Reuters contou mais de 16.000 endereços de e-mail de
+clientes nos dados publicados, sem os verificar. A
+BleepingComputer aponta a **Qubole** — empresa de análise
+de dados em nuvem, da Idera — como o prestador suspeito:
+entre 14 e 26 de outubro, um actor usou credenciais da
+conta AWS da Qubole para assumir papéis IAM que os
+clientes tinham criado para confiar na Qubole; a relação
+de confiança sobreviveu à relação comercial. A análise da
+LevelBlue aos três arquivos publicados encontrou o mesmo
+tipo de sistema — um serviço de benefícios premium, como
+concierge ou balcão de viagens — sem números de cartão,
+códigos de segurança ou senhas, e listas de contactos de
+funcionários (123 na JPMorgan, 47 na Visa) que podem
+servir de lista de phishing. Datado antes do round 67 e
+não registado nele — regista-se agora como correcção de
+omissão, e como caso adjacente: não é banco brasileiro nem
+Pix, mas é o mesmo padrão do §11.6.2 e do REF §2.5 (§11.6.1)
+à escala global — o elo fraco é o terceiro, e a credencial
+do terceiro sobrevive ao contrato.
+
+**Fecho dos itens de novembro — verificação do round 77
+(10/12/2026).** A **Operação Black Token** continua sem
+desdobramento público novo desde 01/12 — a nota da PF
+continua a ser a fonte primária mais recente e o prejuízo
+identificado continua em cerca de R$ 3 milhões. O
+**Banco do Brasil** continua sem divulgar oficialmente o
+número de clientes atingidos; um rastreador gerado por IA
+(Privacy Unpacked, actualizado a 08/12/2026) apresenta
+agora os 22,7 milhões como "confirmados" — isso **não é
+uma confirmação**: a página repete a alegação do vendedor
+e a data da primeira notícia, e a fonte primária continua
+a ser a alegação, nem confirmada nem negada pelo banco.
+A **CVP** continua sem conclusão pública da perícia nem
+lista completa dos campos por titular. O **iFood**
+continua sem divulgar o número de pessoas afectadas no
+incidente de 14/11 (base declarada de cerca de 65 milhões
+de clientes, via MaquinaWeb). O **Tesouro Nacional**
+continua sem actualização após o comunicado de 13/11
+(página modificada em 18/11); causa e origem por
+divulgar. A **Pluxee** continua sem divulgar o número de
+titulares atingidos, no Brasil e na Bélgica. A operação da
+PF contra a **Caixa Econômica Federal** de 04/11 continua
+sem seguimento localizado — a nota de 05/11 continua a
+mais recente. **Sem incidente novo de chaves Pix em
+dezembro localizado até 10/12** — a contagem mais recente
+continua a da Yaso (12.º incidente de 2026, 17.º desde o
+lançamento). **A página de registo de incidentes do BCB
+continua por localizar** — quinta tentativa (rondas 38, 47,
+57, 67, 77). **Nenhuma exigência do BCB de migração
+pós-quântica para o Pix ou o SPB foi localizada até
+10/12/2026** — o item em aberto do round 47 continua em
+aberto.
+
+**Leitura para o BankProof.** Duas operações da PF em
+dezembro contra a mesma instituição (Caixa) com vectores
+diferentes — fraude electrónica contra a conta de um
+cliente (Escudo Financeiro) e ataque coordenado a sistemas
+internos (Black Token) — e uma terceira, de novembro, com
+vector interno (Chave Mestra) mostram que o "terceiro
+estado" do §11.7 não é hipotético: um banco pode estar
+simultaneamente sob investigação, com o app instável por
+causa desconhecida e sem conseguir publicar — e o mercado
+precisa de distinguir os três estados por evidência, não
+por silêncio. O pós-aviso BN254 mostra o padrão de
+divulgação a funcionar: fuga medida (~10% dos fundos em
+~36 horas), respostas dos projectos com caminhos de
+actualização e sem pânico, e nenhuma exploração relatada.
+E o caso n0n/Qubole é o padrão do fornecedor na sua forma
+mais pura — a credencial que sobrevive ao contrato —, o
+mesmo padrão que o REF §2.5 documentou no Brasil e que a
+docs/04 terá de tratar como requisito: a prova de
+solvência é assinada por uma credencial como qualquer
+outra, e a sua validade depende do ciclo de vida dessa
+credencial — revogação incluída.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -1678,7 +1944,20 @@ round 47 continua em aberto.
   unconfirmed. The proof design must therefore treat the
   curve as a replaceable parameter, not a constant (docs/13
   §13.5, point 10), and hash-based proofs (STARK/FRI) are
-  unaffected by this warning.
+  unaffected by this warning. **Update (round 77,
+  §11.6.10):** the BN254 aftermath is measured, not
+  panicked — ~US$ 48m left Tornado Cash in ~1,270
+  transactions by the evening of 07/12, ~90% of the funds
+  stayed, and RAILGUN and Privacy Pools answered with
+  upgrade paths (docs/13 entries 58–59 record the
+  EIP-8288/leanPCS June 2027 proposal and the pq-devnet-2
+  launch of 08/12); the CIRG's 30/11 assessment (docs/13
+  entry 60) confirms the 30/11 lattice papers do not break
+  ML-KEM/ML-DSA, and Anthropic blocked AI-assisted
+  cryptanalysis in its models on 09/12. The curve of the
+  October–November finding is still unnamed; secp256k1 is
+  unconfirmed. No BCB PQC requirement for Pix/SPB was
+  located as of 10/12/2026.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot
