@@ -117,6 +117,12 @@
   institution/SPI/M1 feeds remain deployment limits, not gates.
 - Publish what broke: mapping problems, data gaps, attestation
   delays, cyber incidents and how they were handled.
+  Emulated auditor + report done 2026-12-15 (round 276):
+  `src/bankproof/auditor.py` co-signs/disputes pilot days from the
+  exported bundle alone under a distinct auditor key, and
+  `publish_what_broke_report` renders the public record (breaks,
+  gaps, resolutions, disputes, amounts — or explicit "nothing
+  broke"); organisational independence remains a deployment limit.
 - Depositor inclusion-proof flow tested with real (volunteer)
   depositors in the pilot bank's app.
 

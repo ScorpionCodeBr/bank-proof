@@ -53,6 +53,23 @@ the same loop), not a redesign.
 6. **Gaps are flagged.** A skipped publication day is detectable from
    the timestamps and reported as `publication_gap_days`; the hash
    chain links across it, so a gap cannot pose as continuity.
+7. **An emulated auditor co-signs or disputes** (round 276,
+   `src/bankproof/auditor.py`). Consuming only the exported bundle,
+   an auditor key distinct from the bank key re-verifies every day
+   (signature, root/total, chain, reconciliation arithmetic,
+   suspense leaf vs published balance, deposits sum, M1 share, gap
+   vs timestamps) and signs an attestation
+   (`bankproof-auditor-attestation-v1`, bound to the bundle
+   fingerprint): clean days `CO_SIGNED`, days where something broke
+   but was published `CO_SIGNED_WITH_FINDINGS` (break / open
+   suspense / resolution / gap named), days it cannot re-verify
+   `DISPUTED` — hiding the break disputes. Altering a verdict
+   breaks the auditor signature (`verify_attestation`).
+8. **Publish what broke** (round 276): `publish_what_broke_report`
+   renders the public record from bundle + attestation only — every
+   break, gap, resolution and dispute with amounts, or an explicit
+   "nothing broke"; silence is never the report. Run
+   `python -m bankproof.auditor` for the demonstrated report.
 
 Non-deposit liabilities (time deposits, wholesale funding) ride in
 the same tree as named aggregate leaves, so
@@ -83,5 +100,9 @@ throughout, always within [0, 100%].
 - Ratios (CET1/LCR/…) are carried as static synthetic fields in the
   pilot objects; ratio dynamics under flow stress belong to the
   v1.0 supervisor-report work.
-- Real institution, real SPI statement, BCB M1 series, independent
-  auditor: post-v1.0/deployment limits, not gates.
+- Real institution, real SPI statement, BCB M1 series: post-v1.0/
+  deployment limits, not gates. The auditor role is emulated
+  in-process (same codebase, distinct key): it rehearses the
+  attestation/dispute/report machinery, not organisational
+  independence — a real auditor with its own implementation and
+  liability remains a deployment limit.
