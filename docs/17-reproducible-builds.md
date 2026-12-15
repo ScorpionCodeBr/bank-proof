@@ -2,9 +2,15 @@
 
 > **Status: done locally 2026-12-15 (round 270).** The pins and
 > the build script below are in the tree and verified by a real
-> double-build check on the toolchain named here. Wiring the
-> check into CI still waits for the upload unfreeze; until then
-> reproducibility is proven on one machine, not continuously.
+> double-build check on the toolchain named here. CI wiring done
+> 2026-12-15 (round 273): `scripts/ci_check.py` is the single
+> check entry point (secret scan, schema validation, Python
+> tests, JS cross-check, dashboard test, reproducible double
+> build) and `.github/workflows/ci.yml` runs it on Python
+> 3.10/3.12 with Node 24 and the exact pins below; the workflow
+> file is ready locally but its hosted push is blocked by the
+> token's missing workflow scope (round 273 log), so until then
+> the identical local gate is the enforcement.
 
 A proof system whose own artifacts cannot be rebuilt bit-for-bit
 by a stranger is asking for trust it elsewhere refuses. This
@@ -67,13 +73,12 @@ same Node pin.
 pytest 9.2.0 is the current release at pinning time
 (2026-10-27, requires Python >= 3.10, matching
 `requires-python`). It is pinned so the first CI run tests a
-known version instead of whatever is newest that day — but it has
-**not** been run against this suite yet, because pytest is not
-installed in the current development environment. The suites
-currently run under a stub runner; `tests/test_schemas.py` needs
-real pytest (parametrisation) and is the known gap. Re-verify
-the pin — and expect to fix whatever a real pytest surfaces —
-when CI is wired up after the unfreeze.
+known version instead of whatever is newest that day. Update
+2026-12-15 (round 273): pytest 9.2.0 is now installed in the
+development environment and the full suite passes under it
+(161 tests, including the parametrised `tests/test_schemas.py`),
+so the pin is verified locally; the hosted CI run is the
+remaining confirmation.
 
 ## 17.3 Building and verifying
 
@@ -166,8 +171,8 @@ and the schemas is a v0.2 packaging decision still to make.
   trade one risk for another; the update procedure in 17.2
   exists to be used, and the first post-unfreeze CI wiring is
   the moment to re-pin to then-current versions and re-verify.
-- **The pytest pin is unverified** (17.2). Do not cite it as
-  tested.
+- **The pytest pin is verified locally, not yet on hosted CI**
+  (17.2, round 273).
 - **Version pins are not hash pins.** With build isolation, the
   pinned wheels are fetched from an index on trust. See 17.3.
 - **Reproducibility is about the same source tree.** The script

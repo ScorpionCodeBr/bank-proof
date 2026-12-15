@@ -59,11 +59,18 @@
   Reproducible builds + pinned dependencies done locally
   2026-12-15 (round 270): zero runtime deps declared in both
   implementations, exact build pins (setuptools/wheel), pinned
-  pytest test extra (unverified until CI), Node engines pin,
+  pytest test extra, Node engines pin,
   `scripts/reproducible_build.py` with deterministic sdist and
   wheel normalisation and a double-build `--check`; see
-  `docs/17-reproducible-builds.md`. Wiring schemas and the
-  reproducibility check into CI waits for the upload unfreeze.
+  `docs/17-reproducible-builds.md`. CI wired 2026-12-15
+  (round 273): `scripts/ci_check.py` is the single check entry
+  point — secret scan, schema validation, Python tests (161),
+  JS cross-check (159), dashboard test (17), reproducible
+  double build — run by `.github/workflows/ci.yml` on Python
+  3.10/3.12 with Node 24 and the exact pins; the workflow file
+  is ready locally, its hosted push blocked by the token's
+  missing workflow scope. The pytest 9.2.0 pin is verified by
+  a real local run.
 - A static demo dashboard on synthetic data. Done locally
   2026-12-15 (round 262): `dashboard/index.html`, one
   self-contained page (no external requests) with the synthetic
@@ -82,7 +89,7 @@
   (15 tests) as the no-secrets tripwire and the repository's own
   third-party register; HSM hardware, quorum staffing, the
   ≤ 4h revocation duty and the deployment register remain the
-  pilot operator's, and CI wiring is its own milestone.
+  pilot operator's; CI wiring done round 273 (above).
 - **Research:** proof-of-reserves practice 2023–2026 (Kraken,
   Binance zk-SNARK, OKX zk-STARK); zero-knowledge liabilities.
 
