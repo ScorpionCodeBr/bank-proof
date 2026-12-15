@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Licence scope note (recorded locally, 15 December 2026)
+
+The MIT Licence above covers the BankProof code. The companion paper
+in paper/ is approved by the project owner (15 December 2026) for
+release under the Creative Commons Attribution 4.0 International
+Licence (CC BY 4.0) on arXiv submission; that approval is recorded
+here and in paper/SUBMISSION.md. Repository documentation remains
+CC0 unless a file says otherwise. Nothing in this note changes the
+MIT terms for the code.

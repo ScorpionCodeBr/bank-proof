@@ -1,13 +1,27 @@
+# Build toolchain is pinned exactly for reproducible builds
+# (docs/17-reproducible-builds.md). Bump pins deliberately, never
+# by floating: change the pin, re-run
+# `python3 scripts/reproducible_build.py --check`, record hashes.
+# wheel is required: setuptools 68.1.2 has no vendored bdist_wheel.
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools==68.1.2", "wheel==0.42.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "bankproof"
 version = "0.1.0"
-description = "Formally verifiable, real-time proof of bank solvency (prototype)"
+description = "Daily, publicly verifiable proof of bank solvency (prototype)"
 license = {text = "MIT"}
 requires-python = ">=3.10"
+# Zero runtime dependencies, deliberately: the verifier must be
+# auditable end to end. Keep this empty.
+dependencies = []
+
+[project.optional-dependencies]
+# Pinned exactly; not yet verified by a local run (pytest is not
+# installed in the current dev environment). Re-verify when CI is
+# wired up. See docs/17-reproducible-builds.md.
+test = ["pytest==9.2.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

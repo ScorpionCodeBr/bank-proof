@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in the prototype, docs, or Lean files is wrong
+about: Something in the prototype or docs is wrong
 title: "[bug] "
 labels: bug
 assignees: ""

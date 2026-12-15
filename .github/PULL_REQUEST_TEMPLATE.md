@@ -13,8 +13,6 @@ source (Basel Framework paragraph, standard, or theorem).
 - [ ] Small PR, one idea only
 - [ ] Sources cited for any factual claim
 - [ ] `python -m pytest tests/ -q` passes (for code changes)
-- [ ] `lean formal/BankProofChallenge.lean` still elaborates, with no
-      new `sorry` (for Lean changes)
 - [ ] README or docs updated if user-facing output changed
       (e.g. demo output, including the Merkle root hash)
 - [ ] Synthetic data only — no real bank data, customer data, or

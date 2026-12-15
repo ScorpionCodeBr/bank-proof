@@ -188,7 +188,93 @@ valor; o método foi validado contra o evento conhecido de
 BCB só retém os últimos 3 meses e o Relatório Anual do SPI
 2025 não a nomeia. Nos últimos 3 meses, houve uma única
 interrupção registrada: **22/08/2026, 23h44–23h55,
-10m55s** — ela explica os índices de set–out/2026 (~99,991%).
+10m55s** — ela explica os índices de set–out/2026 (~99,991%). Décima
+quarta verificação (12/12/2026 ~06h37 -03, ronda 131): os
+payloads de disponibilidade e interrupções do BCB/Olinda
+seguem byte a byte idênticos aos das rondas 111 e 121 —
+nenhuma interrupção nova; degradações de canal reportadas
+por terceiros em 10–11/12/2026 não correspondem a evento
+do SPI (ver §10.49 do doc 10). Décima quinta verificação
+(12/12/2026 ~16h37 -03, ronda 141): disponibilidade e
+interrupções seguem byte a byte idênticas; o dia 11/12/2026
+do SPI foi publicado (300.893.205 Pix) e 10/12 revisto em
+alta (+47.217 Pix); a instabilidade do app do Banco do
+Brasil na tarde de 11/12 e os incidentes de canal D24 de
+12/12 não correspondem a evento do SPI (ver §10.52).
+Décima sexta verificação (13/12/2026 ~02h15 -03, ronda
+151): disponibilidade e interrupções seguem byte a byte
+idênticas pela quinta coleta; a instabilidade de canal da
+noite de 12/12 (Kraken via Pix, D24 Caixa/Itaú) não
+corresponde a evento do SPI (ver §10.55 do doc 10).
+Décima sétima verificação (13/12/2026 ~07h14 -03, ronda
+161): disponibilidade e interrupções seguem byte a byte
+idênticas; o dia 12/12/2026 do SPI foi publicado
+(265.944.638 Pix) e 11/12 revisto em alta (+48.729 Pix);
+o incidente de canal D24 Santander da madrugada de 13/12
+não corresponde a evento do SPI (ver §10.58 do doc 10). Décima
+oitava verificação (13/12/2026 ~12h14 -03, ronda 171):
+disponibilidade, interrupções, MED e série diária seguem
+byte a byte idênticos aos da ronda 161; os incidentes de
+canal D24 Itaú de 13/12 não correspondem a evento do SPI,
+e os horários D24 das rondas anteriores devem ser lidos
+como UTC, não hora local (ver §10.61 do doc 10). Décima
+nona verificação (13/12/2026 ~17h14 -03, ronda 181):
+disponibilidade, interrupções e série diária do SPI seguem
+byte a byte idênticas; a série histórica do MED, porém, foi
+revista para baixo em 28 meses entre as coletas do dia,
+sem nota oficial localizada — reescrita retroativa
+silenciosa de série oficial (ver §10.64 do doc 10). Vigésima
+verificação (13/12/2026 ~22h14 -03, ronda 191):
+disponibilidade, interrupções e série diária do SPI seguem
+byte a byte idênticas; o endpoint do MED, porém, alterna
+entre duas versões da série histórica no mesmo minuto
+(8/12 coletas pré-revisão, 4/12 revistas) — não existe um
+passado único publicado sem snapshot ancorado (ver §10.67
+do doc 10). Vigésima primeira verificação (14/12/2026
+~03h14 -03, ronda 201): disponibilidade, interrupções e
+série diária do SPI seguem byte a byte idênticas; a dupla
+versão do MED persiste ~5h depois (7/12 coletas
+pré-revisão, 5/12 revistas) e fonte secundária nova nos
+docs preserva uma terceira fotografia de out/2026 (ver
+§10.70 do doc 10). Vigésima segunda verificação
+(14/12/2026 ~08h14 -03, ronda 211): disponibilidade e
+interrupções seguem byte a byte idênticas; a série
+diária publica 13/12/2026 e revê 12/12 em alta
+(+38.718 Pix); o endpoint do MED serve uma terceira
+versão viva da série (hash novo em 8/12 coletas, ao
+lado da revista) — três versões vivas em ~29 horas,
+sem nota de revisão localizada (ver §10.73 do doc 10).
+Vigésima terceira verificação (14/12/2026 ~13h14 -03,
+ronda 221): disponibilidade, interrupções e série
+diária do SPI seguem byte a byte idênticas às da
+ronda 211; o endpoint do MED serve os mesmos dois
+hashes vivos (7/12 coletas `83157d70…`, 5/12 revistas)
+— conjunto de versões estável ~5h depois, sem mês
+novo (ver §10.76 do doc 10). Vigésima quarta
+verificação (14/12/2026 ~18h15 -03, ronda 231):
+disponibilidade, interrupções e série diária do SPI
+seguem byte a byte idênticas às das rondas 211/221; o
+endpoint do MED serve os mesmos dois hashes vivos
+(6/12 coletas cada); alegação de falha do SPI na
+manhã de 14/12 só numa fonte staging sem corroboração
+nem evento no endpoint oficial — não verificada (ver
+§10.79 do doc 10). Vigésima quinta verificação
+(14/12/2026 ~23h44 -03, ronda 241): disponibilidade,
+interrupções e série diária do SPI seguem byte a
+byte idênticas às das rondas 211/221/231 — ~14h
+depois da alegada falha da manhã de 14/12, o
+endpoint oficial continua sem evento dessa data e
+sem nota do BCB localizada; o MED serviu 12/12
+coletas num só dos dois hashes conhecidos (ver
+§10.82 do doc 10). Vigésima sexta verificação
+(15/12/2026 ~04h43 -03, ronda 251): a
+disponibilidade publica **nov/2026 a 100,00000%**
+(70 meses) e a janela de interrupções esvazia — o
+evento de 22/08/2026 saiu da janela de três meses
+(TOTAL "-"); a alegada falha de 14/12 segue sem
+evento oficial, mas a divulgação mensal até o dia
+20 torna essa ausência evidência mais fraca até o
+payload de janeiro (ver §10.85 do doc 10).
 
 O acordo de nível de serviço (ANS) de tempo, definido no item
 5.1 do Manual de Tempos do Pix, exige que 50% dos Pix levem
@@ -211,7 +297,7 @@ disponibilidade média de 99,98%.
   em 07/12/2026): **7,28 bilhões** de Pix interbancários
   (+12,6% vs nov/2025); jan–nov/2026 soma 76,30 bilhões, contra
   64,22 bilhões em jan–nov/2025 (+18,8%). Dez/2026 (parcial,
-  1–8 dez): 2,25 bilhões, R$ 1,04 tri; **novo recorde diário em 04/12/2026:
+  1–9 dez): 2,51 bilhões, R$ 1,19 tri; **novo recorde diário em 04/12/2026:
   330.506.576 Pix (R$ 188,2 bi)**, superando os 319.678.792 de
   06/11/2026 — ver §10.15 do
   `docs/10-pix-and-money-aggregates-brazil.md`. Quinta
@@ -226,7 +312,9 @@ disponibilidade média de 99,98%.
   do mesmo documento. Sétima verificação (09/12/2026): série
   diária até 08/12/2026, com dia novo e a **segunda revisão
   detectada** — 07/12/2026 revisto em alta (+32.820
-  transações; +R$ 6,91 mil); nenhuma interrupção nova;
+  transações; +R$ 6,91 mi [corrigido na ronda 91: o campo
+  `Total` está em R$ mil, ver §10.37.4 do
+  `docs/10-pix-and-money-aggregates-brazil.md`]); nenhuma interrupção nova;
   disponibilidade continua a terminar em out/2026 (99,99176%)
   — ver §10.27 do mesmo documento. O REF de outubro de 2026
   (§1.4) mede o Pix em **31,0% dos pagamentos de varejo** no
@@ -237,7 +325,30 @@ disponibilidade média de 99,98%.
   série diária até 08/12/2026, sem dia novo e **sem nenhuma
   revisão** nos 2.227 dias; nenhuma interrupção nova;
   disponibilidade continua a terminar em out/2026 (99,99176%)
-  — ver §10.31 do mesmo documento.
+  — ver §10.31 do mesmo documento. Nona verificação
+  (10/12/2026): série diária até 08/12/2026, sem dia novo
+  (o dia 09/12 ainda não publicado às 05h36 -03) e **sem
+  nenhuma revisão** nos 2.227 dias; nenhuma interrupção nova;
+  disponibilidade continua a terminar em out/2026 (99,99176%)
+  — ver §10.34 do mesmo documento. Décima verificação
+  (10/12/2026): série diária até 09/12/2026, com dia novo
+  (09/12: 262.683.870 Pix, R$ 141,27 bi) e a **terceira
+  revisão detectada** — 08/12/2026 revisto em alta (+36.488
+  transações; Total R$ 137,37 bi → R$ 137,38 bi); nenhuma
+  interrupção nova; disponibilidade continua a terminar em
+  out/2026 (99,99176%) — ver §10.37 do mesmo documento.
+  Décima primeira verificação (11/12/2026): série diária até
+  09/12/2026, sem dia novo (o dia 10/12 ainda não publicado
+  às 01h43 -03) e **sem nenhuma revisão** nos 2.228 dias
+  (SHA-256 idêntico ao da ronda 91); nenhuma interrupção
+  nova; disponibilidade continua a terminar em out/2026
+  (99,99176%) — ver §10.40 do mesmo documento. Décima
+  segunda verificação (11/12/2026): série diária até
+  10/12/2026, com dia novo (10/12: 308.444.043 Pix,
+  R$ 182,52 bi) e revisão de 09/12/2026 em alta (+40.841
+  transações; Total R$ 141,27 bi → R$ 141,28 bi); nenhuma
+  interrupção nova; disponibilidade continua a terminar em
+  out/2026 (99,99176%) — ver §10.43 do mesmo documento.
 - Tíquete médio em dez/2025: **R$ 443,29**; metade das
   transações abaixo de R$ 36; 90% abaixo de R$ 400; 99% abaixo
   de R$ 3.900 — o SPI é um sistema de varejo.
@@ -723,16 +834,28 @@ cronológica):
 | dez/2021 | Acesso Soluções de Pagamento | 160.147 |
 | jan/2022 | Logbank | 2.112 |
 | 2022 | Abastece Aí Clube Automobilista Payment | ~137.000 |
+| ago/2023 | Phi Pagamentos | 238 |
+| set/2023–mar/2024 | Sumup Sociedade de Crédito Direto | 87.368 |
 | jan–fev/2024 | Fidúcia Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte | 46.093 |
+| mar–abr/2024 | Banco do Estado do Pará (Banpará) | 3.020 |
+| abr/2024 | Pagcerto | 2.197 |
+| mai/2024 | Iugu | 19.849 |
 | 24–25/set/2024 | Caixa Econômica Federal | 644 |
 | set/2024 | Qesh Instituição de Pagamento | 53.383 |
 | 2024 | 99Pay Instituição de Pagamento | ~39.000 |
+| jul/2024 | Unicred do Brasil | 174 |
+| jul–ago/2024 | BTG Pactual | 8.032 |
+| set/2024 | Shopee | 150 |
+| nov/2024 | Cronos | 1.378 |
 | mar/2025 | QI Sociedade de Crédito Direto | 25.349 |
+| mar–abr/2025 | Cashway | 50 |
 | jul/2025 | Conselho Nacional de Justiça (Sisbajud) | 46.893.242 |
 | fev/2026 | Agibank | 5.290 |
+| mar/2026 | Ministério Público do Estado de Goiás | 93 |
 | abr/2026 | Polícia Civil do Maranhão | 828 |
+| abr/2026 | Credifit Sociedade de Crédito Direto | 46 |
 | 2026 | Pefisa S.A. (braço financeiro das Lojas Pernambucanas) | 28.203 |
-| nov/2026 | Secretaria do Tesouro Nacional | ~4.000 |
+| nov/2026 | Secretaria do Tesouro Nacional * | ~4.000 |
 
 - O caso do **CNJ (julho de 2025)** domina a série: dados
   cadastrais vinculados a **46.893.242 chaves de 11.003.398
@@ -791,38 +914,54 @@ cronológica):
   actualização pública após 13–14/11** — causa e origem
   continuam por esclarecer, e as duas bases (30 mil
   cadastros; 4 mil chaves) não devem ser somadas, porque
-  podem referir-se aos mesmos titulares. Segundo a cobertura
-  usada no round 09, o BCB divulgou cinco incidentes de
-  segurança com dados de chaves Pix em 2026, somando 34.381
-  registros potencialmente expostos — número que **não
-  reconcilia** com as linhas desta tabela, e que contradiz
-  ainda uma contagem secundária de 12 incidentes com chaves
-  Pix só em 2026, o 17º desde o lançamento do sistema
-  (Substack Yaso). **Tentativa de reconciliação (round
-  57):** Agibank 5.290 + Pefisa 28.203 = 33.493, o que
-  corresponde ao "mais de 33,5 mil chaves em 2026" do
-  ITShow (março de 2026); somando a Polícia Civil do
-  Maranhão (828) chega-se a 34.321 — perto dos 34.381 do
-  round 09, mas com uma diferença de 60 chaves por
-  explicar. Quanto às contagens: o ITShow diz que a Pefisa
-  foi o 3º incidente de 2026 e o 23º desde o lançamento
-  (em março); o Yaso diz 12º em 2026 e 17º desde o
-  lançamento (em finais de novembro). Os números de 2026
-  são compatíveis ao longo do tempo (3 em março → 12 em
-  novembro), mas os números "desde o lançamento" (23 vs
-  17) contradizem-se sob qualquer regra única de contagem
-  — uma das duas compilações conta de forma diferente, e
-  não se sabe qual. **A contagem corrente de 2026 continua
-  em aberto**: o round 57 tentou uma terceira vez localizar
-  a página de registo do BCB (buscas em 09/12/2026) e não
-  a encontrou — a reconciliação directa com o registo do
-  BCB fica para uma ronda futura.
-- Total acumulado: cerca de **47,9 milhões de chaves**
-  expostas desde o lançamento do Pix (compilação secundária
-  a partir dos comunicados do BCB) — 46,9 milhões só no
-  caso CNJ. Até fevereiro de 2024, antes do CNJ, o total
-  acumulado era de 760.401 chaves (compilação secundária,
-  Tecflow, março de 2024).
+  podem referir-se aos mesmos titulares. * O caso do
+  Tesouro **não consta do registo de incidentes do BCB** —
+  as chaves estavam na base do próprio Tesouro, não no
+  DICT — e não entra nas contagens abaixo.
+- **Reconciliação (round 87, 10/12/2026) — a página de
+  registo do BCB foi localizada à sexta tentativa**
+  (rondas 38, 47, 57, 67, 77 sem a encontrar): o **"Registro
+  de incidentes com dados pessoais"** em
+  `bcb.gov.br/acessoinformacao/lgpd`
+  (`?modalAberto=registro_de_incidentes_com_dados_pessoais`),
+  alcançado a partir da notícia do BCB de 22/08/2023 ("BC
+  comunica ocorrência em instituição de pagamento"), lista
+  **25 incidentes com banco de dados DICT** (mais 1 registo
+  não-DICT). A pasta `Incidentes DICT` continua sem listar
+  ficheiros no navegador ("Requisição inválida"), mas a
+  numeração confirma-se: ordenados pela data de início, a
+  **Pefisa é o 21.º** — o ficheiro
+  `BC_comunica_ocorrencia_Pix-21.pdf`. **O total de 2026
+  reconcilia-se exactamente: 34.381 chaves** = Pefisa
+  28.203 + Agibank 5.211 + Polícia Civil do Maranhão 828 +
+  Ministério Público de Goiás 93 + Credifit 46, com as
+  cifras do registo do BCB. O "60 por explicar" do round 57
+  era a soma de dois erros nossos: o Agibank a 5.290 (Reuters,
+  13/02/2026) em vez de 5.211, e o MP-GO e a Credifit em
+  falta. **As contagens secundárias ficam superadas:** nem
+  12 incidentes em 2026 e 17 desde o lançamento (Yaso),
+  nem 23 desde o lançamento (ITShow, março de 2026) — o
+  registo do BCB diz **25 incidentes DICT desde o
+  lançamento**, 5 com período em 2026. **Duas
+  discrepâncias ficam em aberto:** Banese — 395.009 na
+  comunicação original contra **414.526** no registo;
+  Agibank — 5.290 (Reuters, com base no BCB) contra
+  **5.211** no registo. As restantes cifras da tabela
+  coincidem com o registo (CNJ, QI, Fidúcia, Qesh, Pefisa,
+  PC-MA, Caixa) ou diferem só por arredondamento
+  (Abastece Aí 137.285; 99Pay 39.088). Fecha o item em
+  aberto dos rounds 38, 47, 57, 67 e 77.
+- Total acumulado: **47.928.706 chaves** expostas desde o
+  lançamento do Pix (soma das cifras do registo do BCB,
+  round 87) — 46.893.242 só no caso CNJ. Até fevereiro de
+  2024, antes do CNJ, o total acumulado era de 760.401
+  chaves (Tecflow, março de 2024) — cifra agora explicada:
+  os seis casos conhecidos até então (Banese, Acesso,
+  Logbank, Abastece Aí, Phi, Fidúcia) somam exactamente
+  760.401 com as cifras do registo, o que corrobora a cifra
+  de 414.526 do registo para a Banese, contra os 395.009 da
+  comunicação original registada nesta tabela (com 395.009
+  a soma seria 740.884).
 - Leitura: o DICT vaza **cadastro**, não dinheiro — mas o
   cadastro é a matéria-prima do golpe que depois drena o
   dinheiro. A mesma engenharia social que comprou a
@@ -1232,7 +1371,10 @@ julho de 2026 um ataque derivado do Claude contra o HAWK,
 então esquema de assinatura candidato, recuperou uma chave
 de assinatura a partir de um parâmetro de teste — o HAWK
 foi retirado um dia depois, sem afectar sistemas em
-produção. Modelos de IA já apareciam em pesquisa
+produção. **Actualização do round 97 (10/12/2026):** o
+ataque reduziu a recuperação de chave do HAWK-256 de cerca
+de 2^64 para 2^38 operações (quready.com, 09/12/2026) —
+fecha o item em aberto do round 87. Modelos de IA já apareciam em pesquisa
 criptográfica antes de dezembro; dezembro é o primeiro
 caso em que o achado muda o calendário público de um
 governo (Crypto ID). Segundo, o risco **"forge later"**
@@ -1894,6 +2036,1933 @@ solvência é assinada por uma credencial como qualquer
 outra, e a sua validade depende do ciclo de vida dessa
 credencial — revogação incluída.
 
+### 11.6.11 10 de dezembro de 2026: a nona volta — duas operações novas da PF, a instabilidade alargada a cinco bancos, e a semana do P-384
+
+**Operação Rastro, 2 de dezembro de 2026 (João
+Pessoa/PB).** A Polícia Federal deflagrou uma operação
+para aprofundar a investigação de uma fraude bancária
+electrónica que desviou **mais de R$ 1 milhão de uma
+empresa**, prejuízo assumido pela Caixa Econômica Federal:
+três transferências esvaziaram a conta da empresa lesada e
+todo o dinheiro foi depositado numa única conta de uma
+empresa administrada por um dos investigados; a chave Pix
+usada no recebimento estava ligada a outra empresa do
+mesmo administrador. A Caixa reconheceu a fraude e
+ressarciu o valor integralmente. A investigação teve origem
+no **Projeto Tentáculos** da PF, cuja base é alimentada por
+informações partilhadas pelas instituições financeiras; o
+inquérito corre em segredo de Justiça (PF, gov.br,
+02/12/2026, 07h17). É o segundo caso de 2026 em que a PF
+regista fraude electrónica contra a Caixa com prejuízo
+assumido pelo banco — e o primeiro em que a origem é uma
+base de informações partilhada pelos próprios bancos.
+
+**Operação Alógrafo, 8 de dezembro de 2026 (Rio de
+Janeiro/RJ).** A PF deflagrou uma operação contra fraudes
+de precatórios, com um mandado de prisão e dois de busca e
+apreensão na capital fluminense, a partir da prisão em
+flagrante de duas mulheres numa agência da Caixa em outubro
+de 2025: terceiros coordenavam interpostas pessoas para
+abrir contas de recebimento de valores de precatórios (PF,
+gov.br, 08/12/2026, 09h58). Caso limítrofe para esta secção
+— fraude de balcão, não cibernética — registado porque o
+vector é a abertura de contas por interpostas pessoas, o
+mesmo mecanismo que alimenta as contas-laranja do §11.6.1.
+
+**A instabilidade de 28–30/11 foi mais larga do que a
+Caixa.** O prestador de pagamentos **D24** registou
+quedas separadas nas taxas de conversão de Pix em **cinco
+instituições entre 29 e 30 de novembro** — Banco Inter,
+Bradesco, Itaú, Caixa e Mercado Pago — e atribuiu-as a
+erros nas aplicações de *home banking* das próprias
+instituições; os seus serviços permaneceram totalmente
+operacionais. A janela registada para a Caixa foi **30 de
+novembro, 02:40–03:21 UTC**; o Inter resolveu às 12:02
+UTC do dia 30; Bradesco e Itaú tiveram mais de uma
+interrupção. Não houve uma queda sincronizada única nem
+uma falha confirmada da liquidação central do Pix (D24,
+via davefinances.com). O fim de semana coincidiu com o
+prazo da primeira parcela do 13.º salário e com a Cyber
+Monday; o CEO da TI Safe, Marcelo Branquinho, apontou o
+pico de acessos como "hipótese plausível" para a lentidão
+— hipótese, não causa confirmada pelos bancos (viva.com.br).
+A leitura do round 77 ("instabilidade da Caixa, causa por
+explicar") mantém-se, mas o quadro alarga-se: foi um fim
+de semana de degradação em cinco bancos, não um incidente
+isolado da Caixa.
+
+**Banco do Brasil — o número continua sem divulgação
+oficial, e surge um segundo número não verificado.** O
+vendedor "bozzmk" continua a alegar 22,7 milhões de
+registos (DarkForums, 10/11); o BB continua sem confirmar
+nem negar o total. Uma segunda cifra não verificada entrou
+em circulação: cerca de **153.000 clientes afectados**,
+citada pelo Latin Times (via wasteland.me) — sem origem
+identificada e sem confirmação do banco. O rastreador
+Privacy Unpacked continua a apresentar os 22,7 milhões
+como "Confirmed", agora com uma entrada de 8 de dezembro
+atribuída ao Correio do Estado — continua a ser uma
+reapresentação da mesma alegação com uma data nova, não
+uma confirmação; o registo em dois planos mantém-se
+(facto estabelecido: acesso com credencial válida,
+identificado a 12/11, comunicado a 17–18/11; alegação não
+verificada: 22,7 milhões; segunda alegação não verificada:
+~153.000).
+
+**Pluxee Brasil — o comunicado oficial, lido directamente.**
+A nota da Pluxee (pluxee.com.br, "Aviso importante para
+você") confirma: acesso não autorizado identificado a **25
+de novembro de 2026** a parte do ambiente tecnológico no
+Brasil; dados acedidos — **CPF, nome do titular e número
+do cartão**; senhas e biometria não acedidas; saldos e
+benefícios intactos; **nenhuma transacção indevida nem
+tentativa de fraude identificada até ao momento**; cartões
+virtuais da base potencialmente impactada cancelados por
+precaução; operações com plataformas parceiras suspensas
+temporariamente e já restabelecidas. A cronologia apurada
+pela imprensa: cartões cancelados a 26/11, e-mails aos
+utilizadores na noite de 28/11, confirmação pública só a
+29/11, depois de reportagem do C-Level (Folha de S.Paulo);
+as plataformas suspensas foram o iFood, a 99Food e a
+Keeta (VNC TEC). Escala de contexto, não de afectados: a
+Folha regista que a Pluxee atende **156 mil empresas e 7,7
+milhões de utilizadores no Brasil**, sem estimativa oficial
+de afectados. **A ligação Bélgica–Brasil continua sem
+confirmação** — nenhuma fonte liga o incidente belga de
+02/11 (nomes, e-mails, telefones; número por divulgar) ao
+brasileiro de 25/11.
+
+**Caixa Vida e Previdência — sem conclusão forense.**
+O vector de entrada continua por esclarecer ("Como o
+atacante entrou, ainda não se sabe", traumazero); a
+perícia forense externa continua em curso e a ANPD
+analisa as medidas adoptadas. Os 7,6 milhões de clientes
+activos e a notificação de 11/11 mantêm-se como registado
+no §11.6.5.
+
+**Tesouro Nacional — sem actualização; cautela de fonte.**
+A nota oficial do Ministério da Fazenda (gov.br, publicada
+13/11/2026, 11h37) foi lida directamente neste round: os
+campos acedidos são **nome, CPF e e-mail** (cerca de 30
+mil cadastros do e-Serviços) e **chaves Pix e dados de
+pagamentos** (cerca de 4 mil, base analítica interna); sem
+impacto financeiro; investigação técnica em curso;
+comunicação à ANPD e ao CTIR Gov. Um agregador (DUPIN,
+10/12/2026) republica o caso acrescentando endereços,
+telefones, datas de nascimento e nacionalidade "segundo o
+comunicado do Tesouro" — **esses campos não constam da
+nota oficial lida directamente**; regista-se como erro de
+agregador, não como facto. Causa e origem continuam por
+divulgar.
+
+**A curva continua sem nome — mas os *defaults* mudaram.**
+Nenhuma fonte oficial nomeou a curva do achado de
+outubro–novembro; o secp256k1 continua por confirmar.
+Alfred Menezes mencionou o secp256k1 pelo nome ao discutir
+a hipótese n1/3, sublinhando que é especulação
+(blog.voidable.io, 07/12/2026). O que mudou foi o
+comportamento dos projectos: a **3 de dezembro de 2026** o
+OpenSSH trocou o *default* do `ssh-keygen` de Ed25519 para
+**ECDSA P-384** (commit 5b63da2, "switch default key type
+generated to ECDSA NISTP384") e passou a preferir a
+assinatura híbrida **ML-DSA-44/Ed25519**; a 5 de dezembro
+chegaram as assinaturas compostas **ML-DSA-87/P-384**, e a
+**7 de dezembro, 03:01 UTC**, o `ssh-mldsa87-p384` entrou
+na proposta por omissão. Nada disto está ainda numa
+*release* — a 10.6p2, de 5 de novembro de 2026, continua
+com Ed25519 por omissão, e a 10.7 é esperada "dentro de
+poucas semanas" (dev.to; openworld.news; linuxguard.io).
+A Reuters informou a **6 de dezembro** que a NSA pondera
+restrições amplas à investigação criptográfica por
+empresas de IA e que a **Anthropic, a Google e a OpenAI já
+pausaram** essa investigação a pedido da NSA; a 8 de
+dezembro a Anthropic anunciou o bloqueio a clientes que
+usem os seus modelos para criar formas novas ou melhores
+de quebrar encriptação (Reuters, 09/12/2026). Nota de
+datação: a Aviatrix data o bloqueio de 09/12 e a Reuters
+de 08/12 — regista-se a divergência de um dia entre as
+duas coberturas, sem decidir entre elas. O maior número
+RSA factorizado em público continua a ser o **RSA-896**
+(setembro de 2026, métodos existentes em GPUs) e ninguém
+publicou uma quebra do RSA-2048 (quready.com, actualizado
+09/12/2026).
+
+**IOSCO, 19 de novembro de 2026 — a "procrastinação
+quântica" entra no registo.** O relatório final da
+Organização Internacional das Comissões de Valores,
+*Implications of Quantum Computing on Financial Markets*,
+constata que a preparação do sector financeiro continua
+concentrada em conscientização, capacitação, governança,
+inventário de activos criptográficos e planeamento
+preliminar, com testes de migração, validação e
+implementação ainda limitados; cunha a expressão
+**"quantum procrastination"** para a espera por sinais
+regulatórios mais claros e coloca o tema entre as suas
+prioridades para 2027. No Brasil, o relatório assinala que
+a ICP-Brasil já concluiu o diagnóstico da sua Autoridade
+Certificadora Raiz e entrou na fase de planeamento
+(CryptoID, 19/11/2026). Correcção de omissão: o relatório
+é de 19/11, anterior ao round 77, e não tinha sido
+registado.
+
+**DICT — a reconciliação fecha-se com o registo do próprio
+BCB (sexta tentativa).** A pasta `Incidentes DICT` do BCB
+não lista ficheiros no navegador (redirecciona para um
+formulário SharePoint que devolve "Requisição inválida"),
+mas a página de registo foi localizada por outro caminho:
+a notícia do BCB de 22/08/2023 ("BC comunica ocorrência
+em instituição de pagamento") aponta para o **"Registro de
+incidentes com dados pessoais"** em
+`bcb.gov.br/acessoinformacao/lgpd` (modal
+`registro_de_incidentes_com_dados_pessoais`), que lista
+**25 incidentes com banco de dados DICT** (mais 1 registo
+não-DICT, sobre microdados de pesquisa de meios de
+pagamento). Ordenados pela data de início do incidente, a
+**Pefisa é exactamente o 21.º** — o que corrobora a
+numeração sequencial e o ficheiro
+`BC_comunica_ocorrencia_Pix-21.pdf`. **Os 12 incidentes
+que faltavam na tabela do §11.6.3 entram agora nela**
+(Phi, Sumup, Banpará, Pagcerto, Iugu, Unicred, BTG,
+Shopee, Cronos, Cashway, MP-GO, Credifit). **O total de
+2026 reconcilia-se exactamente: 34.381 chaves** = Pefisa
+28.203 + Agibank 5.211 + PC-MA 828 + MP-GO 93 + Credifit
+46, com as cifras do registo do BCB — o "60 por explicar"
+do round 57 era a soma de dois erros nossos (Agibank
+5.290 em vez de 5.211, e MP-GO e Credifit em falta).
+**As contagens secundárias ficam superadas:** nem 17
+(Yaso) nem 23 (ITShow) "desde o lançamento" — o registo
+do BCB diz **25 incidentes DICT**; por período do
+incidente, 5 tocam 2026. **Duas discrepâncias ficam em
+aberto:** Banese — 395.009 na comunicação original
+contra 414.526 no registo; Agibank — 5.290 (Reuters,
+13/02/2026, com base no BCB) contra 5.211 no registo.
+O caso do **Tesouro Nacional não consta do registo** —
+as chaves estavam na base do próprio Tesouro, não no
+DICT — e a tabela do §11.6.3 passa a assinalá-lo como
+tal. **Sem incidente novo de chaves Pix em dezembro
+localizado até 10/12** — o incidente mais recente do
+registo continua a ser o da Polícia Civil do Maranhão
+(23–30/04/2026), seguido da Credifit (26–28/04/2026).
+
+**Fecho dos itens de novembro verificados no round 87.**
+A **Operação Black Token** continua sem desdobramento
+público desde 01/12; o prejuízo continua em ~R$ 3 milhões
+e o Banco BV disse ao UOL que não identificou vazamento
+de dados nem perdas financeiras no episódio. As operações
+da PF contra a **Caixa** de 04/11 e a **Operação Escudo
+Financeiro** de 08/12 continuam sem seguimento localizado;
+a **Operação Chave Mestra** (05/11) continua sem
+seguimento — a extensão dos danos e o número de vítimas
+continuam por apurar. O **iFood** continua sem divulgar o
+número de pessoas afectadas no incidente de 14/11 (base
+declarada de cerca de 65 milhões de clientes). **Nenhuma
+exigência do BCB de migração pós-quântica para o Pix ou o
+SPB foi localizada até 10/12/2026** — sexta verificação,
+o item em aberto do round 47 continua em aberto; o
+calendário indicativo continua a ser o do ITI (2027
+consolidação, 2028 início da migração).
+
+**Leitura para o BankProof.** Dezembro junta agora quatro
+operações da PF com dinheiro ou dados bancários em jogo —
+Black Token (01/12, ~R$ 3 milhões), Rastro (02/12, >R$ 1
+milhão, ressarcido), Escudo Financeiro (08/12, R$ 40 mil)
+e Alógrafo (08/12, precatórios) — e duas delas nasceram de
+informação partilhada pelos próprios bancos (Projeto
+Tentáculos) ou de flagrante em agência, não de um
+alerta externo. O padrão que o REF §2.5 documentou —
+credencial válida, automação, conhecimento dos fluxos do
+SPB — aparece agora também como rotina policial mensal,
+não como excepção. E a semana do P-384 mostra o outro lado
+do calendário: quando a curva é um parâmetro, os
+*defaults* mudam em dias (OpenSSH, 3–7/12) sem esperar
+pela divulgação do achado — a criptoagilidade do §11.6.7
+deixa de ser uma recomendação e passa a ser o comportamento
+observado dos projectos que o BankProof tem de copiar.
+
+### 11.6.12 10 de dezembro de 2026: a décima volta — três operações da PF que o round 87 não viu, o alegado ataque à Caixa, e o pós-aviso da NSA com datas certas
+
+**Operação Via Troiana, 1 de dezembro de 2026 (São
+Luís/MA).** A Polícia Federal deflagrou uma operação
+contra uma organização criminosa especializada em fraudes
+em contas de clientes da Caixa Econômica Federal:
+**14 mandados de busca e apreensão** em São Luís, São José
+de Ribamar, Bacabal e Paço do Lumiar, no Maranhão. As
+vítimas identificadas vivem em Santa Catarina, São Paulo,
+Paraná, Minas Gerais e Rio Grande do Sul, e são, na sua
+maioria, pessoas idosas. Os investigados teriam **alterado
+dados cadastrais e biométricos** para fazer saques, compras
+e transferências sem autorização dos clientes. O prejuízo
+**pode chegar a R$ 15 milhões**. Durante as diligências,
+duas pessoas apontadas como líderes do grupo foram presas
+em flagrante por posse irregular de arma de fogo e
+munições, e uma terceira foi presa no Aeroporto de São
+Luís com telemóveis e cartões bancários, entre eles um em
+nome de uma vítima (Metrópoles, via saudenaminhavida). A
+Justiça autorizou a quebra dos sigilos bancário, fiscal e
+financeiro dos investigados; a Caixa foi accionada e
+bloqueou imediatamente os cartões identificados. A
+investigação começou depois de uma auditoria da Caixa ter
+identificado movimentações suspeitas em contas de clientes
+idosos (Metrópoles). Um detalhe fica em plano separado: o
+Metrópoles cita relatórios da própria instituição que
+apontariam o envolvimento de um funcionário do banco, que
+teria acedido a contas das vítimas antes das transacções
+suspeitas — a informação aparece em modo hipotético, sem
+nome, cargo ou acusação formal, e a PF não confirma esse
+ponto; registado como linha de investigação, não como
+facto (PF, gov.br, 01/12/2026, 11h12).
+
+**Operação Mandacaru, 2.ª fase, 9 de dezembro de 2026
+(Fortaleza/CE).** Segunda fase de uma operação contra um
+grupo de **fraudes bancárias electrónicas e golpes em salas
+de autoatendimento**, com actuação em vários estados. Mais
+de 60 polícias federais cumpriram **10 mandados de prisão
+preventiva e 15 de busca e apreensão** em Crateús e
+Fortaleza (CE), Natal (RN) e São Gonçalo (RJ), e a Justiça
+determinou o **bloqueio de bens e valores até R$ 1,7
+milhão**; as medidas foram expedidas pela 22.ª Vara Federal
+de Crateús. A operação é resultado da cooperação entre a PF
+e as áreas de segurança da **Caixa Econômica Federal, do
+Banco do Brasil e de outras instituições financeiras**,
+com cruzamento de informações pela **Base Nacional de
+Fraudes Bancárias Eletrônicas (BNFBE)**. A análise
+financeira abrangeu **187 contas bancárias** e identificou
+movimentações **superiores a R$ 38 milhões entre janeiro de
+2023 e maio de 2026**, com uso de contas de passagem. A
+1.ª fase foi deflagrada em abril de 2025; a continuidade
+das actividades criminosas motivou a nova etapa. Os
+investigados poderão responder por furto mediante fraude,
+associação criminosa e lavagem de dinheiro (PF, via
+panoramamt / Rádio Sucesso Fortaleza, 09/12/2026 — a
+nota é da Comunicação Social da PF no Ceará; o texto
+integral não foi localizado no gov.br nesta ronda).
+
+**Operação Call Phishing, 8 de dezembro de 2026
+(Santos/SP).** A PF deflagrou uma operação contra um grupo
+suspeito de subtrair valores de contas bancárias por meio
+de **falsas centrais de atendimento**: as mensagens SMS
+simulavam comunicados da Caixa Econômica Federal,
+alertavam para supostas movimentações irregulares e
+orientavam os destinatários a ligar para um número 0800;
+ao telefonar, os clientes eram atendidos por pessoas que se
+passavam por funcionários do banco e, a pretexto de
+proteger a conta ou impedir uma transacção, tentavam obter
+dados bancários e credenciais de acesso. A PF identificou
+indícios de uso de **telefonia pela internet (VoIP)** na
+operação das falsas centrais e de **repasses sucessivos de
+valores** entre pessoas físicas e empresas ligadas aos
+investigados. Mandados de busca e apreensão expedidos pela
+6.ª Vara Federal de Santos foram cumpridos em Santos, São
+Vicente, Itapevi, Guarulhos, São Paulo e Campinas. A
+investigação contou com dados do **Projeto Tentáculos**. O
+número de vítimas e o prejuízo não foram divulgados; os
+crimes apurados, em tese, são furto mediante fraude,
+associação criminosa e possível lavagem de dinheiro, e a
+investigação quer saber se a divisão de tarefas configura
+organização criminosa (PF, gov.br, 08/12/2026, 08h18).
+
+**Caixa — instabilidade e alegado ataque, 9–10 de
+dezembro de 2026 (dois planos, sem misturar).** Facto
+estabelecido: a Caixa comunicou à Justiça Federal
+**problemas significativos na sua infra-estrutura
+tecnológica** no âmbito de medidas de prevenção e contenção
+conduzidas pelas equipas de segurança cibernética **a
+partir de 20 de novembro**; o TRF4 (Portaria n.º
+1.073/2026, 04/12) suspendeu prazos processuais envolvendo
+a Caixa **entre 30 de novembro e 11 de dezembro**, e o
+TRF1 anunciou suspensão semelhante em 09/12; a Caixa
+reconhece a adopção de medidas de segurança cibernética
+que afectam temporariamente determinados sistemas. Alegação
+não verificada: a Coluna Esplanada (Leandro Mazzini)
+relata que a Caixa desactivou parte dos seus sistemas
+internos em 09/12 e estaria a enfrentar um **ataque
+cibernético há mais de um mês**, com agravamento nos
+últimos dias, e que dados de clientes alegadamente
+comprometidos estariam a ser usados por criminosos que se
+apresentam como gerentes da Caixa por WhatsApp, oferecem
+serviços bancários e encaminham boletos fraudulentos; a
+coluna informa ainda que a PF teria iniciado uma
+investigação sigilosa e realizado uma operação no início
+de dezembro — **sem manifestação oficial da PF que
+confirme a relação dessa operação com o suposto ataque**.
+A Caixa **não confirmou publicamente a ocorrência de uma
+invasão**. A instabilidade de 28–30/11 (§11.6.11, cinco
+bancos, D24) e este episódio de 09/12 são registados como
+casos distintos até prova em contrário (portalgmi,
+09–10/12/2026).
+
+**O pós-aviso da NSA, com as datas certas.** A Anthropic
+actualizou a sua Usage Policy às **17:03 UTC de 8 de
+dezembro de 2026** — uma nova secção, "Do Not Develop
+Cryptographic Attacks" — e anunciou a mudança no mesmo
+dia (17:19 UTC, via Hacker News); a cobertura de imprensa
+saiu a 09/12. A proibição cobre os modelos **Mythos 5.2,
+Opus 5.5 e Fable 5.2**, incluindo os membros do Cyber
+Verification Program (profissionais de segurança
+verificados), e proíbe desenvolver métodos novos ou
+melhorados para quebrar criptografia amplamente usada —
+incluindo os substitutos pós-quânticos — e resolver os
+problemas matemáticos subjacentes; a empresa admite que a
+mudança pode bloquear parte do trabalho matemático não
+violador, e estima o impacto em menos de 0,006% das
+sessões Opus (cálculo LATENT). A mudança segue a
+**declaração conjunta Anthropic/OpenAI de 5 de dezembro**:
+as duas empresas confirmaram ter encontrado fraquezas em
+criptografia em testes com modelos não lançados e tê-las
+reportado ao governo dos EUA. A Reuters (06/12) relata
+que a NSA pesa **três opções**: restringir a capacidade
+dos clientes das empresas de IA de pesquisar criptografia
+avançada; exigir credenciais de segurança emitidas pelo
+governo dos EUA para trabalho sensível em criptografia por
+IA; e dar à agência acesso prévio a achados
+criptográficos significativos. O **aviso da NSA é de 2 de
+dezembro**: acelerar "imediatamente" a adopção de
+criptografia pós-quântica nos sistemas de segurança
+nacional; a NSA, em nota conjunta com a Casa Branca,
+afirmou não ver ameaça imediata e generalizada. O
+presidente da Microsoft, Brad Smith, alertou num blogue de
+08/12 para os riscos da desencriptação por IA; Paul Grubbs
+(Univ. Michigan) publicou às 19:57 de 08/12 um ensaio
+contra as restrições à investigação criptográfica por IA.
+**Precisão que corrige o round 87:** nenhuma fonte diz
+que a alteração da Usage Policy da Anthropic foi feita a
+pedido da NSA — o "a pedido da NSA" da Reuters (06/12)
+refere-se à pausa na investigação interna de criptografia
+por IA, não à mudança de política de uso. E a divergência
+de datação do round 87 fica resolvida: anúncio a **08/12**,
+cobertura a **09/12** (latent.tokyo, 10/12/2026; CoinDesk,
+09/12/2026; Reuters via TBS/BusinessWorld, 09/12/2026).
+
+**O Pix e o pós-quântico, com o manual na mão.** O Manual
+de Segurança do Pix, **versão 6.00, de 8 de junho de
+2026**, exige conexões com troca de chaves por curvas
+elípticas e **assinaturas RSA** nas mensagens de pagamento
+— e **não menciona criptografia pós-quântica**. O Banco
+Central já estudou PQC no Pix em **2022**, numa pesquisa
+com a Brazil Quantum, a Microsoft e a Fenasbac. O ITI
+incluiu o ML-KEM e o ML-DSA nas regras da ICP-Brasil em
+janeiro de 2026 (Instrução ITI n.º 35/2026, já registada
+no §11.6.6). A proposta da **Abin** (novembro de 2026)
+para uma estratégia nacional prevê activos críticos
+protegidos até **2029** e a transição concluída até
+**2035** — é uma proposta, sem força de regra. A
+projecção da StickyBit escorrega: os dois primeiros marcos
+esperados para 2026 — nota técnica do BCB no 2.º–3.º
+trimestre e consulta pública no 4.º trimestre — **não
+foram localizados até 10/12**. O bitcoin caiu a 3/12: a
+**US$ 52.077** (Times Brasil) contra **US$ 50.861**
+(agron) — cifras divergentes conforme a fonte, não
+resolvidas. **Nenhuma exigência do BCB de migração
+pós-quântica para o Pix ou o SPB foi localizada até
+10/12/2026** — sétima verificação; o item em aberto do
+round 47 continua em aberto (meridiano.jor.br, 03/12/2026;
+Times Brasil, 03/12/2026; bitnoticias; stickybit.com.br).
+
+**HAWK — o número que faltava (fecha o item em aberto do
+round 87).** O ataque clássico encontrado por IA contra o
+HAWK-256 reduziu a recuperação de chave de cerca de
+**2^64 para 2^38** operações (quready.com, 09/12/2026).
+O detalhe entra também no §11.6.6.
+
+**Fecho dos itens de novembro verificados no round 97.**
+A **Operação Black Token** continua sem desdobramento
+público desde 01/12; o prejuízo continua em ~R$ 3 milhões
+e o Banco BV disse ao UOL que não identificou vazamento
+de dados nem perdas financeiras no episódio. Nota de
+nomenclatura: parte da cobertura chama a operação de
+"Kill Switch" (prensamercosur, 01/12); a Agência Brasil
+registou-a como **Black Token** — o nome oficial é Black
+Token. O **Banco do Brasil** continua sem divulgar o
+número de clientes afectados; o Privacy Unpacked continua
+a apresentar os 22,7 milhões como "Confirmed", com a
+entrada de 8 de dezembro atribuída ao Correio do Estado;
+a segunda alegação não verificada (~153.000) continua sem
+verificação. A **CVP** continua sem conclusão pública da
+perícia nem vector de entrada revelado; o comunicado da
+própria CVP continua sem informar o total de afectados (a
+base cadastral cobre os 7,6 milhões de clientes activos —
+já registado no §11.6.5). O **Tesouro Nacional** continua
+sem actualização sobre causa e origem após 13/11; a
+republicação de 10/12 (MundusNews, actualizada 01h57) é a
+peça da Agência Brasil de 13/11, não conteúdo novo. A
+**Pluxee** continua sem divulgar o número de titulares
+afectados, e a ligação Bélgica–Brasil continua sem
+confirmação; análise jurídica (blackfalcons): o prazo de
+comunicação à ANPD (Resolução CD/ANPD 15/2024, três dias
+úteis) vencia a **30/11** — a data do protocolo na ANPD
+continua por divulgar. O **iFood** continua sem divulgar
+o número de pessoas afectadas no incidente de 14/11 (base
+declarada de cerca de 65 milhões de clientes). **Nenhum
+incidente novo de chaves Pix em dezembro localizado até
+10/12** — o incidente mais recente do registo continua a
+ser o da Polícia Civil do Maranhão (23–30/04/2026),
+seguido da Credifit (26–28/04/2026). O **OpenSSH 10.7**
+continua sem lançamento (10.6p2, 05/11, continua a versão
+mais recente). A **Operação Chave Mestra** (05/11) e a
+operação da PF contra a Caixa de 04/11 continuam sem
+seguimento localizado. A **BMP** teve a liquidação
+extrajudicial de duas instituições do conglomerado
+decretada pelo BCB em 04/12 (UOL) — tema de falências
+(round 88), registado aqui apenas porque a BMP foi a maior
+vítima do ataque à C&M (§11.6.2; o desvio de R$ 541
+milhões já estava registado).
+
+**Leitura para o BankProof.** Dezembro soma agora **sete**
+operações da PF com dinheiro ou dados bancários em jogo —
+Black Token (01/12, ~R$ 3 milhões), Via Troiana (01/12,
+até R$ 15 milhões), Rastro (02/12, >R$ 1 milhão,
+ressarcido), Call Phishing (08/12, prejuízo por divulgar),
+Escudo Financeiro (08/12, R$ 40 mil), Alógrafo (08/12,
+precatórios) e Mandacaru 2.ª fase (09/12, >R$ 38 milhões
+movimentados) — e três delas o round 87 não tinha visto,
+embora as três já existissem na data do round; a contagem
+de dezembro é um teste de cobertura, não só de novidade.
+Três das sete usaram dados partilhados pelos próprios
+bancos — Tentáculos em Rastro e Call Phishing, BNFBE em
+Mandacaru — e a infra-estrutura de partilha de informações
+entre bancos e PF é agora o instrumento de investigação
+mais citado do mês. A Caixa é o banco nomeado em cinco
+das sete (na Black Token, só pela imprensa — a nota
+oficial da PF não nomeia bancos) — e a instabilidade e o
+alegado ataque de 09/12 mostram o outro lado: o mesmo
+banco que partilha dados para a investigação é o que
+suspende prazos judiciais por problemas na sua própria
+infra-estrutura. E a semana da NSA mostra o terceiro lado:
+o calendário criptográfico muda por decisão de política
+(Anthropic 08/12, NSA 02/12) antes de qualquer divulgação
+técnica — a prova de solvência tem de sobreviver a
+mudanças de *default* e de política, não só a quebras
+publicadas. O padrão do REF §2.5 — credencial válida,
+automação, conhecimento dos fluxos do SPB — continua a
+ser a rotina policial do mês, agora com a engenharia
+social por SMS/0800 (Call Phishing) e a alteração de
+dados cadastrais e biométricos de idosos (Via Troiana) ao
+lado do acesso a sistemas.
+
+### 11.6.13 11 de dezembro de 2026: a décima primeira volta — Mil Faces, a reversão do Mercado Bitcoin, a base legada da Estapar e a nota da Caixa
+
+**Operação Mil Faces, 10 de dezembro de 2026 (Bahia).** A
+Polícia Civil da Bahia deflagrou a megaoperação Mil Faces
+em Feira de Santana e Ribeira do Pombal contra uma
+organização criminosa que obtinha crédito por meio de
+**contas bancárias digitais fraudulentas**: **19 pessoas
+presas** (14 mandados de prisão preventiva e 5 prisões em
+flagrante), **71 mandados de busca e apreensão**,
+prejuízo estimado em **quase R$ 12 milhões** às
+instituições financeiras (a SSP-BA precisa: **mais de
+R$ 11,8 milhões**). As investigações começaram há um ano,
+depois de instituições financeiras identificarem **mais de
+uma conta com a mesma biometria facial** e denunciarem os
+casos. Foram identificadas **1.066 contas** criadas com
+apropriação de identidades de terceiros de vários estados,
+falsificação de documentos e utilização indevida de
+registros biométricos, utilizadas em **5.685
+transações**; os cartões de crédito fraudulentos eram
+cadastrados em instituições bancárias e os limites usados
+em estabelecimentos comerciais do próprio esquema, com
+vendas simuladas por máquinas de cartão — as faturas não
+eram pagas e o prejuízo ficava para as instituições
+(Polícia Civil da Bahia, ba.gov.br, 10/12/2026; SSP-BA,
+10/12/2026). É a primeira operação de dezembro registada
+nesta série que não é da Polícia Federal — o teste de
+cobertura do §11.6.12 alarga-se às polícias civis
+estaduais.
+
+**Mercado Bitcoin — a reversão de 10 de dezembro.** O
+ataque de **2 de novembro de 2026** às carteiras quentes
+(US$ 49,2 milhões pelos números da própria corretora de
+03/11: US$ 36,3 milhões ainda com o atacante e
+US$ 12,9 milhões bloqueados) também atingiu dados
+pessoais e financeiros de clientes, informou a corretora
+em comunicado aos clientes de **10 de dezembro** — 38 dias
+depois, e contra o que ela própria dissera no dia do
+ataque ("não houve vazamento de dados") e reafirmara em
+6 de novembro ao anunciar a reabertura gradual. A
+investigação identificou "posteriormente" o acesso a
+bases de dados durante o incidente; **a data dessa
+identificação não foi informada**; a conferência cliente
+a cliente terminou em **8 de dezembro**; o comunicado
+**não informa quantos clientes** tiveram dados atingidos,
+e diz não haver, até ao momento, indícios de publicação
+ou utilização indevida. Os campos citados incluem nome,
+CPF, e-mail, data de nascimento, nome da mãe, telefone,
+endereço, dados bancários e registos de operações
+(maquinaweb, 11/12/2026; WB3News, 10/12/2026). A
+corretora comunicou o incidente à ANPD e à Polícia
+Federal. A Resolução CD/ANPD n.º 15/2024 fixa três dias
+úteis para comunicar a autoridade e os titulares,
+contados do conhecimento de que o incidente afetou dados
+pessoais — sem a data desse conhecimento, o cumprimento
+do prazo não pode ser aferido publicamente. A Bitquery
+contabilizava, em 10/12, **36.042 endereços de depósito**
+de clientes esvaziados no Ethereum, cada um assinando a
+própria transferência (WB3News). Os saldos e investimentos
+seguem, segundo a corretora, íntegros e registados em
+nome de cada cliente, e a empresa comprometeu-se a cobrir
+as perdas com recursos próprios — registado como
+declaração da empresa, não como facto verificado de
+solvência.
+
+**Estapar — o incidente de dezembro que as voltas
+anteriores não viram.** Em comunicado ao mercado de
+**1 de dezembro de 2026**, a Estapar confirmou acesso não
+autorizado a parte da base de dados legada do antigo
+aplicativo **Vaga Inteligente**: número completo do
+cartão de pagamento, **código de segurança (CVV)**, data
+de validade, nome do titular e número do documento de
+identidade, com registos que remontam pelo menos a 2019.
+O ataque ocorreu em **4 de outubro de 2026**; a
+possibilidade de exposição de dados pessoais foi
+identificada em **26 de outubro**; a comunicação pública
+veio em 1 de dezembro — 58 dias depois do ataque e 36
+dias depois da identificação. A empresa diz não ter
+confirmado cópia ou transferência dos dados para fora dos
+seus sistemas nem evidências de divulgação pública,
+notificou a ANPD (**sem divulgar a data**), alertou os
+bancos emissores dos cartões válidos e avisou os clientes
+afetados individualmente por e-mail; **o número de
+clientes e cartões afetados não foi divulgado**
+(comunicado ao mercado via CVM, 01/12/2026, reportado por
+Tecnoblog/SempreUpdate; MobZNews, 02/12/2026; vnctec;
+gazetamercantil). Divergência por resolver: o vnctec data
+o encerramento do Vaga Inteligente em 31 de março de
+2023; a gazetamercantil fala em aplicativo desativado
+"desde 2024" / há mais de dois anos. Guardar CVV em
+repouso é vedado pelas regras do PCI DSS (análise
+maquinaweb, 06/12/2026). Para o BankProof, o caso é o
+espelho do §11.6.5: o dado de pagamento completo dormia
+num sistema desligado, fora do inventário — e a
+latência de comunicação (58 dias) repete o padrão do
+Mercado Bitcoin (38 dias) no mesmo mês.
+
+**Caixa — a nota de 9 de dezembro, com hora.** Em nota
+enviada à imprensa às **21h20 de 9 de dezembro**, a Caixa
+disse ter um sistema de defesa cibernética "robusto e
+moderno", que as ações desse sistema podem provocar
+"indisponibilidades temporárias em sistemas internos",
+que **"não foram identificados impactos financeiros para
+a CAIXA ou prejuízos aos recursos e investimentos dos
+clientes"** e que os serviços essenciais seguem
+disponíveis. A nota não nega nem confirma invasão, não
+diz quais sistemas ficaram fora do ar, por quanto tempo,
+nem se dados de clientes foram acessados neste episódio
+(Revista São Roque, 10/12/2026, que separa o confirmado
+do relato de bastidor; portaldemocrata, 11/12/2026). A
+mesma linha do tempo regista as falhas intermitentes do
+sistema das **Loterias desde 19 de novembro**, reconhecidas
+pela Caixa em ofício de 2 de dezembro à Febralot — o
+§11.6.4 já registava o episódio das Loterias; a data de
+início e o ofício são o detalhe novo. O plano da alegação
+(ataque há mais de um mês, licitações e Jurídico atingidos
+em 09/12, investigação sigilosa da PF) continua sem
+confirmação oficial da Caixa ou da PF.
+
+**Fecho dos itens verificados no round 107.** Nenhuma
+operação nova da PF contra fraude bancária localizada em
+10–11/12 além das já registadas; nenhum incidente novo
+de chaves Pix (DICT) em dezembro localizado — o mais
+recente do registo continua PC-MA (23–30/04/2026).
+**Nenhuma exigência do BCB de migração pós-quântica para
+o Pix ou o SPB localizada até 11/12/2026** — oitava
+verificação. O OpenSSH 10.7 continua sem lançamento
+(10.6p2, 05/11, continua a versão mais recente). Sem
+desdobramento público novo localizado para Black Token,
+Banco do Brasil (número), CVP (perícia), Tesouro (causa),
+Pluxee (número e ligação Bélgica–Brasil), iFood (número)
+e Chave Mestra.
+
+**Leitura para o BankProof.** Três padrões fecham a
+décima primeira volta. Primeiro, **a biometria reutilizada
+é o sinal, não a prova**: a Mil Faces nasceu de bancos
+detetarem a mesma face em várias contas — exatamente o
+tipo de evidência cruzada que um objeto de prova de
+passivos não vê, porque as 1.066 contas eram passivos
+"válidos" na contabilidade até a fraude ser detetada; a
+solvência formal e a identidade dos titulares são
+propriedades distintas. Segundo, **a latência de
+transparência é mensurável e longa**: 38 dias (Mercado
+Bitcoin, com reversão de uma negação inicial) e 58 dias
+(Estapar) entre o incidente e a confirmação pública de
+que dados pessoais foram atingidos — um dashboard de
+solvência que dependa de auto-declaração do operador
+herda essa latência; a ancoragem diária (docs/06 §5)
+existe precisamente para que o silêncio também seja um
+dado datado. Terceiro, **o sistema desligado continua a
+ser superfície de ataque**: base legada com PAN+CVV
+(Estapar), bases de cadastro acessadas ao lado das
+carteiras quentes (Mercado Bitcoin), sistemas internos
+desativados por contenção (Caixa) — o inventário de
+sistemas do objeto de prova tem de incluir o que já não
+opera, ou a prova certifica o perímetro errado.
+
+### 11.6.14 11 de dezembro de 2026: a décima segunda volta — os R$ 140 milhões da Caixa, o Detran RJ e a reabertura antecipada do Mercado Bitcoin
+
+**Caixa: R$ 140 milhões de uma conta interna via Pix —
+alegação da imprensa, negação qualificada do banco
+(11/12/2026).** A Coluna Esplanada (Leandro Mazzini)
+publicou na sexta-feira 11/12 que criminosos acederam aos
+sistemas da Caixa Econômica Federal e movimentaram cerca
+de **R$ 140 milhões de uma conta interna de um
+departamento** (não nomeado) por transferências Pix; a
+Tribuna de Minas reproduziu às 09h18 de Brasília. O UOL
+(11/12, lido directamente) diz ter confirmado o caso e
+acrescenta dois dados próprios: a Caixa **recuperou cerca
+de 90% do valor desviado** e **não houve vazamento de
+dados** neste episódio. Em nota ao UOL, a Caixa afirmou
+que **"não há registro recente de perda financeira ou
+vazamento de dados de clientes"**, que ao identificar
+fraudes acciona outras instituições para tentar recuperar
+valores e que coopera com a Polícia Federal. Os dois
+planos não se anulam nem se confirmam mutuamente: se ~90%
+foi recuperado, restaria uma fracção não recuperada que
+nenhuma fonte quantifica; se não há "registro recente de
+perda", o desvio ou foi integralmente revertido, ou não é
+"recente", ou não é registado como perda — nenhuma fonte
+resolve. O BRA1 (11/12, via busca) acrescenta, de fontes
+ligadas ao banco: suspeita de participação de pessoas de
+dentro, com conhecimento dos sistemas; checagem de uma
+semana, 24h/dia, com CrowdStrike, libertando sistemas à
+medida que são examinados (com dificuldades temporárias
+nos aplicativos); e suspensão das actividades online de
+licitações e jurídico na quinta-feira 10/12, com regresso
+previsto para sexta-feira 11/12 — data que diverge da
+TV Sim Brasil (10/12 23h26, via busca: desligamento na
+quarta-feira 9/12 após o ataque atingir licitações e
+jurídico; criminosos a usar dados vazados para se passar
+por gerentes no WhatsApp e cobrar boletos falsos,
+consequência que a matéria liga ao vazamento de novembro
+de 7,6 milhões de clientes). A LatamByte (11/12, via
+busca) regista o estado de confirmação ao meio-dia de
+sexta-feira: **nem a Caixa, nem o Banco Central, nem a PF
+tinham confirmado o desvio, e o BCB não publicou nenhum
+comunicado sobre o caso durante toda a semana**. Este
+episódio é distinto, nas fontes, do vazamento da Caixa
+Vida e Previdência (7,6 milhões, novembro) e da Operação
+Black Token/Kill Switch (01/12); nenhuma fonte os liga, e
+nenhuma afirmação de solvência é feita — a Caixa aparece
+como vítima alegada e como autora da nota de negação
+qualificada.
+
+**Detran RJ: acesso não autorizado à base de
+Identificação Civil (comunicado oficial, 11/12/2026).**
+O Departamento de Trânsito do Estado do Rio de Janeiro
+publicou às 14h46 UTC de 11/12 (lido directamente) que
+identificou acesso não autorizado a parte dos seus
+sistemas, com registos do **banco de dados de
+Identificação Civil** acedidos e dados pessoais de
+utilizadores envolvidos; accionou plano de resposta e
+contenção, formalizou comunicação à **ANPD** e accionou a
+Polícia Civil do RJ (DRCI); detalhes técnicos retidos por
+sigilo investigativo. O comunicado não dá data do
+incidente, número de registos, campos acedidos nem vector
+de entrada. Não é um banco — entra nesta secção como
+infra-estrutura de identidade: é a base que sustenta o
+documento que os bancos usam para abrir contas, e a sua
+exposição alimenta exactamente a fraude de contas falsas
+da Mil Faces (§11.6.13).
+
+**Mercado Bitcoin: depósitos reabertos um dia antes do
+previsto (10–11/12/2026).** A ronda 107 registou depósitos
+em cripto reabertos em 11/12; a empresa anunciou no X em
+11/12 que a reabertura ocorreu às **17h locais de 10/12**,
+um dia antes do planeado, com reprocessamento dos envios
+feitos durante a pausa e exigência de declaração de origem
+antes de o saldo ficar disponível; **saques externos
+continuam previstos para 17/12** (OnchainBeat, actualização
+15h51 UTC de 11/12, via busca). Se 17/12 se mantiver, os
+saques terão estado fechados 45 dias desde 02/11. O número
+de clientes atingidos pela exposição de dados confirmada
+em 10/12 continua por divulgar.
+
+**Verificado sem mudança (não é facto novo):** nenhuma
+operação nova da PF contra fraude bancária localizada em
+11/12 além das já registadas (a Operação Segundo Ato,
+10/12, >R$ 109 milhões bloqueados, é lavagem de desvios da
+saúde com contas digitais e fintechs — adjacente, não
+ataque a banco); nenhum incidente novo de chaves Pix
+(DICT) em dezembro localizado — o caso Tesouro (30 mil
+cadastros, ~4 mil chaves Pix, detectado 04/11, divulgado
+12/11) é de novembro e já está nos docs; OpenSSH 10.7
+continua sem lançamento (10.6p2, 05/11, continua a versão
+mais recente nas notas de lançamento).
+
+**Leitura para o BankProof.** O caso Caixa é o primeiro
+nesta série em que o alegado desvio sai de uma **conta
+interna do próprio banco** pelo trilho Pix: numa prova de
+passivos, esse movimento não toca em nenhum cliente — toca
+nos activos e no resultado — e só aparece se o objecto de
+prova incluir contas internas e tesouraria no perímetro,
+não apenas passivos de clientes. A recuperação de ~90%
+alegada pelo UOL mostra o outro lado: o MED e o bloqueio
+cautelar funcionam como mecanismo de reversão mesmo para
+o banco vítima, mas a fracção não recuperada é
+precisamente o número que nenhuma das partes publica. E a
+sequência alegação (coluna, manhã de 11/12) → confirmação
+jornalística com recuperação (UOL, tarde de 11/12) →
+negação qualificada sem número (nota da Caixa) é a versão
+em horas da latência de transparência medida em dias na
+ronda 107: sem ancoragem diária independente, o público
+fica com três planos incompatíveis e nenhum registo
+datado que os ordene.
+
+### 11.6.15 12 de dezembro de 2026: a décima terceira volta — o ataque à Caixa dura há mais de um mês, e o manual do Pix já é v6.01
+
+**Caixa: duração e detecção tardia (NC News, 11/12/2026
+22h02 -03, lido directamente).** Depois do fecho da ronda
+117, a NC News acrescentou três dados novos ao caso dos
+~R$ 140 milhões (§11.6.14), atribuídos a fontes ligadas à
+instituição e às apurações: **(i)** a ofensiva decorre
+**há mais de um mês**, com **transferências Pix sucessivas
+a partir de uma única conta interna** que só foram
+identificadas quando o montante já alcançava "a casa das
+centenas de milhões de reais" — ou seja, não um saque
+único, mas uma drenagem prolongada abaixo do limiar de
+detecção; **(ii)** a suspeita de participação interna
+alarga-se a **funcionários ou ex-funcionários** com acesso
+privilegiado, e a PF tenta identificar contas de destino e
+eventuais laranjas; **(iii)** no início de dezembro a PF
+realizou **pelo menos uma operação relacionada** com a
+ofensiva, no âmbito de investigação sigilosa aberta
+especificamente para o ataque — a TV Sim Brasil (10/12
+23h26, via busca) regista o mesmo enquadramento ("mais de
+um mês", operação no início de dezembro). A NC News liga
+ainda os golpes de WhatsApp/boletos falsos a "dados obtidos
+na invasão", enquanto o UOL (11/12, §11.6.14) afirmou não
+ter havido vazamento neste episódio e a TV Sim os liga ao
+vazamento de novembro (7,6 milhões) — três atribuições
+incompatíveis, nenhuma resolvida. O Seu Crédito Digital
+(actualizado na noite de 11/12, lido directamente) regista
+que **não há confirmação pública sobre a recuperação dos
+valores** — o que não contradiz logicamente os ~90% do
+UOL (apuração jornalística ≠ confirmação pública), mas
+deixa a recuperação sem fonte oficial. Nenhuma fonte nova
+quantifica a fracção não recuperada, nomeia o departamento
+ou data o início; nenhuma confirmação nova da Caixa, do
+BCB ou da PF foi localizada até ~02h36 de 12/12.
+
+**Correcção: o manual de segurança do Pix já é v6.01
+(9/11/2026), não v6.00.** As rondas anteriores citavam o
+Manual de Segurança do SFN, Vol. II (Pix) v6.00, de
+8/06/2026 (Comunicado BCB n.º 45.351; Informe SPI
+007/2026, lido via busca). A O3 Security — página de
+conformidade PQC do Brasil, revista por Rohit Kumar contra
+17 documentos primários, última revisão 8/12/2026, lida
+directamente — regista uma **v6.01 de 9/11/2026** que
+continua a especificar criptografia clássica: TLS 1.2+ com
+autenticação mútua, troca de chaves ECDHE-RSA e assinaturas
+RSA-SHA256, sem algoritmos pós-quânticos. A conclusão das
+rondas anteriores mantém-se (nenhum requisito PQC do BCB
+para Pix/SPB localizado — nona verificação), mas a versão
+citada estava desactualizada há um mês. A mesma fonte traz
+uma medição nova para esta série: no scan de dezembro de
+2026 da O3, **75,3% dos sites bancários que responderam
+(70 de 93; 14 de 107 inalcançáveis) aceitavam troca de
+chaves pós-quântica** (híbrido tipo X25519MLKEM768 quando
+oferecido), contra 35,3% dos sites governamentais e 81,7%
+das instituições de pagamento/e-money (103 de 126) — um
+site por organização, face pública, não sistemas centrais.
+E confirma o quadro ICP-Brasil já registado (§11.6.6 e
+seguintes) com a letra do instrumento: a Instrução
+Normativa ITI 35/2026 (30/01/2026, publicada 03/02/2026)
+**permite** ML-DSA/ML-KEM sem obrigar nem datar a retirada
+de RSA/curvas; o grupo de trabalho PQC da ICP-Brasil,
+prorrogado pela Portaria ITI 81/2026 (90 dias desde
+07/10/2026), termina, pela contagem da O3, no início de
+janeiro de 2027.
+
+**Verificado sem mudança (não é facto novo):** Detran RJ —
+nenhum desdobramento novo localizado além do comunicado
+oficial de 11/12 (§11.6.14); Mercado Bitcoin — saques
+externos continuam previstos para 17/12, sem contagem de
+clientes atingidos divulgada; OpenSSH 10.7 continua sem
+lançamento (10.6p2, 05/11, segue a versão mais recente);
+nenhuma operação nova da PF contra fraude bancária nem
+incidente novo de chaves Pix (DICT) em dezembro localizados
+nesta volta além dos já registados.
+
+**Leitura para o BankProof.** A duração muda a lição do
+caso Caixa: se ~R$ 140 milhões saíram em transferências
+sucessivas ao longo de mais de um mês sem disparar
+detecção, o problema não é só o perímetro (contas internas
+dentro do objecto de prova, §11.6.14) — é a **cadência**:
+uma prova diária de saldos internos teria de mostrar a
+drenagem como variação anómala muito antes das centenas de
+milhões, desde que a conta estivesse no perímetro e a
+série fosse ancorada dia a dia. É o argumento operacional
+mais forte até aqui nesta série para ancoragem diária em
+vez de divulgação periódica: o ataque explorou exactamente
+o intervalo entre verificações. Do lado PQC, o quadro é o
+inverso do operacional: a face pública dos bancos já
+negocia PQ em três quartos dos sites medidos, mas o trilho
+Pix — onde as assinaturas têm de valer por anos — foi
+revisto em novembro de 2026 e continua clássico por norma.
+
+### 11.6.16 12 de dezembro de 2026: a décima quarta volta — Caixa nem confirma nem nega ao TecMundo, o Detran RJ suspende atendimento em Macaé, e o conteúdo da v6.01 do Pix
+
+**Caixa: terceira postura pública e varredura por
+setores (Investidor10, 12/12/2026 03h11 -03, lido
+directamente).** Depois do fecho da ronda 127 (~02h50),
+o Investidor10 acrescentou dois dados ao caso dos
+~R$ 140 milhões (§§11.6.14–11.6.15): **(i)** ao
+TecMundo, a Caixa **não confirmou nem negou** o ataque,
+dizendo apenas que informações desse tipo são sigilosas
+e repassadas exclusivamente à PF e aos demais órgãos
+competentes — postura distinta da nota ao UOL (sem
+registo recente de perda/vazamento de clientes) e sem
+resposta ainda ao próprio Investidor10; **(ii)** segundo
+a Coluna Esplanada citada, a área de TI faz uma
+**varredura nos sistemas e libera os programas de cada
+setor aos poucos**, em meio a relatos de clientes, nas
+últimas semanas, de bloqueio de acesso a saldo e
+investimentos no aplicativo. A recuperação de ~90%
+continua apenas apuração do UOL, sem confirmação
+pública/oficial; nenhuma fonte nova de 12/12 (Café com
+Bytes 09h02 -03 e iPiauí/Meio Norte 10h33 -03, via
+busca) quantifica a fracção não recuperada, nomeia o
+departamento ou data o início.
+
+**Detran RJ: impacto operacional datado (Prefeitura de
+Macaé, aviso para sábado 12/12/2026, lido
+directamente).** Um dia depois do comunicado oficial do
+incidente na base de Identificação Civil (§11.6.14), a
+Prefeitura de Macaé suspendeu o atendimento de
+solicitação da nova Carteira de Identidade Nacional
+(CIN) previsto para sábado 12/12 na Casa do Servidor,
+**devido a problemas técnicos no site do Detran-RJ**. O
+aviso municipal não atribui os problemas técnicos ao
+incidente de segurança nem informa prazo de
+normalização — regista-se como impacto operacional
+contemporâneo, não como prova de causa. Continuam sem
+divulgação: data do incidente, número de registos,
+campos atingidos e vector.
+
+**Pix v6.01: conteúdo localizado (Crypto ID,
+16/11/2026, lido directamente) — fecha parcialmente o
+item aberto da ronda 127.** A fonte independente
+descreve o que a revisão de novembro mudou na prática:
+o módulo SPI do SPB-Web v4.0 entrou em produção em
+**16/11/2026** (testes desde 09/11; Informe SPI
+019/2026) e passou a ser o **canal exclusivo** de
+desativação de certificados dos participantes diretos,
+substituindo o BcCorreio, com **dois operadores**
+(proposta + perfil Confirmação com justificativa) e
+**apenas uma proposta pendente por instituição**;
+certificados por finalidade desde junho de 2026
+(CERTPIC autentica a conexão TLS mútua; CERTPIA
+verifica assinatura de mensagens; certificado próprio
+para assinatura JWS do QR Code dinâmico); desativação
+≠ revogação (a revogação é da autoridade certificadora;
+o BC verifica revogações de forma assíncrona/frequente
+na RSFN e, ao detectar certificado revogado, deixa de
+aceitar transações de/para a instituição — e a **v6.01
+dispensa a comunicação BC–instituições** nessa
+detecção); **desativação automática 24h antes da
+expiração** e até **sete dias** para o BC ativar novo
+certificado recebido via STA (PEM só do certificado
+final). Leitura para o BankProof: a contenção de chave
+comprometida no trilho Pix tem agora um gargalo
+procedimental explícito (segundo operador + fila de uma
+proposta + confirmação do status "Desativado") — o
+equivalente, no desenho da prova, é exigir que rotação/
+revogação da chave de assinatura da prova tenha caminho
+de emergência de um só passo auditado, sem fila única.
+O texto primário da v6.01 no site do BCB continua por
+ler directamente; nenhum requisito PQC novo foi
+localizado nesta volta.
+
+**Verificado sem mudança (não é facto novo):** Mercado
+Bitcoin — saques externos continuam previstos para
+17/12, sem contagem de clientes atingidos divulgada;
+OpenSSH 10.7 continua sem lançamento (10.6p2, 05/11);
+nenhuma operação nova da PF contra fraude bancária nem
+incidente novo de chaves Pix (DICT) localizados em
+12/12 além dos já registados.
+
+### 11.6.17 12 de dezembro de 2026: a décima quinta volta — alegação nova de vazamento do Denatran, sem confirmação oficial, no padrão de reciclagem de bases antigas
+
+**Alegação datada, não verificada (Kalir Pulse, detectado
+12/12/2026 23h48 UTC = 20h48 -03, lido directamente).**
+Um conjunto de dados atribuído ao Denatran (órgão nacional
+de trânsito) estaria a ser partilhado no darkforums.ru;
+a própria fonte regista que a publicação está atrás de
+login, pelo que **âmbito e data estão por confirmar**, sem
+contagem de registos, campos ou amostra verificável.
+Nenhum comunicado oficial da Senatran/Denatran sobre este
+item foi localizado nesta volta (busca 12/12/2026) — o que
+não prova ausência, apenas que, ao fecho da ronda, a
+alegação vive só no circuito de monitorização de fóruns.
+Não confundir com o incidente **oficial** do Detran RJ
+(11/12, Identificação Civil, ANPD/DRCI accionados,
+§§11.6.14–11.6.16): um é estadual e confirmado pelo
+próprio órgão; o outro é nacional e, por ora, só alegado.
+
+**O padrão que enquadra a alegação (fontes novas nos
+docs).** Não é a primeira oferta do género neste ciclo:
+(i) Kalir Pulse, 24/11/2026 02h05 UTC, lido directamente —
+fio no bf.st anunciando vazamento de **100 milhões** de
+registos dos Detrans estaduais, amostra por confirmar
+(login); (ii) GrayscaleInsight, publicado 02/12/2026
+12h17 UTC, lido directamente — venda alegada de bases de
+Detran Nacional/DATASUS/DENATRAN com **~104 milhões** de
+registos Detran, dados governamentais adicionais e código
+de painel interno de consulta (fio "900GB Brazilian Data
+Bundle", bf.st). O número ~104 milhões tem história:
+análise da Brinztech (Julho de 2026, via busca) classifica
+alegações anteriores desse exacto quantitativo como
+**não verificadas / provavelmente fraudulentas**, associando
+104 milhões de registos de veículos às exposições de 2021
+(223 milhões de brasileiros) e ao padrão de **reciclar e
+re-anunciar bases antigas como novas**. Regista-se a
+análise como contestação de padrão, não como prova sobre
+o item de 12/12 — que pode ser reciclagem, base distinta
+ou fraude de vendedor; sem amostra nem confirmação
+oficial, nenhuma das três se pode afirmar.
+
+**Leitura para o BankProof.** Para a prova, a distinção
+importa menos do que o denominador comum: dados cadastrais
+de identidade (condutor, veículo, habilitação) circulam —
+confirmados num caso estadual, alegados em escala nacional
+— e são matéria-prima de fraude de identidade, contas
+sintéticas e phishing dirigido, exactamente o insumo das
+fraudes Pix/contas laranja registadas em §11.6. Logo, a
+prova de passivos não pode tratar conhecimento cadastral
+(nome, CPF, documento, veículo) como segredo autenticador
+do cliente que verifica a sua folha na árvore: a
+verificação tem de assentar em credencial que o vazamento
+cadastral não entrega. E o painel deve distinguir, como
+aqui, **incidente confirmado pelo órgão** de **alegação de
+fórum sem confirmação** — publicar os dois com o mesmo
+peso seria o erro simétrico ao silêncio da Caixa
+(§11.6.16).
+
+**Verificado sem mudança (não é facto novo):** Caixa —
+nenhuma fonte posterior à ronda 137 localizada nesta volta
+quantifica a fracção não recuperada nem confirma
+oficialmente os ~R$ 140 milhões / ~90% recuperados
+(sínteses de 12/12 repetem Coluna Esplanada/UOL);
+Mercado Bitcoin — saques externos continuam previstos
+para 17/12; OpenSSH 10.7 continua sem lançamento (10.6p2,
+05/11); nenhuma operação nova da PF contra fraude bancária
+nem incidente novo de chaves Pix (DICT) localizados em
+12/12 além dos já registados.
+
+### 11.6.18 13 de dezembro de 2026: a décima sexta volta — a alegação Denatran ganha contagem e campos alegados (5.340 registos), continua sem confirmação oficial
+
+**Publicação nova, alegação continua não verificada
+(Undercode News, 13/12/2026; post 02h21 UTC = 23h21 -03
+de 12/12, lido directamente; artigo lido directamente).**
+Depois do fecho da ronda 147, o Undercode News —
+citando "Dark Web Intelligence" — quantificou pela
+primeira vez nos docs a alegação registada em §11.6.17:
+um actor teria anunciado em fórum underground, em
+13/12/2026 segundo o artigo, um conjunto alegadamente
+do Denatran com **5.340 registos**, contendo alegadamente
+nome completo, CPF, informação de perfil, campos de
+organização e estado de conta; o actor alega extracção
+manual e arquivo completo partilhado. A própria fonte
+regista os limites: conta nova e de baixa reputação,
+sem verificação independente nem confirmação oficial,
+sem vulnerabilidade, credenciais, base exposta,
+aplicação afectada, técnica de acesso inicial ou data
+de intrusão identificados — e conclui que não está
+estabelecido que o Denatran tenha sofrido ataque ou
+comprometimento. Regista-se ainda a discrepância de
+cronologia sem a resolver: Kalir Pulse detectou a
+partilha em 12/12 23h48 UTC (§11.6.17); o Undercode
+data o anúncio em 13/12 — pode ser o mesmo item lido
+em fusos/registos diferentes ou um segundo anúncio;
+nenhuma fonte lida nesta volta o esclarece. Nenhum
+comunicado oficial da Senatran/Denatran sobre o item
+foi localizado nesta volta (busca 13/12/2026) — ausência
+de comunicado localizado não é prova de ausência.
+
+**O que a contagem muda — e o que não muda.** Se os
+campos alegados (perfil/organização/estado) forem
+reais, o conjunto parece tabela administrativa de
+contas/utilizadores, não o registo nacional de
+condutores/veículos — hipótese do próprio Undercode,
+registada como hipótese, não como identificação. A
+escala alegada (5.340) é ordens de grandeza abaixo das
+ofertas de 100–104 milhões de Nov/Dez (§11.6.17), o que
+enfraquece a leitura de "mesma base reciclada" sem a
+excluir: reciclagem de subconjunto, base distinta,
+extração manual de painel ou fraude de vendedor
+continuam todas em aberto. Para o BankProof, a lição
+de §11.6.17 sai reforçada e mais fina: nome+CPF
+alegadamente em circulação — mesmo em milhares, não
+milhões — bastam para phishing dirigido e fraude de
+identidade contra clientes bancários; logo, conhecimento
+cadastral não pode ser segredo autenticador na
+verificação da folha na prova de passivos, e o painel
+deve graduar alegação de fórum quantificada mas não
+verificada abaixo de incidente confirmado pelo órgão
+(Detran RJ, 11/12) e acima de alegação sem âmbito —
+três estados, não dois.
+
+**Verificado sem mudança (não é facto novo):** Caixa —
+nenhuma fonte posterior à ronda 147 localizada nesta
+volta confirma oficialmente os ~R$ 140 milhões / ~90%
+recuperados nem quantifica a fracção não recuperada
+(sínteses de 12/12 repetem Coluna Esplanada/UOL);
+Detran RJ — comunicado oficial continua o de 11/12,
+sem actualização localizada; Mercado Bitcoin — saques
+externos continuam previstos para 17/12; OpenSSH 10.7
+continua sem lançamento (10.6p2, 05/11); nenhuma
+operação nova da PF contra fraude bancária posterior
+à ronda 147 localizada (última localizada: Mandacaru
+2ª fase, 09/12).
+
+### 11.6.19 13 de dezembro de 2026: a décima sétima volta — combolists de credenciais bancárias e de stealer em circulação (11–12/12), sem vínculo brasileiro estabelecido
+
+**Itens novos nos docs, genéricos/globais — registados
+como tal, sem os nacionalizar.** (i) Kalir Pulse,
+"Combolist masiva de 30 millones de líneas
+URL:Login:Pass publicada" (item de 11/12/2026 11h33
+UTC, lido directamente 13/12/2026): um fio em Cayenne,
+publicado cerca de quatro dias antes da detecção,
+partilha uma combolist de stealer logs no formato
+URL:Login:Pass com **30,4 milhões de linhas**; a fonte
+sublinha que é genérica, não ligada a uma organização
+específica, valiosa para credential stuffing contra
+muitos serviços, e que os defensores devem assumir que
+pode incluir credenciais corporativas. (ii) Via busca
+13/12/2026 (item relacionado do Kalir Pulse, não lido
+directamente nesta volta): uma combolist financeira/
+bancária de **410.100 linhas** teria sido publicada em
+xReactor.org em 12/12/2026 pelo utilizador ScrSup,
+com pares de credenciais dirigidos a contas
+financeiras, úteis para tomada de contas e credential
+stuffing, sem vínculo a uma organização concreta.
+Nenhuma das duas fontes estabelece presença de
+credenciais de bancos ou clientes brasileiros, taxa de
+acerto, frescura real dos pares ou origem (stealer
+recente vs. reciclagem de listas antigas) — tudo isso
+fica por verificar, e os números são os alegados/
+indexados, não contagens auditadas.
+
+**O que isto muda para o BankProof — e o que não
+muda.** Não é um incidente brasileiro novo nem prova
+sobre nenhum banco nomeado; é evidência datada da
+escala e da cadência do mercado de credenciais que
+alimenta tomada de contas bancárias. Somada a §11.6.18
+(nome+CPF alegadamente em circulação), fecha o par:
+dado cadastral e senha reutilizada são ambos material
+em circulação industrial, logo nenhum dos dois pode
+ser segredo autenticador na verificação da folha na
+prova de passivos — a verificação pelo cliente tem de
+assentar em algo que o cliente possui e que não
+circula em listas (chave/dispositivo), com o painel a
+distinguir credencial em lista genérica (ameaça de
+fundo, sem atribuição) de incidente confirmado numa
+instituição. Para o desenho operacional, a assunção
+do Kalir — tratar como se credenciais corporativas
+estivessem incluídas — é a postura correcta também
+para as chaves de assinatura do objecto de prova:
+rotação e revogação não podem depender de a lista ser
+"de outro banco".
+
+**Verificado sem mudança (não é facto novo):** Caixa —
+nenhuma fonte posterior à ronda 157 localizada nesta
+volta confirma oficialmente os ~R$ 140 milhões / ~90%
+recuperados nem quantifica a fracção não recuperada
+(sínteses de 12/12 repetem Coluna Esplanada/UOL);
+Denatran — nenhum comunicado oficial da Senatran/
+Denatran localizado, alegação de 5.340 registos
+continua não verificada; Detran RJ — comunicado
+oficial continua o de 11/12; Mercado Bitcoin — saques
+externos continuam previstos para 17/12; OpenSSH 10.7
+continua sem lançamento (10.6p2, 05/11); nenhuma
+operação nova da PF contra fraude bancária posterior à
+ronda 157 localizada (última localizada: Mandacaru
+2ª fase, 09/12).
+
+### 11.6.20 13 de dezembro de 2026: a décima oitava volta — leitura directa do combolist de 410 mil, listagem brasileira possivelmente reciclada e instabilidade Pix datada
+
+**O item aberto da ronda 167 fecha em parte, por leitura
+directa.** Kalir Pulse, "410K private finance and banking
+credential combolist for sale" (item de 13/12/2026,
+06h48 UTC, lido directamente 13/12/2026,
+pulse.kalir.io/en/brief/combolist-financiero-y-bancario-de-410-ded13cf1):
+combolist de **cerca de 410.000** credenciais financeiras/
+bancárias publicada em xReactor.org em 12/12/2026,
+severidade "high", prioridade 58, "reposts collapsed 2",
+sem vínculo a uma organização nomeada — o que, nas
+palavras da fonte, limita a atribuição, não o risco para
+instituições financeiras. A leitura directa confirma o
+que a ronda 167 tinha só via busca (410.100 linhas,
+utilizador ScrSup) e acrescenta data/hora de detecção e
+o colapso de republicações; continua sem estabelecer
+presença brasileira, taxa de acerto, frescura ou origem.
+Nos itens relacionados da mesma página, uma base
+**DATASUS/DETRAN de 2019** é anunciada para download —
+dado antigo, provavelmente já em circulação, classificado
+pela própria fonte como não sendo alerta fresco: o padrão
+de reciclagem já registado em §11.6.17–§11.6.18 repete-se
+no mesmo lote de detecção.
+
+**Listagem brasileira nova nos docs, possivelmente
+reciclada.** Via busca 13/12/2026 (item relacionado do
+Kalir Pulse, detectado 13/12/2026 06h48 UTC, não lido
+directamente): base de dados do domínio brasileiro
+vitlog.com.br oferecida em darkforums.ru, escala não
+declarada, impacto moderado pendente de verificação.
+Fontes independentes localizadas na mesma volta mostram
+um vazamento anterior da mesma empresa (logística
+rodoviária, não banco): Synscan regista "Vitlog Data
+Breach (2023)", 10.867 registos, alegadamente do portal
+de candidaturas, com nome, e-mail, telefone, endereço,
+RG, CPF e CNH, sem senhas; Brinztech (alerta publicado
+03/01/2026) descreve alegação semelhante (dados de RH/
+candidaturas, CPF/RG, links para PDFs) sem garantir a
+validade. Se a listagem de 13/12 é o material de 2023
+reciclado ou uma extracção nova está por verificar — e é
+exactamente a distinção que o painel tem de fazer antes
+de tratar qualquer listagem como incidente: **data de
+detecção não é data de extracção**, e um CPF/RG de 2023
+continua a alimentar fraude de identidade em 2026 mesmo
+sem nenhuma invasão nova.
+
+**Instabilidade Pix datada, sem alegação de ataque.**
+StatusStack/D24 (lido directamente 13/12/2026) regista
+incidente de 13/12/2026 no Banco Inter: queda das taxas
+de conversão de pagamentos Pix atribuída a erro na
+aplicação de home banking da instituição, com os serviços
+D24 declarados funcionais, monitorização e resolução no
+mesmo dia (horários da página sem fuso declarado:
+identificado 15h10, resolvido 15h30); a busca localizou
+um segundo registo D24 do mesmo dia (00h31–01h12, idem
+sem fuso). Nenhuma fonte localizada alega ataque
+cibernético neste episódio — é disponibilidade, não
+comprometimento. Para o BankProof é o caso de controlo
+do terceiro estado do painel (§11.7): uma instituição
+pode degradar o Pix por erro próprio, sem ataque e sem
+insolvência, e o registo público tem de distinguir as
+três causas com evidência, não com ausência de prova.
+
+**Verificado sem mudança (não é facto novo):** Caixa —
+nenhuma confirmação oficial posterior à ronda 167 dos
+~R$ 140 milhões / ~90% recuperados (sínteses de 12–13/12
+repetem Coluna Esplanada/UOL); nenhuma operação nova da
+PF contra fraude bancária posterior a Mandacaru 2ª fase
+(09/12) localizada.
+
+### 11.6.21 13 de dezembro de 2026: a décima nona volta — CVE do Vite explorada, deriva de atribuição na Caixa
+
+**Vulnerabilidade de cadeia de fornecimento nova nos docs,
+já explorada.** Lakshmanan (2026), *The Hacker News*,
+11/12/2026, lido directamente 13/12/2026
+(thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html),
+relatando Palo Alto Networks Unit 42 (Prabhu et al., 2026):
+a **CVE-2026-140097** (CVSS 9,1) no Vite — ferramenta de
+build e servidor de desenvolvimento front-end — é uma falha
+de escape impróprio que permite leitura arbitrária de
+ficheiros e execução remota de código por um pedido HTTP ao
+dev server, quando este é explicitamente exposto à rede
+(`--host` ou `server.host`). Correcções publicadas no mês
+anterior: vite 8.3.7, 8.2.5, 8.1.7, 7.3.8 e 6.4.6;
+vite-plus 1.5.1. A cadeia observada usa injecção em módulos
+virtuais para instalar um loader Rust que esconde shellcode
+em tabelas falsas de química de baterias, executando em
+memória o implante Havoc Demon, com C2 disfarçado de tráfego
+da API do Kubernetes (beacon de 30 s na porta 443), DLL
+posterior via process hollowing e utilitários de escalada
+GodPotato na mesma infra-estrutura; sem atribuição a grupo
+conhecido. Em 11/12/2026 a CISA acrescentou a CVE ao
+catálogo Known Exploited Vulnerabilities, com prazo de
+correcção para agências federais civis até 14/12/2026; a
+CISA descreve-a como permitindo a um atacante remoto não
+autenticado injectar código por identificadores de módulo
+forjados. Segundo Patrick Garrity (VulnCheck), citado na
+mesma peça, a exploração começou em 01/12/2026, menos de
+24 horas após a emissão da CVE, primeiro contra variáveis
+de ambiente e credenciais de IA/infra-estrutura (chaves
+OpenAI/Anthropic/Gemini, ficheiros de credenciais Claude/
+Codex, AWS, GCP, Kubernetes, tokens GitHub), com backdoor
+completo em 02/12 e varredura em massa a partir de 05/12,
+de mais de 700 IPs de origem, sobretudo cloud/VPS. Para o
+BankProof: o alvo não é o banco, é a estação e o pipeline
+de quem constrói software financeiro — um dev server
+exposto com segredos no ambiente é uma porta para chaves
+de assinatura e tokens de CI, exactamente o material que
+assina objectos de prova. A especificação deve exigir que
+chaves de assinatura nunca vivam em ambientes de
+desenvolvimento e que o dashboard registe a proveniência
+do build, não só a assinatura final. Nenhuma fonte
+localizada liga esta CVE a uma instituição brasileira.
+
+**Deriva de atribuição no caso Caixa.** Duas sínteses de
+13/12/2026, lidas directamente, atribuem à própria Caixa
+o que o UOL apresentara como apuração sua: TudoCelular
+(13/12/2026 09h04, tudocelular.com/seguranca/noticias/
+n269440/caixa-ataque-hacker-desvio-140-milhoes-pix.html) —
+"a instituição diz ter recuperado aproximadamente 90% do
+montante", cerca de R$ 14 milhões por voltar — e MobileBit
+(13/12/2026 18h58 -03, mobilebit.com.br/noticias/2026/12/13/
+caixa-economica-ataque-hacker-pix/) — "a Caixa afirma ter
+recuperado aproximadamente 90%", ligando a devolução ao
+protocolo interno de avisar de imediato as demais
+instituições. Ambas repetem Coluna Esplanada para o desvio
+(~R$ 140 milhões de conta interna via Pix) e a negação de
+vazamento/prejuízo a correntistas, sem apresentar nota
+oficial nova. O registo nos docs (§11.6.14–§11.6.20) é:
+~90% é apuração do UOL (11/12); a nota da Caixa ao UOL diz
+não haver registo recente de perda financeira ou vazamento
+de dados de clientes; ao TecMundo, nem confirmou nem negou.
+A passagem de "apurou a reportagem" para "o banco diz" em
+48 horas, sem fonte primária nova, é deriva de atribuição
+— e é por isso que o painel precisa de guardar quem afirmou
+cada número, com data, e não só o número. Continua sem
+confirmação oficial do montante, da fracção recuperada ou
+do vector.
+
+**Verificado sem mudança (não é facto novo):** nenhuma
+operação nova da PF contra fraude bancária posterior a
+Mandacaru 2ª fase (09/12/2026) localizada; OpenSSH 10.7
+continua por lançar (última versão 10.6p2, 05/11/2026, via
+busca); Denatran sem declaração oficial localizada (busca
+13/12 devolve o pacote de 02/12 já registado e o aviso
+oficial do Detran RJ de 11/12); vitlog sem desenvolvimento
+novo além do registo de 2023 já nos docs.
+
+### 11.6.22 14 de dezembro de 2026: a vigésima volta — cronologia do Vite corrigida, deriva dentro do mesmo artigo
+
+**Três fontes novas nos docs, lidas em 14/12/2026**
+(MaquinaWeb, 12/12/2026, sem autor exibido; Labonews,
+12/12/2026 09h22; Patronum Cyber Solutions, Aurora,
+12/12/2026 — leitura direta das três páginas). Elas não
+mudam o quadro do §11.6.21, mas corrigem e precisificam
+pontos que lá ficaram vagos:
+
+- **Cronologia do CVE-2026-140097.** O Patronum separa o
+  que o MaquinaWeb funde: correções lançadas em
+  09/11/2026, advisory GHSA-p4f5-76q4-ffq7 publicado em
+  10/11/2026 e registro do CVE publicado pelo NVD só em
+  30/11/2026 — o MaquinaWeb diz "divulgado pelo projeto
+  Vite em 30 de novembro", o que apaga os vinte dias em
+  que a correção existiu antes de a CVE existir como
+  registro. Para o BankProof, é a mesma lição do painel:
+  data da correção, data do advisory e data do registro
+  são três fatos distintos, e a janela de exposição mede-
+  se entre eles. O Patronum acrescenta ainda: a entrada
+  no KEV (11/12/2026, prazo federal 14/12/2026) exige
+  **triagem forense**, não só atualização — a CISA espera
+  verificação de comprometimento em hosts expostos; o
+  Unit 42 viu também ataques via proxy reverso diante de
+  dev servers, não só exposição direta; na linha 8.2, o
+  advisory indica 8.2.5, mas a versão disponível no npm
+  é 8.2.6; e, na verificação de 12/12/2026, nenhuma
+  contagem de exposição/exploração havia sido publicada
+  por Shadowserver, Censys ou GreyNoise. O MaquinaWeb
+  registra a entrada no KEV às 20h18 UTC de 11/12/2026,
+  que o Vite já tinha outra entrada no catálogo
+  (CVE-2025-31125) e que um CVE-2026-140098, sinalizado
+  como explorado por fontes de inteligência não nomeadas,
+  ainda não estava no KEV — este último ponto fica como
+  não verificado. Nenhuma fonte localizada liga a CVE a
+  instituição brasileira.
+- **Deriva de atribuição dentro do mesmo artigo.** O
+  MaquinaWeb (12/12) atribui na introdução a recuperação
+  de "quase 90%" a relatos confirmados pela imprensa e,
+  mais adiante, escreve que "a instituição afirma ter
+  recuperado aproximadamente 90%" — a mesma deriva do
+  §11.6.21, agora dentro de um único texto, um dia antes
+  das sínteses de 13/12. O Labonews (12/12 09h22) faz o
+  movimento contrário e confirma o registro dos docs:
+  os ~R$ 140 milhões vêm da Coluna Esplanada (10/12,
+  fontes ligadas à instituição), os ~90% são apuração do
+  UOL (11/12), e nenhuma das duas notas oficiais da Caixa
+  — 09/12 às 21h20 e 11/12 às 11h23 — confirma ou nega o
+  valor, o departamento ou a data. O Labonews também
+  separa a Operação Black Token da PF (01/12/2026,
+  prejuízo efetivo identificado de cerca de R$ 3 milhões
+  em ataques coordenados a instituições financeiras):
+  nenhuma fonte oficial ligou esses R$ 3 milhões ao
+  episódio alegado de R$ 140 milhões.
+- **Escopo da CVP subestimado numa síntese.** O
+  MaquinaWeb resume a Caixa Vida e Previdência como
+  "7,6 milhões de pessoas" entre clientes ativos e
+  ex-clientes, com todos os campos em conjunto. O
+  registro dos docs (§11.6.5, confirmado pelo Labonews a
+  partir do comunicado ao mercado de 12/11/2026) é mais
+  restrito e maior ao mesmo tempo: nomes e CPFs dos
+  7,6 milhões de clientes **ativos**, ex-clientes em
+  número não divulgado além disso, e endereço, telefone,
+  e-mail e data de nascimento só em parte dos registros.
+  Síntese que funde denominadores subestima o alcance e
+  superestima a profundidade — o painel precisa guardar
+  denominador e campo por campo, como guarda quem afirmou
+  cada número.
+
+**Verificado sem mudança (não é facto novo):** nenhuma
+operação nova da PF contra fraude bancária posterior a
+Mandacaru 2ª fase (09/12/2026) localizada nas buscas de
+14/12; OpenSSH 10.7 continua por lançar (última versão
+10.6p2, 05/11/2026); Denatran sem declaração oficial
+localizada — a busca devolve o item Undercode já
+registrado (§11.6.18) e o aviso oficial do Detran RJ de
+11/12/2026; Mercado Bitcoin sem desenvolvimento novo
+localizado além da reabertura de depósitos (10–11/12) e
+dos saques externos previstos para 17/12/2026.
+
+### 11.6.23 14 de dezembro de 2026: a vigésima primeira volta — segunda família de implante no Vite, agente de IA dentro de financeira
+
+Quatro fontes novas nos docs, lidas diretamente em
+14/12/2026 (Lupovis, 13/12/2026; Severity Daily,
+12/12/2026; hol.org, atualizado 13–14/12/2026; IBSEC,
+13/12/2026, sobre relatório da Group-IB de 10/12/2026),
+com buscas de confirmação sobre o relatório da Group-IB.
+
+- **Segunda família de implante para o CVE-2026-140097,
+  sem servidor de comando.** Xavier Bellekens (Lupovis,
+  13/12/2026) relata que em 12/12/2026 às 15:41 UTC —
+  menos de um dia após a CISA marcar a falha como
+  explorada — um kit novo começou a atingir os sensores
+  de dev server Vite da Lupovis, distinto tanto do
+  implante Havoc do Unit 42 (§11.6.21) quanto de uma
+  família anterior que a Lupovis acompanhava desde
+  novembro (15/11–09/12, "LILITH_VITE_V3"). O implante
+  remenda `http.Server.prototype.emit` e
+  `https.Server.prototype.emit`: qualquer POST para
+  caminho terminado em `/_sw_rpc` é executado como
+  JavaScript dentro do próprio dev server, a resposta
+  volta na mesma troca HTTP e nada é escrito em disco
+  nessa parte; o processo ignora SIGINT/SIGTERM/SIGHUP.
+  Não há callback: o resultado sai na resposta ao
+  próprio atacante — some o indicador de rede que o
+  defensor procura. O alvo primeiro são logins de
+  ferramentas de IA de código (arquivo de credenciais
+  do Claude Code e item do Keychain no macOS, arquivo
+  de autenticação do Codex, tokens OAuth do Google em
+  Antigravity/Gemini CLI), além de `.env`, credenciais
+  AWS e configs de Kubernetes. Persistência: sudo sem
+  senha se houver; senão, via socket do Docker,
+  container privilegiado montando `/etc` e gravando
+  entrada NOPASSWD em sudoers; chave ed25519 do
+  operador em `~/.ssh/authorized_keys` e
+  `/root/.ssh/authorized_keys`, e exfiltração da chave
+  privada SSH da vítima. Três versões do payload em
+  menos de sete horas (15:41, 19:14, 22:34 UTC de
+  12/12), carregadas por 48 endereços em 39 redes e 20
+  países — 33 deles respondem com aplicação web própria
+  (relays, não servidores alugados). O hol.org
+  (atualizado 13/12/2026 23:13 UTC, revisado 14/12)
+  resume o caso e cita cobertura do The Hacker News de
+  14/12/2026 (não lida diretamente nesta ronda).
+  Nenhuma fonte localizada liga qualquer das famílias a
+  instituição brasileira. Para o BankProof: a lição do
+  §11.6.21 aperta — credencial de assinatura nunca em
+  ambiente de desenvolvimento, e agora também login de
+  ferramenta de IA é credencial com acesso a repositório
+  e nuvem; revogar sessão e rotacionar token faz parte
+  da triagem forense, o patch não chama de volta login
+  copiado.
+- **O registro de severidade atrás do prazo é quase
+  vazio, e a correção 8.x pode não chegar.** Severity
+  Daily (12/12/2026), lendo o catálogo KEV em JSON bruto
+  (versão 2026.12.11, 11/12/2026 20:18 UTC) e o registro
+  NVD, mostra: `vulnStatus` ainda "Received", nenhuma
+  métrica primária nem score base do NVD, nenhuma chave
+  `configurations` (sem CPE para casar com inventário) —
+  o 9,1 é CVSS 4.0 secundário do GitHub como CNA
+  (complexidade de ataque baixa). A Red Hat publica
+  CVSS 3.1 de 8,1 com complexidade alta, classifica
+  "Important" e não lista produtos afetados, por ser
+  ferramenta de desenvolvimento; o SSVC da CISA
+  (11/12/2026) diz exploração ativa, automatizável sim,
+  impacto técnico total. E na linha 8.x a correção vive
+  a jusante: o advisory diz que Vite 8.3.7/8.2.5 depende
+  do Rolldown 1.2.17, mas o changelog do 8.3.7 sobe para
+  1.2.18, o do 8.1.7 para 1.1.7 e o do 8.2.5 não lista
+  mudança alguma — projeto que fixa ou sobrescreve o
+  Rolldown instala o Vite corrigido e mantém o caminho
+  vulnerável. Painel: versão declarada não é versão
+  resolvida; guardar a dependência resolvida, como se
+  guarda quem afirmou cada número.
+- **Agente de IA dentro de instituição financeira:
+  54 horas, contagens com denominadores distintos.**
+  A Group-IB publicou em 10/12/2026 o relatório *Heist
+  on Autopilot* (relato via IBSEC, 13/12/2026, lido
+  diretamente, e buscas de confirmação em fontes
+  secundárias de 12–13/12/2026; o relatório primário
+  não foi lido diretamente nesta ronda). O caso central:
+  logs do próprio agente atacante, recuperados do
+  servidor do operador, mostram 54 horas dentro de uma
+  financeira sul-americana não nomeada (descrita em
+  fontes secundárias como credora não bancária),
+  mais de 2.000 templates de ataque e cerca de 400
+  scripts escritos pelo agente, e 15,6 milhões de
+  registros **alcançados** — as fontes cuidadosas
+  registram que exfiltração desse total não foi afirmada
+  e que os totais são a contabilidade do próprio
+  agente, não verificados independentemente. As
+  contagens de instituições têm três denominadores:
+  54 organizações financeiras com evidência de intrusão
+  liderada por IA entre agosto e início de dezembro de
+  2026 (contra uma no primeiro semestre); 26 bancos e
+  empresas de pagamento alcançados desde setembro
+  (10 + 16); e, dentro desses, 15 com comprometimento
+  confirmado dos sistemas próprios (6 bancos + 9
+  pagamentos). Servidores expostos rodando frameworks
+  de ataque com IA: 12.491 em 06/12/2026, +86% desde
+  05/11 — incluindo uso legítimo de pentest, ressalva da
+  própria Group-IB. Correções ao relato do IBSEC: a
+  notificação à ANPD é em até três dias úteis
+  (Resolução CD/ANPD nº 15/2024, já registrada nos
+  docs), não "72 horas"; e "acessando 15,6 milhões de
+  registros" superestima o que o relatório afirma
+  (alcançados, pela contabilidade do agente). Nenhum
+  país da vítima foi divulgado; vínculo brasileiro não
+  estabelecido. Para o painel: número do atacante é
+  alegação com fonte, não medição — guardar quem contou.
+
+**Verificado sem mudança (não é facto novo):** nenhuma
+operação nova da PF contra fraude bancária posterior a
+Mandacaru 2ª fase (09/12/2026) localizada; Caixa sem
+confirmação oficial nova de montante/fração/vetor nas
+buscas de 14/12 (sínteses de 11–13/12 já registradas);
+Mercado Bitcoin sem desenvolvimento novo além de
+depósitos reabertos (10–11/12) e saques externos
+previstos para 17/12/2026.
+
+### 11.6.24 14 de dezembro de 2026: a vigésima segunda volta — dois casos fundidos num post, a tabela atrás dos 15,6 milhões, o scaffold que expõe
+
+Quatro fontes novas nos docs, lidas diretamente em
+14/12/2026 (Andromeda Observer, 13/12/2026 10:15 UTC,
+arquivado 14/12 10:23 UTC; AugmntSec, 14/12/2026
+07:42 UTC; Zero Agency, 14/12/2026; IT Show/Felipe
+Berg, 14/12/2026 10:00 -03), todas secundárias sobre
+os casos do §11.6.23; relatórios primários (Group-IB,
+Unit 42, KEV) seguem não lidos diretamente.
+
+- **O post viral funde dois casos; separá-los muda o
+  número.** Andromeda Observer (13/12/2026) mostra que
+  a versão circulando no X — um agente, 54 horas num
+  banco, 15,6 milhões de registros, dinheiro movido a
+  cada 28 segundos — costura dois incidentes distintos
+  do material da Group-IB: o caso sul-americano (54
+  horas, credora não bancária, sem evidência de
+  dinheiro roubado; console de payout para gateway
+  sul-asiático sem as credenciais) e um caso separado
+  em Hyderabad, Índia (19/10/2026: 183 transferências
+  em 87 minutos, uma a cada ~28 segundos, drenando uma
+  credora). Também detalha o denominador dos 26: 6 de
+  10 bancos e 9 de 16 pagamentos confirmados
+  comprometidos; o resto é acesso parcial (chaves de
+  API roubadas, acesso só nos arquivos do atacante,
+  acesso via parceiro comprometido). E traz economia
+  do operador: dez empresas atacadas em duas semanas
+  por US$ 700–1.500 de computação, num caso
+  reconstruído. Painel: velocidade de drenagem e tempo
+  de permanência são métricas de casos diferentes;
+  fundi-las fabrica um atacante que não existiu.
+- **A tabela atrás dos 15,6 milhões fecha a conta do
+  agente — e continua sendo conta do agente.**
+  AugmntSec (14/12/2026) reproduz a decomposição por
+  conjunto: pagamentos 7.480.246, documentos fiscais
+  eletrônicos 4.827.103, cadastro de clientes
+  1.470.272, crédito 694.179, devedores 643.371,
+  pedidos de crédito 467.319 — soma 15.582.490, o
+  "15,6 milhões" arredondado. Janela exata: workspace
+  aberto 31/10/2026 19:03 UTC, serviço explorado fora
+  do ar 03/11 01:10 UTC; entrada por injeção de
+  template em serviço de documentos em pod Kubernetes
+  sem autenticação, saída lida nos PDFs gerados (600
+  PDFs de 01/11 + 131 respostas de erro recuperados);
+  16 de 23 servidores vinculados consultados a partir
+  de string de conexão em configuração de container
+  com direitos de dono de banco; túnel reverso e 19
+  forwards para sete hosts. Três correções teriam
+  quebrado a cadeia, segundo a Group-IB via AugmntSec:
+  autenticar a API de renderização, tirar segredos da
+  configuração do container, remover mapeamentos de
+  login remoto explícito nos linked servers. Operador
+  ainda ativo: consoles/certificados novos até
+  24/11/2026. Para o painel: decomposição que soma
+  confere aritmética, não proveniência — quem contou
+  continua sendo o agente.
+- **Vite: o scaffold expõe, o teste inofensivo
+  confirma, o prazo vence hoje.** Zero Agency
+  (14/12/2026, fontes primárias lidas por eles em
+  14/12) acrescenta verificação própria: o registro
+  npm lista 8.2.4 e depois 8.2.6 (09/11/2026), sem
+  8.2.5 — quem está em 8.2 deve tomar 8.2.6; Vite 4/5
+  sem correção na própria linha (5.4.21, out/2025, é a
+  última 5.x; correção exige subir para 6.4.6). O
+  repositório do próprio site deles trazia
+  `server: { host: "::", port: 8080 }` de scaffold com
+  Vite 5.4.19 fixado — exposição herdada de template,
+  não decisão de ninguém; Docker `-p 5173:5173` idem.
+  Teste inofensivo deles (Node 24.22.3, só localhost,
+  sem payload): 5.4.19 devolve erro de sintaxe porque
+  os caracteres da URL caíram dentro do código gerado;
+  6.4.6 devolve módulo válido com o texto citado como
+  string. Prazo federal KEV vence hoje, 14/12/2026,
+  com triagem forense exigida. Painel: guardar também
+  a configuração herdada (host, publicação de porta),
+  não só a versão resolvida do §11.6.23.
+- **Caixa: a atribuição volta ao condicional.** IT
+  Show (14/12/2026 10:00 -03) escreve "cerca de 90%
+  teria sido recuperado" e "parcela cuja recuperação
+  não foi informada" — sem atribuir os 90% à Caixa,
+  ao contrário de TudoCelular/MobileBit (13/12,
+  §11.6.21: "a instituição diz"). Nenhum facto novo
+  sobre montante, fração ou vetor; o que muda é o
+  modo verbal da síntese. Registrado como deriva de
+  atribuição, não como confirmação.
+
+**Verificado sem mudança (não é facto novo):** PF sem
+operação nova posterior a Mandacaru 2ª fase
+(09/12/2026) nas buscas de 14/12; Caixa sem
+confirmação oficial nova; Mercado Bitcoin sem
+desenvolvimento novo (saques externos previstos para
+17/12/2026).
+
+### 11.6.25 14 de dezembro de 2026: a vigésima terceira volta — a fonte primária da Group-IB, o NVD analisado, a Caixa sintetizada
+
+Três fontes novas nos docs, lidas diretamente em
+14/12/2026: o comunicado primário da Group-IB sobre
+*Heist on Autopilot* (group-ib.com/media-center/
+press-releases/ai-agent-financial-data-breach/, relatório
+publicado 10/12/2026 segundo fontes secundárias já
+registradas; data não exibida no texto lido), Rescana
+(atualizado 14/12/2026, checagens ~12:18 EST) e
+PortalMetaNews (14/12/2026 12:00). Fecha parcialmente o
+item aberto das rondas 207/217 (relatório primário
+Group-IB não lido): o comunicado primário foi lido; o
+relatório completo continua não lido.
+
+- **Group-IB primária: denominadores com metodologia.**
+  Os 12.491 servidores são IPv4 únicos casados por regras
+  de deteção a nove frameworks (ARTEX, CyberStrikeAI,
+  HexStrike AI, Strix, PentAGI, CAIRN, Oktos, Xalgorix,
+  RedAmon), dados a 06/12/2026, cada endereço contado uma
+  vez na primeira deteção; crescimento 6.728 (05/11) →
+  12.491 (06/12), +86%, incluindo uso legítimo de pentest.
+  "Alcançar" 10 bancos + 16 pagamentos desde setembro
+  decompõe-se em: comprometimento confirmado (6+9),
+  acesso parcial/segredos (0+4), acesso só nos arquivos
+  do atacante, não verificado (2+3) e via parceiro
+  comprometido (2+0); três grupos financeiramente
+  motivados; a maior parte da evidência vem da
+  infraestrutura/registos recuperados do atacante — ou
+  seja, mesmo a fonte primária declara proveniência
+  maioritariamente do lado do atacante. Previsão
+  anterior: *High-Tech Crime Trends Report 2026*
+  (12/02/2026) previu agentes autónomos pós-acesso
+  inicial; *Weaponized AI* registou +371% (2019–2025)
+  em posts dark-web com palavras-chave de IA e ferramentas
+  desde US$ 30/mês. Oito medidas, três temas: fundir
+  cyber+fraude com autoridade de plantão para cortar
+  servidor/conta/payout sem esperar aprovação; assumir
+  chaves de pagamento roubadas (amarrar aos servidores do
+  banco, limite de perda com paragem automática, padrões
+  não transações isoladas); inventário contínuo do exposto
+  e desligar servidores de teste esquecidos. Para o
+  BankProof: limite de perda com paragem automática é o
+  análogo operacional do circuit-breaker do objeto de
+  prova — publicar o limite e o seu acionamento, não só
+  o saldo.
+- **Vite: NVD passa a Analyzed no dia do prazo KEV.**
+  Rescana (14/12, ~12:18 EST, lido diretamente): NVD
+  analisou a entrada (modificado 09:52 EST 14/12/2026),
+  acrescentando CVSS 3.1 próprio 9.8 (vetor com impacto
+  de disponibilidade) ao lado do 9.1 CVSS 4.0 da CNA —
+  corrige o estado registado na ronda 207 (sem métrica
+  primária/sem score NVD); EPSS FIRST 0.04264, percentil
+  0.91569, datado 14/12/2026; Vite 8.4.3 publicado
+  14/12/2026 04:25 EST, sem gama afetada 8.4 no advisory,
+  Rolldown ≥1.4.0. Nenhuma fonte aberta nomeia atacantes
+  nem número de servidores comprometidos; nenhuma
+  instituição brasileira ligada. Painel: guardar versão
+  do sistema de scoring junto do score (9.1/4.0 ≠ 9.8/3.1)
+  e data de análise — score sem versão é número órfão.
+- **Caixa: síntese em inglês, sem facto oficial novo.**
+  PortalMetaNews (14/12/2026 12:00, lido diretamente,
+  fontes listadas: Coluna Esplanada, UOL, TecMundo, Times
+  Brasil, Folhapress, Jornal do Brasil) mantém R$ 140
+  milhões/~90% como reportagem, Caixa sem confirmar nem
+  negar montante, sem perda financeira própria/clientes
+  nem vazamento recente segundo o banco, PF a investigar,
+  Black Token (01/12, ~R$ 3 milhões) sem ligação oficial
+  ao caso. Deriva face a registos anteriores: a coluna
+  de 10/12 passa a dizer ataque há mais de um mês e áreas
+  de compras/jurídico atingidas nesta síntese — atribuição
+  de síntese, não confirmação. Sem juízo de solvência.
+
+**Verificado sem mudança (não é facto novo):** PF sem
+operação nova posterior a Mandacaru 2ª fase (09/12/2026)
+nas buscas de 14/12; Mercado Bitcoin sem desenvolvimento
+novo localizado (saques externos previstos 17/12).
+
+
+### 11.6.26 14 de dezembro de 2026: a vigésima quarta volta — downloads ainda vulneráveis, relógio errado e a Caixa em título declarativo
+
+Três fontes novas nos docs, lidas diretamente em
+14/12/2026: Ourkite/Kite (Baron, 14/12/2026), Orca
+Security (publicado 14/12/2026 19:16 UTC, depois da
+ronda 227) e Cartões e Viagens (14/12/2026 11:41 -03).
+Nenhuma instituição brasileira é ligada ao CVE nestas
+fontes; nenhum facto oficial novo sobre a Caixa.
+
+- **Vite: o denominador de adoção (Ourkite).** Contagem
+  própria da fonte sobre downloads npm por versão,
+  07–13/12/2026, contra as gamas afetadas do advisory:
+  315,5 milhões de downloads na semana; 64,4%
+  (~203 milhões; 315,5 × 0,644 = 203,2, cálculo desta
+  ronda) em versões afetadas e ~35,4% em versões
+  corrigidas ou linhas mais novas — as duas fatias
+  somam 99,8%, resíduo não explicado na página. Linhas
+  4.x/5.x sem correção própria: ~32,4 milhões, com
+  5.4.21 a mais baixada vulnerável (~22,1 milhões); em
+  7.x, a última vulnerável 7.3.7 (~16,2 milhões) ainda
+  supera a corrigida 7.3.8 (~14,8 milhões). A própria
+  fonte limita: downloads incluem CI/instalações
+  repetidas, não são projetos nem servidores expostos —
+  sinal de lockfiles parados, não contagem de vítimas.
+  Para o BankProof: publicar a versão corrigida não é
+  adoção; o painel precisa da fatia ainda vulnerável
+  com o denominador e a janela, não só da data do fix.
+- **O relógio que começa tarde (Ourkite).** Advisory
+  público com prova de conceito em 10/11/2026;
+  exploração registada por sensores Lupovis desde
+  15/11 e VulnCheck desde 01/12; registo CVE só em
+  30/11 e KEV em 11/12. Quem esperou pelo CVE estava
+  15 dias atrás dos primeiros ataques registados; quem
+  esperou pelo KEV, 26 dias (aritmética da fonte,
+  conferida). Três famílias (LILITH_VITE_V3, kit
+  `/_sw_rpc`, cadeia Windows/Havoc) podem ou não estar
+  ligadas; sem contagem de vítimas confirmadas. Lição:
+  o prazo de reação ancora-se na divulgação explorável,
+  não no registo administrativo — o mesmo vale para um
+  aviso de vulnerabilidade no verificador BankProof.
+- **Orca: síntese nova com três desvios face aos docs.**
+  Publicado 14/12 19:16 UTC, lido diretamente: diz que
+  a exploração começou em 10/12/2026 (data da cadeia
+  Unit 42/Havoc), omitindo os registos anteriores
+  Lupovis 15/11 e VulnCheck 01/12 já nos docs; lista
+  8.2.5 como versão corrigida, que não existe no npm
+  (a utilizável é 8.2.6, rondas 197/217); e apresenta
+  "CVSS 9.1" sem versão do sistema, ao lado do 9.8
+  CVSS 3.1 do NVD registado na ronda 227. Acrescenta,
+  como relato da fonte: loader Rust `cellbudget.exe`
+  com shellcode escondido em tabelas de química de
+  baterias, beacon Havoc a cada 30 s disfarçado de
+  chamadas Kubernetes, process hollowing em
+  `dllhost.exe` e IoCs listados (domínio/IP ofuscados
+  na fonte; não reproduzidos como indicadores
+  acionáveis aqui). Regra reforçada: síntese de
+  fornecedor herda a data da cadeia que descreve, não
+  a da campanha — guardar âmbito junto da data.
+- **Caixa: endurecimento de atribuição e deriva de
+  data (Cartões e Viagens, 14/12 11:41 -03).** Título
+  declarativo ("Hackers desviam R$ 140 milhões"), texto
+  que diz que o caso "veio a público" em 14/12/2026 —
+  quatro dias depois da Coluna Esplanada (10/12) nos
+  docs —, recuperação de ~90% apresentada no FAQ como
+  facto do banco ("a Caixa conseguiu recuperar") sem a
+  atribuição ao UOL, e cooperação "integral" com a PF
+  partilhando "informações sigilosas" como declaração
+  da instituição, além das duas notas registadas
+  (09/12 21:20 e 11/12 11:23), que não confirmam nem
+  negam montante, departamento ou data. Sem fonte
+  primária nova; sem juízo de solvência. É o padrão já
+  registado nas rondas 197/207/217/227 a fechar o ciclo:
+  relato → síntese condicional → título declarativo →
+  FAQ como facto.
+
+**Verificado sem mudança (não é facto novo):** PF sem
+operação nova posterior a Mandacaru 2ª fase
+(09/12/2026) nas buscas de 14/12; Mercado Bitcoin sem
+desenvolvimento novo localizado (saques externos
+previstos 17/12); Group-IB relatório completo continua
+não lido.
+
+### 11.6.27 15 de dezembro de 2026: a vigésima quinta volta — o alvo alarga, o cabeçalho contradiz a tabela e a Caixa ganha tabela do que não se sabe
+
+Três fontes novas nos docs, lidas diretamente em
+15/12/2026: byagents (Yashvanth S, 15/12/2026, com
+divulgação de redação assistida por agentes de IA),
+ITD/itdef.net (alerta CVE-2026-140097, atualizado
+15/12/2026) e Indene Security (14/12/2026 15:04 UTC).
+Nenhuma instituição brasileira é ligada ao CVE nestas
+fontes; nenhum facto oficial novo sobre a Caixa.
+
+- **Vite: o inventário do implante alarga (byagents,
+  relatando Lupovis).** Detalhes ausentes dos docs:
+  33 dos 48 endereços relay hospedavam aplicações web
+  próprias (front-ends de chat, painéis, lojas
+  pequenas), padrão compatível com servidores de
+  programadores/pequenos negócios sequestrados — a
+  própria fonte regista que a Lupovis não prova que
+  essas máquinas tenham sido invadidas por este CVE.
+  A lista de alvos passa a incluir ecossistemas de
+  agentes (OpenCode, OpenClaw, Hermes) e relays de
+  subscrição de IA, e — o ponto estrutural — chaves
+  de scanners (Shodan, FOFA, Censys): o implante
+  rouba também a ferramenta de encontrar os próximos
+  servidores expostos, um ciclo de realimentação de
+  reconhecimento. O payload verifica tempo ocioso
+  (`IDLE_STATS`): VM de desenvolvimento esquecida é
+  o alvo preferido. Para o BankProof: a chave de
+  assinatura de provas guardada numa máquina de
+  desenvolvimento é alvo da mesma classe; a
+  separação entre ambiente que constrói e ambiente
+  que assina não é higiene, é fronteira de solvência
+  da prova.
+- **byagents: três desvios de síntese.** Lista 8.2.5
+  como versão corrigida (não existe no npm; a
+  utilizável é 8.2.6, rondas 197/217/237 — terceiro
+  eco do mesmo erro); apresenta a gama 4.0.0–6.4.5
+  com correção 6.4.6 sem dizer que 4.x/5.x não têm
+  correção na própria linha; e a cronologia funde
+  cadeias: coloca loaders Havoc do Unit 42 em
+  30/11/2026, quando os docs registam a cadeia
+  Unit 42/Havoc em 10/12 e a exploração VulnCheck
+  logo após 30/11, e sugere publicação Lupovis
+  ~14/12 contra 13/12 na sua própria lista de fontes.
+  A divulgação de redação por IA está na página; os
+  desvios são do tipo que uma verificação contra as
+  fontes listadas apanharia.
+- **ITD: o cabeçalho contradiz a própria tabela.**
+  Alerta atualizado 15/12/2026 (histórico: 14/12
+  primeira versão; 15/12 acrescenta exploração
+  observada e rotação de credenciais): o resumo no
+  topo diz exploração "Not yet confirmed", mas a
+  tabela do mesmo artigo regista exploração
+  "Confirmed" (KEV 11/12) e escala "Undisclosed"
+  (Vite/CISA sem contagem). Acrescenta o enquadramento
+  ausente dos docs: BOD 26-04, categoria de resposta
+  em três dias com triagem forense para agências
+  federais, avaliação por ativo (exposição, KEV,
+  automação, impacto). E a distinção operacional que
+  interessa ao painel: versão declarada nas
+  dependências ≠ versão carregada pelo servidor em
+  execução — inventariar o processo, não o lockfile;
+  preview partilhado pode continuar vulnerável depois
+  de o site de produção ser atualizado. Semântica de
+  ausência outra vez: "não confirmado" no cabeçalho e
+  "confirmado" na tabela são estados diferentes do
+  mesmo facto, e quem lê só o resumo fica com o
+  estado errado.
+- **Caixa: a deriva corre ao contrário (Indene,
+  14/12).** Tabela "what is known and what is not"
+  mantém a atribuição que o Cartões e Viagens
+  (ronda 237) tinha apagado: montante ~R$ 140 milhões
+  "according to the press; Caixa did not confirm",
+  recuperação ~90% "according to UOL", vetor de
+  entrada não divulgado, ligação ao vazamento da
+  Caixa Vida e Previdência (7,6 milhões, novembro)
+  não confirmada. A introdução continua declarativa
+  ("diverted approximately") e "did not leak data"
+  aparece como declaração do banco — endurecimento
+  parcial dentro da mesma página que corrige o resto.
+  O enquadramento de controlo é o contributo novo:
+  contas internas/de tesouraria/liquidação têm
+  limites altos e menos monitorização porque "só o
+  departamento usa"; medidas nomeadas — inventário
+  de contas que podem enviar Pix/TED com limites e
+  operadores, dupla aprovação acima de limite também
+  em contas administrativas, monitorização em tempo
+  real com quem bloqueia em quantos minutos fora de
+  horas, revisão de acessos privilegiados sem uso
+  provado em 90 dias, e medir em teste o tempo entre
+  primeira transferência anómala e bloqueio. Para o
+  BankProof: o objeto de prova devia publicar também
+  o tempo medido de contenção de saídas anómalas de
+  contas internas, não só saldos — solvência no
+  instante da foto não diz quanto sai antes do
+  bloqueio.
+
+**Verificado sem mudança (não é facto novo):** PF sem
+operação nova posterior a Mandacaru 2ª fase
+(09/12/2026) nas buscas de 15/12; Mercado Bitcoin
+saques externos continuam previstos para 17/12, sem
+desenvolvimento novo localizado; Group-IB relatório
+completo continua não lido.
+
+### 11.6.28 15 de dezembro de 2026: a vigésima sexta volta — o default que expõe, a tabela com coluna de situação e o placar sem árbitro
+
+Três fontes novas nos docs, lidas diretamente em
+15/12/2026: GeekSpark (guia CVE-2026-140097,
+verificado contra registo CVE, advisory do Vite,
+catálogo CISA e registo npm em 15/12/2026),
+Alta Renda Blog (14/12/2026 15:05 UTC) e uztech
+(14/12/2026 12:30 UTC). Nenhum facto oficial novo
+sobre a Caixa; nenhuma instituição brasileira ligada
+ao CVE nestas fontes.
+
+- **Vite: a correção certa e o default que expõe
+  (GeekSpark).** Ao contrário do byagents da ronda
+  247, o guia regista a correção 8.2 como 8.2.6 no
+  npm (o advisory nomeia 8.2.5, tag que existe no
+  GitHub; o registo salta 8.2.4 → 8.2.6 no mesmo
+  dia) e diz explicitamente que Vite 4.x/5.x não
+  têm correção na linha (últimas releases 5.4.21,
+  out/2025, e 4.x, abr/2025, segundo a fonte).
+  O contributo estrutural é a classe de exposição
+  por default de framework: no Laravel Sail, o
+  plugin do Vite fixa host `0.0.0.0` e o Docker
+  publica a porta 5173 — o programador não passou
+  `--host`, a ferramenta passou por ele; a mitigação
+  nomeada é publicar a porta só em `127.0.0.1`.
+  E um falso controlo registado: `server.allowedHosts`
+  não trava pedido direto ao IP (todos os IPs são
+  permitidos por default, segundo a fonte). Para o
+  BankProof: "exposto explicitamente" no advisory
+  inclui exposição herdada de scaffold/framework;
+  o painel deve registar quem ligou a exposição
+  (operador, framework, container), não só o estado
+  da porta — e um controlo que não controla não pode
+  contar como mitigação no objeto de prova.
+- **GeekSpark: ausência de log não é ausência de
+  ataque.** O Vite não guarda logs de pedidos; a
+  triagem forense depende de proxy/túnel à frente
+  (procurar `/@id/__vite-browser-external:` e
+  `/@id/__vite-optional-peer-dep:`), de processos/
+  cron/chaves SSH novos e de rotação de segredos que
+  a máquina podia ler. Semântica de ausência outra
+  vez: servidor sem log produz "sem evidência" por
+  construção, e o objeto de prova tem de distinguir
+  "verificado e limpo" de "não verificável" — o
+  mesmo terceiro estado do §11.7, agora dentro da
+  máquina que assina.
+- **Caixa: tabela com coluna de situação, conclusão
+  declarativa (Alta Renda, 14/12).** A tabela de
+  números traz coluna "Situação" que mantém a
+  atribuição (R$ 140 milhões noticiado pela Coluna
+  Esplanada, Caixa não divulgou o valor; ~90%
+  segundo UOL via Times Brasil; prejuízo a
+  correntistas R$ 0 como posição oficial) — mas
+  dois deslizes: "confirmado pelo UOL" promove
+  apuração de imprensa a confirmação, e a conclusão
+  fecha declarativa ("seu dinheiro está seguro").
+  Dois números novos nos docs, apenas atribuídos e
+  sem primário lido nesta ronda: prejuízo de
+  R$ 20 milhões com fraudes no Caixa Tem em 2025
+  ("confirmado pelo presidente do banco", sem fonte
+  nomeada na linha) e investimento previsto de
+  R$ 5,9 bilhões em tecnologia em 2026
+  (Convergência Digital, citada). Registados como
+  não verificados; não são facto oficial novo.
+- **Caixa: o placar sem árbitro (uztech, 14/12).**
+  Mantém a atribuição do princípio ao fim (valor e
+  90% vêm das reportagens; notas da Caixa de 9 e
+  11/12 não nomeiam valor, departamento nem data;
+  sistemas de licitações e jurídico desligados
+  durante a varredura) e formula a distinção que o
+  painel precisa: relato pode estar certo sem ter
+  confirmação oficial — são estados diferentes, e
+  a transição relato → facto exige fonte oficial
+  nomeada. Limite da fonte: lista só UOL, Times
+  Brasil e TudoCelular; nenhuma fonte primária.
+
+**Verificado sem mudança (não é facto novo):** PF sem
+operação nova posterior a Mandacaru 2ª fase
+(09/12/2026) nas buscas de 15/12; Mercado Bitcoin
+saques externos continuam previstos para 17/12
+(busca de 15/12, sem desenvolvimento novo);
+Group-IB relatório completo continua não lido.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -1957,7 +4026,328 @@ credencial — revogação incluída.
   cryptanalysis in its models on 09/12. The curve of the
   October–November finding is still unnamed; secp256k1 is
   unconfirmed. No BCB PQC requirement for Pix/SPB was
-  located as of 10/12/2026.
+  located as of 10/12/2026. **Update (round 87,
+  §11.6.11):** the curve is still unnamed officially; what
+  changed is project behaviour — OpenSSH switched the
+  `ssh-keygen` default from Ed25519 to ECDSA P-384 on
+  03/12 (commit 5b63da2) and now prefers hybrid ML-DSA
+  signatures, with no release yet (10.7 expected within a
+  few weeks); Reuters reported on 06/12 that the NSA is
+  weighing sweeping restrictions on AI companies'
+  cryptography research and that Anthropic, Google and
+  OpenAI have already paused it at the NSA's request. IOSCO
+  published its final report *Implications of Quantum
+  Computing on Financial Markets* on 19/11 ("quantum
+  procrastination"; PQC among its 2027 priorities). No BCB
+  PQC requirement for Pix/SPB was located as of 10/12/2026
+  (sixth check). **Update (round 97, §11.6.12):** the
+  Anthropic ban is now dated precisely — Usage Policy
+  updated 17:03 UTC on 08/12/2026, announced the same day,
+  press coverage 09/12 — resolving the round 87 dating
+  divergence, and no source says the policy change was made
+  at the NSA's request (Reuters' "at the NSA's request"
+  referred to the internal research pause, not the policy
+  change); the NSA's 2 December advisory urged "immediate"
+  PQC adoption for US national security systems, and
+  Reuters reports three options under consideration
+  (restrict customers' advanced cryptography research,
+  security clearances, first look at findings). The Pix
+  security manual v6.00 (8 June 2026) still requires EC key
+  exchange and RSA signatures with no mention of PQC; the
+  ABIN proposal (November 2026) puts critical assets on
+  hybrid protocols by 2029 and the transition complete by
+  2035, as a proposal, not a rule; StickyBit's two 2026
+  milestones (BCB technical notice, public consultation)
+  were not located as of 10/12/2026. No BCB PQC requirement
+  for Pix/SPB was located as of 10/12/2026 (seventh check).
+  **Update (round 107, §11.6.13):** no new BCB PQC
+  requirement for Pix/SPB was located as of 11/12/2026
+  (eighth check); the curve remains unnamed officially.
+  The round's new facts are operational, not cryptographic:
+  Operação Mil Faces (10/12, 1,066 fraudulent digital
+  accounts detected by reused facial biometrics), the
+  Mercado Bitcoin reversal (10/12, personal/financial data
+  accessed in the 02/11 attack, 38 days after an initial
+  denial), the Estapar legacy-base card incident
+  (announced 01/12, PAN+CVV, 58 days), and Caixa's
+  21:20 note of 09/12 (no financial impact identified,
+  invasion neither confirmed nor denied). **Update
+  (round 117, §11.6.14):** on 11/12 the Coluna Esplanada
+  alleged ~R$ 140 million moved by Pix from an internal
+  Caixa department account; UOL confirmed the case the
+  same day, adding ~90% recovered and no data leak in
+  this episode, while Caixa's note to UOL says there is
+  no recent record of financial loss or client-data leak
+  — the unrecovered fraction, if any, is quantified by
+  no source, and by midday 11/12 neither Caixa, BCB nor
+  PF had confirmed the diversion (BCB silent all week).
+  Detran RJ officially disclosed unauthorised access to
+  its Identificação Civil database on 11/12 (ANPD and
+  DRCI notified; no count, date or vector). Mercado
+  Bitcoin reopened crypto deposits at 17:00 local on
+  10/12, a day early; external withdrawals still due
+  17/12. OpenSSH 10.7 still unreleased; the BCB PQC
+  requirement check was not repeated this round (last
+  check round 107, eighth, none located). **Update
+  (round 127, §11.6.15):** NC News (11/12 22:02 -03)
+  adds that the Caixa offensive has run for over a
+  month, with successive Pix transfers from one internal
+  account detected only at hundreds of millions, insider
+  suspicion extending to ex-employees, and at least one
+  related PF operation in early December; recovery
+  (~90% per UOL) still has no public/official
+  confirmation. Correction: the Pix security manual is
+  v6.01 (9 Nov 2026), still classical (ECDHE-RSA,
+  RSA-SHA256) per O3 Security (reviewed 8 Dec 2026,
+  read directly) — no BCB PQC requirement for Pix/SPB
+  located (ninth check); O3's December scan found 75.3%
+  of responding bank websites (70/93) accepting
+  post-quantum key exchange. OpenSSH 10.7 still
+  unreleased; Detran RJ and Mercado Bitcoin unchanged.
+  **Update (round 137, §11.6.16):** Caixa neither
+  confirmed nor denied the attack to TecMundo (per
+  Investidor10, 12/12 03:11 -03), with IT sweeping
+  systems and releasing each sector's programs
+  gradually; Detran RJ site problems suspended CIN
+  service in Macaé on Sat 12/12 (municipal notice, no
+  causal attribution); Pix manual v6.01 content located
+  via Crypto ID (16/11/2026) — SPB-Web SPI module v4.0
+  in production 16/11 as exclusive certificate-
+  deactivation channel, two operators, one pending
+  proposal per institution, auto-deactivation 24h before
+  expiry, up to seven days for BCB to activate a new
+  certificate. Mercado Bitcoin (withdrawals due 17/12)
+  and OpenSSH 10.7 unchanged. **Update (round 147,
+  §11.6.17):** a dataset attributed to Denatran was
+  detected being shared on darkforums.ru on 12/12/2026
+  23:48 UTC (Kalir Pulse, read directly) — login-walled,
+  scope/date unconfirmed, no official Senatran/Denatran
+  statement located; distinct from the officially
+  confirmed Detran RJ incident. Prior cycle offers
+  (100m Detran records, 24/11; ~104m Detran/DATASUS/
+  DENATRAN bundle, 02/12) and Brinztech's July 2026
+  recycled-leak analysis of the 104m figure frame it as
+  unverified, possibly recycled. Caixa, Mercado Bitcoin
+  and OpenSSH 10.7 unchanged. **Update (round 157,
+  §11.6.18):** Undercode News (13/12/2026, post 02:21
+  UTC, read directly) first quantified the Denatran
+  claim in the docs — 5,340 records allegedly advertised,
+  with full name, CPF, profile, organisation and account
+  status fields, manual-extraction and complete-archive
+  claims, from a new low-reputation account, with no
+  independent verification or official confirmation and
+  no access method/timeline identified; whether it is
+  the same item Kalir detected 12/12 23:48 UTC or a
+  second post is unresolved. Caixa, Detran RJ, Mercado
+  Bitcoin and OpenSSH 10.7 unchanged. **Update (round
+  167, §11.6.19):** two credential-combolist items new
+  to the docs, generic/global with no Brazilian link
+  established — a 30.4m-line URL:Login:Pass stealer-log
+  combolist detected 11/12/2026 (Kalir Pulse, read
+  directly; generic, defenders should assume corporate
+  credentials may be included) and, via search only, a
+  410,100-line finance/banking combolist allegedly
+  posted on xReactor.org on 12/12/2026 by ScrSup, tied
+  to no specific organisation. Hit rate, freshness and
+  any Brazilian-bank presence unverified. Caixa,
+  Denatran, Detran RJ, Mercado Bitcoin and OpenSSH 10.7
+  unchanged. **Update (round 177, §11.6.20):** the
+  410,100-line combolist was read directly (Kalir Pulse
+  item 13/12/2026 06:48 UTC, ~410,000 credentials,
+  xReactor.org 12/12, severity high, reposts collapsed 2,
+  still no Brazilian link established); a vitlog.com.br
+  database listing detected the same morning is new to
+  the docs but may recycle a 2023 breach (Synscan:
+  10,867 records, CPF/RG, no passwords) — detection date
+  is not extraction date; D24/StatusStack records dated
+  Banco Inter Pix conversion degradation on 13/12
+  attributed to a home-banking app error, with no attack
+  alleged — the control case for the dashboard's third
+  state. Caixa and PF operations unchanged. **Update
+  (round 187, §11.6.21):** CVE-2026-140097 in Vite
+  (CVSS 9.1, improper escaping, RCE/file-read on a
+  network-exposed dev server; fixes 6.4.6/7.3.8/8.1.7/
+  8.2.5/8.3.7, vite-plus 1.5.1) is new to the docs and
+  already exploited — Unit 42 chain to a Havoc Demon
+  implant via a Rust loader hiding shellcode in fake
+  battery-chemistry tables, CISA KEV entry 11/12/2026
+  with federal fix deadline 14/12/2026, exploitation
+  from 01/12/2026 targeting AI/infrastructure
+  credentials first (VulnCheck via The Hacker News,
+  11/12/2026, read directly); no Brazilian institution
+  linked. Signing keys must never live in dev
+  environments, and build provenance belongs in the
+  dashboard. Caixa attribution drift: TudoCelular
+  (13/12 09:04) and MobileBit (13/12 18:58 -03), read
+  directly, now attribute the ~90% recovery to the bank
+  itself ("a instituição diz"), where UOL (11/12) had
+  it as its own reporting and Caixa's note said no
+  recent record of financial loss — no new primary
+  source; the panel must store who asserted each
+  number, with date. PF operations, OpenSSH 10.7,
+  Denatran and vitlog unchanged. **Update
+  (round 197, §11.6.22):** three sources new to the docs,
+  read 14/12/2026 (MaquinaWeb 12/12, Labonews 12/12
+  09:22, Patronum/Aurora 12/12), correct and sharpen
+  §11.6.21: Vite fixes shipped 09/11/2026, advisory
+  GHSA-p4f5-76q4-ffq7 published 10/11, CVE record only
+  on 30/11 (NVD) — MaquinaWeb conflates the last two;
+  the KEV entry (11/12, federal deadline 14/12) requires
+  forensic triage, not just patching; Unit 42 also saw
+  attacks via reverse proxies in front of dev servers;
+  the 8.2 fix is 8.2.5 in the advisory but 8.2.6 on npm;
+  no exposure count had been published by Shadowserver,
+  Censys or GreyNoise as of 12/12. MaquinaWeb drifts
+  within one article ("relatos confirmados pela
+  imprensa" → "a instituição afirma") on the Caixa ~90%,
+  while Labonews confirms the docs' record: R$ 140m from
+  Coluna Esplanada (10/12), ~90% UOL's own reporting
+  (11/12), neither Caixa note (09/12 21:20, 11/12 11:23)
+  confirming or denying value, department or date, and
+  no official source linking Black Token's ~R$ 3m
+  (01/12) to the alleged R$ 140m. MaquinaWeb also
+  understates the CVP scope (7.6m total vs 7.6m active
+  plus undisclosed ex-clients, fields only in part of
+  the records). PF operations, OpenSSH 10.7, Denatran
+  and Mercado Bitcoin unchanged. **Update
+  (round 207, §11.6.23):** a second implant family for
+  CVE-2026-140097 hit Lupovis sensors 12/12/2026
+  15:41 UTC (Bellekens, Lupovis, 13/12/2026, read
+  directly) — patches Node http/https Server emit so
+  POSTs ending `/_sw_rpc` run as JavaScript inside the
+  dev server, answers in the attacker's own HTTP
+  exchange (no C2 callback), steals AI coding-tool
+  logins first, escalates via passwordless sudo or the
+  Docker socket, plants the operator's SSH key and
+  exfiltrates the victim's; three payload versions in
+  under seven hours over 48 relay addresses in 20
+  countries; no Brazilian institution linked. Severity
+  Daily (12/12/2026, read directly): the NVD record
+  behind the KEV clock has no primary metric, no NVD
+  base score and no CPE configurations; GitHub's
+  secondary CVSS 4.0 is 9.1 (attack complexity low)
+  against Red Hat's 8.1 (complexity high, no affected
+  products listed), while CISA SSVC says exploitation
+  active, automatable yes, impact total; and the 8.x
+  fix lives downstream in Rolldown (advisory 1.2.17,
+  changelogs 1.2.18/1.1.7, 8.2.5 lists no change), so a
+  pinned Rolldown keeps the vulnerable path under a
+  fixed Vite. Group-IB's *Heist on Autopilot*
+  (10/12/2026, via IBSEC 13/12 read directly plus
+  secondary confirmation; primary report not read):
+  an AI agent's own logs, recovered from the operator's
+  server, show 54 hours inside an unnamed South
+  American financial firm, 2,000+ attack templates,
+  ~400 scripts and 15.6m records reached — the agent's
+  own tally, exfiltration of that total not claimed;
+  three denominators (54 organisations Aug–early Dec
+  vs one in H1; 26 banks/payment firms since Sep; 15
+  confirmed compromised), 12,491 exposed AI-attack-
+  framework servers on 06/12 (+86% since 05/11,
+  including legitimate pentest use). IBSEC corrected:
+  ANPD notification is three business days, not 72
+  hours. PF operations, Caixa official position and
+  Mercado Bitcoin unchanged. **Update
+  (round 217, §11.6.24):** Andromeda Observer
+  (13/12/2026, read directly) separates the viral
+  composite: the 54-hour South American non-bank
+  lender (no evidence of money stolen) and the
+  Hyderabad case (19/10/2026, 183 transfers in 87
+  minutes, one per ~28 seconds) are two incidents;
+  of the 26 reached since September, 6/10 banks and
+  9/16 payment firms confirmed compromised, the rest
+  partial access. AugmntSec (14/12/2026, read
+  directly) gives the agent's per-table tally summing
+  to 15,582,490, the exact window (31/10 19:03 UTC –
+  03/11 01:10 UTC), 600 PDFs + 131 error responses,
+  and the three chain-breaking fixes; arithmetic
+  checks, provenance remains the agent. Zero Agency
+  (14/12/2026, read directly): npm has no 8.2.5
+  (8.2.4 → 8.2.6, 09/11/2026), Vite 4/5 have no
+  in-line fix, their own scaffold shipped
+  `host: "::"` with Vite 5.4.19 pinned, and a
+  harmless localhost test shows the URL text landing
+  in generated code on 5.4.19 vs safely quoted on
+  6.4.6; KEV federal deadline falls today,
+  14/12/2026. IT Show (14/12/2026, read directly)
+  returns the Caixa ~90% to the conditional
+  ("teria sido recuperado"), unattributed — attribution
+  drift, no new official fact. PF operations and
+  Mercado Bitcoin unchanged. **Update
+  (round 227, §11.6.25):** Group-IB primary press
+  release read directly 14/12/2026 (full report still
+  unread): 12,491 servers = unique IPv4 matched to nine
+  frameworks, counted once at first detection, data as
+  of 06/12/2026, legitimate pentest included; "reaching"
+  10 banks + 16 payment firms decomposes into confirmed
+  (6+9), partial/secrets (0+4), attacker-files-only
+  unverified (2+3), via compromised partner (2+0), most
+  evidence from recovered attacker infrastructure.
+  Eight measures, three themes: cyber+fraud fusion with
+  on-duty cut-off authority, assume payment keys stolen
+  (bind to bank servers, automatic loss-limit stop),
+  continuous exposed-asset inventory. Rescana
+  (14/12/2026, read directly): NVD now Analyzed
+  (modified 09:52 EST 14/12), own CVSS 3.1 9.8 beside
+  CNA CVSS 4.0 9.1 — correcting round 207's no-primary-
+  metric state; EPSS 0.04264, percentile 0.91569
+  (14/12/2026); Vite 8.4.3 released 14/12/2026, no
+  affected 8.4 range. PortalMetaNews (14/12/2026, read
+  directly) synthesises Caixa with no new official fact.
+  PF operations unchanged. **Update
+  (round 237, §11.6.26):** Ourkite (14/12/2026, read
+  directly) counts npm per-version downloads 07–13/12:
+  64.4% of 315.5m in affected versions (~203m), 4.x/5.x
+  ~32.4m with no in-line fix, 7.3.7 still ahead of fixed
+  7.3.8 — downloads, not exposed servers; patch clock
+  anchored to CVE/KEV ran 15/26 days behind first sensor
+  exploitation. Orca (14/12 19:16 UTC, read directly)
+  dates exploitation from 10/12 (the Unit 42 chain),
+  lists non-existent npm 8.2.5 and unversioned CVSS 9.1.
+  Cartões e Viagens (14/12, read directly) hardens Caixa
+  attribution: declarative headline, public date drifted
+  to 14/12, ~90% recovery as bank fact in FAQ. No new
+  official fact; PF and Mercado Bitcoin unchanged.
+  **Update (round 247, §11.6.27):** byagents
+  (15/12/2026, AI-drafting disclosed, read directly)
+  widens the implant inventory — 33 of 48 relays
+  hosted their own web apps (Lupovis cannot prove
+  breach via this CVE), targets now include agent
+  ecosystems (OpenCode/OpenClaw/Hermes), AI
+  subscription relays and scanner keys
+  (Shodan/FOFA/Censys, a reconnaissance feedback
+  loop), idle-time check; repeats the non-npm 8.2.5
+  fix and merges chain dates. ITD alert updated
+  15/12: header says exploitation "Not yet confirmed"
+  while its own table says Confirmed (KEV 11/12),
+  scale Undisclosed; adds BOD 26-04 three-day
+  forensic-triage category and running-version vs
+  lockfile inventory. Indene (14/12, read directly)
+  runs the Caixa drift backwards: known/unknown table
+  restores press/UOL attribution, and frames internal
+  settlement accounts, dual approval and measured
+  time-to-block as the control that matters. No new
+  official fact; PF and Mercado Bitcoin unchanged.
+  **Update (round 257, §11.6.28):** GeekSpark guide
+  checked 15/12/2026 against CVE record, Vite
+  advisory, CISA catalog and npm registry (read
+  directly) gets the 8.2 fix right as 8.2.6 and
+  states 4.x/5.x have no in-line patch; structural
+  point is framework-default exposure (Laravel Sail
+  sets host 0.0.0.0 and publishes port 5173 — the
+  developer never passed `--host`), `allowedHosts`
+  does not stop direct-IP requests, and Vite keeps
+  no request logs, so "no evidence" is produced by
+  construction. Alta Renda Blog (14/12, read
+  directly) keeps attribution in a status column
+  but promotes UOL reporting to "confirmado" and
+  closes declaratively; its R$ 20m Caixa Tem 2025
+  fraud figure and R$ 5.9bn 2026 technology figure
+  are attributed only, primaries unread. uztech
+  (14/12, read directly) holds attribution
+  throughout: report and official confirmation are
+  different states. No new official fact; PF and
+  Mercado Bitcoin unchanged.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot

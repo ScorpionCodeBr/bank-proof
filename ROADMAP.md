@@ -15,15 +15,62 @@
 
 ## v0.2 — Make the proof checkable by strangers (next)
 
-- Lean formalisation of invariants 1–10 (core first: identity,
-  CET1, leverage, LCR). Prior work on formal accounting
+- Hardened Python verifier for invariants 1–10 (core first: identity,
+  CET1, leverage, LCR): the standalone verifier, exact `Decimal`
+  arithmetic, golden regression vectors, property tests. (Lean was
+  tried as the formal backbone and removed on 2026-12-10 — see
+  `CHALLENGE.md` — because it proved nothing and could not certify
+  the implementation.) Prior work on formal accounting
   invariants to be surveyed in the research rounds.
 - Second implementation (Rust or Go) to cross-check the Python
   one — same input, same output, same hashes; disagreement is
-  a bug, publicly.
+  a bug, publicly. Interim step done 2026-12-15 (round 261):
+  dependency-free JavaScript implementation in `impl-js/`
+  (canonical encoding v1 tree + inclusion verifier + canonical
+  snapshot hash + whole proof-object verifier `verifySnapshot` +
+  Basel ratio checks `checkSnapshotV2` in `impl-js/ratios.mjs`
+  (exact BigInt decimal arithmetic, no binary float; round 265)
+  the freshness policy in `impl-js/freshness.mjs` (round 266;
+  SUPERSEDED joined the display precedence — a replaced snapshot
+  never displays PASS) and the transparency log + archivist in
+  `impl-js/transparency.mjs` (round 267, the last slice: Ed25519
+  STHs byte-for-byte vs the Python RFC 8032 implementation,
+  inclusion/consistency proofs, key transparency with no
+  revoked-key resurrection, mirror history, lint, archivist
+  refusals; round 271: the archivist hands its key log to the
+  injected verifier in both implementations, so the bank
+  signature is Ed25519-checked at acceptance, and an unverified
+  snapshot records INCOMPLETE, never PASS); 159/159 cross-checks
+  vs Python, incl. the
+  12,400-account demo root, 28 verify_snapshot cases (incl.
+  round-268 key-log Ed25519 bank-signature verification wired
+  into both verifiers; round-269 mirror key registry +
+  Ed25519 mirror-receipt verification in both implementations,
+  registry as authority on kind/independence), 30 ratios
+  cases, 24 freshness cases and the transparency vectors with
+  identical verdicts, flags and per-check results). Rust/Go port
+  still open.
 - Machine-readable schemas validated in CI; proof-object
-  examples; reproducible builds; pinned dependencies.
-- A static demo dashboard on synthetic data.
+  examples; reproducible builds; pinned dependencies. Schemas
+  done locally 2026-12-15 (round 264): `spec/proof-object.schema.json`
+  (full object, strict) + `spec/balance-sheet.schema.json` (subset
+  view), dependency-free `spec/validate.py`, published example
+  validates against both, mutation tests in `tests/test_schemas.py`.
+  Reproducible builds + pinned dependencies done locally
+  2026-12-15 (round 270): zero runtime deps declared in both
+  implementations, exact build pins (setuptools/wheel), pinned
+  pytest test extra (unverified until CI), Node engines pin,
+  `scripts/reproducible_build.py` with deterministic sdist and
+  wheel normalisation and a double-build `--check`; see
+  `docs/17-reproducible-builds.md`. Wiring schemas and the
+  reproducibility check into CI waits for the upload unfreeze.
+- A static demo dashboard on synthetic data. Done locally
+  2026-12-15 (round 262): `dashboard/index.html`, one
+  self-contained page (no external requests) with the synthetic
+  snapshot, ratio checks, liabilities commitment and six sample
+  inclusion proofs re-verified in the visitor's browser
+  (WebCrypto, encoding v1), tamper toggle included;
+  `dashboard/test.mjs` 17/17.
 - **Cybersecurity hardening (v0.2 gate):** no secrets in repo,
   HSM-based signing design, multi-signature publication,
   key-rotation schedule, revocation list, third-party register

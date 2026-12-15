@@ -205,7 +205,119 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   instantâneo divergente (ouviram.com.br, 20/11/2026);
   consulta sem paginação do Olinda passa a devolver
   HTTP 500 — paginar sempre com `$top`; log em
-  `docs/research/2026-12-09-round-71.md`).
+  `docs/research/2026-12-09-round-71.md`). **Nona volta:
+  §10.34** (dez/2026 — nenhum mês novo e nenhuma revisão:
+  nona coleta seguida idêntica; série diária sem dia novo
+  às 05h36; a consulta sem paginação volta a devolver
+  HTTP 200; imprensa secundária sem números novos; FATO
+  NOVO: NÃO; log em
+  `docs/research/2026-12-10-round-81.md`). **Décima volta:
+  §10.37** (dez/2026 — nenhum mês novo, mas terceira revisão
+  em massa da série mensal (171 campos, todos para baixo, em
+  todos os 58 meses); dia novo 09/12 e terceira revisão da
+  série diária do SPI; correcção da unidade do `Total` diário
+  (R$ mil, não R$); FATO NOVO: SIM; log em
+  `docs/research/2026-12-10-round-91.md`). **Décima primeira
+  volta: §10.40** (dez/2026 — nenhum mês novo, mas quarta
+  revisão em massa da série mensal (171 campos, todos para
+  cima); a série volta exactamente ao instantâneo da ronda 81
+  — as ondas oscilam, não são uma limpeza monótona; série
+  diária sem dia novo (10/12 ainda não publicado) e sem
+  revisão; FATO NOVO: SIM; log em
+  `docs/research/2026-12-11-round-101.md`). **Décima
+  segunda volta: §10.43** (dez/2026 — nenhum mês novo, mas
+  quinta revisão em massa da série mensal (201 campos,
+  todos para baixo, abaixo de todos os instantâneos
+  anteriores); dia novo 10/12/2026 e revisão de 09/12/2026
+  na série diária do SPI; correcção do mês do maior
+  movimento das marcações (set/2025, não set/2026); FATO
+  NOVO: SIM; log em
+  `docs/research/2026-12-11-round-111.md`). **Décima
+  terceira volta: §10.46** (dez/2026 — nenhuma revisão: os
+  quatro payloads idênticos aos da ronda 111; FATO NOVO:
+  NÃO, ronda local excluída de upload; log em
+  `docs/research/2026-12-11-round-121.md`). **Décima
+  quarta volta: §10.49** (dez/2026 — nenhuma revisão: os
+  quatro payloads idênticos aos das rondas 111 e 121; dia
+  11/12 do SPI ainda por publicar na manhã de 12/12; FATO
+  NOVO: NÃO, ronda local excluída de upload; log em
+  `docs/research/2026-12-12-round-131.md`). **Décima
+  quinta volta: §10.52** (dez/2026 — dia 11/12/2026 do SPI
+  publicado, 300.893.205 Pix, R$ 150,17 bi; 10/12 revisto
+  +47.217 Pix; MED imóvel pela quarta coleta; FATO NOVO:
+  SIM; log em `docs/research/2026-12-12-round-141.md`).
+  **Décima sexta volta: §10.55** (dez/2026 — quatro
+  payloads idênticos pela quinta coleta; aktium.com.br
+  confirma o MED e traz jan–out 2025→2026: contestados
+  +111,7%, aceitas −13,4%; instabilidade de canal na noite
+  de 12/12 sem evento do SPI; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-151.md`). **Décima
+  sétima volta: §10.58** (dez/2026 — dia 12/12/2026 do SPI
+  publicado, 265.944.638 Pix, R$ 41,79 bi; 11/12 revisto
+  +48.729 Pix; MED imóvel pela sexta coleta; incidente de
+  canal D24 Santander na madrugada de 13/12 sem evento do
+  SPI; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-161.md`). **Décima
+  oitava volta: §10.61** (dez/2026 — quatro payloads
+  idênticos aos da ronda 161 pela sétima coleta do MED;
+  fonte participante nova nos docs (DataRunk, 09/12/2026)
+  detalha a agenda de segurança 2027 da 29ª plenária;
+  incidentes de canal D24 Itaú em 13/12 sem evento do SPI e
+  correcção de fuso dos horários D24; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-171.md`). **Décima
+  nona volta: §10.64** (dez/2026 — série histórica do MED
+  revista para baixo em 28 meses entre as coletas de
+  13/12, sem mês novo e sem nota localizada; SPI imóvel;
+  FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-181.md`). **Vigésima
+  volta: §10.67** (dez/2026 — o endpoint do MED serve duas
+  versões da série ao mesmo tempo: 12 coletas em minutos
+  alternaram entre o hash pré-revisão e o revisto, corrigindo
+  a leitura do §10.64; SPI imóvel; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-191.md`). **Vigésima
+  primeira volta: §10.70** (dez/2026 — dupla versão do MED
+  persiste ~5h depois, 7/12 pré-revisão e 5/12 revista;
+  fonte secundária nova nos docs (PayTribune, 06/12/2026)
+  preserva terceira fotografia de out/2026 diferente das
+  duas vivas; SPI imóvel; FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-201.md`). **Vigésima
+  segunda volta: §10.73** (dez/2026 — terceira versão
+  viva do MED, hash novo em 8/12 coletas ao lado da
+  revista; SPI publica 13/12 e revê 12/12 em alta;
+  FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-211.md`). **Vigésima
+  terceira volta: §10.76** (dez/2026 — coleta primária
+  idêntica à da ronda 211, mesmos dois hashes vivos do
+  MED e SPI imóvel; fonte independente nova nos docs
+  (creditometro.com.br, 07/12/2026) confirma os
+  agregados arredondados, mas o seu "três quartos por
+  saldo insuficiente" diverge dos 46,9% da soma
+  primária; FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-221.md`). **Vigésima
+  quarta volta: §10.79** (dez/2026 — coleta primária
+  outra vez idêntica, mesmos dois hashes vivos agora
+  6/6 e SPI imóvel; alegação de falha do SPI na manhã
+  de 14/12 só numa fonte staging sem corroboração,
+  registada como não verificada; fonte nova nos docs
+  (cristianoemidio.adv.br, 05/12/2026) traz a camada
+  judicial do MED; FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-231.md`). **Vigésima
+  quinta volta: §10.82** (dez/2026 — MED 12/12 coletas
+  num só hash e SPI imóvel; alegação de falha do SPI em
+  14/12 segue sem evento oficial ~14h depois; fontes
+  novas nos docs: Pardi e Morais 14/12/2026 contrasta
+  ~90% relatados num desvio interno com 13,4% do MED e
+  propõe % devolvido por instituição, TripleTrad
+  21/11/2026 conferida na soma primária; FATO NOVO:
+  SIM; log em `docs/research/2026-12-14-round-241.md`).
+  **Vigésima sexta volta: §10.85** (dez/2026 — SPI
+  publica nov/2026 a 100,00000% (69→70 meses) e a
+  janela de interrupções esvazia; MED 12/12 no mesmo
+  hash; fontes novas nos docs: advogadossa.com.br
+  09/12/2026 (escada pós-negativa) e Pouyam
+  11/12/2026 (taxonomia de evidência de pane); FATO
+  NOVO: SIM; log em
+  `docs/research/2026-12-15-round-251.md`).
 - BCB cybersecurity regulation for Pix participants and the
   SPI's availability record (see `docs/11-cybersecurity.md`
   §11.5 — série mensal de disponibilidade fev/2021–out/2026,
@@ -276,7 +388,140 @@ R$ 1 trillion, or whether those deposits are covered by assets.
   dias e lista completa dos 11 proponentes; Resolução BCB
   584/2026 com os seus factos (adjacência); API da Câmara
   indisponível pela 6ª vez; TCU 7ª busca sem registo; log em
-  `docs/research/2026-12-09-round-72.md`).
+  `docs/research/2026-12-09-round-72.md`). **Nona volta:
+  §10.35** (dez/2026 — página oficial re-verificada ao vivo
+  em 10/12/2026, 06h37–06h39 -03, imóvel desde 08/12, quinta
+  leitura seguida sem alteração; data de cabeçalho de
+  19/11/2026 não confirmada pela 3ª vez; Silva Lopes
+  (actualização 08/12/2026) como testemunha independente
+  nova; duplicata escritural em operação plena em dez/2026,
+  obrigatória para grandes sacadores em jun/2027; Núclea com
+  segunda testemunha (09/12/2026); três não-novidades
+  registadas como tais — data da Res. CVM 249, início dos
+  testes e CertiK/Itaú/FCM Law já estavam nos docs; API da
+  Câmara indisponível pela 7ª vez; TCU 8ª busca sem registo;
+  FATO NOVO: SIM; log em
+  `docs/research/2026-12-10-round-82.md`). **Décima volta:
+  §10.38** (dez/2026 — página oficial re-verificada ao vivo
+  em 10/12/2026, 16h38–16h40 -03, imóvel desde 08/12, sexta
+  leitura seguida sem alteração de contagem, estrutura ou
+  palavras-chave; data de cabeçalho de 19/11/2026 não
+  confirmada pela 4ª vez (provavelmente errada); frase dos
+  temas 8 e 9 registada na ronda 82 ausente nesta leitura —
+  discrepância em aberto; CEG com 9 nomes na lista expandida
+  (contados pela 1ª vez); 3º Encontro com o Mercado do GTT
+  da CVM marcado para 16/12/2026, com o Piloto DLT na pauta;
+  Blab (11/06/2026) como terceira testemunha da data do voto
+  da CDE no PL 4.212/2025 — 09/06/2026, o candidato mais bem
+  apoiado; API da Câmara indisponível pela 8ª vez; TCU 9ª
+  busca sem registo; FATO NOVO: SIM; log em
+  `docs/research/2026-12-10-round-92.md`). **Décima primeira
+  volta: §10.41** (dez/2026 — página oficial re-verificada
+  ao vivo em 11/12/2026, 02h37–02h39 -03, imóvel desde
+  08/12, sétima leitura seguida sem alteração de contagem,
+  estrutura ou palavras-chave; data de cabeçalho de
+  19/11/2026 não confirmada pela 5ª vez (provavelmente
+  errada); **frase dos temas 8 e 9 ausente pela 2ª leitura
+  consecutiva — discrepância resolvida, §10.35 corrigida**;
+  CEG com 9 nomes na lista expandida (2ª contagem, os
+  mesmos — 9 é o estado estável); **Agenda Regulatória
+  2027 da CVM publicada em 02/12/2026, com a tokenização
+  e a Resolução CVM 249 como entrega do GTT**; API da
+  Câmara indisponível pela 9ª vez; TCU 10ª busca sem
+  registo; FATO NOVO: SIM; log em
+  `docs/research/2026-12-11-round-102.md`). **Décima segunda
+  volta: §10.44** (dez/2026 — página oficial re-verificada
+  ao vivo em 11/12/2026, 12h37–12h38 -03, oitava leitura
+  seguida idêntica; data de cabeçalho de 19/11/2026 não
+  confirmada pela 6ª vez; **Open BRL (B3 + seis instituições,
+  27/11/2026) incorporada pela fonte primária — sem data,
+  composição de reserva, regra de resgate ou rede no
+  comunicado**; API da Câmara indisponível pela 10ª vez; TCU
+  11ª busca sem registo; FATO NOVO: SIM; log em
+  `docs/research/2026-12-11-round-112.md`). **Décima terceira
+  volta: §10.47** (dez/2026 — desenho da reserva da Open BRL
+  atribuído à Broadcast Notícias via Newisty, 01/12/2026:
+  sobretudo títulos federais de curto prazo + reserva em
+  caixa para resgates fora do horário bancário, quota de
+  caixa por decidir; conversas com o BCB sobre liquidação/
+  garantia no mercado convencional ainda sem autorização
+  reportada; FATO NOVO: SIM; log em
+  `docs/research/2026-12-11-round-122.md`). **Décima quarta
+  volta: §10.50** (dez/2026 — página oficial imóvel na nona
+  leitura; agenda de terceiros estima 15/12/2026 para o
+  relatório da fase 2, sem confirmação oficial; ANCORD no
+  3º Encontro do GTT; FATO NOVO: SIM; log em
+  `docs/research/2026-12-12-round-132.md`). **Décima quinta
+  volta: §10.53** (dez/2026 — página oficial imóvel na
+  décima leitura; testemunha independente de 11/12/2026
+  (CryptoGuardz) traz nota da Secom actualizada em
+  27/10/2026 e expectativa original do relatório da fase 2
+  para o 3º trimestre de 2025; escala das stablecoins de
+  real ~US$ 71 milhões; FATO NOVO: SIM; log em
+  `docs/research/2026-12-12-round-142.md`). **Décima sexta
+  volta: §10.56** (dez/2026 — página oficial imóvel na
+  décima primeira leitura; CriptoMedios, 09/12/2026,
+  detalha o enquadramento da Open BRL: Res. BCB 520,
+  arts. 2º e 65; ambiguidade cambial da Res. 521; nenhuma
+  licença SPSAV aprovada até 03/12/2026; custo de resgate e
+  destino dos juros do lastro sem resposta; FATO NOVO: SIM;
+  log em `docs/research/2026-12-13-round-152.md`). **Décima
+  sétima volta: §10.59** (dez/2026 — página oficial imóvel
+  na décima segunda leitura; Vault Capital (coleta de
+  04/12/2026) quantifica a fila SPSAV: 120 pedidos, 119 em
+  exame, 1 indeferido, 0 autorizados, lista imóvel desde
+  06/11/2026, 25 instituições do art. 22 separadas e
+  divergência Higherway entre superfícies do BCB; FATO
+  NOVO: SIM; log em
+  `docs/research/2026-12-13-round-162.md`). **Décima
+  oitava volta: §10.62** (dez/2026 — página oficial imóvel
+  na décima terceira leitura; nota do BCB de 11/12/2026 que
+  publica a página das PSAV entra nos docs: pedido em exame
+  não é autorização, encerramento em até 30 dias (art. 18
+  da Res. BCB 519/2025), IN BCB 701/2026; cripto.press
+  (12/12/2026) diverge na contagem da fila SPSAV — 118 em
+  exame + 1 arquivada vs. 119 + 1; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-172.md`). **Décima
+  nona volta: §10.65** (dez/2026 — página oficial imóvel
+  na décima quarta leitura; divergência da fila SPSAV
+  fechada: a arquivada é a Frontrade, decisão de
+  08/12/2026, DOU de 10/12/2026, art. 16, I, "c" e "e",
+  da Res. BCB 519/2025, sem mérito; rol do art. 18, datas
+  da Higherway, 90 dias do art. 21 e 270 dias do art. 23;
+  FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-182.md`). **Vigésima
+  volta: §10.68** (dez/2026 — página oficial imóvel na
+  décima quinta leitura; fonte nova nos docs (CEX
+  Compare, 08/12/2026): prazos de decisão da transição
+  SPSAV até 360 dias (fase 1) e 720 dias (fase 2),
+  proibição do art. 91 desde 06/11/2026 e Voto
+  108/2026-BCB, limite de US$ 100 mil da Res. BCB
+  521/2025; FATO NOVO: SIM; log em
+  `docs/research/2026-12-13-round-192.md`). **Vigésima
+  primeira volta: §10.71** (dez/2026 — página oficial
+  imóvel na décima sexta leitura; base normativa dos
+  prazos SPSAV: Res. BCB 548/549 fixaram 1.080 dias
+  (360+720), Res. BCB 594/2026 manteve a autorização
+  inicial e ampliou atos societários/câmbio para 540
+  dias, relógio da Res. 108 com suspensão única e
+  leitura presumida ao 6º dia, fase 2 em 60+60 dias
+  (IN BCB 704, art. 10); art. 91 na redação da Res. BCB
+  589/2026 sem a exceção de quem está em processo;
+  reporte de reservas reformulado a partir de
+  01/01/2027; reserva da Open BRL em LFTs + caixa, com
+  custódia na B3; FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-202.md`). **Vigésima
+  segunda volta: §10.74** (dez/2026 — página oficial
+  imóvel na décima sétima leitura; conteúdo do
+  reporte de 2027: IN BCB 713/2026, documentos 5711
+  diário e 5710 mensal de provas de reservas por
+  ativo, arts. 90-A/90-B com periodicidades fora do
+  texto e dever estendido às elegíveis, virada
+  31/12/2026–08/01/2027 sem transição localizada,
+  reporte cambial C212 desde operações de
+  03/11/2026, travel rule obrigatória desde
+  02/02/2028; FATO NOVO: SIM; log em
+  `docs/research/2026-12-14-round-212.md`).
 
 ## 10.8 Latest values: October 2026 (SGS, released 27 November 2026)
 
@@ -566,7 +811,10 @@ para o público.
 | 08/12/2026, 15h37 | **Quinta volta: página oficial re-verificada ao vivo** — a frase "em execução desde setembro de 2024" desapareceu entre as leituras das 05h38 e das 15h37 do mesmo dia ("setembro" não ocorre; "execução" só no parágrafo do CEG); fases "Encerrada", relatório da fase 2 "em construção" sem link, sem "gravame" nem "2026"; Inovativos lido integralmente (R$ 10 bi e "50×" seguem sem segunda fonte; artigo exagera ao dizer que o BCB "anunciou" o desligamento); admissão das redes da ABToken no piloto DLT da CVM — automática, sem juízo de mérito (FCM.law); CNJ Provimento 242/2026 e CNG em produção, com lotes a partir de 24/05/2027 | §10.22; BCB (página oficial, lida diretamente); Inovativos; FCM.law; CNJ (Provimento 242/2026) |
 | 09/12/2026, 01h37 | **Sexta volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37 (fases "Encerrada"; relatório da fase 2 "em construção" sem link; sem "gravame", "2026", "2025", "lançamento", "segundo semestre", "setembro", "2027" ou "Fase 3"); "Notas à imprensa" com 2 itens (eram 3 na ronda 42 — divergência registada); desligamento ganha cronologia (comunicação aos consórcios 04/11/2025, plataforma desligada 10/11/2025, Galípolo 12/11/2025); retomada esperada só em 2027 e 55 participantes (Valor); ABToken comunica a execução do piloto DLT da CVM; IN BCB 766 confirmada por fontes secundárias convergentes | §10.25; BCB (página oficial, lida diretamente); Central do Varejo (09/10/2026); Silverbullet (02/12/2026); Brasil Inovador; CryptoID; Jusdocs |
 | 09/12/2026, 11h37 | **Sétima volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, terceira leitura seguida sem alteração de texto, contagem ou estrutura; "Notas à imprensa" com 2 itens visíveis — **divergência de contagem resolvida** (4 elementos de ligação, 2 sem texto repetindo o endereço da 1ª nota; a 3ª unidade da ronda 42 era um duplicado vazio); data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada** — a página não exibe data nenhuma; sem aviso sobre golpes de falso "Drex"; janela do 2º sem/2026 fechou sem entrega de gravames; PL 3.341/2024 com registo legislativo completo em fontes secundárias (CDE, relatora Bia Kicis, parecer 21/05/2026, trecho de acesso do BCB a dados suprimido, PEC anunciada sem número; API da Câmara indisponível pela 5ª vez); admissão da ABToken no piloto DLT da CVM fixada em dezembro de 2026 (Portal do Bitcoin 04/12/2026; Itaú, Inter, Mercado Bitcoin, Parfin; multichain e Stellar, XDC e ZKsync); base legal do Drex (art. 164 CF, Lei 4.595/1964, Lei 14.478/2022) | §10.28; BCB (página oficial, lida diretamente); JornalBits (22/11/2026); Jusdocs (29/06/2026); Blog do Bitcoin (nov/2026); Coinstats (27/05/2026); Brasil Inovador; Portal do Bitcoin (04/12/2026) |
-| 09/12/2026, 20h37 | **Oitava volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, quarta leitura seguida sem alteração de texto, contagem ou estrutura; primeira carga com erro, 1 recarregamento (como na ronda 62); data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada pela 2ª vez**; sem aviso sobre golpes de falso "Drex"; testemunha independente do estado da página em 20/11/2026 (Investidor10: fases encerradas, relatório da fase 2 "em construção"); substitutivo do PL 4.212/2025 com o seu conteúdo (retira aprovação legislativa por etapa; transparência e auditorias; coexistência com o papel-moeda; proibição de discriminação; acesso a dados só por ordem judicial) — **data da aprovação na CDE contestada** (10/06 vs 12/06; 10/06/2026 foi quarta-feira, não terça); texto original do PL 3.341/2024 (7 artigos) e o trecho de acesso do BCB a dados suprimido; API da Câmara indisponível pela 6ª vez; piloto DLT da CVM com prazo de 60+30 dias e lista completa dos 11 proponentes (incl. Real Price e Registro de Imóveis do Brasil); Resolução BCB 584/2026 (trava de 24h, > US$ 10 mil; vigência 01/01/2027) como adjacência; TCU 7ª busca sem registo do relatório semestral | §10.32; BCB (página oficial, lida diretamente); Investidor10 (20/11/2026); Cointelegraph Brasil (10/06/2026); Crypto Adventure (15/06/2026); gncrypto (15/06/2026); Cointelegraph (out/2024); Cripto.press (Livecoins, 05/12/2026); BitNotícias (06/12/2026); VPBG (11/09/2026) |
+| 09/12/2026, 20h37 | **Oitava volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, quarta leitura seguida sem alteração de texto, contagem ou estrutura; primeira carga com erro, 1 recarregamento (como na ronda 62); data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada pela 2ª vez**; sem aviso sobre golpes de falso "Drex"; testemunha independente do estado da página em 20/11/2026 (Investidor10: fases encerradas, relatório da fase 2 "em construção"); substitutivo do PL 4.212/2025 com o seu conteúdo (retira aprovação legislativa por etapa; transparência e auditorias; coexistência com o papel-moeda; proibição de discriminação; acesso a dados só por ordem judicial) — **data da aprovação na CDE contestada** (10/06 vs 12/06 vs 09/06 — Blab, 11/06/2026, apoia 09/06, a terça-feira; 10/06/2026 foi quarta-feira, não terça; ver §10.38.6); texto original do PL 3.341/2024 (7 artigos) e o trecho de acesso do BCB a dados suprimido; API da Câmara indisponível pela 6ª vez; piloto DLT da CVM com prazo de 60+30 dias e lista completa dos 11 proponentes (incl. Real Price e Registro de Imóveis do Brasil); Resolução BCB 584/2026 (trava de 24h, > US$ 10 mil; vigência 01/01/2027) como adjacência; TCU 7ª busca sem registo do relatório semestral | §10.32; BCB (página oficial, lida diretamente); Investidor10 (20/11/2026); Cointelegraph Brasil (10/06/2026); Crypto Adventure (15/06/2026); gncrypto (15/06/2026); Cointelegraph (out/2024); Cripto.press (Livecoins, 05/12/2026); BitNotícias (06/12/2026); VPBG (11/09/2026) |
+| 10/12/2026, 06h37 | **Nona volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, quinta leitura seguida sem alteração de texto, contagem ou estrutura; primeira carga com erro, 1 recarregamento (como nas rondas 62 e 72); data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada pela 3ª vez**; sem aviso sobre golpes de falso "Drex"; texto novo com as secções expandidas (temas 8 e 9 "migraram para a Etapa 2, a ser iniciada em breve"); Silva Lopes (actualização 08/12/2026) como testemunha independente nova do estado do Drex (fase de gravames "ainda não começou"); duplicata escritural em operação plena em dez/2026, obrigatória para grandes sacadores em jun/2027; Núclea com segunda testemunha (09/12/2026); três não-novidades registadas como tais (data da Res. CVM 249, início dos testes 09/11/2026, CertiK/Itaú/FCM Law já estavam nos docs); API da Câmara indisponível pela 7ª vez; TCU 8ª busca sem registo do relatório semestral | §10.35; BCB (página oficial, lida diretamente); Silva Lopes Advogados (08/12/2026); Revista Requinte; Info Dinheiro (09/12/2026); O Banco Digital (09/12/2026) |
+| 10/12/2026, 16h38 | **Décima volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, sexta leitura seguida sem alteração de contagem, estrutura ou palavras-chave; aviso de erro de navegação na abertura, página já carregada, sem recarregamento; data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada pela 4ª vez** (provavelmente errada); sem aviso sobre golpes de falso "Drex"; **frase dos temas 8 e 9 registada na ronda 82 ("migraram para a Etapa 2, a ser iniciada em breve") ausente nesta leitura — discrepância em aberto**; CEG com 9 nomes na lista expandida (contados pela 1ª vez; declarado "10 titulares e 5 alternos"); **3º Encontro com o Mercado do GTT da CVM marcado para 16/12/2026, 9h–13h, São Paulo, com o Piloto DLT na pauta (programa da CVM de 09/12/2026)**; ABToken e ABcripto com testemunhas adicionais da admissão no piloto DLT (DvP e rejeição por insuficiência de fundos; redes da ABcripto em Ethereum, XRP Ledger e Solana); **Blab (11/06/2026) como terceira testemunha da data do voto da CDE no PL 4.212/2025 — 09/06/2026, o candidato mais bem apoiado** (10/06 foi quarta-feira, não terça); API da Câmara indisponível pela 8ª vez; TCU 9ª busca sem registo do relatório semestral | §10.38; BCB (página oficial, lida diretamente); Let's Money (10/12/2026); CVM (programa do encontro, 09/12/2026); Brasil Inovador; BitNotícias; Cripto.press (06–07/12/2026); Blab (11/06/2026) |
+| 11/12/2026, 02h37 | **Décima primeira volta: página oficial re-verificada ao vivo** — imóvel desde 08/12, 15h37, sétima leitura seguida sem alteração de contagem, estrutura ou palavras-chave; data de cabeçalho de 19/11/2026 (JornalBits) **não confirmada pela 5ª vez** (provavelmente errada); sem aviso sobre golpes de falso "Drex"; **frase dos temas 8 e 9 registada na ronda 82 ("migraram para a Etapa 2, a ser iniciada em breve") ausente pela 2ª leitura consecutiva — discrepância resolvida, §10.35 corrigida**; CEG com 9 nomes na lista expandida (2ª contagem, os mesmos — 9 é o estado estável; declarado "10 titulares e 5 alternos"); **Agenda Regulatória 2027 da CVM publicada em 02/12/2026, com a tokenização e a Resolução CVM 249 como entrega do GTT**; API da Câmara indisponível pela 9ª vez; TCU 10ª busca sem registo do relatório semestral | §10.41; BCB (página oficial, lida diretamente); CVM (Agenda Regulatória 2027, gov.br, 02/12/2026); Let's Money (10/12/2026); CEVIU (09/12/2026) |
 
 ### O trilema, nas palavras do próprio BCB
 
@@ -1416,7 +1664,7 @@ directo continua sendo a fonte de registro.
   tornam-na sólida o suficiente para usar como referência
   metodológica no desafio formal: a identidade
   K = 1/(C + D·(R1+R2)) e as definições dos coeficientes
-  podem ser citadas no `BankProofChallenge.lean` (ou na sua
+  podem ser citadas no verificador Python (ou na sua
   documentação) como a decomposição oficial do multiplicador
   brasileiro, com a ressalva de que a fonte publicada é
   didáctica e a citação directa do BCB continua por
@@ -2075,7 +2323,7 @@ em aberto, tal como as hipóteses (a) e (b) da ronda 22.
 - Seis meses de verificação tornam a decomposição
   C/D/R1/R2 a referência metodológica mais testada do
   documento: a identidade e as definições podem ser
-  citadas no `BankProofChallenge.lean` (ou na sua
+  citadas no verificador Python (ou na sua
   documentação) como a decomposição oficial do
   multiplicador brasileiro, com a ressalva de que a fonte
   publicada é didáctica e a citação directa do BCB
@@ -2195,7 +2443,7 @@ aceite como fraude tem um destino contabilístico registado,
 e a partição é exacta. Para o projeto, é o invariante
 contabilístico mais simples que a série do BCB oferece — e
 um candidato directo a invariante formal: o modelo do
-`BankProofChallenge.lean` pode enunciar a partição dos
+verificador Python pode enunciar a partição dos
 passivos contestados como uma identidade que qualquer
 relatório de fraude tem de satisfazer, e a série do BCB é
 a evidência empírica de que a identidade se verifica na
@@ -4827,8 +5075,9 @@ seção:
   até **08/12/2026** (2.227 dias): dia novo 08/12, 262.983.149
   Pix, R$ 137,37 bi, média R$ 522,36. E **07/12/2026 foi
   revisto em alta** — Quantidade 292.318.058 → 292.350.878
-  (+32.820); Total R$ 187.595.221,40 → R$ 187.602.126,52
-  (+R$ 6.905,12); média R$ 641,75 → R$ 641,70. É a **segunda
+  (+32.820); Total R$ 187,60 bi → R$ 187,60 bi (+R$ 6,91 mi)
+  [corrigido na ronda 91: o campo `Total` está em R$ mil, ver
+  §10.37.4]; média R$ 641,75 → R$ 641,70. É a **segunda
   revisão da série diária** (a primeira foi 06/12, na ronda
   41): a série diária também se move em ondas, como a
   mensal. Dez/2026 parcial (1–8 dez): 2,25 bilhões de Pix,
@@ -5433,13 +5682,13 @@ Verificação: re-coleta direta na fonte primária, com hash do payload
 
 | Fonte | Cadência esperada | Última observação | Estado | Verificado em |
 |---|---|---|---|---|
-| BCB/SGS — agregados monetários (M1 27791, M2 27810, M3 27813, M4 27815, base 1788, K 7534) | Mensal, ~4 semanas de lag | out/2026 (publicado 27/11/2026); M1 R$ 650,7 bi | **FRESH** (dentro da cadência; próxima divulgação esperada 28/12/2026, 11:30 GMT — data confirmada por fonte secundária, MQL5, ronda 70) | 09/12/2026 21:40 UTC (re-coleta SGS API, séries 27791/27810/27813/27815/1788/7534 + médias e coeficientes; oitava coleta idêntica) |
-| BCB/Olinda — MED, `EstatisticasFraudesPix` (58 meses, jan/2022–out/2026) | Mensal, 30 dias após o fim do mês | out/2026; série revisada 2× em 09/12/2026 (141, depois 186 campos); **estável na re-coleta de 09/12/2026 ~19h40 -03 (0 campos revistos)** | **FRESH com revisão detetada** | 09/12/2026 (rondas 51, 61 e 71) |
-| BCB/Olinda — SPI diário, `PixLiquidadosAtual` | Diária | 08/12/2026 (último dia completo); recorde 04/12/2026: 330.506.576 Pix; **sem dia novo e sem revisão na re-coleta de 09/12/2026 ~19h40 -03** | **FRESH** | 09/12/2026 (ronda 71; rondas 41 e 61 detetaram revisões diárias) |
+| BCB/SGS — agregados monetários (M1 27791, M2 27810, M3 27813, M4 27815, base 1788, K 7534) | Mensal, ~4 semanas de lag | out/2026 (publicado 27/11/2026); M1 R$ 650,7 bi; prévia de nov/2026: poupança −R$ 14,74 bi (divulgada 09/12/2026, ver §10.33); **divergência de 2025 resolvida: R$ 85,57 bi (soma da série SGS 24), ver §10.39** | **FRESH** (dentro da cadência; próxima divulgação esperada 28/12/2026, 11:30 GMT — data confirmada por fonte secundária, MQL5, ronda 70) | 11/12/2026 ~13:37 UTC (ronda 110; re-coleta SGS API, séries 27791/27810/27813/27815/1788/7534/27841/23/25; décima segunda coleta idêntica; série 25 avançou para 10/12/2026; novo direcionamento da poupança vigora 01/01/2027, ver §10.42) |
+| BCB/Olinda — MED, `EstatisticasFraudesPix` (58 meses, jan/2022–out/2026) | Mensal, 30 dias após o fim do mês | out/2026; série revisada 5× (141 campos em 09/12/2026 ~00h, 186 campos em 09/12/2026 ~10h, 171 campos em 10/12/2026 ~15h40 -03 — terceira onda, todos para baixo —, 171 campos em 11/12/2026 ~01h40 -03 — quarta onda, todos para cima, retorno exacto ao instantâneo da ronda 81 — e **201 campos em 11/12/2026 ~11h37 -03 — quinta onda, todos para baixo, abaixo de todos os instantâneos anteriores**, ver §10.43) | **FRESH com revisão detetada** | 13/12/2026 (rondas 51, 61, 71, 81, 91, 101, 111, 121, 131, 141 e 151 — rondas 121–151 idênticas à 111; comparação jan–out 2025→2026 em §10.55) |
+| BCB/Olinda — SPI diário, `PixLiquidadosAtual` | Diária | 11/12/2026 (último dia completo; 300.893.205 Pix, R$ 150,17 bi); recorde 04/12/2026: 330.506.576 Pix; **10/12/2026 revisto em alta na re-coleta de 12/12/2026 ~16h37 -03 (+47.217 Pix, para 308.491.260)**, ver §10.52 | **FRESH** | 13/12/2026 (ronda 151; payload idêntico ao da ronda 141, dia 12/12 por publicar às ~02h15 -03; rondas 41, 61, 91, 111 e 141 detetaram revisões diárias) |
 | FGC — balancete mensal | Mensal | ago/2026 (`202608-demonstracoes-financeiras_eng`, publicado 27/10/2026) | **STALE** — 3,5 meses de silêncio | 09/12/2026 14h37–14h41 -03 (ronda 65, 4ª confirmação consecutiva) |
 | FGC — censo mensal de depósitos (base 08/2026: elegíveis R$ 5,788 tri; cobertos R$ 2,774 tri; 179 instituições) | Mensal (apuramento até ao 10º dia útil do mês seguinte) | base 08/2026 | **STALE** — 3,5 meses; próxima base não será estritamente comparável (nova classificação de titularidade desde 01/11/2026) | 09/12/2026 14h37–14h41 -03 (ronda 65) |
 | DASFN Pilar 3 (Olinda, recurso `pilar3`) | Trimestral (por instituição) | 9.955 recursos declarados, 247 instituições; só 15 com entradas 2026-3 | **STALE por cobertura** — o catálogo prova declarações, não entrega (HTTP 520, redirecionamento, 200+`{}` observados) | 08/12/2026 (rondas 18/35/45; `docs/03` §3.4.3) |
-| Drex — relatório da fase 2 | Sem cadência publicada | Fases 1 e 2 "Encerrada"; relatório "em construção"; janela do 2º sem/2026 fechada sem entrega de gravames | **MISSING** | 09/12/2026 20h37–20h38 -03 (ronda 72) |
+| Drex — relatório da fase 2 | Sem cadência publicada | Fases 1 e 2 "Encerrada"; relatório "em construção"; janela do 2º sem/2026 fechada sem entrega de gravames; fase de gravames "ainda não começou" (Silva Lopes, 08/12/2026); duplicata escritural em operação plena em dez/2026; **3º Encontro GTT da CVM em 16/12/2026 (Piloto DLT na pauta; programa da CVM de 09/12/2026)**; **Agenda Regulatória 2027 da CVM publicada em 02/12/2026 (tokenização e Res. CVM 249 como entrega do GTT), ver §10.41**; **Open BRL anunciada em 27/11/2026 (B3 + seis instituições; emissão Banco B3; sem data/reserva/resgate/rede no comunicado), ver §10.44** | **MISSING** | 14/12/2026 08h44–08h46 -03 (ronda 212; décima sétima leitura seguida idêntica; conteúdo do reporte de 2027 — IN BCB 713/2026, documentos 5711/5710, arts. 90-A/90-B, virada sem transição localizada — entra nos docs, ver §10.74; contagem 118+1+1 explicada na §10.65, lista primária ainda sem leitura direta) |
 
 Nota de método: a divergência FGC "ainda por pagar" (R$ 2,4 bi vs
 R$ 923,5 mi, `docs/12` §12.6) continua em aberto por falta de publicação
@@ -5720,12 +5969,13 @@ exacta ao cêntimo nos 58 meses.
   publicado às 19h40 -03; a série diária aparece durante a
   madrugada — a ronda 61, às ~10h37 do mesmo dia, já trazia
   08/12) e **sem nenhuma revisão** nos 2.227 dias. Último
-  dia: 08/12/2026, 262.983.149 Pix, R$ 137.371.920,29,
+  dia: 08/12/2026, 262.983.149 Pix, R$ 137,37 bi [corrigido na
+  ronda 91: o campo `Total` está em R$ mil, ver §10.37.4],
   média R$ 522,36. Dez/2026 parcial (1–8 dez) inalterado:
-  2.250.052.852 Pix, R$ 1.044.686.063,14. Nov/2026
-  inalterado: 7.278.057.906 Pix, R$ 3.263.348.411,10.
+  2.250.052.852 Pix, R$ 1,04 tri. Nov/2026
+  inalterado: 7.278.057.906 Pix, R$ 3,26 tri.
   Recorde diário de 04/12/2026 confirmado:
-  330.506.576 Pix, R$ 188.188.204,21.
+  330.506.576 Pix, R$ 188,19 bi.
 - `PixDisponibilidadeSPI`: 69 meses, fev/2021–out/2026,
   **idêntica**; último dado out/2026, 99,99176%.
 - `PixInterrupcaoSPI`: só o evento de 22/08/2026,
@@ -6330,6 +6580,418 @@ golpe do falso "Drex" (nenhum localizado até 09/12/2026).
   (adenda; confirmação da admissão ABcripto).
 - Log da ronda: `docs/research/2026-12-09-round-72.md`.
 
+## 10.33 Nona volta SGS (dez/2026): nenhum mês novo nos agregados — nona coleta seguida idêntica; mas o BCB divulgou a poupança de novembro (prévia de um componente do M2) e as séries diárias da poupança param em 13/11
+
+Nona volta da fila original, actualizando a ronda 70 (oitava
+volta). Re-coleta directa na fonte primária (API SGS) em
+10/12/2026, ~07:40 UTC.
+
+- Última observação continua a ser **01/10/2026** em todas
+  as séries de fim de período (27791 M1, 27810 M2, 27813 M3,
+  27815 M4, 1788 base restrita, 7534 K), consultadas
+  directamente na API SGS em 10/12/2026. Valores de outubro
+  **idênticos** aos das rondas 02, 13, 22, 30, 40, 50, 60 e
+  70 — **nona coleta seguida idêntica**; nenhuma revisão. Fim
+  de período, out/2026: base 438.019.276; M1 650.687.929;
+  M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265;
+  K 1,47 (R$ mil, salvo K).
+- Médias nos dias úteis do mês mai–out/2026 (27788 M1,
+  1785 base, 27786 PMPP, 27787 DV, 1783 circulação,
+  1784 reservas) e coeficientes 7530–7534 (C/D/R1/R2/K)
+  **sem qualquer revisão**: todos os valores idênticos aos
+  registados na ronda 70. Identidades re-verificadas nos
+  seis meses — M1 = PMPP + DV e base = circulação +
+  reservas — com os mesmos quatro desvios de R$ 1 mil das
+  rondas anteriores (jun e ago no M1; ago e out na base) e
+  nenhum desvio novo; K = M1 média / base média confere a
+  duas casas nos seis meses. Nona verificação completa sem
+  divergência.
+- M1 com ajuste sazonal (27841) continua um mês atrás:
+  última observação 01/09/2026 (650.724.890).
+- Divergência TradingEconomics **inalterada**: M1
+  out/2026 653.296.000 − SGS 650.687.929 = **+2.608.071**;
+  set/2026 654.222.000 − SGS 651.614.421 = **+2.607.579**;
+  M0/M3 do TE coincidem com o SGS (consulta de
+  10/12/2026). A página de lista por país continua a
+  apresentar set/26 (654.222) como último mês, enquanto as
+  páginas específicas do Brasil já apresentam out/26. A CEIC
+  publica o M1 de out/2026 em dólares (US$ 119,938 bi),
+  coerente com os R$ 653,296 bi do TE a ~R$ 5,45/US$ — a
+  divergência TE circula também em dólares.
+
+### 1. A poupança de novembro de 2026 — primeira leitura oficial de um componente do M2
+
+O BCB divulgou a **9 de dezembro de 2026** os dados de
+novembro da caderneta de poupança — 19 dias antes da
+divulgação dos agregados (28/12). A poupança é componente
+do M2, por isso esta divulgação é uma prévia parcial do M2
+de novembro: o componente caiu no mês. Números do BCB,
+conforme noticiado por fontes secundárias independentes e
+convergentes (Agência Brasil/EBC, UOL Economia, InfoMoney,
+Valor Econômico, Gazeta Mercantil, Bolsa & Mercado; a
+página da UOL não pôde ser aberta directamente nesta ronda
+— `browser.open` devolveu `destination_unavailable` — os
+números são os dos excertos de busca, coincidentes entre
+as fontes):
+
+| Indicador | Nov/2026 |
+|---|---|
+| Depósitos | R$ 344,43 bi |
+| Saques | R$ 359,17 bi |
+| Captação líquida | **−R$ 14,74 bi** — pior novembro desde o início da série, em 1995; vs −R$ 8,88 bi em out/2026 e −R$ 2,86 bi em nov/2025; 2ª pior do ano (jan: −R$ 23,51 bi) |
+| Rendimentos creditados | R$ 6,14 bi |
+| Redução do estoque | ≈ −R$ 8,6 bi (14,74 − 6,14) |
+| Saldo fim de nov/2026 | R$ 1,001 tri (−2,95% face a R$ 1,032 tri em nov/2025) |
+| Saída líquida jan–nov/2026 | **−R$ 90,05 bi** — já acima de 2025 inteiro |
+| Repartição | SBPE −R$ 10,89 bi; poupança rural −R$ 3,85 bi |
+
+**Cruzamento com a fonte primária (SGS, esta ronda).** A
+soma dos fluxos líquidos diários da poupança (série SGS 24)
+de 01 a 13/11/2026 é de **−R$ 8,80 bi**, compatível com os
+−R$ 14,74 bi do mês cheio. O saldo diário (série SGS 23)
+caiu R$ 5,21 bi entre 30/10 (R$ 1.010,04 bi) e 13/11
+(R$ 1.004,83 bi) enquanto os fluxos somavam −R$ 8,80 bi,
+implicando ≈ +R$ 3,59 bi de rendimentos creditados no
+período — coerente com a remuneração de ~0,67% a.m. sobre
+~R$ 1 tri. O cruzamento sustenta a ordem de grandeza da
+divulgação, mas não substitui a série mensal: os números de
+novembro acima são da divulgação do BCB via imprensa, não
+do SGS.
+
+**Divergência registada, não resolvida.** O total de 2025
+inteiro é citado como **R$ 85,57 bi** por InfoMoney e Brasil
+Inovador, mas como **R$ 85,87 bi** por UOL e Bolsa & Mercado
+(diferença de R$ 0,30 bi). O valor de 2025 fica registado
+como **não verificado**; a afirmação "2026 já supera 2025
+inteiro" vale em qualquer dos dois valores (90,05 > 85,87).
+A verificar contra a fonte oficial quando os agregados de
+novembro saírem.
+
+**Contexto.** O Copom manteve a Selic em **13,75% a.a.** em
+09/12/2026 (MQL5; Moody's Analytics). As próprias matérias
+ligam a saída da poupança à Selic alta e à migração para a
+renda fixa — é o mecanismo que as fontes invocam, não uma
+conclusão desta ronda.
+
+### 2. Frescor das séries diárias da poupança — param em 13/11
+
+As séries diárias da poupança no SGS **param em
+13/11/2026** (23 — saldo; 24 — fluxo líquido diário),
+apesar de a divulgação mensal de novembro já ter saído a
+09/12: a série diária está ~4 semanas atrás da divulgação
+mensal. A série 25 (remuneração diária) segue actualizada
+até 08/12/2026. Para o BankProof, a lição é que nem todas
+as séries do SGS têm o mesmo lag — a cadência tem de ser
+medida por série, não por família (ver §10.29).
+
+### 3. Data da próxima divulgação — sem mudança
+
+**28/12/2026, 11:30 GMT (08:30 -03)** para os agregados de
+nov/2026; referência dezembro de 2026: **28/01/2027**. A
+página do MQL5 ("BCB Bank Lending m/m", lida directamente
+nesta ronda) mantém a actualização de 05/12/2026 e não traz
+a data da próxima divulgação no texto extraído — nenhuma
+confirmação nova, nenhuma contradição; a data continua
+apoiada na leitura da ronda 70. O fornecedor for-ex.news
+indica "No future release is scheduled yet" para o mesmo
+indicador — ausência de agendamento nesse calendário, não
+uma mudança de data; regista-se como inconclusivo. O teste
+definitivo continua a ser a semana da divulgação.
+
+## 10.34 Nona volta MED/SPI (dez/2026): nenhum mês novo — nenhuma revisão; nona coleta seguida idêntica; a consulta sem paginação do Olinda volta a devolver HTTP 200
+
+Nona volta da fila original, actualizando a ronda 71
+(oitava volta). Re-coleta directa na fonte primária
+(BCB/Olinda) em 10/12/2026, ~05h40 -03 (08h40 UTC).
+
+### 1. Série mensal do MED — 58 meses, zero campos revistos
+
+`EstatisticasFraudesPix`, jan/2022–out/2026, 58 meses,
+comparação campo a campo contra o arquivo da ronda 71:
+**0 campos diferentes** — e os quatro arquivos brutos desta
+ronda têm SHA-256 **idênticos** aos da ronda 71. Nenhum mês
+novo (nov/2026 continua por publicar; divulgação esperada
+28/12/2026, ver §10.30) e **nenhuma revisão** — depois das
+duas ondas de 09/12 (ronda 51: 141 campos; ronda 61: 186
+campos, ambas para baixo), duas coletas seguidas (71 e 81)
+sem um único campo revisto. Totais jan–out/2026
+inalterados: 31.665.057 contestados; 2.876.366 aceitas;
+28.788.698 rejeitadas; R$ 6.488.387.531,41 de valor aceito;
+rejeição 90,92%. As identidades contabilísticas sobrevivem
+com as mesmas três excepções (fev/2026 −1, abr/2026 −4,
+mai/2026 −2) e a identidade de valor é exacta ao cêntimo
+nos 58 meses (ver log da ronda, `docs/research/
+2026-12-10-round-81.md`).
+
+### 2. SPI — série diária sem dia novo, sem revisão
+
+`PixLiquidadosAtual`: 2.227 dias, 03/11/2020–08/12/2026.
+**Sem dia novo** — o dia 09/12/2026 ainda não estava
+publicado às 05h36 -03 de 10/12 — e **sem nenhuma revisão**.
+O dia 08/12 só apareceu durante o dia 09/12, pelo que o lag
+de publicação do dia anterior é de ~1 dia: uma ronda das
+05h36 não vê o dia anterior, uma ronda das 19h40 vê — a
+ausência do dia de manhã regista-se como "ainda não
+publicado", não como atraso. Último dia 08/12/2026:
+262.983.149 Pix, R$ 137,37 bi [corrigido na ronda 91: o campo
+`Total` está em R$ mil, ver §10.37.4], média R$ 522,36.
+Dez/2026 parcial (1–8 dez): 2.250.052.852 Pix,
+R$ 1,04 tri. Recorde diário 04/12/2026 confirmado:
+330.506.576 Pix. Disponibilidade: 69 meses, idêntica;
+último dado out/2026, 99,99176%. Interrupções: só
+22/08/2026, 10m55s (+ TOTAL).
+
+### 3. Método — o HTTP 500 da ronda 71 desapareceu
+
+A consulta **sem** paginação ao Olinda, que na ronda 71
+devolvia HTTP 500 `{"codigo":500,"mensagem":"Erro
+desconhecido"}` em duas tentativas, devolve agora HTTP 200
+com o payload completo — o comportamento voltou ao anterior
+sem aviso. A regra de paginar sempre com `$top` mantém-se:
+é a forma que funcionou em ambos os estados do servidor. O
+OData devolve os registos sem ordem (o primeiro registo do
+JSON é 202402, o último 202601); a análise ordenou por
+`AnoMes` antes de comparar e totalizar.
+
+### 4. Imprensa secundária — sem números novos
+
+O ecarts (05/12/2026) mantém os mesmos valores exactos
+(31.665.351 / 2.876.409 / 28.788.949), 294 / 43 / 251 acima
+da coleta actual — quinto instantâneo divergente, sem
+alteração desde as rondas 61 e 71. Guias genéricos
+re-checados (piki.digital, economiadicas.com.br,
+assistencialismonoticias.com.br, 03–08/12/2026) confirmam
+o MED 2.0, o prazo de 80 dias (IN BCB 766) e o bloqueio
+preventivo de até 11 dias, sem números novos. Nenhuma
+sindicação nova da reportagem Silverguard/O Globo desde a
+ronda 71; nenhum comunicado novo do BCB sobre MED ou SPI.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: NÃO.** Nenhum mês novo, nenhuma revisão, nenhum
+dia novo, nenhuma divulgação ou declaração nova — é a nona
+coleta seguida idêntica. A mudança de método (HTTP 500 →
+200) não altera nenhum resultado e, por si só, não é facto
+novo. Esta ronda fica local-only e é excluída de qualquer
+lote de upload futuro.
+
+## 10.35 Nona volta Drex (dez/2026): a página oficial segue imóvel pela quinta leitura seguida; Silva Lopes confirma o estado em 08/12/2026; a duplicata escritural entra em operação plena — a conciliação de garantias chega por outra via
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** Factos novos: (c) Silva Lopes Advogados
+(actualização de 08/12/2026) como testemunha independente
+nova do estado do Drex; (a) duplicata escritural em
+operação plena em dezembro de 2026, obrigatória para os
+grandes sacadores em junho de 2027; (c) segunda testemunha
+(Info Dinheiro e O Banco Digital, 09/12/2026) da plataforma
+da Núclea em operação desde julho de 2026. Esta ronda pode
+ser proposta para um lote de upload, nomeando estes factos.
+
+### 1. Página oficial do Piloto Drex — leitura ao vivo, 10/12/2026, 06h37–06h39 -03
+
+Lida directamente pelo navegador (tarefa
+`browser-task:2a385f00-ff39-5424-9eb0-702868afdfdf`), com
+todas as secções recolhidas expandidas. **Quinta leitura
+seguida sem alteração de texto, contagem ou estrutura**
+(rondas 42, 52, 62, 72 e 82): fases 1 e 2 "Encerrada";
+relatório da fase 2 "em construção" sem link (o da fase 1
+com link, PDF); sem "gravame", "2027", "Fase 3",
+"lançamento", "segundo semestre", "golpe", "fraude" ou
+"alerta" no texto visível; "Notícias" com 4 itens; "Notas
+à imprensa" com 2 itens visíveis (4 elementos de ligação,
+2 sem texto, repetindo o endereço da 1ª nota); 13 temas,
+16 consórcios; CEG com 10 titulares e 5 alternos; sem nova
+secção, banner, data, linha do tempo ou menção a 2027;
+sem aviso sobre golpes de falso "Drex". **Data no
+cabeçalho: nenhuma** — buscas por "Publicado" e
+"Atualizado" sem nenhuma ocorrência; as únicas datas
+visíveis são históricas (julho de 2023, 06/03/2023,
+27/04/2023, 22/05/2024, 10/10/2024, "14/10 a 29/11", "29
+de novembro"). A data de 19/11/2026 afirmada pelo
+JornalBits (22/11/2026) **não se confirma pela 3ª vez** —
+três leituras negativas contra uma testemunha; passa a ser
+tratada como não confirmada e provavelmente errada. A
+primeira carga falhou de novo ("Navigation stopped
+(browser_error)", página em branco) e um único
+recarregamento resolveu — 3ª vez (rondas 62, 72 e 82).
+
+Texto registado pela primeira vez nesta ronda (secções
+expandidas): "Os temas 8 e 9, que representam,
+respectivamente, as transações com debêntures e com ativos
+do agronegócio, migraram para a Etapa 2, a ser iniciada em
+breve."
+
+### 2. Testemunha independente nova: Silva Lopes Advogados (actualização de 08/12/2026)
+
+Artigo "Drex: o que é o real digital e em que fase está em
+2026", publicado 09/06/2026 e **actualizado em 08/12/2026
+14h47 UTC**, lido integralmente. Até dezembro de 2026 o
+Drex não foi lançado ao público e nenhuma pessoa ou empresa
+consegue abrir uma carteira ou fazer pagamentos em Drex;
+depois do desligamento da plataforma de testes nenhuma nova
+fase do piloto foi aberta; "o mercado espera a retomada dos
+trabalhos em 2027, com foco na reconciliação de gravames";
+"a próxima fase, focada em reconciliação de gravames, ainda
+não começou". O artigo regista ainda que a tokenização
+segue por empresas privadas. Imprecisão registada, não
+citada como facto: o artigo diz que as stablecoins e os
+prestadores de serviços de activos virtuais "ganharam
+regulação própria do Banco Central em 2025" — a regulação
+do BCB é de 2026 (Res. BCB 584/2026) e a Lei 14.478/2022 é
+de 2022.
+
+### 3. Duplicata escritural em operação plena — a conciliação de garantias chega por outra via
+
+A duplicata escritural, versão electrónica do título de
+vendas a prazo entre empresas, entra em **operação plena
+em dezembro de 2026**, com obrigatoriedade escalonada a
+partir de 2027 e emissão escritural obrigatória para os
+grandes sacadores em **junho de 2027** (Revista Requinte;
+B3, CERC e Núclea autorizadas como sistemas de escrituração
+e registro; produção assistida desde julho de 2026, Murray
+Advogados, 29/06/2026). É o primeiro caso de uso de
+"conciliação de garantias" em produção no Brasil que não
+depende do Drex: o registo de garantias que o Drex
+prometia conciliar já está a ser conciliado por
+registradoras privadas sob cronograma do BCB.
+
+### 4. Núclea — segunda testemunha da plataforma em operação desde julho de 2026
+
+Info Dinheiro e O Banco Digital (**09/12/2026**) confirmam
+que a plataforma da Núclea para recebíveis digitais entrou
+em operação em **julho de 2026**, ligando FIDCs a
+duplicatas escriturais registadas na B3, e que a
+infraestrutura "já teria superado R$ 1 bilhão em
+recebíveis tokenizados" até novembro de 2026 (Let's Money,
+06/11/2026 — valor informado pelo sector, não auditado).
+A operação ocorre **fora da plataforma institucional
+projetada para o Drex** e "não significa emissão, garantia
+ou operação direta do Banco Central". A primeira testemunha
+foi o Valor Econômico, via Central do Varejo (09/10/2026),
+já registada na §10.25.
+
+### 5. Três não-novidades registadas como tais
+
+A primeira versão do log desta ronda reclamou como novos
+três itens que já estavam nos docs; ficam registados aqui
+como re-verificação, não como factos novos:
+
+- **Data da Resolução CVM 249:** 13/10/2026 (norma),
+  publicada no DOU de 14/10/2026, vigência na publicação
+  (art. 26) — já registado na §10.19. Verificado no texto
+  primário da CVM (`conteudo.cvm.gov.br`) e no DOU
+  (edição extra 194-C, 14/10/2026). A linha da Symplexia
+  nas referências do §10.32 ("publicada em 14/10/2026")
+  está correcta como data de publicação; **não há
+  correcção a fazer**.
+- **Início dos testes do piloto DLT:** 09/11/2026
+  (primeiro dia útil após o prazo de propostas), 60 dias
+  até 08/01/2027, prorrogáveis por 30 dias até 07/02/2027
+  (projeção calculada; 07/02/2027 é domingo) — já
+  registado na §10.19/§10.22, incluindo a divergência
+  09/11 vs 05/11 (Livecoins). Mattos Filho (dez/2026) e
+  Capital Aberto (nov/2026) são testemunhas adicionais de
+  um valor já registado. O "item aberto" da ronda 72 era
+  um erro da ronda 72, que não vira o registo da §10.19.
+- **CertiK (28/11/2026), Itaú, Inter, Mercado Bitcoin,
+  Parfin, XDC Network, ZKsync, a leitura da FCM Law
+  sobre a admissão automática e as frentes do GTT** — já
+  todos registados na §10.22. O TechCripto, lido
+  integralmente nesta ronda, é a mesma fonte já citada na
+  §10.22 para a CertiK.
+
+### 6. Legislativo e TCU — sem movimentação
+
+PL 4.212/2025 e PL 3.341/2024 sem movimentação nova
+localizada; a data da aprovação na CDE do PL 4.212/2025
+segue contestada (10/06 vs 12/06). API de dados abertos
+da Câmara indisponível pela **7ª vez**
+(`destination_unavailable`). TCU, Acórdão 288/2026:
+**8ª busca sem registo público** do primeiro relatório
+semestral do BCB.
+
+## Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 10/12/2026 06h37–06h39) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; sem "gravame", "2027", "Fase 3", "lançamento", "segundo semestre", "golpe", "fraude" ou "alerta"; "Notícias" com 4 itens; "Notas à imprensa" com 2 itens visíveis (4 elementos de ligação, 2 sem texto); 13 temas, 16 consórcios; sem data de publicação/atualização; primeira carga com erro, 1 recarregamento; texto novo: temas 8 e 9 "migraram para a Etapa 2, a ser iniciada em breve" | BCB, lida diretamente (tarefa `browser-task:2a385f00-ff39-5424-9eb0-702868afdfdf`) |
+| Data de cabeçalho de 19/11/2026 (JornalBits) | **Não confirmada pela 3ª vez** | JornalBits (22/11/2026) vs BCB (leitura ao vivo, 10/12/2026) |
+| Estado do Drex em dez/2026 | Não lançado ao público; nenhuma nova fase aberta; fase de gravames "ainda não começou"; mercado espera retomada em 2027 | Silva Lopes Advogados (actualizado 08/12/2026) |
+| Duplicata escritural | Operação plena em dez/2026; obrigatória para grandes sacadores a partir de jun/2027; B3, CERC e Núclea autorizadas; produção assistida desde jul/2026 | Revista Requinte; Murray Advogados (29/06/2026) |
+| Núclea — recebíveis digitais | Plataforma em operação desde jul/2026; FIDCs adquirem duplicatas escriturais registadas na B3; >R$ 1 bi tokenizado até nov/2026 (valor do sector, Let's Money 06/11/2026); fora da plataforma do Drex | Info Dinheiro (09/12/2026); O Banco Digital (09/12/2026); Valor Econômico via Central do Varejo (09/10/2026, §10.25) |
+| Resolução CVM 249 — data (verificação) | 13/10/2026 (norma); DOU 14/10/2026; vigência na publicação — **já registado na §10.19** | CVM, texto primário; DOU 14/10/2026; FCM Law; Capital Aberto; Peck Advogados |
+| Piloto DLT — início dos testes (verificação) | 09/11/2026; 60 dias → 08/01/2027; +30 dias → 07/02/2027 (projeção) — **já registado na §10.19/§10.22** | Mattos Filho (dez/2026); Capital Aberto (nov/2026) |
+| Piloto DLT — ABToken (verificação) | Itaú e Inter no multichain; Stellar, XDC Network, ZKsync; CertiK desde 28/11/2026 — **já registado na §10.22** | TechCripto (lido integralmente) |
+| PL 4.212/2025 | Sem movimentação nova; data da CDE contestada (10/06 vs 12/06) | Buscas |
+| PL 3.341/2024 | Sem movimentação nova; API da Câmara indisponível (7ª vez) | Buscas; `dadosabertos.camara.leg.br` |
+| TCU Acórdão 288/2026 | 8ª busca sem registo público do primeiro relatório semestral | TCU, ficha-síntese; buscas |
+
+## Leituras para o projecto (não são factos novos, são interpretação)
+
+- Três leituras negativas contra uma testemunha: a data de
+  cabeçalho de 19/11/2026 deve ser tratada como **não
+  confirmada e provavelmente errada**.
+- A quase-correcção da Res. 249 é o aviso de método desta
+  ronda: a primeira versão do log reclamou como novas três
+  coisas que já estavam nos docs. **Antes de reclamar um
+  facto novo, verificar se já está numa secção anterior**
+  — as secções 10.16–10.32 já contêm muito do que cada
+  volta re-descobre.
+- A tokenização já acontece fora do Drex e fora do piloto
+  DLT: a Núclea opera recebíveis tokenizados desde julho
+  de 2026 e a duplicata escritural entra em operação plena
+  em dezembro de 2026. O Drex deixou de ser o relógio da
+  tokenização brasileira; é agora um projecto entre outros,
+  e atrasado. Se a reconciliação de gravames do Drex
+  chegar em 2027, chegará a um mercado que já a tem — por
+  outra via.
+- A admissão ao piloto DLT **não é uma chancela** (FCM
+  Law, §10.22): a prova de solvência do BankProof tem de
+  usar a mesma régua — participar de um piloto, publicar
+  um relatório ou constar de uma lista não é prova; a
+  prova é a verificação independente dos números.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *Piloto Drex* —
+  `bcb.gov.br/estabilidadefinanceira/piloto-drex` — lida
+  directamente pelo navegador em 10/12/2026, 06h37–06h39 -03
+  (tarefa `browser-task:2a385f00-ff39-5424-9eb0-702868afdfdf`).
+- Silva Lopes Advogados (2026), "Drex: o que é o real digital
+  e em que fase está em 2026" (publicado 09/06/2026;
+  actualizado 08/12/2026 14h47 UTC) — lido integralmente.
+- Info Dinheiro (09 dez. 2026), "Recebíveis digitais
+  conectam fundos e duplicatas fora da plataforma do Drex".
+- O Banco Digital (09 dez. 2026), "Recebíveis tokenizados
+  ganham conexão entre Núclea e B3 fora do Drex".
+- Revista Requinte (2026), "Duplicata escritural entra em
+  operação plena em dezembro, e a ID CTVM detalha o que os
+  FIDCs precisam preparar".
+- Murray Advogados (29 jun. 2026), "New tool could reshape
+  payments between large companies and suppliers" (duplicata
+  escritural, produção assistida).
+- TechCripto (2026), "CVM admite ABToken no piloto de
+  tokenização com redes Stellar e ZKsync" — lido
+  integralmente (re-verificação; CertiK 28/11/2026).
+- FCM Law (11 nov. 2026), "Programa Piloto DLT: CVM recebe
+  11 propostas de teste" — lido integralmente
+  (re-verificação).
+- Comissão de Valores Mobiliários (2026), *Resolução CVM
+  nº 249, de 13 de outubro de 2026* — texto primário
+  (`conteudo.cvm.gov.br`); publicada no DOU de 14/10/2026
+  (edição extra 194-C).
+- Mattos Filho (dez. 2026), *Boletim de Companhias Abertas*
+  (Res. CVM 249; testes contados de 09/11/2026).
+- Capital Aberto / Freitas Ferraz Advogados (nov. 2026),
+  "Piloto da CVM testa tokenização, mas deixa dúvidas
+  jurídicas".
+- Peck Advogados (2026), "Programa Piloto DLT CVM: Novos
+  Caminhos para a Tokenização no Mercado de Capitais".
+- Comissão de Valores Mobiliários (14 out. 2026), "Resolução
+  249 cria o Programa Piloto DLT CVM" (`gov.br`).
+- Tribunal de Contas da União (2026), Acórdão 288/2026-TCU-
+  Plenário — ficha-síntese (`portal.tcu.gov.br`).
+- Log da ronda: `docs/research/2026-12-10-round-82.md`.
+
 ## 10.36 Décima volta SGS (dez/2026): nenhum mês novo nos agregados — décima coleta seguida idêntica; séries diárias da poupança paradas em 13/11, remuneração avança um dia
 
 Fonte primária: **Banco Central do Brasil, SGS**, séries
@@ -6341,7 +7003,9 @@ consultadas directamente na API do BCB
 ### 1. Agregados — nenhum mês novo, nenhuma revisão
 
 A última observação de todas as séries de agregados continua
-a ser **out/2026**, com os valores **idênticos aos da ronda 70** (décima coleta seguida idêntica):
+a ser **out/2026**, com os valores **idênticos aos das rondas
+70 e 80** (décima coleta seguida idêntica, contando as rondas
+02, 13, 22, 30, 40, 50, 60, 70, 80 e 90):
 
 | Agregado | SGS | Out/2026 (R$ mil) |
 |---|---|---|
@@ -6353,12 +7017,13 @@ a ser **out/2026**, com os valores **idênticos aos da ronda 70** (décima colet
 | Multiplicador K | 7534 | 1,47 |
 
 Médias nos dias úteis (mai–out/2026), componentes e
-coeficientes C/D/R1/R2/K — todos idênticos às coletas anteriores. A
+coeficientes C/D/R1/R2/K — todos idênticos à ronda 80. A
 última divulgação do BCB continua a ser a de 27/11/2026
 (dados de outubro); nenhuma nota de imprensa nova sobre
 Estatísticas Monetárias e de Crédito foi localizada nesta
 ronda. A data da próxima divulgação (novembro) continua sem
-confirmação oficial — a expectativa de 28/12 continua por confirmar.
+confirmação oficial — a expectativa de 28/12 registada na
+ronda 80 não foi confirmada nem desmentida.
 
 ### 2. M1 com ajuste sazonal — continua um mês atrás
 
@@ -6369,8 +7034,9 @@ como nas rondas anteriores.
 
 As séries diárias 23 (saldo) e 24 (fluxo líquido diário)
 continuam a parar em **13/11/2026**, sem dia novo e sem
-revisão. A série 25 (remuneração diária) avançou um dia desde a coleta anterior: última observação agora **09/12/2026
-(0,6697)**, contra 08/12/2026 na coleta anterior — avanço
+revisão. A série 25 (remuneração diária) avançou um dia
+desde a ronda 80: última observação agora **09/12/2026
+(0,6697)**, contra 08/12/2026 na ronda anterior — avanço
 rotineiro de uma série diária, não um facto novo sobre os
 agregados.
 
@@ -6382,3 +7048,7923 @@ agregados.
   27790, 27841, 23, 24 e 25 — consultadas directamente na API
   do BCB em 10/12/2026, ~14h40 -03.
 - Log da ronda: `docs/research/2026-12-10-round-90.md`.
+
+## 10.39 Décima primeira volta SGS (dez/2026): nenhum mês novo nos agregados — décima primeira coleta seguida idêntica; a divergência de 2025 na poupança fica resolvida na fonte primária
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas directamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados`) em
+11/12/2026, ~00h40 -03 (03h40 UTC). Log completo da ronda:
+`docs/research/2026-12-11-round-100.md`.
+
+### 1. Agregados — nenhum mês novo, nenhuma revisão
+
+A última observação de todas as séries de agregados continua
+a ser **out/2026**, com os valores **idênticos aos das rondas
+70, 80 e 90** (décima primeira coleta seguida idêntica,
+contando as rondas 02, 13, 22, 30, 40, 50, 60, 70, 80, 90 e
+100):
+
+| Agregado | SGS | Out/2026 (R$ mil) |
+|---|---|---|
+| Base monetária restrita (fim de período) | 1788 | 438.019.276 |
+| M1 (fim de período) | 27791 | 650.687.929 |
+| M2 (fim de período) | 27810 | 7.910.949.081 |
+| M3 (fim de período) | 27813 | 14.266.116.876 |
+| M4 (fim de período) | 27815 | 16.173.898.265 |
+| Multiplicador K | 7534 | 1,47 |
+
+Médias nos dias úteis (mai–out/2026), componentes e
+coeficientes C/D/R1/R2/K — todos idênticos à ronda 90. A
+última divulgação do BCB continua a ser a de 27/11/2026
+(dados de outubro); nenhuma nota de imprensa nova sobre
+Estatísticas Monetárias e de Crédito foi localizada nesta
+ronda. A data da próxima divulgação (novembro) continua sem
+confirmação oficial — a expectativa de 28/12 registada na
+ronda 80 não foi confirmada nem desmentida.
+
+### 2. A divergência de 2025 na poupança — resolvida na fonte primária
+
+O total de 2025 inteiro era citado como **R$ 85,57 bi** por
+InfoMoney e Brasil Inovador, mas como **R$ 85,87 bi** por
+UOL e Bolsa & Mercado (§10.33; item em aberto da ronda 90).
+Nesta ronda a soma foi feita na fonte primária: a soma dos
+252 fluxos líquidos diários da poupança (série SGS 24) de
+02/01 a 31/12/2025 é de **−R$ 85.568.130 mil = −R$ 85,568
+bi**, ou seja, **R$ 85,57 bi**. O valor "R$ 85,87 bi" é um
+erro de transcrição da imprensa (transposição de dígitos de
+85,568) e fica registado como tal. A afirmação "2026 já
+supera 2025 inteiro" mantém-se (90,05 > 85,57).
+
+O método valida-se por cruzamento: as somas mensais da
+mesma série reproduzem exactamente os valores divulgados —
+jan/2026 −R$ 23,51 bi (imprensa: R$ 23,512 bi), out/2026
+−R$ 8,88 bi (imprensa: R$ 8,88 bi); nov/2026 parcial até
+13/11: −R$ 8,80 bi, compatível com os −R$ 14,739 bi do mês
+cheio divulgados a 09/12/2026. Somas mensais de 2026 (série
+24, até 13/11): jan −23,51; fev −6,62; mar −11,12; abr
+−0,48; mai +2,60; jun −0,24; jul −7,15; ago −10,57; set
+−9,35; out −8,88; nov (parcial) −8,80 — total jan–13nov:
+−R$ 84,12 bi.
+
+Consequência para os docs: o total de 2025 passa de "não
+verificado" (§10.33) a **verificado: R$ 85,57 bi (fonte
+primária, SGS 24)**. O item em aberto da ronda 90 fica
+fechado.
+
+### 3. M1 com ajuste sazonal — continua um mês atrás
+
+A série 27841 continua parada em 01/09/2026 (650.724.890),
+como nas rondas anteriores.
+
+### 4. Séries diárias da poupança — 23 e 24 paradas em 13/11; a 25 sem avanço
+
+As séries diárias 23 (saldo) e 24 (fluxo líquido diário)
+continuam a parar em **13/11/2026** (saldo 1.004.828.348,00;
+fluxo −353.752,00), sem dia novo e sem revisão — a série
+diária está agora há quase um mês sem actualizar, apesar de
+a divulgação mensal de novembro já ter saído a 09/12. A
+série 25 (remuneração diária) também não avançou desde a
+ronda 90: última observação continua **09/12/2026
+(0,6697)**.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), Sistema Gerenciador de
+  Séries Temporais (SGS) — séries 1788, 27791, 27810, 27813,
+  27815, 7534, 27788, 1785, 27786, 27787, 1783, 1784, 27789,
+  27790, 27841, 23, 24 e 25 — consultadas directamente na API
+  do BCB em 11/12/2026, ~00h40 -03; soma dos fluxos diários
+  da série 24 em 2025 (252 observações) e somas mensais de
+  2026 calculadas nesta ronda.
+- Banco Central do Brasil (2026), divulgação dos dados da
+  poupança de novembro de 2026, 09/12/2026 — via Agência
+  Brasil (Pedro Peduzzi, 09/12/2026), Investalk/BB
+  (09/12/2026, valores precisos: depósitos R$ 344,431 bi,
+  saques R$ 359,171 bi, rendimentos R$ 6,141 bi, saldo
+  R$ 1,001 tri), InfoMoney via SpaceMoney (09/12/2026),
+  Investidor10 (09/12/2026), Gazeta Mercantil (09/12/2026);
+  UOL Economia e Bolsa & Mercado (09/12/2026) com o valor
+  errado de 2025 (R$ 85,87 bi).
+- Log da ronda: `docs/research/2026-12-11-round-100.md`.
+
+## 10.37 Décima volta MED/SPI (dez/2026): nenhum mês novo — mas a terceira revisão em massa (171 campos, todos para baixo); terceira revisão da série diária; correcção da unidade do `Total` diário (R$ mil, não R$)
+
+Décima volta da fila original, actualizando a ronda 81
+(nona volta). Re-coleta directa na fonte primária
+(BCB/Olinda) em 10/12/2026, ~15h37–15h40 -03 (18h37–18h40
+UTC). **FATO NOVO: SIM** — terceira onda de revisão da série
+mensal (valores alterados face à última coleta) e correcção
+de um erro de unidade nos docs (ver §10.37.4). Esta ronda
+PODE ser proposta para um lote de upload, nomeando estes
+factos.
+
+### 1. Série mensal do MED — 58 meses, terceira revisão em massa: 171 campos, todos para baixo
+
+`EstatisticasFraudesPix`, jan/2022–out/2026, 58 meses,
+comparação campo a campo contra o arquivo da ronda 81:
+**171 campos diferentes, todos para baixo** — a terceira
+onda de revisão (a primeira foi a ronda 51: 141 campos; a
+segunda, a ronda 61: 186 campos; ambas para baixo). Nenhum
+mês novo (nov/2026 continua por publicar; divulgação
+esperada 28/12/2026, ver §10.30). Os quatro arquivos brutos
+desta ronda estão em `hidden_files/` (goal workspace);
+`spi_disponibilidade` e `spi_interrupcoes` têm SHA-256
+**idênticos** aos da ronda 81; os outros dois mudaram (ver
+log da ronda, `docs/research/2026-12-10-round-91.md`).
+
+O padrão da onda é o mesmo das duas anteriores, mas com
+outra repartição: as **marcações** foram revistas em **todos
+os 58 meses** (usuários marcados e chaves marcadas, sempre
+para baixo — de −2 a −3.178 por mês), enquanto contagens e
+valores só mudaram em 10 meses (contestados), 7 (rejeitadas)
+e 6 (aceitas e valor aceito). Totais jan–out/2026 revistos:
+
+| Item (jan–out/2026) | Ronda 81 | Ronda 91 (revisto) | Δ |
+|---|---|---|---|
+| Contestados | 31.665.057 | **31.665.017** | −40 |
+| Aceitas | 2.876.366 | **2.876.351** | −15 |
+| Rejeitadas | 28.788.698 | **28.788.673** | −25 |
+| Valor aceito | R$ 6.488.387.531,41 | **R$ 6.488.329.239,15** | −R$ 58.292,26 |
+| Devolvido (integral + parcial) | R$ 855.104.340,00 | **R$ 855.095.273,90** | −R$ 9.066,10 |
+| Usuários marcados | 923.304 | **918.127** | −5.177 |
+| Chaves marcadas | 915.138 | **909.404** | −5.734 |
+| Taxa de rejeição | 90,92% | **90,92%** | 0 |
+| Valor médio por aceita | R$ 2.256 | **R$ 2.255,75** | −R$ 0,25 |
+
+Out/2026 revisto: contestados 4.072.685 → **4.072.666**
+(−19); aceitas 350.152 → **350.144** (−8); rejeitadas
+3.722.533 → **3.722.522** (−11); valor aceito
+R$ 775.703.441,68 → **R$ 775.656.420,42** (−R$ 47.021,26);
+usuários marcados 95.914 → **95.613** (−301); chaves
+marcadas 98.638 → **98.268** (−370). `PercentualdeDevolucao`
+(11,38%) e aceitas por 100 mil (4,753) não revistos. Na
+série inteira (58 meses), os marcados caem de 4.549.440 para
+**4.527.417** usuários (−22.023) e de 4.746.346 para
+**4.719.971** chaves (−26.375).
+
+As identidades contabilísticas **sobrevivem à terceira
+revisão**: contestados = aceitos + rejeitados continua
+exacta em 55/58 meses (mesmas três excepções: fev/2026 −1,
+abr/2026 −4, mai/2026 −2); a identidade do valor aceito
+continua exacta ao cêntimo nos 58 meses. O período inteiro
+fica em R$ 28,32 bi aceitos / R$ 2,67 bi devolvidos, **9,44%**
+— inalterado ao nível arredondado.
+
+### 2. SPI — dia novo 09/12 e terceira revisão da série diária
+
+`PixLiquidadosAtual`: **2.228 dias**, 03/11/2020–09/12/2026.
+Dia novo **09/12/2026**: 262.683.870 Pix, R$ 141,27 bi,
+média R$ 537,78. E **08/12/2026 foi revisto em alta** —
+Quantidade 262.983.149 → **263.019.637** (+36.488); Total
+R$ 137,37 bi → **R$ 137,38 bi** (+R$ 7,79 mi); média
+R$ 522,36 → **522,32**. É a **terceira revisão da série
+diária** (a primeira foi 06/12, na ronda 41; a segunda,
+07/12, na ronda 61): a série diária também se move em
+ondas, como a mensal — e desta vez a revisão é do dia
+imediatamente anterior, publicado há menos de um dia.
+Dez/2026 parcial (1–9 dez): **2.512.773.210 Pix,
+R$ 1,19 tri**. Nov/2026 inalterado: 7.278.057.906 Pix,
+R$ 3,26 tri. Jan–nov/2026: 76.297.896.803 Pix, R$ 33,34 tri.
+Recorde diário 04/12/2026 confirmado: 330.506.576 Pix,
+R$ 188,19 bi, média R$ 569,39.
+
+`PixDisponibilidadeSPI`: 69 meses, fev/2021–out/2026,
+**idêntica**; último dado out/2026, 99,99176%.
+`PixInterrupcaoSPI`: só o evento de 22/08/2026, 10m55s
+(+ TOTAL) — **idêntica**; nenhuma interrupção nova.
+
+### 3. Imprensa secundária — sem números novos; os instantâneos divergentes afastam-se mais
+
+O ecarts (05/12/2026) mantém os mesmos valores exactos
+(31.665.351 / 2.876.409 / 28.788.949), agora **334 / 58 /
+276 acima** da coleta actual (eram 294 / 43 / 251) — sexto
+instantâneo divergente, sem alteração desde as rondas 61 e
+71. O número da Silverguard (31.665.635) fica agora **618
+acima** da coleta actual (era 578). Os números de set/2026
+do ouviram.com.br divergem mais: usuários marcados 91.137
+contra **87.215** actuais (eram 87.621); chaves 93.100
+contra **88.524** (eram 89.013); aceitas 274.856 contra
+**274.802** (eram 274.806) — a descida monótona das
+marcações continua. Guias genéricos re-checados
+(gazetamercantil.com, 27/11/2026; economiadicas.com.br,
+08/12/2026; piki.digital, 03/12/2026) sem números novos.
+Nenhum comunicado novo do BCB sobre MED ou SPI.
+
+As checagens cruzadas **reproduzem-se exactamente** contra
+a série revista: saldo insuficiente jan–out/2026
+R$ 3,04 bi / **46,91%** do valor aceito; bloqueio cautelar
+devolvido R$ 1,47 bi; devolvido pelo MED **13,18%** do valor
+aceito. Pardi e Morais (jan–set/2026): devolvido
+R$ 766,8 mi / 13,4%, conta encerrada R$ 139 mi e motivos
+diversos R$ 476,7 mi reproduzem-se exactamente. A janela
+O Povo+ (jan/2022–abr/2026) fica em R$ 24,49 bi aceitos /
+9,01% devolvidos — inalterada ao nível arredondado.
+
+### 4. Correcção: o `Total` da série diária do SPI está em R$ mil — os §§10.27, 10.31 e 10.34 citavam o valor bruto como R$
+
+O campo `Total` de `PixLiquidadosAtual` está em **R$ mil**,
+não em reais — e os §§10.27, 10.31 e 10.34 citavam o valor
+bruto do campo com o prefixo "R$", subavaliando os valores
+em 1.000×. A prova é aritmética e independente, em dois
+pontos:
+
+1. **A média fecha só com o factor 1.000**: em todos os
+   dias amostrados (03/11/2020, 15/05/2025, 05/01/2026,
+   30/11/2026, 04/12, 08/12 e 09/12/2026),
+   `Media = Total × 1.000 / Quantidade` exactamente (ex.:
+   09/12/2026: 141.267.180,16 × 1.000 / 262.683.870 =
+   R$ 537,78). Se `Total` fosse em reais, a média seria
+   R$ 0,54.
+2. **O total anual fecha com o Relatório Anual do SPI
+   2025**: a soma dos 365 dias de 2025 da série diária é
+   R$ 29.608.444.628,19 mil = **R$ 29,61 tri** — exactamente
+   o valor que o §11.5 já cita do Relatório Anual
+   ("R$ 29,61 trilhões liquidados em 2025").
+
+Os §§10.27, 10.31 e 10.34 foram corrigidos no lugar
+(ver notas de correcção em cada um): os totais diários e
+parciais passam a ler-se em biliões/triliões ("R$ 137,37 bi",
+"R$ 1,04 tri", "R$ 3,26 tri", "R$ 188,19 bi"), e o §11.5
+ganha a correcção de "+R$ 6,91 mil" para "+R$ 6,91 mi" na
+sétima verificação. O §10.27 já escrevia o dia 08/12
+correctamente ("R$ 137,37 bi"); só a revisão de 07/12 ali
+citada estava em valor bruto. **Lição de método**: o campo
+`Total` da série diária do SPI deve sempre ler-se como
+R$ mil; as médias diárias são o teste de sanidade
+imediato (média ≈ Total × 1.000 / Quantidade).
+
+### 5. Método — a consulta sem paginação continua a devolver HTTP 200
+
+A consulta **sem** paginação ao Olinda continua a devolver
+HTTP 200 com o payload completo (62.574 bytes, o mesmo
+tamanho do arquivo paginado desta ronda) — o comportamento
+voltou ao anterior na ronda 81 e mantém-se. A regra de
+paginar sempre com `$top` mantém-se: é a forma que
+funcionou nos três estados observados do servidor (200,
+500, 200). O OData continua a devolver os registos sem
+ordem; a análise ordenou por `AnoMes` antes de comparar e
+totalizar.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *EstatisticasFraudesPix*
+  (Olinda, `Pix_DadosAbertos`), `PixDisponibilidadeSPI`,
+  `PixInterrupcaoSPI` e `PixLiquidadosAtual` (Olinda, `SPI`)
+  — consultados directamente na API do BCB em 10/12/2026,
+  ~15h37–15h40 -03. Arquivos brutos em `hidden_files/`
+  (goal workspace): `med_fraudes_2026-12-10_round91.json`
+  (SHA-256 `33fb23375ab0407a3354b34fa6798ecd1442ab591a3cf39efb290f1bca022002`),
+  `spi_disponibilidade_2026-12-10_round91.json`
+  (SHA-256 `12793fe285687df8da0ccffb85857968fa09b1f87c26aee17c3c1aadff1238ef`,
+  idêntico à ronda 81),
+  `spi_interrupcoes_2026-12-10_round91.json`
+  (SHA-256 `11a78425f739096cad59b1fe84d2456aa29e0ecfbed361d2d0698d64c1073d91`,
+  idêntico à ronda 81),
+  `pix_liquidados_spi_diario_2026-12-10_round91_full.json`
+  (SHA-256 `8eb700ff34df235f59e2affac01e78654b1d46de1b09f3b548cd0370251bea81`).
+- Banco Central do Brasil (2026), *Relatório Anual do SPI
+  2025* (5ª edição) — total liquidado em 2025, R$ 29,61 tri
+  (confirmação independente da unidade do `Total` diário).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados" — valores exactos
+  re-checados nesta ronda (31.665.351 / 2.876.409 /
+  28.788.949), sem alteração.
+- Log da ronda: `docs/research/2026-12-10-round-91.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valores alterados face à última
+coleta — terceira revisão em massa da série mensal do MED
+(171 campos, todos para baixo, em todos os 58 meses) e
+terceira revisão da série diária do SPI (08/12 revisto em
+alta), mais o dia novo 09/12/2026; (d) correcção de um erro
+de unidade nos docs (o `Total` diário do SPI está em R$ mil;
+§§10.27, 10.31 e 10.34 corrigidos no lugar). Esta ronda PODE
+ser proposta para um lote de upload, nomeando estes factos.
+
+## 10.38 Décima volta Drex (dez/2026): a página oficial segue imóvel pela sexta leitura seguida; a CVM marca o 3º Encontro do GTT para 16/12; a data do voto da CDE no PL 4.212/2025 ganha uma terceira testemunha (09/06)
+
+Décima volta da fila original, actualizando a ronda 82
+(nona volta). Leitura ao vivo da página oficial em
+10/12/2026, 16h38–16h40 -03 (19h38–19h41 UTC), tarefa do
+navegador `browser-task:911fac48-4d3e-5b12-9941-adbcbcba1e0a`.
+**FATO NOVO: SIM** — (a) evento novo datado: o 3º Encontro
+com o Mercado do GTT da CVM, marcado para 16/12/2026, com
+o Piloto DLT na pauta (programa da CVM datado de
+09/12/2026; notícia publicada 10/12/2026); (c) nova
+testemunha independente da data do voto da CDE no
+PL 4.212/2025 — Blab (11/06/2026) data a aprovação de
+**09/06/2026**, contestando o 10/06 registado nos docs.
+Esta ronda PODE ser proposta para um lote de upload,
+nomeando estes factos.
+
+### 1. Página oficial do Piloto Drex — leitura ao vivo, 10/12/2026, 16h38–16h40 -03
+
+Sexta leitura seguida sem alteração de texto, contagem ou
+estrutura desde 08/12, 15h37 — com **uma excepção a
+apurar** (ver §10.38.2). Fases 1 e 2 "Encerrada"; relatório
+da fase 2 "em construção" sem link; relatório da fase 1
+com link (PDF); sem "gravame", "2027", "Fase 3",
+"lançamento", "segundo semestre", "golpe", "fraude" ou
+"alerta"; "Notícias" com 4 itens; "Notas à imprensa" com
+2 itens visíveis (4 elementos de ligação, 2 sem texto);
+13 temas, 16 consórcios; CEG com 10 titulares e 5 alternos
+(declarado); sem data de publicação/atualização em parte
+visível nenhuma — a data de cabeçalho de 19/11/2026
+(JornalBits) **não se confirma pela 4ª vez** e passa a ser
+tratada como provavelmente errada, não como facto em
+disputa. Abertura da aba com aviso de erro de navegação,
+mas a página já estava carregada com conteúdo completo —
+sem página em branco e sem recarregamento (difere do
+padrão das rondas 62, 72 e 82: primeira carga falhada e
+1 recarregamento).
+
+### 2. Discrepância em aberto — a frase dos temas 8 e 9
+
+A ronda 82 registou como texto novo, com as secções
+expandidas, que "os temas 8 e 9, que representam,
+respectivamente, as transações com debêntures e com ativos
+do agronegócio, migraram para a Etapa 2, a ser iniciada em
+breve". **Nesta leitura a frase não está presente**: a
+busca por "Etapa 2" em toda a página (secções expandidas)
+devolveu zero ocorrências, e o parágrafo dos temas 8 e 9
+diz, literalmente, que foram "selecionados pela CVM, em
+parceria com a B3, para integrarem a lista de ativos a
+serem testados na segunda fase do Piloto Drex". Duas
+hipóteses: a página foi editada entre as 06h37 e as 16h38
+de hoje, ou a leitura da ronda 82 diferiu. **Não se
+reclama correcção dos docs nesta ronda**: a afirmação da
+§10.35 fica registada como vinda da ronda 82, e a
+próxima volta deve re-verificar o parágrafo com as
+secções expandidas antes de qualquer correcção.
+
+**Resolução (ronda 102, 11/12/2026, 02h37–02h39 -03, ver
+§10.41.2):** a terceira leitura decide — a frase não está
+na página em duas leituras consecutivas (10/12, 16h38, e
+11/12, 02h37), com zero ocorrências de "Etapa 2" e de
+"migraram" em ambas. A §10.35 fica corrigida em
+conformidade: a frase não consta da página oficial; ou a
+página foi editada entre as 06h37 e as 16h38 de
+10/12/2026, ou a leitura da ronda 82 diferiu. O parágrafo
+actual, verbatim: "Os temas 8 e 9, que representam,
+respectivamente, as transações com debêntures e com ativos
+do agronegócio, foram selecionados pela Comissão de Valores
+Mobiliários (CVM) em parceria com o BC no âmbito do Piloto
+Drex."
+
+### 3. CEG — contagem nova, sem alteração reclamada
+
+A composição declarada segue "um total de 10 titulares e
+5 alternos", com o coordenador indicado pela chefia do
+Deban. Pela primeira vez nesta série, a lista expandida
+de integrantes foi contada: **9 nomes** — Fabio Araujo
+(Coordenador, Departamento de Operações Bancárias e de
+Sistema de Pagamentos), Ângelo José Mont Alverne Duarte
+(Secretaria-Executiva), Caio Moreira Fernandes e Haroldo
+Jayme Martins Froes Cruz (Departamento de Tecnologia da
+Informação), José Roberto Brasileiro de Siqueira e Marcus
+Antônio Sucupira (Departamento de Operações do Mercado
+Aberto), Mardilson Fernandes Queiroz (Departamento de
+Regulação do Sistema Financeiro), Ricardo Pereira de
+Araujo (Departamento de Competição e de Estrutura do
+Mercado Financeiro) e Rogério Antônio Lucca (Departamento
+de Operações Bancárias e de Sistema de Pagamentos).
+Regista-se como observação, **não como alteração**: as
+rondas anteriores registaram apenas o total declarado e
+nunca contaram os nomes, por isso não se sabe se a lista
+sempre teve 9 nomes (uma vacância, por exemplo) ou se
+mudou.
+
+### 4. CVM — 3º Encontro com o Mercado do GTT, 16/12/2026
+
+Evento novo datado (critério (a) do gate). A CVM promove
+em **16/12/2026, quarta-feira, 9h–13h, em São Paulo**, em
+parceria com o Insper, o **3º Encontro com o Mercado do
+Grupo de Trabalho de Tokenização (GTT)**, com transmissão
+ao vivo pelo canal da CVM no YouTube (Let's Money,
+publicado 10/12/2026, 10h55 UTC; programa da CVM datado
+de 09/12/2026; Ofício Circular CVM/SEP 8/2026, de
+25/11/2026, a avisar as companhias abertas). Agenda:
+9h abertura (Otto Lobo, presidente da CVM; Guilherme
+Martins, Insper); 9h20 Painel 1, "Tokenização e a
+estratégia regulatória da CVM" (Bruno Gomes, SSE/CVM);
+**9h40 Painel 2, "Piloto DLT: o caminho da
+experimentação regulatória"** — Carlos Galhardo
+(DITEC/CVM), Rodrigo Caggiano (ABToken), Diogo Perez
+(ABcripto), Eduardo Alexandre Marques (B3) e Marcelo
+Billi (Anbima), moderação de Raul Ikeda (Insper);
+11h painel de tecnologia para emissores (Broadridge);
+11h40 painel "A era da tokenização" — acções
+tokenizadas (Fernando Vieira, SEP/CVM; Marcos Paulo
+Vianna, BEE4; Adelaide Aquino, Ancord; Abrasca);
+12h40 fecho (João Accioly, director da CVM). É o
+terceiro encontro do GTT com o mercado, depois do
+primeiro e do segundo. O evento é a próxima fonte
+primária a acompanhar para este tópico: o Painel 2 deve
+apresentar o estado do Piloto DLT e as iniciativas em
+desenvolvimento.
+
+### 5. Piloto DLT — testemunhas adicionais da admissão da ABToken
+
+Brasil Inovador, BitNotícias e Cripto.press (06–07/12/2026)
+são testemunhas adicionais de um facto já registado
+(admissão das redes de teste das Propostas 1 e 2 da
+ABToken, §10.19/§10.22) — **re-verificação, não facto
+novo** — com dois detalhes que precisavam de registo: a
+admissão foi "divulgada no fim de semana" (05–06/12/2026)
+e os testes incluem a simulação de rejeições por
+insuficiência de fundos, além da DvP, dos relatórios
+quinzenais e da chave de auditoria gerada pela CVM.
+A ABcripto, também com lugar no Painel 2 do 3º Encontro,
+teve as suas redes admitidas com testes em Ethereum, XRP
+Ledger e Solana (Livecoins, via Let's Money). O prazo de
+60 dias contados de 09/11/2026 continua a correr até
+08/01/2027 (prorrogável por 30 dias).
+
+### 6. Legislativo — a data do voto da CDE ganha uma terceira testemunha
+
+Blab (11/06/2026), "Brazil's Congress Approves Privacy Bill
+for Future Digital Currency", data a aprovação do
+PL 4.212/2025 na CDE de **09/06/2026** ("On June 9, 2026,
+a committee in Brazil's lower house of Congress [...]
+approved a bill"). É a **terceira testemunha** da data e a
+primeira a apoiar o candidato 09/06: a verificação de
+dia da semana feita nesta ronda confirma que **09/06/2026
+foi terça-feira**, 10/06/2026 quarta-feira e 12/06/2026
+sexta-feira — pelo que a formulação do Cointelegraph
+("terça, 10") é internamente contraditória, e o 09/06
+passa a ser o candidato mais bem apoiado (terça-feira +
+testemunha independente). A data registada na §10.10
+(10/06) **não é corrigida nesta ronda**: a ficha oficial
+continua por ler (API da Câmara indisponível pela 8ª vez)
+e a resolução definitiva continua a depender dela. O
+contesto passa a ser **09/06 vs 10/06 vs 12/06**, com
+09/06 como favorito. O PL 3.341/2024 segue sem
+movimentação nova localizada.
+
+### 7. TCU — 9ª busca sem registo do relatório semestral
+
+Nenhum registo público do primeiro relatório semestral do
+BCB ao TCU (Acórdão 288/2026-Plenário) localizado nesta
+ronda — 9ª busca (rondas 15, 24, 32, 42, 52, 62, 72, 82
+e 92). A ficha-síntese do acórdão continua a ser a única
+fonte primária pública do acompanhamento.
+
+### 8. Não-novidades registadas como tais
+
+- A página oficial segue imóvel pela sexta leitura seguida
+  em contagem, estrutura e palavras-chave (a excepção é a
+  discrepância dos temas 8 e 9, §10.38.2, em aberto).
+- O artigo da Silva Lopes segue com a actualização de
+  08/12/2026, sem alteração.
+- Tecflow (19/08/2025) — reciclagem da previsão caducada
+  de "estreia em 2026"; BrasilBitcoin (actualização
+  09/12/2026) — reciclagem da ronda 72, sem factos novos;
+  JornalBits (22/11/2026) — data de cabeçalho não
+  confirmada pela 4ª vez; Investidor10 (20/11/2026) e
+  Blog do Bitcoin (nov/2026) — reciclagem, sem números
+  novos.
+- **Inovativos** — números novos de fonte única, **não
+  citados como facto**: mercado de activos tokenizados
+  "superando R$ 2,8 bilhões em janeiro de 2026" e
+  "cresceu mais de 1.000% em doze meses"; custo anual de
+  R$ 10 bi das ineficiências de registo e verificação de
+  garantias (o mesmo "R$ 10 bi/ano" já assinalado como
+  fonte única na ronda 82). A afirmação de que "o Banco
+  Central finalizou a segunda fase do piloto Drex após
+  quatro anos" é coerente com o estado conhecido.
+- Nenhum comunicado novo do BCB sobre o Drex, nenhuma
+  nova fase do piloto, nenhum alerta oficial sobre o
+  golpe do falso "Drex".
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 10/12/2026 16h38–16h40) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; relatório fase 1 com link (PDF); sem "gravame", "2027", "Fase 3", "lançamento", "segundo semestre", "golpe", "fraude" ou "alerta"; "Notícias" com 4 itens; "Notas à imprensa" com 2 itens visíveis (4 elementos de ligação, 2 sem texto); 13 temas, 16 consórcios; sem data de publicação/atualização; aviso de erro de navegação na abertura, página já carregada, sem recarregamento; **frase dos temas 8 e 9 ("migraram para a Etapa 2, a ser iniciada em breve") ausente — busca por "Etapa 2" sem ocorrências** | BCB, lida diretamente (tarefa `browser-task:911fac48-4d3e-5b12-9941-adbcbcba1e0a`) |
+| Data de cabeçalho de 19/11/2026 (JornalBits) | **Não confirmada pela 4ª vez** — a página não exibe data nenhuma nesta leitura; passa a ser tratada como provavelmente errada | JornalBits (22/11/2026) vs BCB (leitura ao vivo, 10/12/2026) |
+| CEG — lista de integrantes | Declarado "10 titulares e 5 alternos" (inalterado); lista expandida com **9 nomes** (contados pela 1ª vez nesta ronda) | BCB, página oficial (leitura ao vivo, 10/12/2026) |
+| 3º Encontro com o Mercado do GTT da CVM | **16/12/2026, quarta-feira, 9h–13h, São Paulo** (Insper); transmissão ao vivo no YouTube da CVM; programa da CVM datado de 09/12/2026; Ofício Circular CVM/SEP 8/2026, de 25/11/2026; Painel 2 (9h40) sobre o Piloto DLT com ABToken, ABcripto, B3 e Anbima; painel das 11h40 sobre acções tokenizadas | Let's Money (10/12/2026, 10h55 UTC); CVM (programa do encontro, 09/12/2026) |
+| Piloto DLT — admissão da ABToken (re-verificação) | Redes das Propostas 1 e 2 admitidas; admissão "divulgada no fim de semana" (05–06/12/2026); testes de DvP **e de rejeição por insuficiência de fundos**; relatórios quinzenais; chave de auditoria da CVM | Brasil Inovador; BitNotícias; Cripto.press (06–07/12/2026) |
+| Piloto DLT — ABcripto (re-verificação) | Redes admitidas; testes em Ethereum, XRP Ledger e Solana | Livecoins, via Let's Money (10/12/2026) |
+| PL 4.212/2025 — data do voto da CDE | **Nova testemunha: 09/06/2026** (Blab, 11/06/2026); verificação de dia da semana: 09/06 terça-feira, 10/06 quarta-feira, 12/06 sexta-feira; contestos agora **09/06 vs 10/06 vs 12/06**, com 09/06 mais bem apoiado; data nos docs (10/06) **não corrigida** — ficha oficial por ler | Blab (11/06/2026); verificação de calendário nesta ronda |
+| PL 3.341/2024 | Sem movimentação nova; API da Câmara indisponível (8ª vez) | Buscas; `dadosabertos.camara.leg.br` (`destination_unavailable`) |
+| TCU Acórdão 288/2026 | 9ª busca sem registo público do primeiro relatório semestral do BCB | TCU, ficha-síntese; buscas |
+
+Não verificado nesta ronda: a ficha oficial do PL 4.212/2025
+(API da Câmara indisponível, 8ª falha); a ficha oficial do
+PL 3.341/2024; o número da PEC; o número do PDL contra a
+Resolução BCB 584/2026; o envio do primeiro relatório
+semestral do BCB ao TCU; a data exacta da admissão das
+redes da ABToken e da ABcripto (delimita-se a início de
+dezembro de 2026); o texto primário da IN BCB 766 no DOU;
+R$ 10 bi/ano, "50×" e "R$ 2,8 bi / +1.000%" (Inovativos):
+fonte única, opinião; as datas de 2027/2028 para o Drex
+(SoftPog, fonte única); a existência de um alerta oficial
+sobre o golpe do falso "Drex" (nenhum localizado até
+10/12/2026); se a frase dos temas 8 e 9 foi removida da
+página oficial entre as 06h37 e as 16h38 de hoje ou se a
+leitura da ronda 82 diferiu; se a lista do CEG sempre teve
+9 nomes.
+
+### Leituras para o projeto (não são factos novos, interpretação)
+
+- O 3º Encontro do GTT é o primeiro evento datado do
+  calendário da tokenização brasileira desde a Resolução
+  CVM 249: o piloto DLT passa a ter uma data pública de
+  prestação de contas (16/12, 9h40). Para o BankProof, o
+  Painel 2 é a próxima fonte primária a ler — é nele que
+  a CVM vai apresentar "as iniciativas concretas em
+  desenvolvimento", e é dele que pode sair a primeira
+  descrição oficial do que os testes de DvP e de chave de
+  auditoria realmente demonstraram.
+- A discrepância dos temas 8 e 9 é o aviso de método desta
+  ronda — e o inverso do da ronda 82. Na ronda 82, o
+  perigo era reclamar como novo o que já estava nos docs;
+  aqui, o perigo é reclamar como removido o que pode ter
+  sido mal lido. A página oficial muda por baixo da
+  leitura: a frase "em execução desde setembro de 2024"
+  desapareceu entre duas leituras do mesmo dia (08/12),
+  por isso uma edição entre as 06h37 e as 16h38 de hoje
+  não é implausível — mas também não é provada. **Uma
+  discrepância entre duas leituras não é um facto até a
+  terceira leitura decidir.**
+- A contagem dos 9 nomes do CEG mostra o limite do método
+  das rondas: cinco leituras registaram o total declarado
+  sem nunca contar a lista. O que não se conta não se
+  verifica — e a próxima volta deve contar de novo, para
+  saber se 9 é o estado estável da lista.
+- O contraste institucional continua a apertar-se a favor
+  da CVM — e agora com calendário: enquanto o Drex soma
+  a sexta leitura seguida sem alteração, a CVM tem norma
+  publicada, testes a correr, relatórios quinzenais e um
+  encontro marcado com transmissão pública. O Drex deixou
+  de ser o relógio da tokenização brasileira; é agora um
+  projecto entre outros, e atrasado — e a sua próxima
+  data pública é a de um evento da CVM, não a sua.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *Piloto Drex* —
+  `bcb.gov.br/estabilidadefinanceira/piloto-drex`, lida
+  directamente em 10/12/2026, 16h38–16h40 -03 (tarefa
+  `browser-task:911fac48-4d3e-5b12-9941-adbcbcba1e0a`).
+- Let's Money (10/12/2026, 10h55 UTC), "CVM promove 3º
+  Encontro com o Mercado do GT de Tokenização" — programa
+  da CVM datado de 09/12/2026; Ofício Circular CVM/SEP
+  8/2026, de 25/11/2026.
+- Brasil Inovador (07/12/2026), "ABToken entra no Programa
+  Piloto DLT da CVM com testes para liquidação no mercado
+  de capitais"; BitNotícias (06/12/2026), "CVM admite redes
+  de teste da ABToken para testar liquidação de ativos
+  tokenizados e operações confidenciais"; Cripto.press
+  (07/12/2026), "ABToken entra no piloto DLT da CVM para
+  testar liquidação de ativos tokenizados".
+- Blab (11/06/2026), "Brazil's Congress Approves Privacy
+  Bill for Future Digital Currency" — aprovação do
+  PL 4.212/2025 na CDE datada de 09/06/2026.
+- JornalBits (22/11/2026), "O que é o Drex e quando começa:
+  real digital do BC segue sem data" — data de cabeçalho
+  de 19/11/2026, não confirmada pela 4ª vez.
+- Silva Lopes Advogados (actualizado 08/12/2026), "Drex: o
+  que é o real digital e em que fase está em 2026" —
+  re-checado, sem alteração.
+- Inovativos (2026), "O Brasil tem a infraestrutura. Falta
+  o arcabouço e a tokenização pode ser o caminho para juros
+  mais baixos" — números de fonte única, não citados como
+  facto (ver §10.38, "Não-novidades").
+- Tribunal de Contas da União (2026), Acórdão
+  288/2026-Plenário — ficha-síntese, 9ª busca sem registo
+  do primeiro relatório semestral.
+- Log da ronda: `docs/research/2026-12-10-round-92.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a) Evento novo datado — 3º Encontro com
+o Mercado do GTT da CVM, 16/12/2026, com o Piloto DLT na
+pauta (programa da CVM de 09/12/2026; notícia de
+10/12/2026); (c) nova testemunha independente contestando
+um facto registado — Blab (11/06/2026) data o voto da CDE
+no PL 4.212/2025 de 09/06/2026, contra o 10/06 registado
+na §10.10. Esta ronda PODE ser proposta para um lote de
+upload, nomeando estes factos.
+
+## 10.40 Décima primeira volta MED/SPI (dez/2026): nenhum mês novo — mas a quarta revisão em massa (171 campos, todos para cima); a série volta exactamente ao instantâneo da ronda 81; série diária sem dia novo e sem revisão
+
+Décima primeira volta da fila original, actualizando a ronda
+91 (décima volta). Re-coleta directa na fonte primária
+(BCB/Olinda) em 11/12/2026, ~01h40–01h45 -03 (04h40–04h45
+UTC). **FATO NOVO: SIM** — quarta onda de revisão da série
+mensal (valores alterados face à última coleta): 171 campos,
+todos para cima, e a série volta **exactamente** ao
+instantâneo da ronda 81 (0 campos diferentes). Esta ronda
+PODE ser proposta para um lote de upload, nomeando estes
+factos.
+
+### 1. Série mensal do MED — 58 meses, quarta revisão em massa: 171 campos, todos para cima, retorno exacto à ronda 81
+
+`EstatisticasFraudesPix`, jan/2022–out/2026, 58 meses,
+comparação campo a campo contra o arquivo da ronda 91:
+**171 campos diferentes, todos para cima** — a quarta onda
+de revisão (a primeira foi a ronda 51: 141 campos; a
+segunda, a ronda 61: 186 campos; a terceira, a ronda 91:
+171 campos; as três para baixo). Nenhum mês novo (nov/2026
+continua por publicar; divulgação esperada 28/12/2026, ver
+§10.30). Os quatro arquivos brutos desta ronda estão em
+`hidden_files/` (goal workspace);
+`spi_disponibilidade`, `spi_interrupcoes` e
+`pix_liquidados_spi_diario` têm SHA-256 **idênticos** aos da
+ronda 91; só o arquivo do MED mudou (ver log da ronda,
+`docs/research/2026-12-11-round-101.md`).
+
+O facto que distingue esta onda das três anteriores: ela
+**desfaz exactamente a terceira**. Comparação campo a campo
+da coleta desta ronda contra o arquivo da **ronda 81**:
+**0 campos diferentes** — a série, tal como o Olinda a
+serve hoje, é byte a byte a mesma nos valores que a coleta
+de 10/12/2026 às ~05h36 -03. A repartição da onda é a
+mesma da terceira, invertida: as **marcações** foram
+revistas em **todos os 58 meses** (usuários marcados e
+chaves marcadas, sempre para cima — de +1 a +2.267 usuários
+por mês e de +2 a +3.178 chaves por mês; o maior movimento
+é set/2026: +2.267 usuários, +3.178 chaves — exactamente o
+inverso do maior corte da terceira onda), enquanto contagens
+e valores só mudaram em 10 meses (contestados), 7
+(rejeitadas) e 6 (aceitas, valor aceito, devoluções parciais
+e residual), 2 (saldo insuficiente) e 1 (conta encerrada;
+devolução integral). Totais jan–out/2026 revistos:
+
+| Item (jan–out/2026) | Ronda 91 | Ronda 101 (revisto) | Δ |
+|---|---|---|---|
+| Contestados | 31.665.017 | **31.665.057** | +40 |
+| Aceitas | 2.876.351 | **2.876.366** | +15 |
+| Rejeitadas | 28.788.673 | **28.788.698** | +25 |
+| Valor aceito | R$ 6.488.329.239,15 | **R$ 6.488.387.531,41** | +R$ 58.292,26 |
+| Devolvido (integral + parcial) | R$ 855.095.273,90 | **R$ 855.104.340,00** | +R$ 9.066,10 |
+| Usuários marcados | 918.127 | **923.304** | +5.177 |
+| Chaves marcadas | 909.404 | **915.138** | +5.734 |
+| Taxa de rejeição | 90,92% | **90,92%** | 0 |
+| Valor médio por aceita | R$ 2.255,75 | **R$ 2.255,76** | +R$ 0,01 |
+
+Out/2026 revisto: contestados 4.072.666 → **4.072.685**
+(+19); aceitas 350.144 → **350.152** (+8); rejeitadas
+3.722.522 → **3.722.533** (+11); valor aceito
+R$ 775.656.420,42 → **R$ 775.703.441,68** (+R$ 47.021,26);
+usuários marcados 95.613 → **95.914** (+301); chaves
+marcadas 98.268 → **98.638** (+370). `PercentualdeDevolucao`
+(11,38%) e aceitas por 100 mil (4,753) não revistos. Na
+série inteira (58 meses), os marcados voltam de 4.527.417
+para **4.549.440** usuários (+22.023) e de 4.719.971 para
+**4.746.346** chaves (+26.375) — os valores da ronda 81.
+
+As identidades contabilísticas **sobrevivem à quarta
+revisão**: contestados = aceitos + rejeitados continua
+exacta em 55/58 meses (mesmas três excepções: fev/2026 −1,
+abr/2026 −4, mai/2026 −2); a identidade do valor aceito
+continua exacta ao cêntimo nos 58 meses (devolvido
+integral + devolvido parcial + saldo insuficiente + conta
+encerrada + motivos diversos + residual não devolvido).
+O período inteiro fica em R$ 28,32 bi aceitos /
+R$ 2,67 bi devolvidos, **9,44%** — inalterado ao nível
+arredondado.
+
+**Leitura — as ondas oscilam; a "limpeza" enfraquece.**
+Três ondas seguidas para baixo sugeriam uma limpeza
+progressiva das marcações; a quarta onda, para cima e com
+reversão exacta, não cabe nessa leitura. Duas hipóteses
+ficam em aberto, e a API sozinha não as distingue: (a) o
+BCB republicou a série na versão anterior à terceira onda
+(ou seja, a terceira onda foi ela própria revertida); (b)
+a coleta da ronda 91 apanhou um instantâneo transitório ou
+parcial (réplica dessincronizada, re-ingestão a meio). O
+que fica registado como facto: o instantâneo da ronda 91
+difere de **ambos** os seus vizinhos (81 e 101), que são
+idênticos entre si; a série, hoje, é a da ronda 81. A
+contagem de ondas mantém-se (quarta onda), mas o padrão
+passa a ler-se como **instabilidade do instantâneo**, não
+como revisão monótona — e qualquer análise que use a série
+mensal do MED deve citar a data da coleta, porque dois
+instantâneos com um dia de diferença podem diferir em 171
+campos e depois voltar a coincidir.
+
+### 2. SPI — sem dia novo e sem revisão; disponibilidade e interrupções idênticas
+
+`PixLiquidadosAtual`: **2.228 dias**, 03/11/2020–09/12/2026
+— o dia **10/12/2026 ainda não publicado** às 01h43 -03, e
+**nenhuma revisão** nos 2.228 dias (SHA-256 idêntico ao da
+ronda 91; é a segunda coleta seguida sem revisão diária,
+depois da terceira revisão detectada na ronda 91).
+Dez/2026 parcial (1–9 dez) inalterado: **2.512.773.210 Pix,
+R$ 1,19 tri**. Nov/2026 inalterado: 7.278.057.906 Pix,
+R$ 3,26 tri. Jan–nov/2026: 76.297.896.803 Pix, R$ 33,34 tri.
+Recorde diário 04/12/2026 confirmado: 330.506.576 Pix,
+R$ 188,19 bi, média R$ 569,39.
+
+`PixDisponibilidadeSPI`: 69 meses, fev/2021–out/2026,
+**idêntica** (SHA-256 idêntico ao da ronda 91); último dado
+out/2026, 99,99176%. `PixInterrupcaoSPI`: só o evento de
+22/08/2026, 10m55s (+ TOTAL) — **idêntica**; nenhuma
+interrupção nova.
+
+### 3. Imprensa secundária — sem números novos; os instantâneos divergentes voltam às distâncias da ronda 81
+
+O ecarts (05/12/2026) mantém os mesmos valores exactos
+(31.665.351 / 2.876.409 / 28.788.949), agora **294 / 43 /
+251 acima** da coleta actual (eram 334 / 58 / 276) — as
+distâncias voltam às da ronda 81. O número da Silverguard
+(31.665.635) fica agora **578 acima** da coleta actual (era
+618). Os números de set/2026 do ouviram.com.br voltam aos
+valores da ronda 81: usuários marcados 91.137 contra
+**87.621** actuais (eram 87.215); chaves 93.100 contra
+**89.013** (eram 88.524); aceitas 274.856 contra
+**274.806** (eram 274.802). Novas sindicações do estudo
+Silverguard (seucreditodigital.com.br, ~09/12/2026;
+guardardinheiro.com.br, ~08/12/2026, via Tribuna do Sertão
+/ Agência O Globo) repetem os mesmos números já registados
+no §10.27 — projeção 38.997.082 pedidos em 2026, 3.468.282
+aceitos, ~R$ 7,9 bi, 8,9%; prejuízo médio R$ 1.960 por
+vítima (PJ R$ 3.400, PF R$ 1.890); contas CNPJ receberam
+66,4% dos destinos; recorde de 04/12 — sem números novos.
+O King Brazil (recorde de 04/12 + agenda do Fórum Pix)
+também não traz números novos; a agenda de 2027 já está no
+§10.12. Nenhum comunicado novo do BCB sobre MED ou SPI.
+
+As checagens cruzadas **reproduzem-se exactamente** contra
+a série restaurada: saldo insuficiente jan–out/2026
+R$ 3,04 bi / **46,91%** do valor aceito; bloqueio cautelar
+devolvido R$ 1,47 bi; devolvido pelo MED **13,18%** do valor
+aceito. Pardi e Morais (jan–set/2026): devolvido
+R$ 766,8 mi / 13,42%, conta encerrada R$ 139 mi e motivos
+diversos R$ 476,7 mi reproduzem-se exactamente. A janela
+O Povo+ (jan/2022–abr/2026) fica em R$ 24,49 bi aceitos /
+9,01% devolvidos (directo: R$ 24.493.938.280,39 /
+R$ 2.207.727.196,17) — inalterada ao nível arredondado e
+continua sem reproduzir exactamente os R$ 24,52 bi / 8,9%
+do O Povo+; fica como não verificado.
+
+### 4. Método — a consulta sem paginação continua a devolver HTTP 200
+
+A consulta **sem** paginação ao Olinda continua a devolver
+HTTP 200 com o payload completo (62.578 bytes, 58 registos,
+mesmo conjunto de `AnoMes` que o arquivo paginado desta
+ronda) — comportamento inalterado desde a ronda 81. A regra
+de paginar sempre com `$top` mantém-se: é a forma que
+funcionou nos três estados observados do servidor (200,
+500, 200). O OData continua a devolver os registos sem
+ordem; a análise ordenou por `AnoMes` antes de comparar e
+totalizar.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *EstatisticasFraudesPix*
+  (Olinda, `Pix_DadosAbertos`), `PixDisponibilidadeSPI`,
+  `PixInterrupcaoSPI` e `PixLiquidadosAtual` (Olinda, `SPI`)
+  — consultados directamente na API do BCB em 11/12/2026,
+  ~01h40–01h45 -03. Arquivos brutos em `hidden_files/`
+  (goal workspace): `med_fraudes_2026-12-11_round101.json`
+  (SHA-256 `f2f762c7f26de3bf76539bb14494a9b4183b4cddfe453e4102fd179448c7f4af`),
+  `spi_disponibilidade_2026-12-11_round101.json`
+  (SHA-256 `12793fe285687df8da0ccffb85857968fa09b1f87c26aee17c3c1aadff1238ef`,
+  idêntico à ronda 91),
+  `spi_interrupcoes_2026-12-11_round101.json`
+  (SHA-256 `11a78425f739096cad59b1fe84d2456aa29e0ecfbed361d2d0698d64c1073d91`,
+  idêntico à ronda 91),
+  `pix_liquidados_spi_diario_2026-12-11_round101_full.json`
+  (SHA-256 `8eb700ff34df235f59e2affac01e78654b1d46de1b09f3b548cd0370251bea81`,
+  idêntico à ronda 91).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados" — valores exactos
+  re-checados nesta ronda (31.665.351 / 2.876.409 /
+  28.788.949), sem alteração.
+- Silverguard (2026), 4ª edição da pesquisa *Golpes com
+  Pix* (via Agência O Globo, 07/12/2026) — novas
+  sindicações re-checadas: seucreditodigital.com.br
+  (~09/12/2026) e guardardinheiro.com.br (~08/12/2026);
+  mesmos números, sem novidade.
+- Log da ronda: `docs/research/2026-12-11-round-101.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valores alterados face à última
+coleta — quarta revisão em massa da série mensal do MED
+(171 campos, todos para cima), com retorno exacto ao
+instantâneo da ronda 81. Esta ronda PODE ser proposta para
+um lote de upload, nomeando estes factos.
+
+## 10.41 Décima primeira volta Drex (dez/2026): Agenda Regulatória 2027 da CVM (02/12); a frase dos temas 8 e 9 não está na página — terceira leitura decide e a §10.35 é corrigida; CEG com 9 nomes confirmados estáveis
+
+Décima primeira volta da fila original, actualizando a ronda
+92 (décima volta). Leitura ao vivo da página oficial em
+11/12/2026, 02h37–02h39 -03 (05h37–05h39 UTC), tarefa do
+navegador `browser-task:2cf17fdd-e80c-5217-9cbc-2b2220c7b081`.
+**FATO NOVO: SIM** — (a) publicação datada nova: a Agenda
+Regulatória 2027 da CVM, publicada em 02/12/2026, 15h44, com
+a tokenização e a Resolução CVM 249 como entrega do GTT;
+(d) correcção da §10.35: a frase dos temas 8 e 9
+("migraram para a Etapa 2, a ser iniciada em breve") não
+consta da página oficial — a terceira leitura decide a
+discrepância aberta na ronda 92; (e) fecho de um item em
+aberto: a segunda contagem da lista do CEG devolve os
+mesmos 9 nomes da ronda 92 — 9 é o estado estável. Esta
+ronda PODE ser proposta para um lote de upload, nomeando
+estes factos.
+
+### 1. Página oficial do Piloto Drex — leitura ao vivo, 11/12/2026, 02h37–02h39 -03
+
+Sétima leitura seguida sem alteração de texto, contagem ou
+estrutura desde 08/12, 15h37 — com **uma correcção**
+(ver §10.41.2). Fases 1 e 2 "Encerrada"; relatório da fase 2
+"em construção" sem link; relatório da fase 1 com link
+(PDF); sem "gravame", "2027", "Fase 3", "lançamento",
+"segundo semestre", "golpe", "fraude" ou "alerta";
+"Notícias" com 4 itens; "Notas à imprensa" com 2 itens
+visíveis (4 elementos de ligação, 2 sem texto); 13 temas,
+16 consórcios (ABBC, ABC, B3, BB, Bradesco, BTG, BV, Caixa,
+Inter, Itaú, MB, Nubank, Santander, SFCoop, TecBan e
+XP-Visa); CEG com 10 titulares e 5 alternos (declarado);
+sem data de publicação/atualização em parte visível nenhuma
+— a data de cabeçalho de 19/11/2026 (JornalBits) **não se
+confirma pela 5ª vez** e mantém-se tratada como
+provavelmente errada, não como facto em disputa. Todas as
+seis secções recolhíveis expandidas e lidas; sem links
+externos clicados nem ficheiros descarregados.
+
+### 2. Discrepância resolvida — a frase dos temas 8 e 9 não está na página; correcção da §10.35
+
+A ronda 82 registou como texto novo, com as secções
+expandidas, que "os temas 8 e 9, que representam,
+respectivamente, as transações com debêntures e com ativos
+do agronegócio, migraram para a Etapa 2, a ser iniciada em
+breve". A ronda 92 não encontrou a frase e deixou a
+discrepância em aberto. **Esta leitura decide: a frase não
+está na página.** A busca por "Etapa 2" e por "migraram" em
+toda a página (secções expandidas) devolveu zero
+ocorrências — a segunda leitura consecutiva com esse
+resultado (10/12/2026, 16h38, e 11/12/2026, 02h37). O
+parágrafo actual dos temas 8 e 9 diz, literalmente: "Os
+temas 8 e 9, que representam, respectivamente, as transações
+com debêntures e com ativos do agronegócio, foram
+selecionados pela Comissão de Valores Mobiliários (CVM) em
+parceria com o BC no âmbito do Piloto Drex." **Correcção
+aplicada:** a §10.35 fica corrigida — a frase não consta da
+página oficial em duas leituras consecutivas; ou a página
+foi editada entre as 06h37 e as 16h38 de 10/12/2026, ou a
+leitura da ronda 82 diferiu — as leituras disponíveis não
+distinguem as duas hipóteses, e o registo diz isso.
+**Observação sem resolução:** a paráfrase da ronda 92 do
+mesmo parágrafo dizia "em parceria com a B3, para
+integrarem a lista de ativos a serem testados na segunda
+fase do Piloto Drex" — as duas leituras citam o parágrafo
+com palavras diferentes; podem ser parágrafos distintos da
+página. Fica registado o verbatim desta leitura, sem
+reclamar que a paráfrase da ronda 92 estava errada.
+
+### 3. CEG — 9 nomes é o estado estável; a divergência passa a facto registado
+
+A composição declarada segue "um total de 10 titulares e
+5 alternos", com o coordenador indicado pela chefia do
+Deban. A lista expandida de integrantes foi contada pela
+segunda vez: **os mesmos 9 nomes da ronda 92** — Fabio
+Araujo (Coordenador, Departamento de Operações Bancárias e
+de Sistema de Pagamentos), Ângelo José Mont Alverne Duarte
+(Secretaria-Executiva), Caio Moreira Fernandes e Haroldo
+Jayme Martins Froes Cruz (Departamento de Tecnologia da
+Informação), José Roberto Brasileiro de Siqueira e Marcus
+Antônio Sucupira (Departamento de Operações do Mercado
+Aberto), Mardilson Fernandes Queiroz (Departamento de
+Regulação do Sistema Financeiro), Ricardo Pereira de
+Araujo (Departamento de Competição e de Estrutura do
+Mercado Financeiro) e Rogério Antônio Lucca (Departamento
+de Operações Bancárias e de Sistema de Pagamentos).
+**Fecha o item em aberto da ronda 92:** 9 é o estado
+estável da lista, e a divergência de 6 nomes face ao total
+declarado (15) passa a facto registado, não a observação
+pendente. Não é uma acusação — pode ser uma vacância, uma
+lista desactualizada ou nomes por indicar — mas é o tipo de
+divergência que uma prova pública teria de detectar e
+registar, não de alisar.
+
+### 4. CVM — Agenda Regulatória 2027, publicada em 02/12/2026
+
+Publicação datada nova (critério (a) do gate), ausente de
+todas as rondas e dos docs até esta volta. A CVM lançou em
+**02/12/2026, 15h44**, a **Agenda Regulatória 2027**, com a
+lista de prioridades normativas nas áreas de mercado e
+contabilidade para o próximo ano (CVM, gov.br, lida
+integralmente). Normas de mercado a editar: ajustes na
+Resolução CVM 44 (factos relevantes), nova regra para
+substituir a Resolução CVM 88 (reforma do *crowdfunding* de
+investimento), ajustes em anexos da Resolução CVM 175
+(FIP, FIF, FII) e revisão da Resolução CVM 45 (denúncias).
+A secção "O caminho da tokenização" apresenta o Grupo de
+Trabalho de Tokenização (GTT) e afirma que "a principal
+entrega do GT culminou na edição da Resolução 249, que
+criou o Programa Piloto DLT CVM". Destaques de 2026: as
+Resoluções CVM 240 (FIDC), 250 e 251 (consultoria e
+agências de classificação de risco) e 242 (CPC Revisão 29);
+reestruturação interna (Resoluções 239, 241, 246 e 248;
+criação das superintendências SDI e SMD e da divisão
+DITEC). O presidente Otto Lobo: "A modernização do mercado
+de capitais não é uma escolha, é uma necessidade diante das
+transformações que já estão em curso. A tokenização, as
+novas tecnologias e a evolução dos modelos de negócio
+exigem uma regulação capaz de acompanhar esse movimento".
+É a primeira publicação datada nova sobre tokenização
+desde a Resolução CVM 249 (14/10/2026) — e nenhuma das
+prioridades de 2027 nomeadas na agenda é o Drex.
+
+### 5. Piloto DLT — re-verificação da admissão da ABcripto (CEVIU)
+
+CEVIU Cripto (09/12/2026) confirma a admissão das redes da
+ABcripto no Piloto DLT — testes em Ethereum, XRP Ledger e
+Solana; execução por VERT, Atlas e BRL1; CVM com acesso de
+leitura às redes e relatórios periódicos; testes de 60 dias,
+prorrogáveis por 30; ao final, o Comitê Gestor apresenta ao
+Colegiado um documento com resultados, riscos e
+recomendações. **Re-verificação, não facto novo**: os
+executores (VERT, Atlas, BRL1) já estavam registados na
+§10.38.
+
+### 6. Não-novidades desta volta
+
+- **3º Encontro com o Mercado do GTT (16/12/2026)**:
+  re-verificado (Let's Money, 10/12/2026) — sem facto novo;
+  é a próxima fonte primária a acompanhar (Painel 2, 9h40,
+  sobre o Piloto DLT).
+- **Silva Lopes Advogados** (actualização 08/12/2026):
+  sem alteração; estado do Drex em dezembro de 2026
+  inalterado.
+- **TCU, Acórdão 288/2026-Plenário**: 10ª busca sem
+  registo público do primeiro relatório semestral do BCB
+  (rondas 15, 24, 32, 42, 52, 62, 72, 82, 92 e 102).
+- **PL 4.212/2025**: sem movimentação nova; API da Câmara
+  indisponível pela 9ª vez (`destination_unavailable`); o
+  contestos da data do voto da CDE mantém-se 09/06 vs
+  10/06 vs 12/06, com 09/06 como o candidato mais bem
+  apoiado (ver §10.38.6). **PL 3.341/2024**: sem
+  movimentação nova. A audiência da CFT de 10/12/2026 já
+  estava registada na ronda 93 (sem votação, sem nova
+  regra).
+- **Tecflow** (19/08/2025): reciclagem da previsão
+  caducada de "estreia em 2026". **Coinliva** (dez/2026):
+  afirma "DREX [...] esperado para lançamento ainda em
+  2026", contrariada pela página oficial e pela Silva
+  Lopes, sem fonte — não é facto. **JornalBits**
+  (22/11/2026): data de cabeçalho de 19/11/2026 não
+  confirmada pela 5ª vez. **Inovativos** (2026): números
+  de fonte única (R$ 2,8 bi, +1.000%, R$ 10 bi/ano), não
+  citados como facto.
+
+### 7. Valores verificados nesta volta
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 11/12/2026 02h37–02h39) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; relatório fase 1 com link (PDF); sem "gravame", "2027", "Fase 3", "lançamento", "segundo semestre", "golpe", "fraude" ou "alerta"; "Notícias" com 4 itens; "Notas à imprensa" com 2 itens visíveis (4 elementos de ligação, 2 sem texto); 13 temas, 16 consórcios; sem data de publicação/atualização; **frase dos temas 8 e 9 ("migraram para a Etapa 2, a ser iniciada em breve") ausente — busca por "Etapa 2" e por "migraram" sem ocorrências (2ª leitura consecutiva)** | BCB, lida diretamente (tarefa `browser-task:2cf17fdd-e80c-5217-9cbc-2b2220c7b081`) |
+| CEG — lista de integrantes | Declarado "10 titulares e 5 alternos" (inalterado); lista expandida com **9 nomes — os mesmos da ronda 92**; **9 é o estado estável; divergência de 6 nomes face ao declarado passa a facto registado** | BCB, página oficial (leitura ao vivo, 11/12/2026) |
+| Data de cabeçalho de 19/11/2026 (JornalBits) | **Não confirmada pela 5ª vez** — a página não exibe data nenhuma nesta leitura; tratada como provavelmente errada | JornalBits (22/11/2026) vs BCB (leitura ao vivo, 11/12/2026) |
+| Agenda Regulatória 2027 da CVM | **Publicada 02/12/2026, 15h44**; prioridades normativas de mercado e contabilidade para 2027; secção "O caminho da tokenização": GTT e Resolução CVM 249 (Piloto DLT) como principal entrega; ajustes previstos nas Resoluções CVM 44, 88 (nova regra), 175 (anexos) e 45 | CVM, gov.br (fonte primária, lida integralmente) |
+| 3º Encontro com o Mercado do GTT da CVM | **16/12/2026, quarta-feira, 9h–13h, São Paulo** (Insper); transmissão ao vivo no YouTube da CVM; programa da CVM datado de 09/12/2026; Painel 2 (9h40) sobre o Piloto DLT — re-verificação, sem facto novo | Let's Money (10/12/2026, 10h55 UTC); CVM (programa do encontro, 09/12/2026) |
+| Piloto DLT — admissão da ABcripto (re-verificação) | Redes admitidas; testes em Ethereum, XRP Ledger e Solana; execução VERT, Atlas e BRL1; CVM com acesso de leitura + relatórios periódicos; 60 dias, prorrogáveis por 30 — tudo já registado na §10.38 | CEVIU (09/12/2026); Livecoins; TechCripto; Symplexia |
+| PL 4.212/2025 | Sem movimentação nova; API da Câmara indisponível (9ª vez); contestos da data do voto da CDE mantém-se 09/06 vs 10/06 vs 12/06 | Buscas; `dadosabertos.camara.leg.br` (`destination_unavailable`) |
+| PL 3.341/2024 | Sem movimentação nova | Buscas |
+| TCU Acórdão 288/2026 | 10ª busca sem registo público do primeiro relatório semestral do BCB | TCU, ficha-síntese; buscas |
+
+Não verificado nesta volta: a ficha oficial do PL 4.212/2025
+(API da Câmara indisponível, 9ª falha); a ficha oficial do
+PL 3.341/2024; o número da PEC; o número do PDL contra a
+Resolução BCB 584/2026; o envio do primeiro relatório
+semestral do BCB ao TCU; a data exacta da admissão das
+redes da ABToken e da ABcripto; o texto primário da IN BCB
+766 no DOU; R$ 10 bi/ano, "50×" e "R$ 2,8 bi / +1.000%"
+(Inovativos): fonte única, opinião; as datas de 2027/2028
+para o Drex (SoftPog, fonte única); a data de cabeçalho da
+página oficial (o JornalBits afirma 19/11/2026; as leituras
+ao vivo de 09/12, 10/12 (duas) e 11/12 não encontram data
+nenhuma — 5ª não-confirmação); a existência de um alerta
+oficial sobre o golpe do falso "Drex" (nenhum localizado
+até 11/12/2026); se a frase dos temas 8 e 9 foi removida
+da página oficial entre as 06h37 e as 16h38 de 10/12/2026
+ou se a leitura da ronda 82 diferiu; se a paráfrase da
+ronda 92 do parágrafo dos temas 8 e 9 e o verbatim desta
+ronda são o mesmo parágrafo ou dois parágrafos distintos.
+
+### Leituras para o projecto (não são factos novos, são interpretação)
+
+- A Agenda Regulatória 2027 é a primeira publicação
+  datada nova sobre tokenização desde a Resolução CVM 249
+  (14/10/2026): a CVM passa a ter um documento de 2027
+  que nomeia a tokenização como eixo de modernização, com
+  o Piloto DLT como entrega do GTT. Para o BankProof, é o
+  primeiro documento oficial que coloca a tokenização
+  brasileira num horizonte de 2027 com prioridades
+  normativas nomeadas (Res. 44, 88, 175, 45) — e nenhuma
+  delas é o Drex. O Drex continua sem data; a tokenização
+  avança por outra via, com outro regulador e outro
+  calendário.
+- A resolução da discrepância dos temas 8 e 9 é um
+  resultado de método, não só de conteúdo: duas leituras
+  consecutivas com zero ocorrências de "Etapa 2" bastam
+  para corrigir o registo, mas não distinguem edição da
+  página de erro de leitura — e a honestidade do registo
+  exige dizer isso. A lição que fica para as próximas
+  voltas: quando uma leitura regista texto novo que
+  nenhuma leitura anterior tinha, a volta seguinte deve
+  re-verificar antes de o tratar como facto estabelecido
+  (foi o que a ronda 92 fez bem ao deixar a discrepância
+  em aberto).
+- O CEG com 9 nomes estáveis contra 15 declarados deixa
+  de ser uma curiosidade de contagem e passa a ser um
+  facto registado sobre a governação do piloto: a página
+  oficial do projecto apresenta um comité cuja lista
+  pública não fecha com o total declarado.
+- O contraste institucional continua a apertar-se a favor
+  da CVM — e agora com documento de 2027: enquanto o
+  Drex soma a sétima leitura seguida sem alteração, a CVM
+  tem norma publicada, testes a correr, relatórios
+  quinzenais, um encontro marcado com transmissão pública
+  e agora uma agenda regulatória para 2027. O Drex deixou
+  de ser o relógio da tokenização brasileira; é agora um
+  projecto entre outros, e atrasado — e a sua próxima
+  data pública é a de um evento da CVM (16/12), não a
+  sua.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *Piloto Drex* —
+  `bcb.gov.br/estabilidadefinanceira/piloto-drex`, lida
+  directamente em 11/12/2026, 02h37–02h39 -03 (tarefa
+  `browser-task:2cf17fdd-e80c-5217-9cbc-2b2220c7b081`).
+- Comissão de Valores Mobiliários (02/12/2026, 15h44),
+  "CVM divulga Agenda Regulatória com prioridades
+  normativas para 2027" — `gov.br/cvm`, lida integralmente.
+- Let's Money (10/12/2026, 10h55 UTC), "CVM promove 3º
+  Encontro com o Mercado do GT de Tokenização" — programa
+  da CVM datado de 09/12/2026; Ofício Circular CVM/SEP
+  8/2026, de 25/11/2026.
+- CEVIU Cripto (09/12/2026), newsletter — admissão das
+  redes da ABcripto no Piloto DLT; execução VERT, Atlas e
+  BRL1.
+- JornalBits (22/11/2026), "O que é o Drex e quando começa:
+  real digital do BC segue sem data" — data de cabeçalho
+  de 19/11/2026, não confirmada pela 5ª vez.
+- Silva Lopes Advogados (actualizado 08/12/2026), "Drex: o
+  que é o real digital e em que fase está em 2026" —
+  re-checado, sem alteração.
+- Tribunal de Contas da União (2026), Acórdão
+  288/2026-Plenário — ficha-síntese, 10ª busca sem registo
+  do primeiro relatório semestral.
+- Log da ronda: `docs/research/2026-12-11-round-102.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a) Publicação datada nova — Agenda
+Regulatória 2027 da CVM, 02/12/2026, com a tokenização e a
+Resolução CVM 249 como entrega do GTT; (d) correcção de um
+erro nos docs — a frase dos temas 8 e 9 ("migraram para a
+Etapa 2") não consta da página oficial, terceira leitura
+decide e a §10.35 é corrigida; (e) fecho de um item em
+aberto — segunda contagem do CEG confirma 9 nomes estáveis.
+Esta ronda PODE ser proposta para um lote de upload,
+nomeando estes factos.
+
+## 10.42 Décima segunda volta SGS (dez/2026): nenhum mês novo nos agregados — décima segunda coleta seguida idêntica; a remuneração diária da poupança avança um dia; o novo direcionamento da poupança (Res. CMN 5.255/2025) entra em vigor em 01/01/2027 e muda a leitura do compulsório
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas directamente na API do BCB
+(`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados/ultimos/{N}`)
+em 11/12/2026, ~10h37 -03 (13h37 UTC). Log completo da ronda:
+`docs/research/2026-12-11-round-110.md`. Esta secção abre a
+décima segunda volta da fila original (rondas 100–109 fecharam
+a décima primeira).
+
+### 1. Agregados — nenhum mês novo, nenhuma revisão
+
+A última observação de todas as séries de agregados continua a
+ser **out/2026**, idêntica às rondas 70, 80, 90 e 100 (décima
+segunda coleta seguida idêntica): base restrita (1788)
+438.019.276; M1 (27791) 650.687.929; M2 (27810) 7.910.949.081;
+M3 (27813) 14.266.116.876; M4 (27815) 16.173.898.265 (R$ mil,
+fim de período); multiplicador K (7534) 1,47. A série 27841
+(M1 com ajuste sazonal) continua parada em 01/09/2026
+(650.724.890), um mês atrás das restantes. Nenhuma nota de
+imprensa nova de Estatísticas Monetárias e de Crédito foi
+localizada — a última continua a ser a de 27/11/2026 (dados de
+outubro); a data da divulgação de novembro continua sem
+confirmação oficial (expectativa de 28/12, por confirmar).
+
+### 2. Séries diárias da poupança — 23 parada em 13/11; a 25 avança um dia
+
+A série 23 (saldo) continua a parar em **13/11/2026**
+(1.004.828.348,00), sem dia novo — quase um mês atrás da
+divulgação mensal de novembro (09/12/2026). A série 25
+(remuneração diária) **avançou um dia** desde a ronda 100:
+última observação **10/12/2026, 0,6447** (período
+10/12/2026–10/01/2027), contra 09/12/2026, 0,6697, na ronda
+100. O frescor continua a ser propriedade da série, não da
+base (§10.29, §10.39): dentro da mesma família "poupança
+diária", uma série está a um dia e outra a quase um mês.
+
+### 3. Novo direcionamento da poupança — vigência 01/01/2027 (primeira entrada nos docs)
+
+A poupança é um componente do M2 e a sua regra de
+direcionamento muda dentro de três semanas — e ainda não
+constava dos docs. O quadro verificado nesta ronda:
+
+- **Resolução CMN nº 5.255, de 10/10/2025** (DOU Extra
+  194-A, 10/10/2025), que altera a Resolução CMN nº
+  4.676/2018: o núcleo do novo modelo de direcionamento
+  obrigatório dos recursos de poupança entra em vigor em
+  **01/01/2027** (art. 4º, III). A exigência passa de pelo
+  menos 65% da base em crédito imobiliário para **100% da
+  base, com transição gradual** (o Voto 134/2025-BCB, §61,
+  estima o percentual efetivo inicial muito próximo dos
+  atuais 65%, subindo à medida que o compulsório e a parcela
+  livre encolhem); pelo menos 80% em operações nas condições
+  do SFH; contratos novos de 2027 contam por valor nominal
+  vezes um fator, em contas de controle (art. 19-A), e a
+  carteira de dez/2026 pelo valor contábil bruto até vencer
+  (art. 25-G). O teto do imóvel no SFH já subiu, desde
+  10/10/2025, de R$ 1,5 mi para **R$ 2,25 mi**; o custo
+  efetivo máximo no SFH continua em 12% a.a. + TR.
+- **Compulsório da poupança**: a alíquota registada em
+  §10.29.1 é 20% (quadro-resumo do BCB atualizado em
+  24/11/2026), mas com **dedução facultativa** do valor
+  nominal de operações de crédito imobiliário novas
+  (Res. BCB nº 188/2022, art. 6º-A, alterada pela Res. BCB
+  nº 512/2025): até **5% da base** até o período de cálculo
+  encerrado em 31/12/2026, acrescidos de **1,5 p.p. ao ano**
+  a partir de jan/2027. Ou seja, a alíquota efetiva do
+  compulsório sobre a poupança passa a ser uma função da
+  originação de crédito imobiliário de cada instituição —
+  não um número único.
+- **Reporte**: a Instrução Normativa BCB nº 765, de
+  21/07/2026, atualiza os procedimentos de prestação de
+  informações do direcionamento (novos CodItens e contas de
+  controle segregadas para operações a partir de
+  01/01/2027; posição de dez/2026 nas regras de transição),
+  com vigência a partir de 01/02/2027, revogando a IN BCB
+  nº 692/2025.
+- O governo estimou, no lançamento (10/10/2025), R$ 111 bi
+  de recursos para o crédito habitacional no primeiro ano
+  (R$ 52,4 bi a mais que o modelo atual, R$ 36,9 bi de forma
+  imediata) — estimativa oficial da época, não resultado.
+
+**Divergência registada, não usada:** a Constru News
+(10/12/2026) afirma captação líquida da poupança de
+jan–out/2026 negativa em R$ 60,8 bi. O valor não fecha com
+as somas da série SGS 24 da ronda 100 (jan–out/2026:
+−R$ 75,32 bi) nem com o acumulado divulgado jan–nov
+(−R$ 90,05 bi) menos novembro (−R$ 14,74 bi) = −R$ 75,31 bi.
+Registado como provavelmente errado; não citado como facto.
+
+**Leitura para o projecto (interpretação, não facto novo):**
+§10.29.1 já dizia que uma alíquota datada envelhece; a
+partir de 01/01/2027 ela envelhece de forma programada e
+por instituição. Um objeto de prova que reconcilie
+compulsório sobre poupança tem de versionar a regra com
+data de vigência e tratar a dedução (5% + 1,5 p.p./ano)
+como variável declarada por instituição, não como
+constante do sistema — o mesmo desenho de "regra com
+vigência" que o direcionamento (65% → 100% com transição e
+contas de controle segregadas por safra) impõe ao lado do
+ativo. A segregação por safra (pré/pós 01/01/2027) é,
+aliás, o padrão que uma prova de passivos também precisa:
+estoques sob regras diferentes não se somam sem a etiqueta
+da regra.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), Sistema Gerenciador de
+  Séries Temporais (SGS) — séries 1788, 27791, 27810, 27813,
+  27815, 7534, 27841, 23 e 25 — consultadas directamente na
+  API do BCB em 11/12/2026, ~10h37 -03 (13h37 UTC).
+- Conselho Monetário Nacional (2025), Resolução CMN nº
+  5.255, de 10/10/2025 (DOU Extra 194-A) — via ShortStayNews
+  (07/12/2026, leitura dos arts. 13, 15, 19-A e 25-G e do
+  Voto 134/2025-BCB) e Mattos Filho, *Banking and Financial
+  Services Bulletin: Fourth Quarter 2025 Updates* (2025);
+  texto primário no DOU não lido directamente nesta ronda.
+- Banco Central do Brasil (2026), *Recolhimento Compulsório
+  — Quadro Resumo*, atualizado em 24/11/2026
+  (`bcb.gov.br/content/estabilidadefinanceira/aliquotascompulsorios/Resumo_aliquotas_compulsorios.pdf`)
+  — trecho lido via resultado de busca nesta ronda; o PDF
+  integral não foi lido directamente.
+- Banco Central do Brasil (2026), Instrução Normativa BCB
+  nº 765, de 21/07/2026 — via MK Consultoria (2026) e
+  análise de António Gesing (2026); texto primário não lido
+  directamente nesta ronda.
+- Ministério do Planejamento e Orçamento (10/10/2025),
+  lançamento do novo modelo de financiamento de crédito
+  imobiliário — `gov.br/planejamento` (estimativa de
+  R$ 111 bi no primeiro ano; teto SFH R$ 2,25 mi).
+- Constru News / Ecossistema Sienge (10/12/2026), "Novo
+  modelo do SBPE: o que muda na nova etapa de jan/2027" —
+  tabela das três fases; o valor jan–out/2026 de
+  −R$ 60,8 bi diverge das somas SGS 24 e não é usado.
+- Log da ronda: `docs/research/2026-12-11-round-110.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valor alterado — a série diária 25
+avançou para 10/12/2026 (0,6447); (a/c) publicação datada e
+fonte nova nos docs — o novo direcionamento da poupança
+(Res. CMN 5.255/2025, vigência 01/01/2027; dedução do
+compulsório Res. BCB 512/2025; IN BCB 765/2026), com
+publicações de 07/12 e 10/12/2026, entra pela primeira vez
+na documentação. Esta ronda PODE ser proposta para um lote
+de upload, nomeando estes factos — sujeita ao freeze de
+upload vigente até à decisão de the author em 17/12/2026.
+
+## 10.43 Décima segunda volta MED/SPI (dez/2026): nenhum mês novo — mas a quinta revisão em massa (201 campos, todos para baixo, abaixo de todos os instantâneos anteriores); dia novo 10/12 no SPI e revisão de 09/12; correcção do mês do maior movimento das marcações
+
+Décima segunda volta da fila original, actualizando a ronda
+101 (décima primeira volta). Re-coleta directa na fonte
+primária (BCB/Olinda) em 11/12/2026, ~11h37 -03.
+**FATO NOVO: SIM** — (b) valores alterados face à última
+coleta (quinta onda do MED; dia novo e revisão na série
+diária do SPI) e (d) correcção de um erro do §10.40 (o mês
+do maior movimento das marcações). Esta ronda PODE ser
+proposta para um lote de upload, nomeando estes factos —
+sujeita ao freeze de upload vigente (relatório e decisão
+em 31/12/2026).
+
+### 1. Série mensal do MED — 58 meses, quinta revisão em massa: 201 campos, todos para baixo
+
+`EstatisticasFraudesPix`, jan/2022–out/2026, 58 meses,
+comparação campo a campo contra o arquivo da ronda 101:
+**201 campos diferentes, todos para baixo** — a maior onda
+até agora (ronda 51: 141; ronda 61: 186; ronda 91: 171,
+todos para baixo; ronda 101: 171, todos para cima). Nenhum
+mês novo (nov/2026 continua por publicar; divulgação
+esperada 28/12/2026). As **marcações** foram revistas em
+**todos os 58 meses** (usuários e chaves, sempre para
+baixo: de −1 a −2.267 usuários por mês e de −2 a −3.178
+chaves por mês); contagens e valores mudaram em 16 meses
+(contestados), 12 (rejeitadas), 9 (aceitas e valor aceito),
+8 (devoluções parciais e residual), 3 (saldo insuficiente),
+2 (devolução integral) e 1 (conta encerrada, motivos
+diversos e aceitas por 100 mil).
+
+O facto que distingue esta onda: ela **não regressa a
+nenhum instantâneo anterior**. Contra a ronda 91 (o fundo
+anterior) são ainda **102 campos para baixo em 26 meses**
+— a série está hoje abaixo de todas as coletas anteriores
+registadas (81 = 101 no topo local; 91 abaixo; 111 ainda
+abaixo). A sequência das ondas (baixo, baixo, baixo, cima
+com reversão exacta, baixo para um novo mínimo) reforça a
+leitura do §10.40: **instabilidade do instantâneo**, não
+limpeza monótona nem revisão convergente. A causa
+(republicação pelo BCB, réplica dessincronizada,
+re-ingestão) continua por decidir — a API sozinha não a
+distingue. Para o BankProof, a consequência prática é a
+mesma de §10.40, agora com cinco ondas de evidência: um
+número do MED sem data/hora da coleta e hash do payload
+não é reproduzível; qualquer prova que consuma esta série
+tem de fixar o instantâneo, não apenas a referência
+(jan/2022–out/2026).
+
+Totais jan–out/2026 revistos:
+
+| Item (jan–out/2026) | Ronda 101 | Ronda 111 (revisto) | Δ |
+|---|---|---|---|
+| Contestados | 31.665.057 | **31.664.874** | −183 |
+| Aceitas | 2.876.366 | **2.876.335** | −31 |
+| Rejeitadas | 28.788.698 | **28.788.546** | −152 |
+| Valor aceito | R$ 6.488.387.531,41 | **R$ 6.488.313.344,16** | −R$ 74.187,25 |
+| Devolvido (integral + parcial) | R$ 855.104.340,00 | **R$ 855.094.248,45** | −R$ 10.091,55 |
+| Usuários marcados | 923.304 | **918.073** | −5.231 |
+| Chaves marcadas | 915.138 | **909.358** | −5.780 |
+| Taxa de rejeição | 90,92% | **90,92%** | 0 |
+| Valor médio por aceita | R$ 2.255,76 | **R$ 2.255,76** | 0 |
+
+Out/2026 revisto: contestados 4.072.685 → **4.072.650**
+(−35); aceitas 350.152 → **350.141** (−11); rejeitadas
+3.722.533 → **3.722.509** (−24); valor aceito
+R$ 775.703.441,68 → **R$ 775.648.920,42** (−R$ 54.521,26);
+usuários marcados 95.914 → **95.591** (−323); chaves
+marcadas 98.638 → **98.246** (−392). Na série inteira
+(58 meses), os marcados caem de 4.549.440 para
+**4.527.345** usuários (−22.095) e de 4.746.346 para
+**4.719.907** chaves (−26.439). O período inteiro fica em
+R$ 28.323.522.393,61 aceitos / R$ 2.673.914.401,20
+devolvidos, **9,44%** — inalterado ao nível arredondado.
+
+As identidades contabilísticas **sobrevivem à quinta
+revisão**: contestados = aceitos + rejeitados continua
+exacta em 55/58 meses (mesmas três excepções: fev/2026 −1,
+abr/2026 −4, mai/2026 −2); a identidade do valor aceito
+continua exacta ao cêntimo nos 58 meses.
+
+**Correcção ao §10.40 (gate, critério d):** o maior
+movimento das marcações na quarta onda foi registado como
+set/2026 (+2.267 usuários, +3.178 chaves); o mês correcto
+é **set/2025** (`AnoMes` 202509: usuários 98.962 →
+101.229; chaves 99.481 → 102.659). Em set/2026 o movimento
+da quarta onda foi +406 usuários (87.215 → 87.621) e +489
+chaves (88.524 → 89.013). A quinta onda inverte o máximo
+no mesmo mês: set/2025 volta a 98.962 usuários e 99.481
+chaves — exactamente os valores da ronda 91 nesse mês,
+embora a série como um todo fique abaixo da ronda 91.
+
+### 2. SPI — dia novo 10/12 e revisão de 09/12; disponibilidade e interrupções idênticas
+
+`PixLiquidadosAtual`: **2.229 dias**, 03/11/2020–10/12/2026
+— o dia **10/12/2026 foi publicado** desde a ronda 101:
+**308.444.043 Pix, R$ 182,52 bi** (campo `Total`
+182.522.909,56, em R$ mil), média R$ 591,75. E há uma
+**revisão da série diária**: 09/12/2026 revisto em alta —
+quantidade 262.683.870 → **262.724.711** (+40.841, todo no
+canal primário), `Total` R$ 141,27 bi → **R$ 141,28 bi**
+(+R$ 10,06 mi), média R$ 537,78 → R$ 537,74. Nenhum outro
+dia mudou. Dez/2026 parcial (1–10 dez):
+**2.821.258.094 Pix, R$ 1,37 tri**. Nov/2026 inalterado:
+7.278.057.906 Pix, R$ 3,26 tri. Jan–nov/2026 inalterado:
+76.297.896.803 Pix, R$ 33,34 tri. Recorde diário
+04/12/2026 confirmado: 330.506.576 Pix, R$ 188,19 bi.
+
+`PixDisponibilidadeSPI`: 69 meses, fev/2021–out/2026,
+**idêntica** (SHA-256 idêntico ao da ronda 101); último
+dado out/2026, 99,99176%. `PixInterrupcaoSPI`: só o evento
+de 22/08/2026, 10m55s (+ TOTAL) — **idêntica**; nenhuma
+interrupção nova.
+
+### 3. Imprensa secundária — sem números novos; as distâncias dos instantâneos divergentes alargam
+
+Busca desta ronda sem publicação nova do BCB sobre MED/SPI.
+O ecarts (05/12/2026) mantém os mesmos valores exactos
+(31.665.351 / 2.876.409 / 28.788.949), agora **477 / 74 /
+403 acima** da coleta actual (eram 294 / 43 / 251) — a
+maior distância registada. Os seus derivados continuam a
+reproduzir ao nível arredondado contra a série revista:
+saldo insuficiente R$ 3,04 bi / 46,91% (directo:
+R$ 3.043.514.127,67 / 46,91%); bloqueio cautelar devolvido
+R$ 1,47 bi (directo: R$ 1.470.127.699,81, inalterado);
+devolvido pelo MED 13,18% (directo: R$ 855.094.248,45 /
+R$ 6.488.313.344,16). O número da Silverguard (31.665.635)
+fica agora **761 acima** da coleta actual (era 578). Os
+números de set/2026 do ouviram.com.br afastam-se outra
+vez: usuários marcados 91.137 contra **87.200** actuais;
+chaves 93.100 contra **88.512**; aceitas 274.856 contra
+**274.798**. Peças secundárias recentes sobre as regras de
+03/09/2026 (contestação com descrição e anexos e
+comprovantes só transacionais a partir de 01/03/2027;
+prazo de 80 dias) repetem o já registado nos §§10.21,
+10.24 e 10.27 — sem facto novo.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), dados abertos Olinda —
+  `EstatisticasFraudesPix` (serviço Pix_DadosAbertos),
+  `PixLiquidadosAtual`, `PixDisponibilidadeSPI` e
+  `PixInterrupcaoSPI` (serviço SPI) — consultados
+  directamente na API do BCB em 11/12/2026, ~11h37 -03;
+  arquivos brutos e SHA-256 no log da ronda
+  (`docs/research/2026-12-11-round-111.md`).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados" — valores exactos
+  re-verificados por busca nesta ronda, sem alteração.
+- Log da ronda: `docs/research/2026-12-11-round-111.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Quinta onda de revisão do MED (201
+campos, todos para baixo, novo mínimo da série); dia novo
+10/12/2026 e revisão de 09/12/2026 na série diária do SPI;
+(d) correcção do mês do maior movimento das marcações no
+§10.40 (set/2025, não set/2026). Esta ronda PODE ser
+proposta para um lote de upload, nomeando estes factos —
+sujeita ao freeze de upload vigente até ao relatório e à
+decisão de the author em 31/12/2026.
+
+## 10.44 Décima segunda volta Drex (dez/2026): a página oficial segue imóvel pela oitava leitura seguida; a Open BRL (B3 + seis instituições, 27/11/2026) entra nos docs pela fonte primária — o real tokenizado privado avança sem data, sem composição de reserva e sem regra de resgate no comunicado
+
+Décima segunda volta da fila original, actualizando a ronda
+102 (décima primeira volta). Leitura ao vivo da página
+oficial em 11/12/2026, 12h37–12h38 -03 (15h37–15h38 UTC),
+tarefa do navegador
+`browser-task:bff3ab65-6b74-5f4b-b0b2-62db6e479e76`.
+**FATO NOVO: SIM** — (c) fonte primária nova nos docs deste
+tópico: o comunicado da B3 de 27/11/2026 sobre a Open BRL,
+lido integralmente nesta ronda; a iniciativa só constava
+como adjacente no log da ronda 83 (Pilar 3) e não estava no
+doc 10. Não é evento posterior à ronda 102 — é a
+incorporação, com fonte primária, de um facto de 27/11/2026
+que as voltas Drex ainda não tinham registado. Esta ronda
+PODE ser proposta para um lote de upload, nomeando este
+facto — sujeita ao freeze de upload vigente até ao
+relatório e à decisão de the author em 31/12/2026; nada foi
+enviado ao GitHub.
+
+### 1. Página oficial do Piloto Drex — leitura ao vivo, 11/12/2026, 12h37–12h38 -03
+
+Oitava leitura seguida sem alteração de contagem, estrutura
+ou palavras-chave desde 08/12/2026. Fases 1 e 2
+"Encerrada"; relatório da fase 2 "em construção", sem link
+(o da fase 1 tem link, não clicado); sem "Etapa 2",
+"migraram", "gravame", "2027", "Fase 3", "lançamento",
+"segundo semestre", "golpe", "fraude", "alerta", "Publicado"
+ou "Atualizado"; "Notícias" com 4 itens; "Notas à imprensa"
+com 2 itens; 13 temas (de 42 propostas), 16 consórcios
+(ABBC, ABC, B3, BB, Bradesco, BTG, BV, Caixa, Inter, Itaú,
+MB, Nubank, Santander, SFCoop, TecBan e XP-Visa); CEG com
+10 titulares e 5 alternos declarados e **9 nomes na lista
+expandida, os mesmos das rondas 92 e 102**; sem data de
+publicação/atualização — a data de cabeçalho de 19/11/2026
+(JornalBits) **não se confirma pela 6ª vez**. O parágrafo
+dos temas 8 e 9 repete verbatim o registado na §10.41.
+Todas as seis secções recolhíveis expandidas; sem links
+externos clicados nem ficheiros descarregados. Re-verificação
+idêntica não é facto novo e não justifica upload por si só.
+
+### 2. Open BRL — comunicado primário da B3, 27/11/2026
+
+B3 (27/11/2026), "Bolsa e seis instituições financeiras se
+unem para criar stablecoin em reais" (`b3.com.br`, lido
+integralmente em 11/12/2026): B3, Bradesco, BTG Pactual,
+Itaú Unibanco, Safra, Santander e XP unem-se para
+desenvolver a **Open BRL**, stablecoin referenciada em reais,
+e uma infraestrutura compartilhada para movimentação de
+valores e liquidação de operações no mercado financeiro
+brasileiro. Na etapa inicial, a B3 responde pela operação
+tecnológica e o **Banco B3 pela emissão**; as parceiras
+desenvolvem integrações e avaliam casos de uso. O comunicado
+promete "mecanismos contínuos de auditoria e lastro", matriz
+de gestão de riscos, governança transparente e controles
+PLD/FT e de segurança cibernética — mas **não fixa data de
+início, não detalha composição da reserva, regra de resgate,
+rede/blockchain, quem pode deter o token nem cobertura do
+FGC**; definições operacionais e governança ficam para
+aprofundamento "conforme definições e aprovações aplicáveis".
+A data de 1º trimestre de 2027 que circula na imprensa
+(Valor Econômico, via fontes secundárias) **não está no
+comunicado primário** e fica registada como previsão
+atribuída, não como facto. Sem afirmação de solvência sobre
+nenhuma instituição nomeada.
+
+### 3. Não-novidades verificadas
+
+- **3º Encontro do GTT (16/12/2026)**: Livecoins
+  (~10/12/2026) e The Token Times (via Livecoins) repetem o
+  programa já registado na §10.38 (Painel 2 às 9h40, painel
+  das 11h40, BEE4/Broadridge/Anbima já constavam) — segunda
+  testemunha, sem facto novo.
+- **Silva Lopes** segue com actualização de 08/12/2026;
+  estado do Drex inalterado. Tecflow recicla a previsão
+  caducada de "estreia em 2026" (peça de 19/08/2025).
+- **TCU Acórdão 288/2026**: 11ª busca sem registo público do
+  primeiro relatório semestral do BCB (ficha-síntese confirma
+  a determinação de relatórios semestrais; sessão de
+  11/02/2026, relator Min. Jhonatan de Jesus, TC
+  008.229/2024-4).
+- **PL 4.212/2025 / PL 3.341/2024**: sem movimentação nova
+  localizada; API da Câmara indisponível pela 10ª vez
+  (`destination_unavailable`, não repetida).
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do Piloto Drex (ao vivo, 11/12/2026 12h37–12h38) | Fases 1 e 2 "Encerrada"; relatório fase 2 "em construção" sem link; sem "Etapa 2", "migraram", "gravame", "2027", "Fase 3", "lançamento", "segundo semestre", "golpe", "fraude", "alerta", "Publicado", "Atualizado"; "Notícias" 4 itens; "Notas à imprensa" 2 itens; 13 temas, 16 consórcios; CEG 10+5 declarados, 9 nomes listados (os mesmos); sem data — 8ª leitura seguida idêntica | BCB, lida diretamente (tarefa `browser-task:bff3ab65-6b74-5f4b-b0b2-62db6e479e76`) |
+| Open BRL | Anunciada 27/11/2026 por B3 + Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander e XP; emissão pelo Banco B3, operação tecnológica da B3; auditoria/lastro contínuos prometidos; **sem data, composição de reserva, regra de resgate, rede ou cobertura FGC no comunicado** | B3 (27/11/2026), fonte primária lida integralmente |
+| Open BRL — início no 1º tri/2027 | Previsão atribuída ao Valor Econômico por fontes secundárias; **não consta do comunicado da B3** | CoinDesk/Crowdfund Insider (nov/2026), via busca |
+| TCU Acórdão 288/2026 | 11ª busca sem registo público do relatório semestral | TCU, ficha-síntese; buscas |
+| PL 4.212/2025 | Sem movimentação nova; API da Câmara indisponível (10ª vez) | Buscas; `dadosabertos.camara.leg.br` |
+
+Não verificado nesta ronda: data de início, reserva, resgate
+e rede da Open BRL; ficha oficial dos PLs 4.212/2025 e
+3.341/2024; envio do relatório semestral ao TCU; datas
+exactas de admissão ABToken/ABcripto; alerta oficial sobre
+golpe do falso "Drex" (nenhum localizado até 11/12/2026).
+
+### Leituras para o projecto (interpretação, não factos novos)
+
+- A Open BRL é o terceiro relógio da tokenização brasileira,
+  depois da CVM (Piloto DLT a correr) e antes do Drex (sem
+  data): um real tokenizado **privado**, emitido por um banco
+  do grupo da bolsa, para liquidação entre instituições. Para
+  o BankProof, é um objecto de prova novo e concreto: um
+  token 1:1 exige prova contínua de reserva e de passivos
+  (tokens em circulação) — exactamente o par que o projecto
+  formaliza — e o comunicado promete "auditoria e lastro
+  contínuos" sem dizer com que frequência, por quem, nem com
+  que publicidade. A pergunta do projecto passa a ter um
+  destinatário nomeado pela própria iniciativa.
+- O contraste de transparência aperta-se: a página do Drex
+  não muda há oito leituras e nem data exibe; a B3 publica
+  comunicado datado com participantes e papéis, mas omite os
+  quatro dados que decidem a confiança (data, reserva,
+  resgate, rede). Nenhum dos dois, hoje, oferece a prova
+  pública verificável que o BankProof propõe.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), *Piloto Drex* —
+  `bcb.gov.br/estabilidadefinanceira/piloto-drex`, lida ao
+  vivo em 11/12/2026, 12h37–12h38 -03.
+- B3 (27/11/2026), "Bolsa e seis instituições financeiras se
+  unem para criar stablecoin em reais" —
+  `https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm`,
+  lida integralmente em 11/12/2026.
+- Livecoins (~10/12/2026), "CVM reúne B3, Abcripto e BEE4
+  para debater ações tokenizadas e Piloto DLT em 3º
+  encontro" — via busca, re-verificação.
+- Silva Lopes Advogados (actualizado 08/12/2026), "Drex: o
+  que é o real digital e em que fase está em 2026" — via
+  busca, sem alteração.
+- TCU (2026), Acórdão 288/2026-Plenário, ficha-síntese
+  (`portal.tcu.gov.br`) — via busca.
+- Log da ronda: `docs/research/2026-12-11-round-112.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte primária nova nos docs do
+tópico — comunicado da B3 de 27/11/2026 sobre a Open BRL,
+lido integralmente e incorporado ao doc 10 pela primeira
+vez. A re-verificação idêntica da página oficial (8ª
+leitura), a 11ª busca TCU sem registo e a 10ª falha da API
+da Câmara não são factos novos. Esta ronda PODE ser proposta
+para um lote de upload, nomeando o facto acima — sujeita ao
+freeze de upload vigente até ao relatório e à decisão de
+the author em 31/12/2026.
+
+## 10.45 Décima terceira volta SGS (dez/2026): nenhum mês novo nos agregados — décima terceira coleta seguida idêntica; a divergência da Constru News resolve-se (era poupança SBPE, não o total); a IN BCB 765/2026 é lida na fonte primária e as janelas de contagem (2–7 anos) entram nos docs
+
+Fonte primária: **Banco Central do Brasil, SGS**, séries
+consultadas directamente na API do BCB em 11/12/2026,
+~20h37 -03 (23h37 UTC). Log completo da ronda:
+`docs/research/2026-12-11-round-120.md`. Esta secção abre a
+décima terceira volta da fila original (rondas 110–119
+fecharam a décima segunda).
+
+### 1. Agregados — nenhum mês novo, nenhuma revisão
+
+A última observação continua a ser **out/2026**, idêntica às
+rondas 70, 80, 90, 100 e 110 (décima terceira coleta seguida
+idêntica): base restrita (1788) 438.019.276; M1 (27791)
+650.687.929; M2 (27810) 7.910.949.081; M3 (27813)
+14.266.116.876; M4 (27815) 16.173.898.265 (R$ mil, fim de
+período); multiplicador K (7534) 1,47. A série 27841 (M1 com
+ajuste sazonal) continua parada em 01/09/2026 (650.724.890).
+Nenhuma nota nova de Estatísticas Monetárias e de Crédito foi
+localizada — a última continua a ser a de 27/11/2026 (dados
+de outubro). O calendário do MQL5, actualizado há 6 dias,
+passa a listar explicitamente a **seguinte divulgação em
+28/12/2026, 11:30 GMT** (08:30 -03) — confirmação secundária
+da data esperada, ainda sem confirmação oficial do BCB
+localizada nesta ronda.
+
+### 2. Séries diárias da poupança — nenhuma avança
+
+A série 23 (saldo) e a 24 (fluxo líquido diário) continuam a
+parar em **13/11/2026** (saldo 1.004.828.348,00). Desta vez
+nem a série 25 (remuneração diária) avançou: última
+observação continua **10/12/2026, 0,6447** (período
+10/12/2026–10/01/2027), a mesma da ronda 110, lida dez horas
+antes — a série que avançava um dia por dia não tinha o dia
+11/12 às 20h37 -03.
+
+### 3. Correcção: a divergência da Constru News era recorte, não erro
+
+A §10.42 registou como "provavelmente errado" o valor da
+Constru News (10/12/2026) de captação líquida jan–out/2026
+de **−R$ 60,8 bi**, por não fechar com as somas da série
+SGS 24 (−R$ 75,32 bi). Lida integralmente nesta ronda, a
+edição mostra que o gráfico é **"Poupança SBPE"**: saldo de
+**R$ 753,0 bi** em out/2026 (Data ABECIP, outubro/2026 —
+Banco Central e ABECIP), contra ~R$ 1 trilhão do total da
+caderneta. O −R$ 60,8 bi é o recorte SBPE; o −R$ 75,32 bi do
+SGS 24 é o total. **Não há divergência — há dois universos**,
+e o registo da §10.42 fica corrigido neste ponto. A lição é
+a mesma do frescor por série (§10.29): um número de poupança
+sem o recorte (SBPE × total, que inclui a poupança rural)
+não é comparável a outro. A mesma edição traz, ainda sem
+entrada anterior nos docs: financiamentos SBPE de
+R$ 161,3 bi em jan–out/2026 (+27% sobre 2025; 456,3 mil
+imóveis, +23,7%), rendimento da poupança de 6,86% em
+jan–out/2026 contra 11,69% do CDI bruto (Data ABECIP).
+
+### 4. Novo direcionamento — fonte primária da IN 765 e as janelas
+
+A **Instrução Normativa BCB nº 765, de 21/07/2026**, foi lida
+directamente no PDF oficial do BCB nesta ronda (item em
+aberto da ronda 110, fechado). Confirmado no texto primário:
+conta de controle do art. 19-A, § 1º, I, da Res. 4.676/2018
+para operações SFH contratadas a partir de 01/01/2027
+(CodItem 6181, com a fórmula de saldo do art. 6º:
+6181(m) = 6181(m−1) + 6183(m) − 6184(m) − 6182(m)); CodItem
+6192 para a dedução do compulsório (operações SFH
+contratadas a partir de **13/10/2025**, art. 9º); revogação
+da IN BCB 692/2025 (art. 100) e vigência em **01/02/2027**
+(art. 101).
+
+Entram também, pela primeira vez nos docs, as **janelas de
+contagem** do novo modelo (Constru News, 10/12/2026, citando
+a Res. CMN 5.255/2025, art. 19-A, e o M²): o financiamento
+deixa de contar para a exigibilidade durante todo o contrato
+e passa a contar só por **2 anos** (crédito à produção),
+**5 anos** (demais operações), **6 anos** (SFH acima de
+R$ 1 mi) ou **7 anos** (SFH até R$ 1 mi); passado o prazo, o
+saldo tem de ser refinanciado no mercado (CRI, LIG, LCI). A
+mesma edição regista que CBIC e bancos pedem adiamento
+(CBIC: entrada integral em 01/01/2028) e que o BCB avalia os
+resultados até o fim de 2026, podendo o CMN rever
+percentuais e janelas — a data de 01/01/2027 mantém-se na
+resolução, mas os parâmetros não estão fechados. Os
+**fatores de valor elegível** (84 até R$ 1 mi de avaliação;
+72 de R$ 1 mi a R$ 2,25 mi, em prazos ≥30 anos — Voto
+134/2025-BCB, item 71) entram via análise de António Gesing
+(2026), ainda sem leitura do texto primário do voto.
+
+**Leitura para o projecto (interpretação, não facto novo):**
+a fórmula do CodItem 6181 é, em miniatura, o desenho que o
+BankProof propõe para passivos: um saldo de conta de
+controle com regra de transição explícita e auditável
+(entradas elegíveis, ajustes de transferência, uso no mês),
+segregado por safra. E a correcção do item 3 mostra o risco
+simétrico: sem a etiqueta do universo (SBPE × total), dois
+números correctos parecem um erro — uma prova tem de
+carregar o recorte junto do valor, como carrega a regra e a
+data de vigência.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), Sistema Gerenciador de
+  Séries Temporais (SGS) — séries 1788, 27791, 27810, 27813,
+  27815, 7534, 27841, 23, 24 e 25 — consultadas directamente
+  na API do BCB em 11/12/2026, ~20h37 -03 (23h37 UTC).
+- Banco Central do Brasil (2026), Instrução Normativa BCB
+  nº 765, de 21/07/2026 — texto primário lido directamente
+  em `bcb.gov.br/content/estabilidadefinanceira/especialnor/InstrucaoNormativa765.pdf`
+  em 11/12/2026 (arts. 2º, 6º, 9º, 100 e 101).
+- Constru News / Ecossistema Sienge (10/12/2026), "Novo
+  modelo do SBPE: o que muda na nova etapa de jan/2027" —
+  lida integralmente em 11/12/2026 (`materiais.sienge.com.br/amostra-constru_news`);
+  gráfico "Poupança SBPE" (Data ABECIP, outubro/2026),
+  janelas de contagem, pedidos de adiamento.
+- António Gesing (2026), "Mudou o direcionamento da
+  poupança: o que os fatores 72 e 84 fazem com a venda do
+  meu estoque?" — via busca; fatores 72/84 e Voto
+  134/2025-BCB, item 71, sem leitura do voto primário.
+- MQL5 (2026), calendário "Brasil - Empréstimos Bancários
+  (Mensal)" — via busca; seguinte divulgação 28/12/2026,
+  11:30 GMT.
+- Log da ronda: `docs/research/2026-12-11-round-120.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (d) Correcção — o −R$ 60,8 bi da Constru
+News é poupança SBPE, não erro (§10.42 corrigida); (e) item
+em aberto fechado — IN BCB 765/2026 lida na fonte primária;
+(c) fontes novas nos docs — janelas de contagem de 2–7 anos
+e fatores 72/84 do novo direcionamento. A décima terceira
+coleta idêntica dos agregados e a ausência de avanço das
+séries diárias não são factos novos. Esta ronda PODE ser
+proposta para um lote de upload, nomeando estes factos —
+sujeita ao freeze de upload vigente até ao relatório e à
+decisão de the author em 31/12/2026.
+
+## 10.46 Décima terceira volta MED/SPI (dez/2026): nenhuma revisão — os quatro payloads idênticos aos da ronda 111; a série do MED estabiliza (por ora) no fundo da quinta onda
+
+Décima terceira volta da fila original, actualizando a ronda
+111 (décima segunda volta). Re-coleta directa na fonte
+primária (BCB/Olinda) em 11/12/2026, ~21h37 -03.
+**FATO NOVO: NÃO** — re-verificação com valores idênticos
+não é facto novo (gate de 09/12/2026, 22h08). Esta ronda
+fica local e está **excluída de qualquer lote de upload**.
+
+Os quatro payloads são byte a byte idênticos aos da ronda
+111 (~10 horas antes): `EstatisticasFraudesPix` (58 meses,
+jan/2022–out/2026; SHA-256
+`2c3953ad…61386`), `PixLiquidadosAtual` (2.229 dias, até
+10/12/2026; o dia 11/12 ainda não publicado às 21h37 -03;
+SHA-256 `94a257da…351`), `PixDisponibilidadeSPI` (69 meses,
+até out/2026, 99,99176%; SHA-256 `12793fe2…8ef`) e
+`PixInterrupcaoSPI` (só 22/08/2026, 10m55s; SHA-256
+`11a78425…d91`). Nenhum mês novo do MED (nov/2026 continua
+por publicar; divulgação esperada 28/12/2026), nenhuma
+sexta onda de revisão, nenhuma interrupção nova do SPI.
+
+Registo de método (não é facto novo): é a primeira coleta
+idêntica depois da quinta onda — a série do MED está
+estável há ~10 horas no fundo registado no §10.43
+(jan–out/2026: 31.664.874 contestados; 2.876.335 aceitas;
+R$ 855.094.248,45 devolvidos). Dez horas de estabilidade
+não decidem a hipótese do §10.43 (oscilação vs. novo
+patamar): as ondas anteriores separaram-se por ~10 horas
+também. Imprensa secundária re-verificada sem números
+novos: ecarts (05/12/2026) mantém 31.665.351 / 2.876.409 /
+28.788.949 (477 / 74 / 403 acima da coleta actual); peças
+de 08/12/2026 sobre o MED repetem a IN BCB 766 e os prazos
+de 80 dias já registados (§§10.21, 10.24, 10.27); a
+instabilidade dos canais da Caixa em 10/12/2026 (dia do
+pagamento unificado do Bolsa Família) já foi registada na
+volta de cibersegurança (ronda 117) e não corresponde a
+interrupção do SPI — o endpoint de interrupções segue sem
+evento novo, o que é consistente com falha de canal da
+instituição, não do trilho.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), dados abertos Olinda —
+  `EstatisticasFraudesPix`, `PixLiquidadosAtual`,
+  `PixDisponibilidadeSPI`, `PixInterrupcaoSPI` — consultados
+  directamente em 11/12/2026, ~21h37 -03; arquivos brutos e
+  SHA-256 no log da ronda
+  (`docs/research/2026-12-11-round-121.md`).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados" — re-verificado por
+  busca, sem alteração.
+- Log da ronda: `docs/research/2026-12-11-round-121.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: NÃO.** Nenhum mês novo, nenhuma revisão, nenhum
+dia novo, nenhuma interrupção, nenhuma publicação nova do
+BCB localizada. Ronda local apenas; excluída de qualquer
+lote ou manifesto de upload.
+
+## 10.47 Décima terceira volta Drex (dez/2026): o desenho da reserva da Open BRL aparece fora do comunicado — títulos federais de curto prazo e caixa para resgate fora de horas, quota por decidir (Broadcast Notícias via Newisty, 01/12/2026)
+
+Décima terceira volta da fila original (#3), actualizando a
+ronda 112 (§10.44). **FATO NOVO: SIM** — (c) fonte
+independente nova nos docs deste tópico que acrescenta
+detalhe verificável ao registo anterior: o comunicado
+primário da B3 (27/11/2026) não detalhava composição da
+reserva, regra de resgate nem rede; uma reportagem de
+01/12/2026 atribuindo declarações de Luiz Masagão (B3) à
+Broadcast Notícias descreve o desenho pretendido. Não é
+evento posterior à ronda 112 nem regra final — é detalhe
+atribuído, ainda fora do comunicado primário, incorporado
+pela primeira vez. Sujeita ao freeze de upload até
+31/12/2026; nada foi enviado ao GitHub.
+
+### 1. Open BRL — desenho da reserva atribuído (01/12/2026)
+
+Newisty (01/12/2026), "Brazil's stock exchange B3 and six
+banks plan Open BRL stablecoin for tokenized trades",
+reportando a Broadcast Notícias: as reservas que lastreiam
+a Open BRL consistiriam **sobretudo em títulos do governo
+federal brasileiro de curto prazo**, mais uma **reserva em
+caixa para permitir obter ou resgatar Open BRL fora do
+horário bancário**; Masagão terá dito que a **dimensão da
+quota em caixa ainda estava por decidir**. A mesma
+reportagem: a Open BRL pagaria operações de acções e ETFs
+tokenizados com entrega contra pagamento simultânea,
+liquidação 24 horas se a plataforma for construída e
+cumprir os requisitos regulatórios; empresas fora do grupo
+poderiam propor usos para avaliação; a B3 estaria em
+conversas com o Banco Central sobre usar a Open BRL para
+liquidação ou como garantia no mercado convencional, **sem
+autorização do BCB até à publicação**; expectativa
+atribuída de plataforma de tokenização a operar no
+**primeiro semestre de 2027** (a B3 Week de setembro
+apontara infra-estrutura pronta para novos usos a partir do
+início de 2027) — sem data firme para corretoras liquidarem
+com Open BRL. Tudo isto é **intenção reportada, não regra
+publicada**: o comunicado da B3 continua a ser a única
+fonte primária e não contém estes detalhes.
+
+CriptoView (fontes acedidas em 06/12/2026), lido
+integralmente nesta ronda como segunda testemunha
+independente, confirma o perímetro do comunicado (sem
+data, composição de reserva, resgate, rede ou detentores),
+regista que nenhuma autorização específica da Open BRL
+tinha sido divulgada até 06/12/2026 (BCB informado, CVM a
+acompanhar, segundo reportagens) e que a cobertura do FGC
+não consta do anúncio — não se deve presumir. Não confirma
+o desenho de reserva da Broadcast; pelo contrário, diz que
+a composição "não foi detalhada" nas suas fontes. As duas
+fontes coexistem: desenho pretendido reportado por uma
+agência (Broadcast, via Newisty) vs. ausência de detalhe
+oficial registada pela outra. Para o BankProof, a
+divergência é o ponto: sem publicação primária da
+composição, da quota de caixa e da regra de resgate, a
+prova de reserva continua a ser promessa, não objecto
+verificável — e a quota de caixa fora de horas é
+exactamente o parâmetro que uma prova diária teria de
+mostrar (títulos federais são verificáveis por registo;
+caixa de resgate de fim-de-semana é liquidez, não só
+solvência).
+
+### 2. Não-novidades verificadas
+
+- **Drex**: buscas nesta ronda devolvem o estado já
+  registado — fases 1 e 2 encerradas, relatório da fase 2
+  "em construção", sem data de lançamento (Vault Capital,
+  lido 25/11/2026; JornalBits, nov/2026, com a data de
+  cabeçalho de 19/11/2026 que as leituras ao vivo nunca
+  confirmaram; Investidor10, consulta de 20/11/2026).
+  Nenhuma publicação nova do BCB localizada. A página
+  oficial não foi re-lida ao vivo nesta ronda; o estado
+  registado é o da 8ª leitura idêntica (ronda 112).
+- **3º Encontro do GTT da CVM (16/12/2026)**: Let's Money
+  e Livecoins repetem o programa já registado na §10.38
+  (9h–13h, São Paulo, transmissão no YouTube; Painel 2 do
+  Piloto DLT às 9h40). Sem facto novo; ler depois do
+  encontro.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Open BRL — desenho da reserva | Sobretudo títulos federais de curto prazo + reserva em caixa para resgate fora do horário bancário; quota de caixa por decidir | Newisty (01/12/2026) reportando Broadcast Notícias / Masagão |
+| Open BRL — uso pretendido | Pagar acções/ETFs tokenizados, DvP simultâneo, liquidação 24h se a plataforma cumprir requisitos | Newisty (01/12/2026) |
+| Open BRL — BCB | Conversas sobre liquidação/garantia no mercado convencional; sem autorização até à publicação | Newisty (01/12/2026) |
+| Open BRL — calendário | Plataforma de tokenização esperada no 1º sem/2027 (atribuído); sem data firme | Newisty (01/12/2026) |
+| Open BRL — perímetro oficial | Sem data/reserva/resgate/rede/FGC no comunicado; nenhuma autorização específica divulgada até 06/12/2026 | CriptoView (fontes de 06/12/2026); B3 (27/11/2026) |
+| Drex | Sem publicação nova localizada; estado da ronda 112 mantém-se | Buscas nesta ronda |
+
+Não verificado: texto primário da Broadcast Notícias (só
+via Newisty); composição final da reserva e quota de
+caixa; regra de resgate; rede; autorização do BCB/CVM;
+relatório da fase 2 do Drex.
+
+### Referências desta secção
+
+- Newisty (01/12/2026), "Brazil's stock exchange B3 and six
+  banks plan Open BRL stablecoin for tokenized trades" —
+  `https://newisty.com/blog/brazils-stock-exchange-b3-and-six-banks-plan-open-brl-stablecoin-for-tokenized-trades`,
+  lido integralmente em 11/12/2026 (reporta Broadcast
+  Notícias e declarações de Luiz Masagão).
+- CriptoView (2026), "Open BRL: what Brazil's real-pegged
+  stablecoin is" — `https://criptoview.net/en/open-brl-stablecoin-brasileira/`,
+  fontes acedidas em 06/12/2026, lido integralmente em
+  11/12/2026.
+- B3 (27/11/2026), comunicado primário — ver §10.44.
+- Let's Money / Livecoins (dez/2026), programa do 3º
+  Encontro do GTT — via busca, re-verificação da §10.38.
+- Log da ronda: `docs/research/2026-12-11-round-122.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova com detalhe
+que o registo anterior não tinha — desenho da reserva da
+Open BRL (títulos federais de curto prazo + caixa fora de
+horas, quota por decidir) e conversas com o BCB sem
+autorização reportada (Broadcast Notícias via Newisty,
+01/12/2026), com a CriptoView (06/12/2026) como testemunha
+do perímetro oficial ainda sem detalhe. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes factos —
+sujeita ao freeze vigente até à decisão de the author em
+31/12/2026.
+
+## 10.48 Décima quarta volta SGS (dez/2026): agregados ainda em out/2026; o recorte SBPE de novembro entra nos docs (−R$ 10,9 bi, saldo R$ 746,7 bi) e o anúncio de IOF sobre títulos incentivados (07/12) atinge a fonte que substituiu a poupança
+
+Log completo da ronda: `docs/research/2026-12-12-round-130.md`.
+Esta secção abre a décima quarta volta da fila original
+(rondas 120–129 fecharam a décima terceira).
+
+### 1. Agregados M1–M4 — sem divulgação nova localizada
+
+Não foi localizada nota nova de Estatísticas Monetárias e de
+Crédito do BCB: a última continua a ser a de **27/11/2026**
+(dados de out/2026, os valores da §10.45). O calendário do
+MQL5 continua a listar a seguinte divulgação em
+**28/12/2026, 11:30 GMT** — confirmação secundária, sem data
+oficial do BCB localizada. Nesta ronda os agregados **não
+foram recolectados directamente na API do SGS**; regista-se
+apenas a ausência de divulgação nova nas buscas, não uma
+décima quarta coleta idêntica.
+
+### 2. Poupança SBPE em novembro/2026 — o recorte que faltava
+
+A divulgação do BCB de **09/12/2026** já estava nos docs no
+total da caderneta (−R$ 14,739 bi em novembro; jan–nov
+−R$ 90,05 bi; saldo R$ 1,001 tri — §10.33), mas o **recorte
+SBPE** desse mês ainda não tinha entrada. Segundo dados do
+BCB reportados pelo Portas (09/12/2026, actualizado
+10/12/2026) e republicados pela ABECIP: retirada líquida
+SBPE de **R$ 10,9 bi em novembro/2026**, a maior para um
+mês de novembro em valores nominais desde o início da série
+(jan/1995), 43,6% acima de out/2026 (−R$ 7,6 bi) e quase
+21 vezes nov/2025 (−R$ 519,4 mi); depósitos R$ 299,2 bi,
+retiradas R$ 310,1 bi. No acumulado jan–nov/2026, **−R$ 71,7
+bi** (+6,3% sobre os −R$ 67,5 bi de jan–nov/2025), já acima
+de todo o ano de 2025 (−R$ 63 bi no recorte SBPE) e terceiro
+pior jan–nov desde 1995 (2022: −R$ 86,6 bi; 2023:
+−R$ 82,9 bi, nominais). Novembro foi o sexto mês seguido de
+retirada líquida; em 2026 só abril (+R$ 499 mi) e maio
+(+R$ 2,3 bi) foram positivos. O saldo SBPE caiu para
+**R$ 746,7 bi**, menor desde abr/2024 (R$ 740,3 bi), contra
+R$ 766,5 bi em dez/2025 (−R$ 19,8 bi, −2,6%, apesar dos
+rendimentos creditados).
+
+Verificação de consistência (aritmética, não fonte nova):
+jan–out −R$ 60,8 bi (§10.45) + novembro −R$ 10,9 bi =
+−R$ 71,7 bi, fecha com o acumulado divulgado. O saldo caiu
+R$ 6,3 bi no mês (753,0 → 746,7) com fluxo de −R$ 10,9 bi,
+o que implica rendimentos creditados da ordem de R$ 4,6 bi
+no recorte — valor **inferido**, não divulgado na fonte lida.
+
+### 3. A fonte substituta também entra na mira fiscal
+
+Segundo a Abrainc (dados informados em dezembro de 2026,
+via Portas e UOL, 09/12/2026), a participação conjunta de
+**LCI e LIG nos recursos do SBPE passou de 21% (2021) para
+58% (2026)**. É sobre essa fonte substituta que incide o
+anúncio do governo federal de **07/12/2026**: cobrar IOF
+sobre **novas** operações com títulos incentivados (LCI,
+LCA e, conforme a fonte, também CRI/CRA/LCD e debêntures
+incentivadas), por **decreto ainda não editado**, sem
+atingir o estoque. A estimativa oficial reportada é de
+**R$ 4 bi em 2027 e R$ 16,9 bi até 2030** (Ministério da
+Fazenda, via Portas/Contábeis). **Divergência não resolvida
+nas fontes:** a calibragem é descrita ora como efeito
+equivalente a **5% do Imposto de Renda** que incidiria
+(Contábeis, citando o ministro da Fazenda; a alíquota do
+IOF ainda não foi anunciada), ora como **5% sobre o
+rendimento** (Portas, citando a Folha). Sem o decreto, não
+há alíquota nem lista definitiva de títulos — registar como
+anúncio, não como regra. As projecções da Abrainc
+(+0,7 p.p. nos juros habitacionais; 1,4 milhão de
+compradores a menos; 611 mil empregos) são estimativas de
+parte interessada, sem confirmação oficial.
+
+**Leitura para o projecto (interpretação, não facto novo):**
+o funding do crédito imobiliário migrou de um passivo com
+regra de direcionamento e compulsório (poupança SBPE) para
+títulos de mercado (LCI/LIG, 58%) cujo custo passa a
+depender também de um parâmetro fiscal ainda não publicado.
+Para uma prova de solvência, a lição é a mesma da §10.45 com
+outra etiqueta: o passivo relevante já não é só o saldo —
+é saldo + regime (direcionamento, compulsório, tributação)
++ data de vigência de cada regime. Um atestado que some
+poupança e LCI sem separar os regimes esconde exactamente a
+transição que está a acontecer entre dez/2026 e jan/2027.
+
+### Referências desta secção
+
+- Portas / Clayton Freitas (09/12/2026, actualizado
+  10/12/2026), "Poupança imobiliária tem retirada recorde
+  de R$ 10,9 bilhões" —
+  `https://portas.com.br/noticias/poupanca-imobiliaria-retirada-recorde-novembro-2026/`
+  — lido integralmente em 12/12/2026; dados do BCB
+  divulgados em 09/12/2026; participação LCI+LIG da
+  Abrainc (dez/2026).
+- ABECIP (dez/2026), republicação da mesma matéria —
+  `https://www.abecip.org.br/imprensa/noticias/poupanca-imobiliaria-perde-r-10-9-bilhoes-e-tem-pior-novembro-em-32-anos-portas`
+  — via busca, valores idênticos.
+- Contábeis (dez/2026), "Governo prevê R$ 22 bi com quatro
+  medidas tributárias" e "IOF sobre títulos isentos pode
+  encarecer crédito para empresas" — via busca; anúncio de
+  07/12/2026, decreto pendente, equivalência a 5% do IR,
+  estimativas de R$ 4 bi (2027) e R$ 16,9 bi (até 2030).
+- UOL Economia (09/12/2026), "Setor imobiliário teme menor
+  acesso a capital com pacote fiscal" — via busca;
+  corrobora LCI+LIG 21% → 58% (Abrainc).
+- MQL5 (2026), calendário de empréstimos bancários do BCB —
+  via busca; seguinte divulgação 28/12/2026, 11:30 GMT.
+- Log da ronda: `docs/research/2026-12-12-round-130.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a/b) Recorte SBPE de novembro/2026
+divulgado pelo BCB em 09/12/2026 e ainda sem entrada nos
+docs — retirada líquida de R$ 10,9 bi (recorde nominal para
+novembro desde 1995), jan–nov −R$ 71,7 bi, saldo
+R$ 746,7 bi; (a/c) anúncio de 07/12/2026 de IOF sobre novas
+operações com títulos incentivados, por decreto ainda não
+editado, com a participação LCI+LIG no SBPE em 58%
+(Abrainc, dez/2026) — fontes novas nos docs. A ausência de
+divulgação nova dos agregados não é facto novo. Esta ronda
+PODE ser proposta para um lote de upload, nomeando estes
+factos — sujeita ao freeze de upload vigente até ao
+relatório e à decisão de the author em 31/12/2026.
+
+## 10.49 Décima quarta volta MED/SPI (dez/2026): nenhuma revisão — os quatro payloads idênticos aos das rondas 111 e 121; o dia 11/12 do SPI ainda por publicar na manhã de 12/12
+
+Décima quarta volta da fila original, actualizando a ronda
+121 (décima terceira volta). Re-coleta directa na fonte
+primária (BCB/Olinda) em 12/12/2026, ~06h37 -03.
+**FATO NOVO: NÃO** — re-verificação com valores idênticos
+não é facto novo (gate de 09/12/2026, 22h08). Esta ronda
+fica local e está **excluída de qualquer lote de upload**.
+
+Os quatro payloads são byte a byte idênticos aos das rondas
+111 e 121: `EstatisticasFraudesPix` (58 meses,
+jan/2022–out/2026; SHA-256 `2c3953ad…61386`),
+`PixLiquidadosAtual` (2.229 dias, 03/11/2020–10/12/2026;
+SHA-256 `94a257da…351`), `PixDisponibilidadeSPI` (69 meses,
+fev/2021–out/2026, out/2026 = 99,99176%; SHA-256
+`12793fe2…8ef`) e `PixInterrupcaoSPI` (só 22/08/2026,
+10m55s; SHA-256 `11a78425…d91`). Nenhum mês novo do MED
+(nov/2026 continua por publicar; divulgação esperada
+28/12/2026), nenhuma sexta onda de revisão, nenhuma
+interrupção nova do SPI. Registo de método (não é facto
+novo): a série do MED está estável há ~19 horas no fundo da
+quinta onda (§10.43) — mais do dobro do intervalo entre as
+ondas anteriores (~10 horas), o que enfraquece, sem decidir,
+a hipótese de oscilação contínua; e o dia 11/12/2026 da
+série diária do SPI ainda não estava publicado às 06h37
+-03 de 12/12, um lag maior do que o observado nas rondas
+anteriores (o dia 10/12 já constava na coleta de 11/12
+~11h37 -03).
+
+Imprensa secundária re-verificada sem números novos:
+ecarts (05/12/2026) mantém 31.665.351 / 2.876.409 /
+28.788.949; peças de 05–11/12/2026 sobre o MED repetem o
+MED 2.0 (Res. BCB 493/2025, obrigatório desde 02/02/2026),
+a IN BCB 766 e os prazos de 80 dias já registados
+(§§10.21, 10.24, 10.27). Monitorização de terceiros
+(D24/statusstack, via busca) regista degradações de
+conversão Pix nos canais de várias instituições em
+10–11/12/2026, atribuídas aos aplicativos das próprias
+instituições; o endpoint oficial de interrupções do SPI
+segue sem evento novo, o que é consistente com falha de
+canal, não do trilho — sem confirmação oficial, fica como
+observação secundária, não como facto do SPI.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), dados abertos Olinda —
+  `EstatisticasFraudesPix`, `PixLiquidadosAtual`,
+  `PixDisponibilidadeSPI`, `PixInterrupcaoSPI` — consultados
+  directamente em 12/12/2026, ~06h37 -03; arquivos brutos e
+  SHA-256 no log da ronda
+  (`docs/research/2026-12-12-round-131.md`).
+- ecarts.com.br (05/12/2026), "Devolução do Pix Dobra em
+  2026, Mas 91% dos Pedidos São Negados" — re-verificado por
+  busca, sem alteração.
+- D24 via statusstack.com (incidentes de 10–11/12/2026) e
+  davefinances.com (11/12/2026) — via busca; degradações de
+  canal por instituição, sem confirmação oficial de falha
+  do SPI.
+- Log da ronda: `docs/research/2026-12-12-round-131.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: NÃO.** Nenhum mês novo, nenhuma revisão, nenhum
+dia novo, nenhuma interrupção, nenhuma publicação nova do
+BCB localizada. Ronda local apenas; excluída de qualquer
+lote ou manifesto de upload.
+
+## 10.50 Décima quarta volta Drex (dez/2026): a página oficial segue imóvel na nona leitura; uma agenda de terceiros estima 15/12/2026 para o relatório da fase 2 — sem confirmação no calendário do BCB; a ANCORD confirma participação no 3º Encontro do GTT (16/12)
+
+Décima quarta volta da fila original (#3), actualizando a
+ronda 122 (§10.47). **FATO NOVO: SIM** — (a) confirmação
+datada nova: a ANCORD confirmou participação no 3º Encontro
+do GTT da CVM de 16/12/2026, com representante nomeada e
+local exacto, detalhes que os docs ainda não tinham; (c)
+fonte nova nos docs regista pela primeira vez uma data
+estimada para o relatório da fase 2 do Drex (15/12/2026),
+explicitamente sem confirmação oficial — registada como
+expectativa não verificada, não como facto do BCB. Sujeita
+ao freeze de upload até 31/12/2026; nada foi enviado ao
+GitHub.
+
+### 1. Página oficial do piloto Drex — nona leitura idêntica (12/12/2026)
+
+Re-leitura ao vivo de `bcb.gov.br/estabilidadefinanceira/piloto-drex`
+em 12/12/2026, ~07h37 -03: "Fase 2 (Encerrada)" e "Fase 1
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" continua sem link (o da fase 1 tem link);
+nenhuma menção a 2025, 2026, 2027, "Fase 3" ou lançamento
+no conteúdo lido; "Notas à imprensa" com os mesmos 2 itens
+sem data exibida. É a nona leitura seguida sem alteração
+(a ronda 122 não re-leu ao vivo; o estado era o da 8ª,
+ronda 112). Re-verificação idêntica, por si só, não é facto
+novo.
+
+### 2. Data estimada de 15/12/2026 para o relatório da fase 2 — não confirmada
+
+A agenda cripto e regulatória da CriptoNoticias BR, lida
+integralmente em 12/12/2026, lista para **15/12/2026**
+"Relatório e balanço da 2ª fase de testes do piloto Drex",
+classificado pela própria agenda como **"Data estimada ·
+sem confirmação no calendário oficial"**, com a nota de que
+a data não consta do calendário do BCB e o cartão não leva
+selo oficial. É a primeira data associada ao relatório nos
+docs deste tópico — até aqui só havia "em construção" sem
+prazo (§§10.25, 10.47). Fica registada como expectativa de
+terceiros, **não verificada**: a página oficial lida hoje
+não anuncia data nenhuma. Verificação devida na volta de
+15–16/12: se o relatório sair, fecha-se o item aberto desde
+nov/2025; se não sair, a estimativa fica refutada e deve
+ser corrigida nos docs. Para o BankProof, o ponto é o
+contraste: um relatório de piloto encerrado há mais de um
+ano continua sem data oficial, enquanto o real tokenizado
+privado (Open BRL, §10.47) já tem desenho de reserva
+reportado — a prova pública de reservas não pode depender
+de calendário não publicado.
+
+### 3. ANCORD no 3º Encontro do GTT (16/12/2026)
+
+Brasil Inovador (peça de ~11/12/2026, lida integralmente
+em 12/12/2026) reporta, segundo informações divulgadas pela
+própria ANCORD, que a associação confirmou participação no
+3º Encontro com o Mercado do GTT da CVM (16/12/2026,
+9h–13h, São Paulo), com representação institucional de
+**Maria Adelaide Aquino**, diretora de Relações
+Institucionais, nos painéis temáticos; o local exacto é o
+**auditório Steffi e Max Perlman, no Insper**. A pauta
+reportada repete a já registada (§10.38: Piloto DLT às
+9h40, ações tokenizadas às 11h40) e acrescenta a ênfase da
+ANCORD em delimitação de responsabilidades de custódia,
+supervisão e modelos de liquidação. Sem facto novo sobre o
+Piloto DLT em si; ler o encontro depois de 16/12.
+
+### 4. Não-novidades verificadas
+
+- **Open BRL**: buscas nesta ronda devolvem só o já
+  registado — anúncio de 27/11/2026, operações esperadas no
+  1º trimestre de 2027 (Valor, via LatAm Rails #7 e
+  OneSafe, peças de dez/2026), reservas em títulos federais
+  de curto prazo (Folha, via LatAm Rails), uso para
+  pagamentos dentro da B3 ainda dependente de aprovação do
+  BCB (Folha). Nenhuma autorização, composição final ou
+  regra de resgate nova localizada desde a §10.47.
+- **Drex na imprensa**: Vault Capital (lido 25/11/2026),
+  Investidor10 (consulta de 20/11/2026) e Silverbullet
+  (02/12/2026, actualizado 06/12/2026) repetem o estado
+  registado (fases encerradas, relatório em construção,
+  retomada esperada só em 2027, 55 participantes).
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/lançamento; 2 notas à imprensa | BCB, lida ao vivo em 12/12/2026 ~07h37 -03 (9ª leitura idêntica) |
+| Relatório da fase 2 — data estimada | 15/12/2026, "sem confirmação no calendário oficial" | CriptoNoticias BR, agenda lida em 12/12/2026 (não verificada) |
+| 3º Encontro do GTT — ANCORD | Participação confirmada; Maria Adelaide Aquino; auditório Steffi e Max Perlman (Insper), 16/12/2026, 9h–13h | Brasil Inovador (~11/12/2026), segundo a ANCORD |
+| Open BRL | Sem autorização/composição/regra nova desde a §10.47 | Buscas nesta ronda |
+
+Não verificado: a data de 15/12/2026 para o relatório da
+fase 2 (estimativa de terceiros, ausente da página
+oficial); texto primário da ANCORD (só via Brasil
+Inovador); composição final da reserva e regra de resgate
+da Open BRL; autorização do BCB/CVM.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 12/12/2026.
+- CriptoNoticias BR (2026), "Agenda Cripto e Regulatória" —
+  `https://www.criptonoticias.com.br/agenda`, lida
+  integralmente em 12/12/2026.
+- Brasil Inovador (dez/2026), "ANCORD debate ações
+  tokenizadas e Piloto DLT no GTT da CVM" —
+  `https://brasilinovador.com.br/ancord-debate-acoes-tokenizadas-e-piloto-dlt-no-gtt-da-cvm/`,
+  lida integralmente em 12/12/2026.
+- LatAm Rails #7 (dez/2026) e OneSafe (dez/2026), Open BRL
+  — via busca, re-verificação das §§10.44/10.47.
+- Log da ronda: `docs/research/2026-12-12-round-132.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a) Confirmação datada da participação da
+ANCORD no 3º Encontro do GTT de 16/12/2026, com
+representante e local exacto (Brasil Inovador, ~11/12/2026);
+(c) primeira data estimada para o relatório da fase 2 do
+Drex nos docs — 15/12/2026, explicitamente sem confirmação
+no calendário do BCB (CriptoNoticias BR, lida em
+12/12/2026), registada como não verificada. A página
+oficial imóvel (9ª leitura) não é, por si, facto novo. Esta
+ronda PODE ser proposta para um lote de upload nomeando
+estes factos — sujeita ao freeze vigente até à decisão de
+the author em 31/12/2026.
+
+## 10.51 Décima quinta volta SGS (dez/2026): agregados idênticos em out/2026 — mas o IOF por decreto da §10.48 virou IR de 5% em lei (PL 6.155/2026 aprovado e enviado à sanção)
+
+Décima quinta volta da fila original (#1), actualizando a
+ronda 130 (§10.48); as rondas 130–139 fecharam a décima
+quarta volta. **FATO NOVO: SIM** — (a) evento datado novo e
+(d) correcção do enquadramento da §10.48: a cobrança sobre
+os títulos incentivados não ficou no anúncio de IOF por
+decreto de 07/12/2026; o Congresso aprovou o PL 6.155/2026
+com IR retido na fonte de 5% e enviou o texto à sanção na
+madrugada de 11/12/2026. Sujeita ao freeze de upload até
+31/12/2026; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — re-coleta directa, sem mês novo nem revisão
+
+Re-coleta directa na API do SGS em 12/12/2026 (~15h38 -03;
+a série 27813 devolveu HTTP 403 na leitura de texto e foi
+lida ao vivo no navegador, mesmo valor). Última observação
+continua **out/2026**, valores idênticos aos das rondas
+anteriores (R$ mil, fim de período): base restrita
+(1788) 438.019.276; M1 (27791) 650.687.929; M2 (27810)
+7.910.949.081; M3 (27813) 14.266.116.876; M4 (27815)
+16.173.898.265; multiplicador K (7534) 1,47. O M1 com
+ajuste sazonal (27841) continua parado em set/2026
+(650.724.890). As séries diárias da poupança 23/24 seguem
+paradas em 13/11/2026 e a de remuneração (25) em
+10/12/2026 (0,6447) — nenhum avanço desde a ronda 120.
+Re-verificação idêntica não é facto novo; a divulgação de
+nov/2026 continua esperada para 28/12/2026 (confirmação
+secundária, §10.48).
+
+### 2. Do anúncio de IOF à lei de IR — o que o Congresso aprovou
+
+A §10.48 registou o anúncio de 07/12/2026 como IOF por
+decreto ainda não editado, com calibragem divergente nas
+fontes (equivalente a 5% do IR vs 5% sobre o rendimento) e
+lista de títulos por definir. Essa divergência fica
+resolvida por outra via: segundo o Reforma Tributária
+(11/12/2026, lido integralmente), a ideia do decreto de
+IOF **foi abandonada** e permanece o IRRF previsto em lei;
+as notícias das Agências Câmara e Senado consultadas pelo
+Bittar Antunes (12/12/2026, lido integralmente) não tratam
+do decreto nem esclarecem se ele ainda será editado —
+regista-se o abandono como reportado por uma fonte, não
+como acto oficial lido.
+
+Cronologia reportada (Fatorial, actualizado 11/12/2026;
+TV7 com informações da Agência Câmara, 11/12/2026; Reforma
+Tributária, 11/12/2026 — todos lidos integralmente em
+12/12/2026): Câmara aprovou o PL 6.155/2026 em 09/12/2026
+(361 a 122, substitutivo do relator Claudio Cajado);
+Senado aprovou com alterações em 10/12/2026 (47 a 25); a
+Câmara concluiu a votação na madrugada de 11/12/2026,
+mantendo apenas a emenda do Senado sobre FII/Fiagro, e o
+texto seguiu para **sanção presidencial** — sem sanção
+registada nas fontes consultadas até à manhã de
+12/12/2026 (Bittar Antunes). O presidente tem 15 dias
+úteis para sancionar ou vetar; pela anterioridade anual,
+para produzir efeitos em 2027 a lei precisa ser publicada
+até 31/12/2026 (Fatorial; KLA Advogados via Bittar
+Antunes).
+
+Conteúdo reportado do texto enviado à sanção:
+
+- **IRRF de 5% sobre os rendimentos de pessoas físicas**
+  em LCI, LCA, CRI, CRA e LIG, a partir de 01/01/2027, sem
+  tabela regressiva. Divergência de nomenclatura nas
+  fontes: o texto da Agência Câmara reproduzido pela TV7
+  lista "LCA, LCI, RCA, RCI e LIG", enquanto Fatorial e
+  Reforma Tributária listam CRI/CRA; o Lucas Canuto
+  (actualizado 11/12/2026, via busca) assinala a mesma
+  divergência. A redação definitiva só se confirma com a
+  publicação da lei.
+- **Transição:** títulos emitidos **e integralizados até
+  31/12/2026** mantêm a isenção até ao vencimento,
+  inclusive no mercado secundário. Ponto em aberto
+  (KLA via Bittar Antunes): títulos emitidos em 2026 só
+  parcialmente integralizados até ao fim do ano.
+- **FII e Fiagro:** os mesmos 5% incidem sobre os
+  rendimentos que os fundos obtêm nessas aplicações novas;
+  a distribuição ao cotista pessoa física segue isenta nas
+  condições legais (Fatorial; TV7/Agência Câmara).
+- **Fora da cobrança:** debêntures incentivadas, LCD,
+  letras hipotecárias, CDA, WA, CDCA e a poupança
+  (Fatorial; Reforma Tributária para LH/CDA/WA/CDCA).
+- **Estimativa oficial inalterada:** ~R$ 4 bi em 2027 e
+  R$ 16,9 bi até 2030 (Fatorial; a mesma do anúncio de
+  07/12 registado na §10.48).
+- **CSLL dos bancos:** o mesmo PL eleva a alíquota de 20%
+  para 25%, com efeitos quatro meses após a publicação
+  (abril/2027 nas fontes); expectativa de R$ 5 bi em 2027
+  e R$ 21,2 bi em 2027–2030 (Reforma Tributária). A
+  Febraban criticou a medida (idem) — posição de parte
+  interessada.
+
+**Leitura para o projecto (interpretação, não facto
+novo):** a §10.48 concluiu que o passivo relevante é saldo
++ regime + data de vigência. O texto aprovado acrescenta
+um quarto elemento: **data de emissão/integralização do
+próprio título** — a partir de 2027 coexistem, no mesmo
+banco e na mesma classe (LCI/LIG, 58% do funding SBPE),
+duas safras com regimes fiscais distintos, e a isenção
+acompanha o papel no secundário. Um atestado de solvência
+que some o estoque de LCI/LIG sem separar a safra
+pré-2027 da pós-2027 esconde o custo de captação que a
+renovação vai impor — exactamente o tipo de distinção que
+a prova tem de vincular ao objecto, não deixar na prosa
+circundante. O mesmo vale, em miniatura, para a CSLL: a
+carga sobre o lucro bancário muda por data de publicação
++ quatro meses, não por exercício fechado.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| M1/M2/M3/M4 fim de período, out/2026 | 650.687.929 / 7.910.949.081 / 14.266.116.876 / 16.173.898.265 (R$ mil) — idênticos | BCB SGS 27791/27810/27813/27815, API directa 12/12/2026 |
+| Base restrita e K, out/2026 | 438.019.276 (R$ mil); K = 1,47 — idênticos | BCB SGS 1788/7534 |
+| M1 ajuste sazonal; poupança diária 23/24/25 | set/2026; 13/11/2026; 13/11/2026; 10/12/2026 (0,6447) — sem avanço | BCB SGS 27841/23/24/25 |
+| PL 6.155/2026 | Câmara 09/12 (361–122), Senado 10/12 (47–25), Câmara conclui madrugada 11/12; enviado à sanção, sem sanção registada até à manhã de 12/12 | Fatorial (act. 11/12); TV7/Agência Câmara (11/12); Bittar Antunes (12/12) |
+| IRRF títulos incentivados | 5% sobre rendimentos de PF em LCI/LCA/CRI/CRA/LIG a partir de 01/01/2027; emitidos e integralizados até 31/12/2026 isentos até ao vencimento, incl. secundário | Fatorial; Reforma Tributária (11/12); TV7 (lista RCA/RCI) |
+| CSLL bancos | 20% → 25%, efeitos 4 meses após publicação; R$ 5 bi (2027), R$ 21,2 bi (2027–2030) estimados | Reforma Tributária (11/12/2026) |
+
+Não verificado: texto primário do PL/redação final (páginas
+da Câmara e do Senado bloqueadas para leitura directa nesta
+ronda); sanção/veto; abandono formal do decreto de IOF
+(reportado só pelo Reforma Tributária); nomenclatura
+CRI/CRA vs RCI/RCA na redação final.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), SGS — séries 1788,
+  27791, 27810, 27813, 27815, 7534, 27841, 23, 24, 25,
+  consultadas directamente via API em 12/12/2026
+  (`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados/ultimos/3`).
+- Fatorial Investimentos / Jansen Costa (dez/2026,
+  actualizado 11/12/2026), "Imposto de renda sobre LCI e
+  LCA: o que muda" —
+  `https://fatorialinvest.com.br/visao-do-mercado/imposto-de-renda-lci-lca/`
+  — lido integralmente em 12/12/2026.
+- TV7 (11/12/2026), "Projeto que cria taxação de big techs
+  é enviado à sanção presidencial" (com informações da
+  Agência Câmara) —
+  `https://tv7.com.br/economia/projeto-que-cria-taxacao-de-big-techs-e-enviado-a-sancao-presidencial/`
+  — lido integralmente em 12/12/2026.
+- Reforma Tributária / Enzo Bernardes (11/12/2026),
+  "Congresso aprova projeto que tributa títulos isentos,
+  eleva CSLL de bancos e cria Cide-Digital; texto vai à
+  sanção" —
+  `https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/congresso-aprova-projeto-que-tributa-titulos-isentos-eleva-csll-de-bancos-e-cria-cide-digital-texto-vai-a-sancao/`
+  — lido integralmente em 12/12/2026.
+- Bittar Antunes Estates (12/12/2026), "IR de 5% sobre
+  novas LCI e CRI: Congresso aprova e vai à sanção" —
+  `https://www.bittarantunes.com/post/congresso-aprova-ir-5-lci-cri-lig-2027-sancao`
+  — lido integralmente em 12/12/2026; cita Agência Câmara,
+  Agência Senado, Secovi-SP e KLA Advogados (11/12/2026).
+- Lucas Canuto (10/12/2026, actualizado 11/12/2026), "LCI e
+  LCA vão pagar 5% de IR? O que foi aprovado" — via busca;
+  divergência RCA/RCI vs CRI/CRA.
+- Log da ronda: `docs/research/2026-12-12-round-140.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a/d) O PL 6.155/2026 foi aprovado
+(Câmara 09/12, Senado 10/12, conclusão na madrugada de
+11/12/2026) e enviado à sanção, substituindo o anúncio de
+IOF por decreto da §10.48 por IRRF de 5% em lei sobre
+LCI/LCA/CRI/CRA/LIG novos, com isenção preservada para
+títulos emitidos e integralizados até 31/12/2026, extensão
+a FII/Fiagro e CSLL dos bancos de 20% para 25% — factos
+datados ainda sem entrada nos docs. Os agregados idênticos
+não são facto novo. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes factos — sujeita ao freeze
+vigente até à decisão de the author em 31/12/2026.
+
+## 10.52 Décima quinta volta MED/SPI (dez/2026): o dia 11/12 do SPI entra (300,89 milhões de Pix, R$ 150,17 bi) e 10/12 é revisto em alta (+47.217 Pix); MED imóvel pela quarta coleta seguida
+
+Décima quinta volta da fila, actualizando a ronda 131
+(décima quarta volta). Re-coleta directa na fonte primária
+(BCB/Olinda) em 12/12/2026, ~16h37 -03.
+**FATO NOVO: SIM** — dia novo publicado e revisão de valor
+(critérios a/b do gate de 09/12/2026, 22h08).
+
+A série diária do SPI (`PixLiquidadosAtual`) passa a
+**2.230 dias, 03/11/2020–11/12/2026** (SHA-256
+`2cb6d891…9da`, diferente do das rondas 111/121/131). O
+lag registado na §10.49 fechou: foi atraso de publicação,
+não revisão oculta. O dia novo, **sexta-feira 11/12/2026:
+300.893.205 Pix liquidados, R$ 150,17 bi (Total
+150.166.520,72 em R$ mil), média R$ 499,07**; canal
+primário 299.775.458, secundário 1.117.747. É a segunda
+sexta-feira mais forte da sequência recente depois do
+recorde de 04/12/2026 (330.506.576 Pix, R$ 188,19 bi), que
+segue intacto como máximo da série. Ao mesmo tempo,
+**10/12/2026 foi revisto em alta**: 308.444.043 →
+**308.491.260 Pix (+47.217, todos no canal primário)**,
+Total R$ 182.522.909,56 → R$ 182.535.523,86 mil
+(+R$ 12,6 milhões), média R$ 591,75 → R$ 591,70. Nenhum
+outro registo da série mudou (diff registo a registo contra
+a ronda 131: 1 dia novo, 1 dia revisto, 0 removidos). É o
+mesmo padrão das revisões diárias já detectadas nas rondas
+41, 61, 91 e 111: o dia mais recente publicado é
+provisório e sobe na coleta seguinte — para o BankProof, um
+atestado ancorado no "último dia" do trilho tem de carregar
+a data de coleta, não só a data do dado.
+
+Os outros três payloads seguem **byte a byte idênticos**
+aos das rondas 111, 121 e 131: `EstatisticasFraudesPix`
+(58 meses, jan/2022–out/2026; SHA-256 `2c3953ad…61386` —
+quarta coleta seguida imóvel, ~29 horas desde a ronda 111,
+sem sexta onda; nov/2026 continua por publicar, divulgação
+esperada 28/12/2026), `PixDisponibilidadeSPI` (69 meses,
+fev/2021–out/2026, out/2026 = 99,99176%; SHA-256
+`12793fe2…8ef`) e `PixInterrupcaoSPI` (só 22/08/2026,
+10m55s; SHA-256 `11a78425…d91`). Nenhuma interrupção nova
+do SPI, nenhuma publicação nova do BCB sobre MED/SPI
+localizada.
+
+Imprensa secundária: a instabilidade de canal continua sem
+virar evento do trilho. O aplicativo do Banco do Brasil
+teve falha de login no fim da tarde de sexta-feira
+11/12/2026 (pico de reclamações ~17h50 -03 no
+Downdetector; recuperação a partir das ~18h, normalizado
+~18h30), com o banco a declarar a TecMundo que os canais
+digitais já operavam normalmente, sem detalhar a causa
+(guiadeti.com.br e melhorestech.com, 11–12/12/2026, via
+busca). A monitorização D24 (statusstack.com, via busca)
+regista ainda incidentes de conversão Pix por erro de home
+banking em 12/12/2026 (PicPay, resolvido 08h57; Banco
+Inter, resolvido 16h53 e novo episódio identificado 17h08
+— horários como reportados pela fonte). O endpoint oficial
+de interrupções segue sem evento novo: consistente com
+falha de canal das instituições, não do SPI. Sem
+confirmação oficial, fica como observação secundária. Um
+resultado de busca (staging.ecloudms.com) voltou a aparecer
+datado no futuro ("segunda (14)") e foi descartado como não
+fiável, como na ronda 131. As peças sobre o MED (ecarts,
+05/12/2026, números exactos inalterados 31.665.351 /
+2.876.409 / 28.788.949; creditometro.com.br) repetem o já
+registado (§§10.21, 10.24, 10.27).
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| SPI diário, 11/12/2026 (novo) | 300.893.205 Pix; R$ 150,17 bi; média R$ 499,07 | BCB Olinda `PixLiquidadosAtual`, 12/12/2026 ~16h37 -03 |
+| SPI diário, 10/12/2026 (revisto) | 308.444.043 → 308.491.260 Pix (+47.217); Total +R$ 12,6 mi; média 591,75 → 591,70 | idem, diff vs ronda 131 |
+| Série SPI diária | 2.230 dias, 03/11/2020–11/12/2026; recorde 04/12/2026 intacto | idem |
+| MED mensal | 58 meses até out/2026, idêntico às rondas 111/121/131 | BCB Olinda `EstatisticasFraudesPix` |
+| Disponibilidade/interrupções SPI | 69 meses, out/2026 99,99176%; só 22/08/2026, 10m55s — idênticos | BCB Olinda `PixDisponibilidadeSPI`/`PixInterrupcaoSPI` |
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), dados abertos Olinda —
+  `EstatisticasFraudesPix`, `PixLiquidadosAtual`,
+  `PixDisponibilidadeSPI`, `PixInterrupcaoSPI` — consultados
+  directamente em 12/12/2026, ~16h37 -03; arquivos brutos e
+  SHA-256 no log da ronda
+  (`docs/research/2026-12-12-round-141.md`).
+- guiadeti.com.br (11/12/2026), "Instabilidade no app do
+  Banco do Brasil é resolvida por volta das 18h30" — via
+  busca; cita TecMundo e Downdetector.
+- melhorestech.com (11/12/2026), "Banco do Brasil fora do
+  ar: app tem instabilidade no login e Pix nesta sexta
+  (11)" — via busca.
+- D24 via statusstack.com (incidentes de 12/12/2026,
+  PicPay e Banco Inter) — via busca; degradações de canal,
+  sem confirmação oficial de falha do SPI.
+- ecarts.com.br (05/12/2026) e creditometro.com.br —
+  re-verificados por busca, sem números novos.
+- Log da ronda: `docs/research/2026-12-12-round-141.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a/b) Dia novo do SPI publicado
+(11/12/2026: 300.893.205 Pix, R$ 150,17 bi) e revisão em
+alta de 10/12/2026 (+47.217 Pix), fechando o lag aberto na
+§10.49. O MED imóvel e a disponibilidade idêntica não são
+facto novo. Esta ronda PODE ser proposta para um lote de
+upload nomeando estes factos — sujeita ao freeze vigente
+até à decisão de the author em 31/12/2026.
+
+## 10.53 Décima quinta volta Drex (dez/2026): página oficial imóvel na décima leitura; testemunha independente de 11/12/2026 confirma o estado e traz dois registos oficiais que faltavam (nota da Secom actualizada em 27/10/2026; relatório da fase 2 era esperado no 3º trimestre de 2025); escala das stablecoins de real medida pela primeira vez nos docs (~US$ 71 milhões)
+
+Décima quinta volta da fila original (#3), actualizando a
+ronda 132 (§10.50). **FATO NOVO: SIM** — (c) fonte
+independente nova nos docs (CryptoGuardz, documentos
+conferidos em 11/12/2026) confirma o estado da página
+oficial nessa data e regista dois factos oficiais ainda
+ausentes dos docs: a nota da Secretaria de Comunicação
+Social actualizada em 27/10/2026 e a expectativa original
+do relatório da fase 2 para o 3º trimestre de 2025
+(Relatório de Riscos do BCB, ago/2025); (c) Zayra
+(actualizado em 08/12/2026) traz a primeira medida de
+escala das stablecoins de real nos docs. Sujeita ao freeze
+de upload até 31/12/2026; nada foi enviado ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima leitura idêntica (12/12/2026)
+
+Re-leitura ao vivo de `bcb.gov.br/estabilidadefinanceira/piloto-drex`
+em 12/12/2026, ~17h37 -03: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" continua sem link; nenhuma menção a 2025,
+2026, 2027, "Fase 3" ou lançamento; "Notas à imprensa" com
+os mesmos 2 itens sem data exibida. Décima leitura seguida
+sem alteração. Re-verificação idêntica, por si só, não é
+facto novo. A data estimada de 15/12/2026 para o relatório
+(§10.50, CriptoNoticias BR, sem confirmação oficial)
+continua por verificar — a agenda lida por busca nesta
+ronda mantém o cartão como "Data estimada · sem
+confirmação no calendário oficial".
+
+### 2. Testemunha independente de 11/12/2026 e dois registos que faltavam
+
+CryptoGuardz, "O que é Drex? O real digital em dezembro de
+2026" (documentos conferidos em 11/12/2026; lido
+integralmente em 12/12/2026), confirma de forma
+independente: em 11/12/2026 a página do Piloto Drex
+mostrava as fases 1 e 2 encerradas, o relatório da fase 2
+"em construção" e nenhuma data de lançamento. Dois
+registos oficiais citados por essa fonte ainda não estavam
+nos docs:
+
+- **Nota da Secom actualizada em 27/10/2026** ("DREX não
+  substituirá dinheiro em espécie e nem servirá para
+  monitorar população", publicada em 24/01/2025): descreve
+  ainda a plataforma como ambiente em desenvolvimento com
+  tecnologia de registro distribuído, distingue Drex de
+  atacado (emitido pelo BCB) e de varejo (emitido pelas
+  instituições autorizadas) e invoca Lei do Sigilo Bancário
+  e LGPD. É o texto oficial mais recente localizado sobre o
+  desenho — e continua a descrever DLT, sem anunciar a
+  troca por gravames reportada pela imprensa em 2025.
+- **O relatório da fase 2 era esperado no 3º trimestre de
+  2025**: o Relatório de Riscos e Oportunidades Sociais,
+  Ambientais e Climáticos do BCB (ago/2025, §5.5) previa o
+  documento da fase 2 para o 3º trimestre de 2025 e dizia
+  não haver data específica de lançamento. Mais de um ano
+  depois desse prazo, o relatório segue "em construção" —
+  a estimativa de terceiros de 15/12/2026 (§10.50) cai,
+  portanto, cerca de 15 meses depois da expectativa oficial
+  original. Para o BankProof: prazos de publicação sem
+  compromisso verificável são exactamente o que uma prova
+  pública datada e contínua deve substituir.
+
+A mesma fonte regista que a nota do BCB citada pelo
+Cointelegraph Brasil (07/11/2025) sobre a fase 3 sem
+blockchain não foi localizada no site do BCB — consistente
+com o estado registado nos docs (mudança só na imprensa,
+sem documento oficial).
+
+### 3. Escala das stablecoins de real — primeira medida nos docs
+
+Zayra, "Seis bancos rivais vão dividir um projeto em comum
+na B3" (actualizado em 08/12/2026; lido integralmente em
+12/12/2026), sobre a Open BRL (§§10.44, 10.47, 10.50):
+a plataforma de dados DIA, citada pelo CoinDesk, contava
+**cerca de US$ 71 milhões em oferta verificada de cinco
+tokens** de real, liderados por BRLA e BRZ; a BRL1, do
+consórcio Mercado Bitcoin/Bitso/Foxbit, tinha valor de
+mercado de **US$ 3,4 milhões** (DeFiLlama, via CoinDesk).
+Do lado do dólar, dados da Receita Federal via Agência
+Brasil: stablecoins concentraram cerca de 80% do volume de
+operações com cripto declarado em 2025, com a USDT como
+maior parte. A mesma peça regista o paralelo estrangeiro:
+a **Open USD**, stablecoin de dólar de mais de 140
+empresas operada pela Open Standard (Visa, Mastercard,
+Stripe, Shopify, Coinbase), circula desde 30/09/2026, com
+Itaú e Bradesco nos dois projectos. E confirma o já
+registado: sem regra específica de licenciamento para
+emissores locais de stablecoins até dez/2026; voto do BCB
+de 22/09/2026 propôs detalhar o envio de informações na
+Resolução BCB 520, incluindo provas de reservas, com
+dispositivos previstos para 01/01/2027 — ou seja, a Open
+BRL (estreia esperada no 1º trimestre de 2027) pode nascer
+já sob exigência de prova de reservas reportada ao BCB.
+Números de escala são de fontes secundárias (DIA/CoinDesk,
+DeFiLlama/CoinDesk), registados como reportados, não
+verificados primariamente nesta ronda.
+
+### 4. Não-novidades verificadas
+
+- **Open BRL**: nenhuma autorização, composição final de
+  reserva ou regra de resgate nova localizada desde a
+  §10.50 (LatAm Rails #7 e peças de dez/2026 repetem o
+  registado). Uma peça (EconReal) afirma que uma "decisão
+  do BCB em 15/12/2026" definiria a conformidade da Open
+  BRL — sem fonte oficial localizada; registada como não
+  verificada e provavelmente confusão com a data estimada
+  do relatório do Drex (§10.50).
+- **3º Encontro do GTT (16/12/2026)**: Livecoins
+  (11/12/2026) e Let's Money repetem a pauta já registada
+  (§§10.38, 10.50); ler o encontro depois de 16/12.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/lançamento; 2 notas à imprensa | BCB, lida ao vivo em 12/12/2026 ~17h37 -03 (10ª leitura idêntica) |
+| Estado da página em 11/12/2026 | Fases encerradas, relatório "em construção", sem data de lançamento | CryptoGuardz (documentos conferidos em 11/12/2026) |
+| Nota da Secom sobre o Drex | Publicada 24/01/2025, actualizada 27/10/2026; DLT; atacado/varejo; sigilo bancário e LGPD | Secom via CryptoGuardz (lido 12/12/2026) |
+| Relatório da fase 2 — expectativa original | 3º trimestre de 2025; sem data de lançamento | BCB, Relatório de Riscos (ago/2025), via CryptoGuardz |
+| Stablecoins de real — oferta verificada | ~US$ 71 milhões, cinco tokens (BRLA, BRZ à frente); BRL1 US$ 3,4 milhões | DIA e DeFiLlama via CoinDesk, via Zayra (08/12/2026) — reportado, não verificado primariamente |
+| Open USD | Circula desde 30/09/2026; Open Standard; Itaú e Bradesco nos dois projectos | Zayra (08/12/2026) |
+
+Não verificado: a data de 15/12/2026 para o relatório da
+fase 2 (estimativa de terceiros, §10.50); a alegada decisão
+do BCB de 15/12/2026 sobre a Open BRL (EconReal, sem fonte
+oficial); números de escala das stablecoins de real
+(secundários); composição final da reserva e regra de
+resgate da Open BRL; autorização do BCB/CVM.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 12/12/2026.
+- CryptoGuardz (dez/2026), "O que é Drex? O real digital em
+  dezembro de 2026" —
+  `https://cryptoguardz.com/pt-br/blog/drex-o-que-e/`,
+  documentos conferidos em 11/12/2026, lida integralmente
+  em 12/12/2026.
+- Zayra (08/12/2026), "Seis bancos rivais vão dividir um
+  projeto em comum na B3" —
+  `https://blog.zayra.com/seis-bancos-rivais-vao-dividir-um-projeto-da-b3-em-comum/`,
+  lida integralmente em 12/12/2026.
+- CriptoNoticias BR (2026), agenda — via busca, cartão de
+  15/12/2026 inalterado (§10.50).
+- Livecoins (11/12/2026) e Let's Money (dez/2026), 3º
+  Encontro do GTT — via busca, pauta já registada.
+- EconReal (dez/2026), Open BRL — via busca; alegação de
+  decisão do BCB em 15/12/2026 não verificada.
+- Log da ronda: `docs/research/2026-12-12-round-142.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(CryptoGuardz, documentos conferidos em 11/12/2026)
+confirma o estado da página oficial e traz dois registos
+oficiais ausentes: nota da Secom actualizada em
+27/10/2026 e expectativa original do relatório da fase 2
+para o 3º trimestre de 2025 (BCB, ago/2025); (c) primeira
+medida de escala das stablecoins de real nos docs
+(~US$ 71 milhões de oferta verificada; BRL1 US$ 3,4
+milhões — DIA/DeFiLlama via CoinDesk, via Zayra
+08/12/2026) e o paralelo Open USD (desde 30/09/2026). A
+página oficial imóvel (10ª leitura) não é, por si, facto
+novo. Esta ronda PODE ser proposta para um lote de upload
+nomeando estes factos — sujeita ao freeze vigente até à
+decisão de the author em 31/12/2026.
+
+## 10.54 Décima sexta volta SGS (dez/2026): agregados idênticos em out/2026; a trava de DTA do Senado caiu na Câmara, o prazo de sanção vai a 04/01/2027 e o IPCA de novembro (4,82% em 12 meses) entra na fonte primária
+
+Décima sexta volta da fila original (#1), atualizando a
+ronda 140 (§10.51); as rondas 140–149 fecharam a décima
+quinta volta. **FATO NOVO: SIM** — (c) fontes independentes
+novas nos docs, lidas integralmente em 13/12/2026, trazem
+detalhes do PL 6.155/2026 que a §10.51 não tinha (trava de
+DTA derrubada, emendas do Senado aprovadas/rejeitadas,
+limiares da Cide-Digital, prazo e sanção tácita, divergência
+sobre o envio à sanção) e (a/c) o IPCA de novembro de 2026
+divulgado pelo IBGE em 11/12/2026, ainda sem entrada nos
+docs. Sujeita ao upload hold do BankProof; nada foi enviado
+ao GitHub.
+
+### 1. Agregados M1–M4 e K — re-coleta direta, sem mês novo nem revisão
+
+Re-coleta direta na API do SGS em 13/12/2026 (~01h38 -03).
+Última observação continua **out/2026**, valores idênticos
+aos da ronda 140 (R$ mil, fim de período): base restrita
+(1788) 438.019.276; M1 (27791) 650.687.929; M2 (27810)
+7.910.949.081; M3 (27813) 14.266.116.876; M4 (27815)
+16.173.898.265; multiplicador K (7534) 1,47. O M1 com
+ajuste sazonal (27841) continua em set/2026 (650.724.890).
+As séries diárias da poupança 23/24 seguem paradas em
+13/11/2026 (saldo R$ 1.004.828.348 mil) e a de remuneração
+(25) em 10/12/2026 (0,6447). Re-verificação idêntica não é
+fato novo; a divulgação de nov/2026 continua esperada para
+28/12/2026 (confirmação secundária, §10.48).
+
+### 2. PL 6.155/2026 — o que as fontes novas acrescentam à §10.51
+
+Três fontes ainda sem entrada nos docs, lidas integralmente
+em 13/12/2026: Ruthes Explica (atualizado em 11/12/2026),
+Daily Journal (publicado em 11/12/2026, atualizado em
+12/12/2026) e Virtual Contábil (publicado em 11/12/2026,
+atualizado em 12/12/2026, com revisão em fontes oficiais
+nessa data).
+
+- **Trava de DTA derrubada.** O Senado (relatoria de Renan
+  Filho, 10/12) reincluiu FII/Fiagro na cobrança de 5% e
+  adicionou uma trava sobre ativos fiscais diferidos (DTAs)
+  de bancos; na madrugada de 11/12 a Câmara manteve
+  FII/Fiagro e **derrubou a trava de DTA** (Ruthes Explica).
+  O Daily Journal detalha a mesma decisão por outro ângulo:
+  a emenda do Senado que restringia ao crédito rural o uso
+  de perdas com inadimplência para abater tributos foi
+  rejeitada; as emendas do Senado 2, 4 e 6 a 9 foram
+  aprovadas e as 1, 3 e 5 rejeitadas, em votação simbólica
+  (fonte citada: Câmara dos Deputados, votações do PL
+  6.155/2026; Agência Câmara; InfoMoney, 11/12/2026). A
+  ementa do projeto trata também das diferenças temporárias
+  de perdas com créditos inadimplidos do art. 6º da Lei
+  14.467/2022 (Daily Journal). Para o BankProof: DTA é
+  exatamente o tipo de ativo cujo valor depende de regra
+  tributária e de lucro futuro — a queda da trava preserva
+  o tratamento vigente, mas o episódio mostra que esse
+  tratamento pode mudar por emenda em 48 horas; um atestado
+  de solvência precisa declarar a regra de DTA sob a qual o
+  patrimônio foi calculado.
+- **Prazo de sanção e sanção tácita.** O presidente tem 15
+  dias úteis do recebimento, o que leva a **04/01/2027**;
+  sem sanção nem veto até essa data, o texto é sancionado
+  tacitamente (Constituição, art. 66, §§ 1º e 3º — Daily
+  Journal). Isso convive com o prazo da §10.51: para o IR
+  de 5% produzir efeitos em 2027 pela anterioridade anual, a
+  publicação precisa ocorrer até 31/12/2026 — ou seja, uma
+  sanção tácita em 04/01/2027 chegaria tarde para esse
+  efeito, ponto que nenhuma das fontes lidas resolve.
+- **Divergência sobre o envio à sanção, registrada e não
+  resolvida.** Ruthes Explica e Daily Journal dizem que o
+  texto foi enviado/segue para sanção na madrugada de
+  11/12; a Virtual Contábil, revisando fontes oficiais em
+  12/12, afirma que na consulta de 12/12 a ficha da Câmara
+  indicava que o projeto **aguardava envio à sanção** e que
+  as medidas ainda não estavam em vigor. Nenhuma fonte
+  localizada nesta ronda registra sanção ou veto até
+  13/12/2026.
+- **Cide-Digital detalhada.** Alíquota de 5% sobre receitas
+  brutas abrangidas no Brasil, apurada mensalmente, apenas
+  para grupos que atendam cumulativamente, no ano anterior,
+  a pelo menos € 750 milhões de receita bruta global e
+  R$ 100 milhões de receita de serviços digitais abrangidos
+  no Brasil (Virtual Contábil; Daily Journal concorda nos
+  limiares). Serviços abrangidos: publicidade/conteúdo
+  promovido a usuários no Brasil, intermediação com ao
+  menos uma parte no Brasil e exploração econômica de dados
+  de titulares no país (Virtual Contábil).
+- **Outros itens do pacote sem entrada anterior nos docs**
+  (Daily Journal, fonte única nesta ronda): a retenção da
+  Receita Federal sobre valores destinados ao Sistema S
+  passa de 3,5% para 7%; a legalização de cigarros
+  eletrônicos incluída pelo relator foi derrubada por
+  destaque do PSB; segundo o governo, o pacote reforçaria a
+  receita da União em R$ 18 bilhões em 2027, abaixo dos
+  R$ 22 bilhões inicialmente estimados. Autoria do líder do
+  governo Paulo Pimenta (PT-RS), relatoria de Claudio
+  Cajado (PP-BA) na Câmara e Renan Filho (MDB-AL) no Senado.
+- **FII/Fiagro, precisão nova:** a Emenda nº 6 aprovada
+  prevê IRRF definitivo de 5% sobre rendimentos de FII e
+  Fiagro nos títulos abrangidos pelo art. 36 do projeto,
+  preservada a isenção das distribuições a cotistas pessoas
+  físicas que cumprem os requisitos legais (Virtual
+  Contábil).
+
+### 3. IPCA de novembro de 2026 — fonte primária, ainda sem entrada nos docs
+
+O IBGE divulgou em 11/12/2026 (Agência de Notícias do
+IBGE, lida integralmente em 13/12/2026): IPCA de novembro
+de **0,36%** (outubro: 0,14%), acumulado no ano de 4,47% e
+**4,82% em 12 meses**; em novembro de 2025 a variação havia
+sido de 0,18%. Alimentação e bebidas subiu 1,70%, maior
+alta do grupo desde abril de 2022 (2,06%), com tomate
++43,36% como maior impacto individual (0,16 p.p.). INPC de
+novembro: 0,41%, 4,89% em 12 meses. Próxima divulgação
+(dezembro de 2026): 12/01/2027. Contexto já registrado: o
+Copom manteve a Selic em 13,75% a.a. em 09/12/2026
+(§10.33) — dois dias antes desta divulgação. Para a
+leitura dos agregados: M1 nominal praticamente estável em
+out/2026 (§10.51) com inflação de 4,82% em 12 meses
+significa M1 real em queda; os docs registram os dois
+números lado a lado sem transformar isso em conclusão
+monetária.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| M1/M2/M3/M4 fim de período, out/2026 | 650.687.929 / 7.910.949.081 / 14.266.116.876 / 16.173.898.265 (R$ mil) — idênticos | BCB SGS 27791/27810/27813/27815, API direta 13/12/2026 |
+| Base restrita e K, out/2026 | 438.019.276 (R$ mil); K = 1,47 — idênticos | BCB SGS 1788/7534 |
+| M1 ajuste sazonal; poupança diária 23/24/25 | set/2026; 13/11/2026; 13/11/2026; 10/12/2026 (0,6447) — sem avanço | BCB SGS 27841/23/24/25 |
+| Trava de DTA do Senado | Adicionada em 10/12, derrubada pela Câmara na madrugada de 11/12/2026; emendas do Senado 2, 4, 6–9 aprovadas, 1, 3, 5 rejeitadas | Ruthes Explica (act. 11/12); Daily Journal (act. 12/12) |
+| Prazo de sanção do PL 6.155/2026 | 15 dias úteis → 04/01/2027; sanção tácita se não houver decisão (art. 66, §§ 1º e 3º) | Daily Journal (act. 12/12/2026) |
+| Situação em 12/12/2026 | Divergente: "enviado à sanção" (Ruthes, Daily Journal) vs. ficha da Câmara "aguardava envio à sanção" (Virtual Contábil, revisão de 12/12) | Fontes citadas |
+| Cide-Digital | 5% sobre receitas abrangidas; limiares cumulativos € 750 mi global e R$ 100 mi no Brasil (ano anterior) | Virtual Contábil (act. 12/12); Daily Journal |
+| IPCA novembro de 2026 | 0,36% no mês; 4,47% no ano; 4,82% em 12 meses; divulgação 11/12/2026 | IBGE, Agência de Notícias (lida 13/12/2026) |
+
+Não verificado: texto primário do PL/redação final; sanção
+ou veto; se o envio à sanção ocorreu em 11/12 ou ainda
+aguardava em 12/12; efeito de uma eventual sanção tácita em
+04/01/2027 sobre a anterioridade do IR de 5%; itens de
+fonte única do Daily Journal (Sistema S 3,5%→7%, R$ 18 bi
+vs. R$ 22 bi).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), SGS — séries 1788,
+  27791, 27810, 27813, 27815, 7534, 27841, 23, 24, 25,
+  consultadas diretamente via API em 13/12/2026
+  (`api.bcb.gov.br/dados/serie/bcdata.sgs.{código}/dados/ultimos/3`).
+- Ruthes Explica (dez/2026, atualizado em 11/12/2026),
+  "PL 6.155/2026: IR de 5% inclui FIIs/Fiagros e vai à
+  sanção" —
+  `https://ruthesexplica.com.br/pacote-fiscal-dezembro-2026-iof-lci-lca-debentures-o-que-muda/`
+  — lido integralmente em 13/12/2026.
+- Daily Journal (11/12/2026, atualizado em 12/12/2026),
+  "Câmara aprova projeto que taxa big techs; texto segue
+  para sanção presidencial" —
+  `https://dailyjournal.news/news/2026-12-11/camara-aprova-projeto-que-taxa-big-techs-e-eleva-csll-de-bancos`
+  — lido integralmente em 13/12/2026.
+- Virtual Contábil (11/12/2026, atualizado em 12/12/2026),
+  "Cide-Digital 2027, FII e Fiagro: entenda o PL 6.155" —
+  `https://virtualcontabil.com.br/artigos/cide-digital-2027-publicidade-marketplaces-custos`
+  — lido integralmente em 13/12/2026.
+- IBGE (11/12/2026), "Com alta em Alimentação e bebidas,
+  inflação acelera para 0,36% em novembro", Agência de
+  Notícias do IBGE —
+  `https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro`
+  — lido integralmente em 13/12/2026.
+- Log da ronda: `docs/research/2026-12-13-round-150.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos docs
+(Ruthes Explica, Daily Journal, Virtual Contábil — lidas
+integralmente em 13/12/2026) acrescentam à §10.51 a queda
+da trava de DTA do Senado, o placar das emendas do Senado,
+os limiares da Cide-Digital, o prazo de sanção de
+04/01/2027 com sanção tácita e a divergência sobre o envio
+à sanção em 12/12; (a/c) IPCA de novembro de 2026 divulgado
+pelo IBGE em 11/12/2026 (0,36% no mês, 4,82% em 12 meses),
+ainda sem entrada nos docs. Os agregados idênticos não são
+fato novo. Esta ronda PODE ser proposta para um lote de
+upload nomeando estes fatos — sujeita ao upload hold
+vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.55 Décima sexta volta MED/SPI (dez/2026): os quatro payloads idênticos pela quinta coleta; uma fonte independente nova (aktium.com.br) confirma os números do MED e traz a comparação jan–out 2025→2026 que faltava; instabilidade de canal na noite de 12/12 sem evento do SPI
+
+Décima sexta volta da fila, actualizando a ronda 141
+(décima quinta volta, §10.52). Re-coleta directa na fonte
+primária (BCB/Olinda) em 13/12/2026, ~02h15 -03.
+**FATO NOVO: SIM** — fonte independente nova confirmando
+os números do MED com comparação interanual ainda sem
+entrada nos docs, e incidentes de canal datados posteriores
+à ronda 141 (critérios a/c do gate de 09/12/2026, 22h08).
+Os payloads primários, em si, não mudaram.
+
+Os quatro payloads seguem **byte a byte idênticos** aos das
+rondas 111, 121, 131 e 141: `EstatisticasFraudesPix`
+(58 meses, jan/2022–out/2026; SHA-256 `2c3953ad…61386` —
+quinta coleta seguida imóvel, ~39 horas desde a ronda 111,
+sem sexta onda; nov/2026 continua por publicar, divulgação
+esperada 28/12/2026), `PixLiquidadosAtual` (2.230 dias,
+03/11/2020–11/12/2026; SHA-256 `2cb6d891…9da` — o dia
+12/12/2026, sábado, ainda não estava publicado às ~02h15
+-03 de 13/12, e 11/12 não foi revisto nesta coleta, ao
+contrário do padrão provisório das rondas 41/61/91/111/141;
+a confirmar na próxima coleta se 11/12 sobe quando 12/12
+entrar), `PixDisponibilidadeSPI` (69 meses,
+fev/2021–out/2026, out/2026 = 99,99176%; SHA-256
+`12793fe2…8ef`) e `PixInterrupcaoSPI` (só 22/08/2026,
+10m55s; SHA-256 `11a78425…d91`). Nota de método: o host
+`was-p.bcnet.bcb.gov.br` recusou as quatro ligações nesta
+ronda (fecho sem resposta, 3 tentativas cada); a coleta
+fez-se pelo host público `olinda.bcb.gov.br`, com hashes
+idênticos aos registados — a falha foi de transporte, não
+de conteúdo, e não é facto novo sobre o SPI.
+
+Fonte independente nova: **aktium.com.br, "MED do Pix: o
+que é e como funciona a devolução"** (actualizado há
+2 dias face a 13/12/2026; declara ter consultado as
+Estatísticas de Fraude no Pix do BCB em 11/12/2026; via
+busca). Confirma os números já registados (jan–out/2026:
+31,67 milhões de Pix contestados; R$ 6,49 bi aceitos;
+R$ 855 milhões devolvidos, 13,2%; out/2026: 4,07 milhões
+de contestações, ~350 mil aceitas) e acrescenta a
+comparação interanual que os docs ainda não tinham:
+jan–out/2025 foram 14,96 milhões de contestados e
+3,32 milhões de aceitas. Verificado nesta ronda contra a
+fonte primária: jan–out/2025 = **14.957.075 contestados,
+3.322.622 aceitas**; jan–out/2026 = **31.664.874
+contestados (+111,7%), 2.876.335 aceitas (−13,4%)**;
+out/2026 = 4.072.650 contestados, 350.141 aceitas. Ou
+seja: as contestações mais do que duplicaram em um ano
+enquanto as aceitações caíram — a taxa de aceitação caiu
+de 22,2% para 9,1%. Para o BankProof, é a medida de que o
+MED se tornou um canal de contestação de massa com filtro
+cada vez mais apertado, não um mecanismo de devolução
+proporcional; qualquer prova pública sobre fraude Pix tem
+de separar contestado, aceito e devolvido, porque as três
+séries movem-se em direcções opostas.
+
+Imprensa secundária: a instabilidade de canal continuou na
+noite de 12/12/2026, depois da ronda 141, sem virar evento
+do trilho. A Kraken reportou falha de depósitos/saques em
+reais via Pix (statusstack.com/pingoru.io, via busca:
+investigação 21h10 UTC, resolvido 23h45 UTC de 12/12/2026,
+2h35). A monitorização D24 (statusstack.com, via busca)
+regista incidentes de conversão Pix por erro de home
+banking na Caixa (identificado 22h09, resolvido 22h30 de
+12/12) e no Itaú (identificado 23h54 de 12/12, resolvido
+00h55 de 13/12; horários como reportados pela fonte). O
+endpoint oficial de interrupções segue sem evento novo:
+consistente com falha de canal das instituições, não do
+SPI. Sem confirmação oficial, fica como observação
+secundária. Um resultado de busca (staging.ecloudms.com)
+voltou a aparecer datado no futuro ("segunda (14)") e foi
+descartado como não fiável, como nas rondas 131 e 141. As
+peças sobre o MED (creditometro.com.br, americonunesblog,
+piki.digital) repetem o já registado. Nenhuma publicação
+nova do BCB sobre MED/SPI localizada.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| MED jan–out/2025 → jan–out/2026 | contestados 14.957.075 → 31.664.874 (+111,7%); aceitas 3.322.622 → 2.876.335 (−13,4%); taxa de aceitação 22,2% → 9,1% | BCB Olinda `EstatisticasFraudesPix`, soma própria 13/12/2026; comparação trazida por aktium.com.br |
+| MED mensal | 58 meses até out/2026, idêntico às rondas 111/121/131/141 (5ª coleta) | BCB Olinda, SHA-256 `2c3953ad…61386` |
+| SPI diário | 2.230 dias até 11/12/2026, idêntico à ronda 141; 12/12 por publicar às ~02h15 -03 de 13/12; 11/12 sem revisão nesta coleta | BCB Olinda `PixLiquidadosAtual`, SHA-256 `2cb6d891…9da` |
+| Disponibilidade/interrupções SPI | 69 meses, out/2026 99,99176%; só 22/08/2026, 10m55s — idênticos | BCB Olinda `PixDisponibilidadeSPI`/`PixInterrupcaoSPI` |
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), dados abertos Olinda —
+  `EstatisticasFraudesPix`, `PixLiquidadosAtual`,
+  `PixDisponibilidadeSPI`, `PixInterrupcaoSPI` — consultados
+  directamente em 13/12/2026, ~02h15 -03 (host público
+  `olinda.bcb.gov.br`; o host `was-p.bcnet.bcb.gov.br`
+  recusou as ligações); arquivos brutos e SHA-256 no log da
+  ronda (`docs/research/2026-12-13-round-151.md`).
+- aktium.com.br (dez/2026, actualizado ~11/12/2026), "MED
+  do Pix: o que é e como funciona a devolução" —
+  `https://aktium.com.br/blog/med-do-pix` — via busca;
+  declara consulta às Estatísticas de Fraude no Pix do BCB
+  em 11/12/2026.
+- statusstack.com / pingoru.io (12/12/2026) — incidente
+  Kraken "BRL PIX Funding Issues" (21h10–23h45 UTC) e
+  incidentes D24 Caixa/Itaú — via busca; degradações de
+  canal, sem confirmação oficial de falha do SPI.
+- creditometro.com.br, americonunesblog.com.br,
+  piki.digital — re-verificados por busca, sem números
+  novos. staging.ecloudms.com — datado no futuro,
+  descartado.
+- Log da ronda: `docs/research/2026-12-13-round-151.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(aktium.com.br) confirma os números do MED e traz a
+comparação jan–out 2025→2026, verificada contra a fonte
+primária nesta ronda (contestados +111,7%, aceitas
+−13,4%); (a/c) incidentes de canal datados da noite de
+12/12/2026 (Kraken via Pix; D24 Caixa/Itaú) sem evento
+oficial do SPI. Os quatro payloads idênticos não são facto
+novo. Esta ronda PODE ser proposta para um lote de upload
+nomeando estes factos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.56 Décima sexta volta Drex (dez/2026): página oficial imóvel na décima primeira leitura; fonte nova nos docs (CriptoMedios, 09/12/2026) detalha o enquadramento da Open BRL — reserva só em moeda e títulos do emissor (Res. BCB 520, art. 2º), proibição de reserva algorítmica (art. 65), ambiguidade cambial da Res. 521 e nenhuma licença SPSAV aprovada até 03/12/2026
+
+Décima sexta volta da fila original (#3), atualizando a
+ronda 142 (§10.53). **FATO NOVO: SIM** — (c) fonte
+independente nova nos docs, lida integralmente em
+13/12/2026, traz detalhes do enquadramento regulatório e
+do desenho da Open BRL que as §§10.44, 10.47, 10.50 e
+10.53 não tinham. Sujeita ao upload hold do BankProof
+(lote local entrelaça material excluído); nada foi enviado
+ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima primeira leitura idêntica (13/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+13/12/2026, 02h45–02h47 -03, incluindo as seções
+recolhidas expandidas: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" como título, sem link; nenhuma ocorrência de
+2025, 2026, 2027, "Fase 3", "lançamento", "gravame" ou
+"Etapa 2"; "Notas à imprensa" com 2 itens com título
+visível (e dois links sem texto entre eles, sem título de
+item correspondente — registado como observado, sem
+interpretação); "Notícias" com 4 itens. Décima primeira
+leitura seguida sem alteração de conteúdo. Re-verificação
+idêntica, por si só, não é facto novo. A data estimada de
+15/12/2026 para o relatório (§10.50) segue sem confirmação
+oficial: a agenda da CriptoNoticias BR lida por busca nesta
+ronda mantém o cartão como "Data estimada · sem
+confirmação no calendário oficial", agora a 2 dias da data.
+
+### 2. Open BRL — enquadramento e desenho, fonte nova (CriptoMedios, 09/12/2026)
+
+CriptoMedios, "Open BRL: la stablecoin de B3 y seis bancos"
+(publicado em 09/12/2026; lido integralmente em
+13/12/2026), síntese das entrevistas de Luiz Masagão (B3)
+a Valor Econômico, Folha de S.Paulo (via Folhapress/
+Diário do Comércio, 30/11/2026), Brazil Journal e Reuters
+(via InfoMoney), todas de 27–30/11/2026. O que entra de
+novo nos docs:
+
+- **A reserva tem enquadramento normativo explícito**: a
+  Resolução BCB 520, art. 2º, define stablecoin como ativo
+  virtual lastreado por reservas para manter o valor
+  atrelado a moeda fiduciária e só aceita como reserva
+  essa moeda e os títulos públicos do governo que a emite
+  — uma carteira de títulos federais de curto prazo com
+  taxa flutuante mais caixa (desenho já registado na
+  §10.47) cumpre o requisito. O art. 65 proíbe às
+  prestadoras oferecer stablecoins com reservas
+  controladas por algoritmos. Para o BankProof: a regra
+  já delimita o objeto da prova (moeda + títulos do
+  emissor soberano), mas continua sem exigir prova
+  pública contínua da composição — a exigência de provas
+  de reservas reportadas ao BCB segue como proposta do
+  voto de 22/09/2026 (§10.53), com dispositivos previstos
+  para 01/01/2027.
+- **Ambiguidade cambial e permissão sem prazo**: a
+  Resolução BCB 521 inclui no mercado de câmbio a compra,
+  venda ou troca de stablecoins pelas prestadoras, sem
+  distinguir dólar de real; pagar com Open BRL dentro da
+  bolsa exigiria ainda uma permissão do BCB que, segundo
+  Masagão à Folha, não tem prazo. E o regulador vai
+  devagar: até 03/12/2026 nenhuma licença SPSAV tinha sido
+  aprovada, e a B3 Digitas, do mesmo grupo, seguia em
+  exame (CriptoMedios, via a sua nota sobre licenças
+  SPSAV). Registado como reportado, não verificado na
+  fonte primária nesta ronda.
+- **Duas datas de imprensa, nenhuma oficial**: Valor,
+  Brazil Journal e Reuters falam do 1º trimestre de 2027
+  (já registado); a Folha situa o início da distribuição
+  na primeira metade de 2027, após testes de capacidade,
+  contratos e capital dos sócios. Emitir e resgatar terá
+  custo, ainda sem cifras, e não se sabe para onde irão
+  os juros dos títulos da reserva — duas perguntas
+  económicas centrais (quem paga o resgate, quem fica com
+  o rendimento do lastro) sem resposta pública.
+- **Distribuição fechada**: pelo divulgado (InvestNews via
+  CriptoMedios), a Open BRL não será vendida em bancos nem
+  exchanges; o anúncio não explica como chegaria a uma
+  carteira pessoal, apesar de Masagão falar em pagamentos
+  do dia a dia. Outras instituições poderão entrar desde o
+  arranque, mas os usos propostos passam por um comitê —
+  controlo que Masagão relacionou à prevenção de lavagem
+  de dinheiro. Até 08/12/2026 a B3 não tinha publicado
+  regras de acesso para empresas estrangeiras, e a rede
+  (privada ou pública com permissão) segue por anunciar.
+- **Precedente interno atrasado**: a B3RL, outra
+  stablecoin anunciada pela B3 em 2025, devia sair em
+  agosto ou setembro de 2026 (InvestNews) e segue sem
+  data — o histórico do próprio emissor recomenda tratar
+  o 1º trimestre de 2027 como estimativa.
+- **Motivação declarada**: as conversas entre os sócios
+  levavam cerca de três meses quando o acordo se tornou
+  público; a B3 quer abrir em 2027 uma plataforma de ações
+  tokenizadas e precisa de dinheiro na mesma cadeia para
+  liquidação em um só passo, inclusive de madrugada
+  (investidores asiáticos citados). Cada sócio mantém os
+  seus projetos internos; a B3 oferece-se como terreno
+  neutro porque um banco pode não querer receber a
+  stablecoin de outro.
+
+### 3. Não-novidades verificadas
+
+- **3º Encontro do GTT da CVM (16/12/2026)**: Let's Money
+  e Livecoins repetem a pauta já registada (§§10.38,
+  10.50, 10.53); a ANCORD confirma participação (já na
+  §10.50). Ler o encontro depois de 16/12.
+- **Drex na imprensa**: CryptoGuardz (documentos
+  conferidos em 11/12/2026, §10.53), Vault Capital,
+  Investidor10 e Silverbullet repetem o registado; nenhum
+  anúncio oficial novo do BCB sobre o Drex localizado.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 13/12/2026 02h45–02h47 -03 (11ª leitura idêntica) |
+| Reserva de stablecoin — regra | Só moeda fiduciária e títulos públicos do governo emissor; reserva algorítmica proibida | Res. BCB 520, arts. 2º e 65, via CriptoMedios (09/12/2026) |
+| Licenças SPSAV | Nenhuma aprovada até 03/12/2026; B3 Digitas em exame | CriptoMedios (09/12/2026) — reportado, não verificado primariamente |
+| Open BRL — datas de imprensa | 1º tri/2027 (Valor/Brazil Journal/Reuters) vs. 1ª metade de 2027 (Folha); nenhuma oficial | CriptoMedios (09/12/2026) |
+| Open BRL — custo e juros do lastro | Custo de emissão/resgate sem cifras; destino dos juros desconhecido | CriptoMedios (09/12/2026) |
+| B3RL | Anunciada em 2025, esperada ago–set/2026, segue sem data | InvestNews via CriptoMedios |
+
+Não verificado: a data de 15/12/2026 para o relatório da
+fase 2 (estimativa de terceiros, §10.50); o estado das
+licenças SPSAV na fonte primária; composição final da
+reserva, regra e custo de resgate, destino dos juros e
+rede da Open BRL; autorização do BCB/CVM.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 13/12/2026.
+- CriptoMedios (09/12/2026), "Open BRL: la stablecoin de
+  B3 y seis bancos" —
+  `https://criptomedios.com/open-brl-stablecoin-real-b3-bancos/`,
+  lida integralmente em 13/12/2026; fontes nela citadas:
+  comunicado da B3, Valor Econômico, Folha de S.Paulo via
+  Folhapress/Diário do Comércio (30/11/2026), Brazil
+  Journal, Reuters via InfoMoney, InvestNews, The Investor
+  (28/11/2026), Resoluções BCB 520 e 521 (nov/2025).
+- CriptoNoticias BR (2026), agenda — via busca, cartão de
+  15/12/2026 inalterado (§10.50).
+- Let's Money e Livecoins (dez/2026), 3º Encontro do GTT
+  — via busca, pauta já registada.
+- Log da ronda: `docs/research/2026-12-13-round-152.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(CriptoMedios, 09/12/2026, lida integralmente) detalha o
+enquadramento da Open BRL: reserva só em moeda e títulos
+do emissor (Res. BCB 520, art. 2º), proibição de reserva
+algorítmica (art. 65), ambiguidade cambial da Res. 521,
+permissão do BCB sem prazo e nenhuma licença SPSAV
+aprovada até 03/12/2026; segunda data de imprensa (1ª
+metade de 2027, Folha), custo de resgate e destino dos
+juros do lastro sem resposta, distribuição fechada e o
+precedente atrasado da B3RL. A página oficial imóvel (11ª
+leitura) não é, por si, facto novo. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes factos —
+sujeita ao upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem enviado
+agora).
+
+## 10.57 Décima sétima volta SGS (dez/2026): sem mês novo confirmado; a divergência sobre o envio do PL 6.155/2026 à sanção estreita, a EC 143/2026 entra nos docs e as estimativas fiscais e a redução da Cide-Digital divergem entre fontes
+
+Décima sétima volta da fila original (#1), atualizando a
+ronda 150 (§10.54); as rondas 150–159 fecharam a décima
+sexta volta. **FATO NOVO: SIM** — (c/e) fontes
+independentes novas nos docs estreitam a divergência da
+§10.54 sobre o envio à sanção e trazem a Emenda
+Constitucional 143/2026, promulgada em 11/12/2026, ainda
+sem entrada nos docs; (c) as estimativas do pacote fiscal
+e o teto de redução da Cide-Digital divergem entre fontes
+lidas integralmente nesta ronda. Sujeita ao upload hold do
+BankProof; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — sem re-coleta primária nesta ronda
+
+A tentativa de leitura direta da série SGS 27791 pela API
+oficial do BCB em 13/12/2026 (~06h45 -03) devolveu HTTP
+503; a coleta não foi repetida nesta ronda. Portanto esta
+ronda **não** afirma re-verificação idêntica dos agregados:
+os últimos valores primários nos docs continuam os da
+ronda 150 (out/2026: base 438.019.276; M1 650.687.929;
+M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265,
+R$ mil; K 1,47). O calendário de divulgação estatística
+do BCB, via busca, mantém as Estatísticas monetárias e de
+crédito de referência novembro de 2026 para 28/12/2026; a
+página primária lida diretamente devolveu apenas o
+invólucro do portal, sem a tabela. Fontes secundárias via
+busca (Trading Economics) continuam a mostrar out/2026
+para M0/M2/M3 nos mesmos valores arredondados; o M1
+secundário (653.296 milhões) segue divergente do SGS
+(650.688 milhões), divergência já registada (§10.20) e
+não resolvida aqui.
+
+### 2. Envio à sanção — divergência estreitada, não fechada na fonte primária
+
+A §10.54 registou divergência: "enviado à sanção"
+(Ruthes Explica, Daily Journal) contra a ficha da Câmara
+"aguardava envio à sanção" em 12/12 (Virtual Contábil).
+Fontes novas nos docs, lidas integralmente em 13/12/2026:
+
+- **ENNW (publicado 13/12/2026, 08h42 UTC)**: o registo
+  legislativo do Congresso Nacional identifica agora a
+  proposta como enviada à sanção presidencial, com fim do
+  prazo em 04/01/2027; fontes citadas: registo do
+  Congresso, Agência Brasil (11/12) e Câmara dos
+  Deputados.
+- **X-Apps (fontes consultadas em 11/12/2026)**: cita
+  entre as fontes primárias consultadas a situação e
+  tramitação do PL 6155/2026, o texto final enviado à
+  sanção e a **Mensagem 68/2026, de 11/12/2026** — um
+  identificador concreto do ato de envio que os docs não
+  tinham.
+- Via busca, Burbytech afirma que, segundo a ficha de
+  tramitação, os autógrafos seguiram para a sanção em
+  11/12/2026.
+
+Leitura: o peso desloca-se para envio em 11/12/2026, e a
+leitura da Virtual Contábil em 12/12 pode refletir ficha
+desatualizada; mas o registo primário (Mensagem 68/2026,
+ficha do Congresso) continua sem leitura direta, por isso
+o item fica estreitado, não fechado. Nenhuma sanção ou
+veto foi localizado até 13/12/2026.
+
+### 3. EC 143/2026 e estimativas — o pacote tem duas metades e três contas
+
+- **Emenda Constitucional 143/2026**, promulgada pelo
+  Congresso em 11/12/2026 (Agência Brasil, republicada
+  12/12/2026; UOL Economia, 11/12/2026, identifica a
+  origem como PEC 26/2026): mecanismos de contenção de
+  despesas quando a dívida sobe em relação ao PIB —
+  crescimento real das despesas primárias limitado a
+  1,8% ao ano com o gatilho acionado, corte de 30% no
+  custeio administrativo (saúde e manutenção do ensino
+  preservados), corte de 10% nas emendas parlamentares,
+  redução de 20% nos benefícios tributários, corte de
+  30% no Fundo Eleitoral (referência 2026, corrigido pela
+  inflação) e pessoal corrigido só pelo IPCA com o
+  gatilho acionado (Agência Brasil). O relator na Câmara,
+  Mauro Benevides Filho, estima impacto de até R$ 1
+  trilhão em dez anos (Agência Brasil — estimativa do
+  relator, não fato).
+- **Estimativas divergentes, registadas como divergência.**
+  Original do governo: alívio de R$ 100 bilhões em 2027
+  (R$ 78 bilhões de gastos + R$ 22 bilhões de tributos).
+  Versão aprovada segundo a Agência Brasil: R$ 70 bilhões
+  (R$ 60 bilhões + R$ 10 bilhões). UOL Economia detalha
+  outra conta: gastos de R$ 78,4 bilhões para R$ 59
+  bilhões (ministro do Planejamento, Bruno Moretti, fala
+  em torno de R$ 70 bilhões com outras mudanças da PEC) e
+  arrecadação de R$ 22 bilhões para R$ 18 bilhões, perda
+  que Moretti nega; cálculos preliminares, números finais
+  ainda não apresentados pela equipe econômica. NOTH POST
+  (atualizado 13/12/2026) repete cerca de R$ 18 bilhões em
+  2027 e atribui ao relator Claudio Cajado impacto de
+  R$ 645 bilhões em quatro anos. O ENNW (13/12/2026) cita
+  economia de aproximadamente R$ 78 bilhões anuais a
+  partir de 2027 para o pacote mais amplo — valor que
+  corresponde à metade original de gastos, não à versão
+  aprovada segundo Agência Brasil/UOL. Para o BankProof:
+  o R$ 18 bilhões da §10.54 deixa de ser fonte única, mas
+  passa a ser um número contestado (R$ 10 bilhões na
+  conta da Agência Brasil); nenhum dos três deve ser
+  citado como resultado.
+
+### 4. Cide-Digital e DTA — detalhes novos e uma divergência de alíquota
+
+- **Redução por mão de obra: 75% ou 50%?** X-Apps, UOL e
+  NOTH POST falam em redução de até 75% (alíquota mínima
+  de 1,25%); a Agência Brasil (12/12/2026) fala em redução
+  de até 50%, para 2,5%. Divergência registada e não
+  resolvida sem o texto primário.
+- **Base e retenção (X-Apps, fontes de 11/12/2026):** no
+  marketplace a taxa incide sobre a comissão da
+  plataforma, não sobre o valor da venda; empresa
+  brasileira que paga serviço tributado a fornecedor no
+  exterior fica responsável pela retenção, e o retido
+  conta como parte da taxa devida pela plataforma no mês;
+  o governo pode baixar a alíquota e voltar a subi-la até
+  5% por ato próprio, com cada alta valendo noventa dias
+  após a publicação; a Receita Federal publicará a lista
+  dos grupos enquadrados, sem data; o regulamento, sem
+  prazo no texto, definirá conversão do limite em euros,
+  desconto e retenção. A cobrança começa no primeiro dia
+  do quarto mês após a publicação: publicada em dezembro,
+  01/04/2027; em janeiro, 01/05/2027, com a dúvida de
+  anterioridade já registada na §10.54 e a pergunta nova
+  de X-Apps sobre se a EC 143/2026 abre exceção.
+- **Isenções e destinação (UOL Economia, 11/12/2026):**
+  serviços financeiros e plataformas que produzam conteúdo
+  jornalístico próprio ficam isentos; os recursos vão a
+  proteção de crianças na internet, combate a golpes
+  virtuais, proteção de dados, saúde mental e apoio ao
+  jornalismo (destinação declarada, não evidência de
+  gasto).
+- **DTA com horizonte:** as regras de compensação de
+  perdas com empréstimos não pagos têm efeitos previstos
+  entre 2027 e 2040 (UOL); NOTH POST formula como
+  conversão em créditos tributários compensáveis
+  gradualmente até 2040. É o horizonte que um atestado de
+  solvência precisa declarar ao valorar DTA: regra,
+  prazo de compensação e dependência de lucro futuro.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Agregados out/2026 (último primário) | Base 438.019.276; M1 650.687.929; M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265 (R$ mil); K 1,47 — sem re-coleta (API SGS HTTP 503 em 13/12/2026) | Ronda 150; tentativa 13/12/2026 |
+| Próxima divulgação (nov/2026) | 28/12/2026 | Calendário BCB via busca; página primária sem tabela na leitura direta |
+| Envio à sanção do PL 6.155/2026 | Registo do Congresso identifica envio; Mensagem 68/2026 de 11/12/2026 citada; prazo até 04/01/2027; sem sanção/veto localizado | ENNW 13/12/2026; X-Apps (fontes 11/12/2026) |
+| EC 143/2026 | Promulgada 11/12/2026; gatilho dívida/PIB; despesa real ≤1,8% a.a. com gatilho | Agência Brasil 12/12/2026; UOL 11/12/2026 |
+| Estimativas 2027 | Original R$ 100 bi (78+22); aprovada R$ 70 bi (60+10, Agência Brasil) vs. gastos R$ 59–70 bi e arrecadação R$ 18 bi contestada (UOL) | Agência Brasil; UOL; NOTH POST; ENNW |
+| Redução da Cide-Digital | Até 75% (1,25%) vs. até 50% (2,5%) — divergência aberta | X-Apps/UOL/NOTH POST vs. Agência Brasil |
+| Compensação de perdas (DTA) | Efeitos 2027–2040, gradual | UOL 11/12/2026; NOTH POST act. 13/12/2026 |
+
+Não verificado: texto primário do PL 6.155/2026 e da
+Mensagem 68/2026; sanção ou veto; teto real de redução da
+Cide-Digital; números fiscais finais da equipe econômica;
+agregados de novembro de 2026 (esperados 28/12/2026).
+
+### Referências desta secção
+
+- ENNW (13/12/2026), "Brazil's Congress sends
+  digital-platform levy and bank tax package for
+  presidential sanction" —
+  `https://ennw.org/brazil-congress-digital-platform-levy-presidential-sanction-december-2026/`
+  — lido integralmente em 13/12/2026.
+- X-Apps (dez/2026, fontes consultadas em 11/12/2026),
+  "Taxa das big techs vai à sanção" —
+  `https://x-apps.com.br/taxa-das-big-techs-vai-a-sancao/`
+  — lido integralmente em 13/12/2026.
+- Agência Brasil (12/12/2026), "Entenda o que muda com o
+  pacote de ajuste fiscal", republicado por Cidadão
+  Consumidor —
+  `https://cidadaoconsumidor.com.br/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal/`
+  — lido integralmente em 13/12/2026.
+- UOL Economia (11/12/2026), "Big techs, bancos e
+  investimentos: entenda o que muda com o ajuste fiscal" —
+  `https://economia.uol.com.br/noticias/redacao/2026/12/11/entenda-pacote-fiscal-2.htm`
+  — lido integralmente em 13/12/2026.
+- NOTH POST (11/12/2026, atualizado 13/12/2026), "Câmara
+  aprova projeto que taxa big techs, bancos e títulos
+  isentos; texto vai à sanção" —
+  `https://www.nothpost.com.br/2026/12/camara-aprova-projeto-que-taxa-big.html`
+  — lido integralmente em 13/12/2026.
+- Banco Central do Brasil (2026), calendário de
+  divulgação estatística e Portal de Dados Abertos
+  (série 27791) — via busca e leitura direta em
+  13/12/2026; API SGS devolveu HTTP 503 nesta ronda.
+- Log da ronda: `docs/research/2026-12-13-round-160.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c/e) Fontes novas nos docs estreitam a
+divergência sobre o envio do PL 6.155/2026 à sanção
+(registo do Congresso segundo ENNW, 13/12/2026; Mensagem
+68/2026 de 11/12/2026 citada por X-Apps) e trazem a EC
+143/2026 promulgada em 11/12/2026; (c) estimativas do
+pacote divergem (R$ 70 bilhões com R$ 10 bilhões de
+tributos na Agência Brasil contra R$ 18 bilhões
+contestados na UOL) e o teto de redução da Cide-Digital
+diverge (75% contra 50%); horizonte de compensação de
+DTA 2027–2040 entra nos docs. A falha da API do SGS
+(HTTP 503) e a ausência de mês novo não são, por si,
+fato novo. Esta ronda PODE ser proposta para um lote de
+upload nomeando estes fatos — sujeita ao upload hold
+vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.58 Décima sétima volta MED/SPI (dez/2026): o dia 12/12 do SPI entra (265,94 milhões de Pix num sábado, R$ 41,79 bi) e 11/12 é revisto em alta (+48.729 Pix); MED imóvel pela sexta coleta; novo incidente de canal D24 na madrugada de 13/12 sem evento do SPI
+
+Coleta direta da API Olinda do BCB em 13/12/2026 ~07h14 -03
+(host público `olinda.bcb.gov.br`), comparada byte a byte e
+campo a campo com a ronda 151 (~02h15 -03 do mesmo dia):
+
+- **MED (`EstatisticasFraudesPix`)**: payload idêntico ao da
+  ronda 151 (SHA-256
+  `2c3953ad3627c785b14128d3829fbf69727f7563e1d61b62dc56599689461386`;
+  58 meses, jan/2022–out/2026) — sexta coleta idêntica, sem
+  sexta onda de revisão; nov/2026 segue por publicar
+  (divulgação esperada em 28/12/2026). Isto, por si, não é
+  fato novo.
+- **Disponibilidade e interrupções do SPI**: payloads
+  idênticos (69 meses, out/2026 99,99176%; única interrupção
+  registrada 22/08/2026, 10m55s) — nenhum evento novo do
+  trilho.
+- **Série diária do SPI (`PixLiquidadosAtual`)**: mudou —
+  2.230 → 2.231 dias. O dia **12/12/2026** (sábado) foi
+  publicado: **265.944.638 Pix** (canal primário
+  265.226.986; secundário 717.652), **R$ 41,79 bilhões**,
+  média de R$ 157,14 — padrão de sábado (05/12/2026:
+  300.465.484 Pix, R$ 58,78 bi; 28/11/2026: 255.612.371;
+  13/12/2025: 227.287.489, ou seja +17,0% ano a ano no
+  sábado comparável). Dez/2026 parcial (1–12 dez):
+  3.388.191.883 Pix, média diária de 282,3 milhões; o
+  recorde segue 04/12/2026 (330.506.576 Pix, R$ 188,2 bi).
+- **Revisão de 11/12/2026**: o dia publicado na ronda 141
+  subiu de 300.893.205 para **300.941.934 Pix**
+  (+48.729, todos no canal primário; total R$ 150,17 bi →
+  R$ 150,18 bi; média R$ 499,07 → R$ 499,03) — fecha o item
+  aberto da ronda 151 ("confirmar se 11/12 sobe quando 12/12
+  entrar": subiu, na mesma coleta em que 12/12 entrou,
+  repetindo o padrão de 10/12 na ronda 141, +47.217). A
+  série diária, portanto, também revisa o dia anterior ao
+  publicar o seguinte — uma prova diária de estoque não pode
+  tratar o último dia como final.
+- **Canal, não trilho**: incidente D24 novo após a ronda
+  151 — Santander, home banking, Pix afetado, identificado
+  13/12/2026 05h06 e resolvido 05h57 (horários como
+  reportados pelo statusstack.com, via busca). Sem evento
+  correspondente no endpoint oficial de interrupções do SPI:
+  falha de canal da instituição, não do trilho. As buscas
+  também mostraram incidentes D24 de 12/12 não registrados
+  nas rondas anteriores (Banco Inter 17h08–17h28; Bradesco
+  05h30–05h50, horários como reportados) e repetiram
+  material conhecido do MED (creditometro, aktium, ecarts,
+  guardardinheiro/seucreditodigital sobre a projeção
+  Silverguard de ~39 milhões de contestações em 2026). O hit
+  futuro-datado "segunda (14)" do staging.ecloudms.com foi
+  descartado de novo. Nenhuma publicação nova do BCB sobre
+  MED/SPI localizada.
+
+Fontes: Banco Central do Brasil (2026), API Olinda —
+`Pix_DadosAbertos/EstatisticasFraudesPix`,
+`SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+`SPI/PixInterrupcaoSPI`, coletadas diretamente em
+13/12/2026; statusstack.com (incidentes D24 Santander,
+Banco Inter, Bradesco), via busca web em 13/12/2026. Log:
+`docs/research/2026-12-13-round-161.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valor novo/alterado face à última
+coleta: dia 12/12/2026 do SPI publicado (265.944.638 Pix,
+R$ 41,79 bi) e 11/12/2026 revisto em alta (+48.729 Pix);
+(e) item aberto da ronda 151 fechado (11/12 subiu quando
+12/12 entrou); (a/c) incidente de canal D24 Santander na
+madrugada de 13/12/2026 sem evento do SPI. MED imóvel pela
+sexta coleta e disponibilidade/interrupções idênticas não
+são, por si, fato novo. Esta ronda PODE ser proposta para
+um lote de upload nomeando estes fatos — sujeita ao upload
+hold vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.59 Décima sétima volta Drex (dez/2026): página oficial imóvel na décima segunda leitura; fonte nova nos docs (Vault Capital, coleta de 04/12/2026) quantifica a fila SPSAV — 120 pedidos, 119 em exame, 1 indeferido, 0 autorizados — e separa os 25 do art. 22
+
+Décima sétima volta da fila original (#3), atualizando a
+ronda 152 (§10.56). **FATO NOVO: SIM** — (c) fonte
+independente nova nos docs, lida em 13/12/2026, confirma
+com números datados o "nenhuma licença SPSAV aprovada até
+03/12/2026" da §10.56 e traz a composição da fila, a
+divergência interna do único indeferimento e a distinção
+entre pedidos SPSAV e instituições do art. 22, que as
+§§10.44–10.56 não tinham. Sujeita ao upload hold do
+BankProof (lote local entrelaça material excluído); nada
+foi enviado ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima segunda leitura idêntica (13/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+13/12/2026, 07h45–07h46 -03, incluindo as seções
+recolhidas expandidas: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" como título, sem link; nenhuma ocorrência de
+2025, 2026, 2027, "Fase 3", "lançamento", "gravame" ou
+"Etapa 2"; "Notas à imprensa" com 2 itens com título
+visível (e links vazios/duplicados sem título, como nas
+leituras anteriores); "Notícias" com 4 itens. Décima
+segunda leitura seguida sem alteração de conteúdo.
+Re-verificação idêntica, por si só, não é facto novo. A
+data estimada de 15/12/2026 para o relatório (§10.50)
+segue sem confirmação oficial: a agenda da CriptoNoticias
+BR lida por busca nesta ronda mantém o cartão como "Data
+estimada · sem confirmação no calendário oficial", agora
+a 2 dias da data, e o 3º Encontro do GTT da CVM
+(16/12/2026) como extraído da cobertura.
+
+### 2. A fila SPSAV quantificada — fonte nova (Vault Capital, coleta de 04/12/2026)
+
+Vault Capital, "Corretoras cripto no Banco Central:
+pedidos e autorizações" (página semanal; coleta de
+04/12/2026 sobre a lista oficial do BCB; lida em
+13/12/2026). O que entra de novo nos docs:
+
+- **Os números datados**: em 04/12/2026 a lista do BCB
+  tinha **120 pedidos de SPSAV — 119 em exame, 1 indeferido
+  (Higherway Tech Soluções Ltda., intermediária) e 0
+  autorizados**; por modalidade, 73 de intermediária, 46
+  de corretora e 1 de custodiante (SRM Trust). A lista de
+  pedidos traz "Última atualização: 06/11/2026" e não mudou
+  desde então (mesmos 120 nomes e modalidades nas leituras
+  de 06/11, 11/11 e 04/12). A B3 Digitas consta como
+  corretora, "em exame" — confirma, com modalidade e data,
+  o registo da §10.56. Para o BankProof: o emissor da
+  Open BRL opera, por ora, sem nenhuma SPSAV autorizada no
+  sistema — a prova de reservas, quando existir, nasce num
+  regime em que a autorização ainda é transição (art. 88
+  da Res. BCB 520: quem protocolou até 30/10/2026 pode
+  continuar operando até a decisão, sem mudar de
+  modalidade).
+- **Duas listas, dois regimes**: outras **25 instituições
+  já autorizadas** pelo BCB comunicaram atuação com ativos
+  virtuais pelo art. 22 da Res. BCB 520 (17 só
+  intermediação, 8 custódia e intermediação); não são
+  SPSAVs e seguem com a autorização que já tinham. A única
+  mudança entre 11/11 e 04/12 foi a entrada da OZ Sociedade
+  CC S.A. nessa segunda lista (24 → 25), sem data de
+  inclusão publicada pelo BCB. A soma que circulou em
+  06/11/2026 (143) juntava os 119 pedidos em exame com as
+  24 do art. 22 — não eram 143 pedidos de licença.
+- **Andamento interno e uma divergência**: nos dados
+  abertos do BCB (data-base 30/11/2026, consultados em
+  04/12/2026), 72 processos estavam "Em Agenda" e 48 "Em
+  Exame" — termos que o BCB não define na página e que a
+  fonte, corretamente, não interpreta como aprovação nem
+  atraso. E o único indeferido diverge entre fontes do
+  próprio BCB: a Higherway aparece "Indeferido" na lista
+  oficial de pedidos, mas "Em Exame" na consulta do
+  processo e nos dados abertos, sem explicação publicada.
+  Registado como divergência não resolvida; não se afirma
+  recurso nem encerramento. Para uma prova pública, é o
+  exemplo em miniatura do problema: duas superfícies
+  oficiais do mesmo regulador a dizer estados diferentes
+  do mesmo processo, sem carimbo que decida qual vale.
+
+### 3. Não-novidades verificadas
+
+- **Open BRL**: buscas de 13/12/2026 repetem o anúncio de
+  27/11/2026 e as datas de imprensa já registadas
+  (1º tri/2027; 1ª metade de 2027 na Folha, §10.56);
+  OneSafe, ChainAIWire, Bit2Me, Be The Investor
+  (10/12/2026) e Planet Earth News (actualizado
+  12/12/2026) não acrescentam reserva, resgate, rede ou
+  autorização. Nenhum anúncio novo da B3 ou do BCB sobre a
+  Open BRL localizado.
+- **3º Encontro do GTT da CVM (16/12/2026)**: Livecoins,
+  Let's Money, Brasil Inovador (ANCORD) e The Token Times
+  repetem a pauta já registada (§§10.38, 10.50, 10.53,
+  10.56). Ler o encontro depois de 16/12.
+- **Drex na imprensa**: CryptoGuardz (documentos
+  conferidos em 11/12/2026, §10.53), Vault Capital,
+  Investidor10, JornalBits e Silverbullet repetem o
+  registado; uma página educativa de 11/12/2026
+  (educacaoemfinancas.com) descreve a fase 2 como em
+  expansão em 2026, em contradição com a página oficial —
+  registada como fonte desactualizada, sem valor de facto.
+  Nenhum anúncio oficial novo do BCB sobre o Drex
+  localizado.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 13/12/2026 07h45–07h46 -03 (12ª leitura idêntica) |
+| Pedidos de SPSAV | 120 (73 intermediária, 46 corretora, 1 custodiante); 119 em exame, 1 indeferido, 0 autorizados; lista com "Última atualização: 06/11/2026" | Vault Capital, coleta de 04/12/2026 sobre a lista do BCB, lida em 13/12/2026 |
+| Instituições do art. 22 | 25 (17 só intermediação, 8 custódia e intermediação); entrada da OZ Sociedade CC S.A. entre 11/11 e 04/12 | Vault Capital (04/12/2026) |
+| Andamento interno (dados abertos) | 72 "Em Agenda", 48 "Em Exame" (data-base 30/11/2026); termos não definidos pelo BCB | Vault Capital (04/12/2026) |
+| Divergência Higherway | "Indeferido" na lista oficial vs. "Em Exame" no processo/dados abertos, sem explicação do BCB | Vault Capital (04/12/2026) |
+
+Não verificado: a data de 15/12/2026 para o relatório da
+fase 2 (estimativa de terceiros, §10.50); o estado das
+licenças SPSAV na fonte primária (a coleta é de
+04/12/2026, via fonte secundária); composição final da
+reserva, regra e custo de resgate, destino dos juros e
+rede da Open BRL; autorização do BCB/CVM.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 13/12/2026.
+- Vault Capital (2026), "Corretoras cripto no Banco
+  Central: pedidos e autorizações" —
+  `https://vaultcapital.com.br/blog/corretoras-cripto-no-banco-central-pedidos-e-autorizacoes`,
+  coleta de 04/12/2026, lida em 13/12/2026; fontes nela
+  citadas: lista oficial de pedidos de SPSAV e dados
+  abertos do BCB, Resoluções BCB 519 e 520.
+- CriptoNoticias BR (2026), agenda — via busca, cartões de
+  15/12 e 16/12/2026 inalterados (§10.50).
+- Livecoins, Let's Money, Brasil Inovador, The Token
+  Times (dez/2026), 3º Encontro do GTT — via busca, pauta
+  já registada.
+- OneSafe, ChainAIWire, Bit2Me, Be The Investor
+  (10/12/2026), Planet Earth News (12/12/2026), Open BRL —
+  via busca, material conhecido repetido.
+- CryptoGuardz, Investidor10, JornalBits, Silverbullet,
+  educacaoemfinancas.com (11/12/2026), Drex — via busca,
+  material conhecido repetido (a última desactualizada).
+- Log da ronda: `docs/research/2026-12-13-round-162.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(Vault Capital, coleta de 04/12/2026, lida em 13/12/2026)
+confirma com números datados que nenhuma SPSAV estava
+autorizada e traz o que faltava: 120 pedidos (119 em
+exame, 1 indeferido, 0 autorizados), lista imóvel desde
+06/11/2026, 25 instituições do art. 22 separadas dos
+pedidos, andamento interno 72/48 sem definição oficial e a
+divergência Higherway entre superfícies do próprio BCB.
+A página oficial imóvel (12ª leitura) não é, por si, facto
+novo. Esta ronda PODE ser proposta para um lote de upload
+nomeando estes factos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.60 Décima oitava volta SGS (dez/2026): agregados idênticos em out/2026 com a API de volta; fontes novas resolvem a essencialidade (rejeitada), quantificam a Cide-Digital (R$ 7 bi em 2027) e trazem o Imposto Seletivo incorporado ao PL 6.155/2026
+
+Décima oitava volta da fila original (#1), atualizando a
+ronda 160 (§10.57); as rondas 160–169 fecharam a décima
+sétima volta. **FATO NOVO: SIM** — (c) fontes
+independentes novas nos docs, lidas integralmente em
+13/12/2026, confirmam/contestam afirmações anteriores:
+a essencialidade como critério de redução da Cide-Digital
+foi rejeitada (só mão de obra), o que estreita a
+divergência de 75% contra 50% da §10.57; a arrecadação
+esperada da Cide-Digital entra quantificada; e o Imposto
+Seletivo incorporado ao PL (MP 1.399/2026) entra nos docs
+com calendário e conta orçamentária. Sujeita ao upload
+hold do BankProof; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — API de volta, valores idênticos (não é facto novo)
+
+A API oficial do SGS, que devolveu HTTP 503 na ronda 160
+(~06h45 -03), respondeu em 13/12/2026 (~11h44 -03) às
+séries 1788 (base restrita), 27791 (M1), 27810 (M2),
+27813 (M3), 27815 (M4) e 7534 (K). Última observação
+continua out/2026, com valores idênticos aos da ronda
+150: base 438.019.276; M1 650.687.929; M2 7.910.949.081;
+M3 14.266.116.876; M4 16.173.898.265 (R$ mil); K 1,47.
+Re-coleta idêntica não é facto novo pelo gate; regista-se
+apenas que o item aberto da ronda 160 (disponibilidade da
+API) se fechou nesta leitura e que novembro de 2026 segue
+esperado para 28/12/2026 (calendário BCB via busca na
+ronda 160; nenhuma fonte desta ronda anuncia mês novo).
+
+### 2. Cide-Digital: essencialidade rejeitada; redução só por mão de obra
+
+- **Método Crítico (12/12/2026, 10 fontes citadas)** e
+  **RadarDigital (publicado 12/12/2026, atualizado
+  13/12/2026 05h07 UTC)**, lidos integralmente: a emenda
+  nº 1 do Senado (senador Efraim Filho), que permitia a
+  redução de até 75% também pela essencialidade do
+  serviço, foi rejeitada pela Câmara, junto com as
+  emendas 3 e 5; as outras seis foram aprovadas. O texto
+  enviado à sanção prevê a redução (5% → 1,25%) só para
+  quem emprega muita mão de obra com carteira assinada
+  no Brasil, conforme regulamentação.
+- **Divergência nova dentro da mesma fonte:** Gestão em
+  Foco (13/12/2026) afirma num trecho que Cajado rejeitou
+  a ampliação por essencialidade, mas noutro trecho diz
+  que empresas de serviços essenciais poderão ter a
+  alíquota reduzida em até 75% — inconsistência interna
+  registada como tal; o peso de Método Crítico e
+  RadarDigital é pela rejeição.
+- Efeito sobre a §10.57: três fontes novas alinham nos
+  75%/1,25% por mão de obra; a leitura de 50%/2,5% da
+  Agência Brasil (12/12/2026) fica isolada, mas a
+  divergência só se fecha com o texto primário, ainda
+  não lido. Nenhuma sanção ou veto foi localizado até
+  13/12/2026 (~11h44 -03); prazo até 04/01/2027 (§10.54).
+
+### 3. As contas da Cide-Digital e do pacote — números que faltavam
+
+- **Cide-Digital isolada (Método Crítico, citando o
+  quadro da Fazenda e a Agência Câmara):** R$ 7 bilhões
+  em 2027 e R$ 29,6 bilhões até 2030 (Fazenda); cerca de
+  R$ 29 bilhões em quatro anos (Agência Câmara). O
+  rendimento depende da lista da Receita Federal e das
+  reduções concedidas — estimativas, não resultados.
+- **Pacote total (Gestão em Foco, 13/12/2026):** receita
+  +R$ 18 bilhões em 2027 (estimativa inicial R$ 22
+  bilhões); pacote completo (PL + PEC de despesas) cerca
+  de R$ 88 bilhões de melhoria em 2027, contra R$ 100,4
+  bilhões no desenho original. É uma quarta conta ao lado
+  das três da §10.57 (R$ 100 bi original; R$ 70 bi
+  Agência Brasil; gastos R$ 59–70 bi + arrecadação R$ 18
+  bi contestada na UOL) — registada como divergência,
+  não como resultado.
+- **Retirada rural quantificada (Método Crítico; Gestão
+  em Foco):** a exclusão da renda rural do imposto
+  mínimo de pessoas físicas acima de R$ 600 mil/ano
+  retirou cerca de R$ 6 bilhões da arrecadação esperada
+  em 2027.
+- **OSET (12/12/2026)**, citando Agência Senado e
+  Agência Brasil (11/12/2026): títulos emitidos e
+  integralizados até 31/12/2026 preservam a isenção
+  inclusive se negociados depois (já registado na
+  §10.51); o alcance exato (CRI/CRA) segue por confirmar
+  na publicação da lei.
+
+### 4. Imposto Seletivo incorporado — entra nos docs
+
+Gestão em Foco (13/12/2026), lido integralmente: o PL
+6.155/2026 incorporou quase integralmente a MP
+1.399/2026, que regulamenta o Imposto Seletivo da
+reforma tributária. Alíquotas mantidas para veículos,
+aeronaves, embarcações, bebidas alcoólicas e açucaradas
+e cigarros; 0,5% sobre loterias e apostas; alíquota zero
+para minérios extraídos em 2027; tratamento diferenciado
+para pequenos produtores de bebidas alcoólicas. Cobrança
+a partir de 02/02/2027; o governo deve enviar ao
+Congresso, até 31/05/2027, projeto com as alíquotas a
+valer a partir de 2028. O Orçamento de 2027 prevê R$
+41,99 bilhões com o Imposto Seletivo; começar em
+fevereiro, e não em janeiro, pode reduzir cerca de R$
+3,8 bilhões (parecer na Câmara, segundo a fonte). Para o
+BankProof: é mais um tributo com calendário próprio
+dentro do mesmo texto que muda CSLL bancária e DTA —
+um atestado de solvência precisa declarar a versão da
+lei e a data de vigência de cada regra que valora.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Agregados out/2026 (re-coleta) | Base 438.019.276; M1 650.687.929; M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265 (R$ mil); K 1,47 — idênticos à ronda 150; API respondeu após HTTP 503 na ronda 160 | BCB SGS API direta, 13/12/2026 ~11h44 -03 |
+| Essencialidade na Cide-Digital | Emenda 1 do Senado rejeitada pela Câmara (com 3 e 5); redução até 75% (1,25%) só por mão de obra | Método Crítico 12/12/2026; RadarDigital act. 13/12/2026 |
+| Cide-Digital esperada | R$ 7 bi em 2027; R$ 29,6 bi até 2030 (Fazenda) / ~R$ 29 bi em 4 anos (Agência Câmara) | Método Crítico 12/12/2026 |
+| Pacote 2027 (quarta conta) | Receita +R$ 18 bi; total ~R$ 88 bi vs. R$ 100,4 bi original | Gestão em Foco 13/12/2026 |
+| Imposto Seletivo no PL | MP 1.399/2026 incorporada; cobrança 02/02/2027; Orçamento 2027 R$ 41,99 bi, −~R$ 3,8 bi pelo início em fevereiro; alíquotas 2028 via projeto até 31/05/2027 | Gestão em Foco 13/12/2026 |
+| Sanção/veto do PL 6.155/2026 | Nenhum localizado até 13/12/2026 ~11h44 -03; prazo 04/01/2027 | Buscas desta ronda; §10.54 |
+
+Não verificado: texto primário do PL 6.155/2026 e da
+Mensagem 68/2026; sanção ou veto; teto real de redução
+da Cide-Digital (75% contra 50% isolado); números fiscais
+finais; agregados de novembro de 2026 (esperados
+28/12/2026).
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), SGS API — séries 1788,
+  27791, 27810, 27813, 27815, 7534, leitura direta em
+  13/12/2026 (~11h44 -03).
+- Método Crítico (12/12/2026), "El Congreso de Brasil
+  aprobó un tributo del 5% sobre los ingresos de las
+  grandes tecnológicas y lo envió a Lula para su
+  sanción" —
+  `https://metodocritico.com.ar/2026/12/12/congreso-brasil-aprobo-tributo-5-sobre-ingresos-grandes-tecnologicas/`
+  — lido integralmente em 13/12/2026.
+- RadarDigital (12/12/2026, atualizado 13/12/2026),
+  "Congresso aprova Cide-Digital de 5% sobre plataformas
+  digitais" —
+  `https://www.radardigital.ai/artigos/congresso-aprova-cide-digital/`
+  — lido integralmente em 13/12/2026.
+- Gestão em Foco (13/12/2026), "Ajuste fiscal: Câmara
+  aprova projeto que taxa big techs e aumenta tributo de
+  bancos; texto vai à sanção" —
+  `https://gestaoemfoco.com/2026/12/13/ajuste-fiscal-camara-aprova-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-texto-vai-a-sancao/`
+  — lido integralmente em 13/12/2026.
+- OSET (12/12/2026), "Tributação de big techs e bancos:
+  PL 6.155 vai à sanção" —
+  `https://oset.com.br/pl-6155-cide-digital-csll-bancos-irrf-titulos/`
+  — lido integralmente em 13/12/2026.
+- Via busca apenas: ENNW (13/12/2026, já na §10.57),
+  Fato no Ar (13/12/2026), Vetted Media Brazil watch
+  (13/12/2026), Zigg, CG em Foco, Agronews, Ranking dos
+  Políticos, PT.org.br — repetem o estado acima, sem
+  sanção; GoldWebNexus/Itaú/UOL sobre IPCA, Selic e
+  poupança de novembro — contexto já registado.
+- Log da ronda: `docs/research/2026-12-13-round-170.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos
+docs (Método Crítico 12/12/2026; RadarDigital atualizado
+13/12/2026; Gestão em Foco 13/12/2026; OSET 12/12/2026)
+confirmam que a essencialidade foi rejeitada e a redução
+da Cide-Digital é só por mão de obra (até 75%, 1,25%),
+quantificam a Cide-Digital esperada (R$ 7 bilhões em
+2027; R$ 29,6 bilhões até 2030), trazem uma quarta conta
+do pacote (~R$ 88 bilhões em 2027) e o Imposto Seletivo
+incorporado ao PL (MP 1.399/2026; cobrança 02/02/2027;
+R$ 41,99 bilhões no Orçamento de 2027). A re-coleta
+idêntica dos agregados e a ausência de sanção não são,
+por si, facto novo. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes fatos — sujeita ao upload
+hold vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.61 Décima oitava volta MED/SPI (dez/2026): quatro payloads idênticos aos da ronda 161; fonte participante nova (DataRunk, 09/12/2026) detalha a agenda de segurança 2027 da 29ª plenária do Fórum Pix; incidentes de canal D24 Itaú em 13/12 sem evento do SPI e correcção de fuso dos horários D24
+
+Décima oitava volta da fila original (#2), atualizando a
+ronda 161 (§10.58). Coleta direta da API Olinda do BCB em
+13/12/2026 ~12h14 -03 (host público `olinda.bcb.gov.br`),
+comparada byte a byte com a ronda 161 (~07h14 -03):
+
+- **Os quatro payloads estão idênticos**: MED
+  (`EstatisticasFraudesPix`, 58 meses, jan/2022–out/2026,
+  SHA-256 `2c3953ad…61386` — sétima coleta idêntica, sem
+  nova onda de revisão; nov/2026 segue por publicar,
+  divulgação esperada em 28/12/2026); série diária do SPI
+  (`PixLiquidadosAtual`, 2.231 dias, último dia 12/12/2026,
+  SHA-256 `cea2b6f5…94a3` — o dia 13/12, domingo, ainda não
+  foi publicado ao meio-dia, e 12/12 não foi revisto nesta
+  coleta); disponibilidade (69 meses, out/2026 99,99176%) e
+  interrupções (única: 22/08/2026, 10m55s) idênticas. Isto,
+  por si, não é fato novo.
+
+### 1. A agenda de segurança 2027 vista por um participante (DataRunk, 09/12/2026)
+
+DataRunk, "Fórum Pix: o que muda na segurança do Pix em
+2027" (publicado em 09/12/2026; lido integralmente em
+13/12/2026) — relato de participante da 29ª Reunião
+Plenária do Fórum Pix (26/11/2026), fonte nova nos docs.
+A §10.12 já registava a agenda em traços largos; o que
+entra de novo:
+
+- **Calendário e natureza**: plenárias de 2027 marcadas
+  para 25/03 e 25/11/2027; o Fórum é consultivo — nada do
+  que lá se apresenta vale como regra até o BCB publicar
+  resolução, instrução normativa ou nova versão de manual.
+  As apresentações das plenárias são públicas no site do
+  BCB (a da 29ª plenária não foi lida diretamente nesta
+  ronda).
+- **Balanço de 2026 com peças que faltavam**: o MED 2.0 em
+  produção ganhou, além dos fluxos de recuperação, um
+  **grafo de rastreamento dos recursos** e um **algoritmo
+  para priorizar casos**; a **Resolução BCB nº 603/2026**
+  disciplinou a oferta de crédito durante a iniciação do
+  Pix (regras e reporte ao SCR a partir de 01/07/2027); a
+  **Resolução BCB nº 597/2026** proibiu Pix destinado a
+  apostas de quota fixa; começou o **estudo de viabilidade
+  de interligação do Pix ao TIPS** (sistema de pagamentos
+  instantâneos do Banco Central Europeu), com continuação
+  em 2027.
+- **Produtos 2027 com datas**: cobrança híbrida
+  (boleto + QR Pix no mesmo documento) em 01/02/2027;
+  autoatendimento do MED (contestação pelo próprio usuário
+  no app, com triagem estruturada) em 01/03/2027; Pix
+  Automático a partir da conta-salário em 01/07/2027;
+  regulamentação dos **intermediários** em 2027, sem data —
+  o BCB descreve o problema como falta de clareza sobre o
+  recebedor final, uso de **contas bolsão** e dificuldade
+  de aplicar o MED quando o dinheiro passa por entidades
+  não reguladas; mascaramento de mensagens inapropriadas
+  com requisitos no 2º semestre de 2027; devolução por erro
+  do pagador sem data.
+- **Segurança 2027 em quatro frentes**: (i) **indicador de
+  probabilidade de fraude** por transação, calculado pelo
+  BCB com modelo de machine learning já testado com uma
+  amostra, previsão para o **2º semestre de 2027**, partilhado
+  com o participante — a decisão de autorizar ou rejeitar
+  continua da instituição; (ii) **critérios mínimos**
+  objetivos para "fundada suspeita" e "suspeita" de fraude
+  (rejeitar transações, bloqueio cautelar), com subgrupo de
+  trabalho iniciado em 01/12/2026 e proposta final até
+  31/01/2027, incluindo comunicação ativa ao cliente
+  marcado e regras de marcar/desmarcar; (iii) **gestão de
+  chaves no DICT** — novos fluxos para o BCB atuar
+  diretamente no diretório (alterar o estado de chaves
+  inconsistentes ou irregulares) e **monitoramento de
+  ataques de leitura ao DICT**: consultas em excesso,
+  consultas a chaves inexistentes e consultas que não
+  terminam em ordem de pagamento, padrões típicos de
+  varredura de dados; (iv) **fiscalização dos controles** —
+  questionário de autoavaliação de segurança revisto para
+  cobrir gestão de risco de fraudes, análise de respostas de
+  uma amostra com ferramenta interna que aponta controles
+  falhos e medidas preventivas para quem estiver em
+  desconformidade. Para 2028 ou depois: alerta de golpe ao
+  pagador, regras de segurança do Pix Automático,
+  refinamento da tipologia de fraude no DICT e selo visual
+  para chaves verificadas.
+- **Leitura para o BankProof**: o desenho de 2027 desloca o
+  peso para **explicar cada decisão antifraude com
+  evidência** — indicador central partilhado, critérios
+  objetivos de marcação, trilha por caso e o recebedor final
+  atrás das contas bolsão. É a mesma exigência, no trilho de
+  pagamentos, que uma prova de solvência impõe ao balanço:
+  número sem trilha de evidência versionável não defende
+  ninguém perante o regulador. E a consulta ao diretório
+  como superfície de ataque (varredura de chaves) é o
+  análogo, na camada de identidade, da leitura massiva de
+  saldos que um registo público de passivos teria de
+  limitar por desenho.
+
+### 2. Canal, não trilho — e uma correcção de fuso
+
+Incidentes D24 novos após a ronda 161, lidos diretamente
+em statusstack.com em 13/12/2026: **Itaú**, home banking,
+Pix afetado — identificado às 10h31 e resolvido às 10h51;
+e de novo identificado às 11h51, com recaída às 12h12
+("presenting once again issues") e resolução às 12h43
+(horários como reportados). Também consta um incidente
+**Caixa** na madrugada de 13/12 (identificado 03h20,
+resolvido 03h41) e outro às 02h47–03h17, não registados
+nas rondas anteriores. Sem evento correspondente no
+endpoint oficial de interrupções do SPI: falha de canal
+das instituições, não do trilho.
+
+**Correcção de leitura (fuso)**: as páginas do
+statusstack.com não declaram o fuso dos horários, e as
+rondas anteriores registaram-nos como se fossem hora
+local. Nesta ronda, a página do segundo incidente Itaú foi
+lida às 15h15 UTC (12h15 -03) já mostrando resolução às
+12h43 — impossível em America/Sao_Paulo; a leitura
+consistente é que os horários da página estão em **UTC**
+(12h43 UTC = 09h43 -03). Os horários D24 registados nas
+rondas 141–161 devem, portanto, ser lidos como UTC até
+confirmação em contrário — por exemplo, o incidente
+Santander da ronda 161 (05h06–05h57) corresponde a
+02h06–02h57 -03. A conclusão substantiva não muda (canal,
+não trilho); muda a hora local atribuída a cada incidente.
+
+As buscas repetiram material conhecido do MED
+(creditometro, aktium, ecarts, seucreditodigital/
+guardardinheiro sobre a projeção Silverguard de ~39
+milhões) e a republicação coreana (jemin.com, 13/12/2026)
+do incidente Kraken já registado na ronda 151 — os
+horários dela são conversão de fuso do mesmo evento
+(12/12 22h10 UTC → 13/12 00h45 UTC), não um incidente
+novo. Nenhuma publicação nova do BCB sobre MED/SPI
+localizada.
+
+Fontes: Banco Central do Brasil (2026), API Olinda —
+`Pix_DadosAbertos/EstatisticasFraudesPix`,
+`SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+`SPI/PixInterrupcaoSPI`, coletadas diretamente em
+13/12/2026; DataRunk (09/12/2026), "Fórum Pix: o que muda
+na segurança do Pix em 2027" —
+`https://datarunk.com/blog/forum-pix-seguranca-pix-2027/` —
+lido integralmente em 13/12/2026; statusstack.com
+(incidentes D24 Itaú e Caixa, 13/12/2026), lidos
+diretamente em 13/12/2026. Log:
+`docs/research/2026-12-13-round-171.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(DataRunk, 09/12/2026, participante da 29ª plenária, lida
+integralmente) detalha a agenda de segurança 2027 —
+indicador de probabilidade de fraude no 2º semestre de
+2027 com decisão da instituição, subgrupo de critérios
+mínimos até 31/01/2027, monitoramento de varredura do
+DICT, contas bolsão/intermediários, Res. BCB 603/2026,
+estudo Pix–TIPS e plenárias de 25/03 e 25/11/2027; (a)
+incidentes de canal D24 Itaú em 13/12/2026 após a ronda
+161, sem evento do SPI; (d) correcção de fuso dos
+horários D24 (UTC, não hora local). Os quatro payloads
+idênticos não são, por si, fato novo. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes fatos —
+sujeita ao upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem enviado
+agora).
+
+## 10.62 Décima oitava volta Drex (dez/2026): página oficial imóvel na décima terceira leitura; a nota oficial do BCB de 11/12/2026 que publica a página das PSAV entra nos docs — pedido em exame não é autorização, encerramento em até 30 dias (art. 18 da Res. BCB 519/2025) — e uma fonte nova (cripto.press, 12/12/2026) diverge na contagem: 118 em exame + 1 arquivada, contra 119 + 1 da coleta de 04/12/2026
+
+Décima oitava volta da fila original (#3), atualizando a
+ronda 162 (§10.59). **FATO NOVO: SIM** — (c) fonte
+primária nova nos docs, lida diretamente em 13/12/2026: a
+nota do Banco Central do Brasil de 11/12/2026 que divulga a
+página pública das Prestadoras de Serviços de Ativos
+Virtuais (PSAV), com a declaração da chefe do Deorf,
+Carolina Pancotto Bohrer, e o prazo de encerramento de até
+trinta dias — material que as §§10.44–10.61 não tinham
+(a nota é de 11/12/2026, anterior à ronda 162; entra agora
+porque nenhuma ronda anterior a tinha registado, não porque
+tenha sido publicada depois dela); e (c) fonte independente
+nova (cripto.press, 12/12/2026) que contesta a contagem da
+§10.59. Sujeita ao upload hold do BankProof (lote local
+entrelaça material excluído); nada foi enviado ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima terceira leitura idêntica (13/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+13/12/2026, 12h45–12h46 -03, incluindo as seções
+recolhidas expandidas: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" como título, sem link (o da fase 1 é link);
+nenhuma ocorrência de 2025, 2026, 2027, "Fase 3",
+"lançamento", "gravame" ou "Etapa 2"; "Notas à imprensa"
+com 2 itens com título visível; "Notícias" com 4 itens.
+Décima terceira leitura seguida sem alteração de conteúdo.
+Re-verificação idêntica, por si só, não é facto novo. A
+data estimada de 15/12/2026 para o relatório (§10.50)
+segue sem confirmação oficial: a agenda da CriptoNoticias
+BR lida por busca nesta ronda mantém o cartão como "Data
+estimada · sem confirmação no calendário oficial", agora
+a 2 dias da data.
+
+### 2. A página das PSAV na fonte primária — nota do BCB de 11/12/2026
+
+Banco Central do Brasil, "Banco Central divulga página com
+informações sobre instituições que operam no mercado de
+ativos virtuais" (nota de 11/12/2026; lida diretamente em
+13/12/2026). O que entra de novo nos docs:
+
+- **Duas listas, com estatuto declarado**: a página das
+  PSAV reúne (i) as SPSAV que declararam estar em atividade
+  no Brasil e solicitaram autorização para funcionamento
+  (Resolução BCB 519/2025 e art. 88 da Resolução BCB
+  520/2025) e (ii) as instituições financeiras e demais
+  instituições autorizadas pelo BC aptas a prestar serviços
+  de ativos virtuais (arts. 21 e 22 da Resolução BCB
+  520/2025). O conteúdo "tem caráter informativo e
+  corresponde à data da última atualização" — ou seja, a
+  própria fonte primária declara que a lista vale para a
+  data da última atualização, sem carimbo de frescor
+  contínuo. Para o BankProof: é o padrão que uma prova
+  pública tem de superar — estado publicado sem data de
+  validade explícita por registo é exatamente o modo de
+  falha registado na divergência Higherway (§10.59).
+- **Pedido em exame não é autorização**, na voz do
+  regulador: Carolina Pancotto Bohrer, chefe do
+  Departamento de Organização do Sistema Financeiro
+  (Deorf), declara que a divulgação dá publicidade a quais
+  instituições podem prestar serviços de ativos virtuais e
+  lembra que as instituições com pedido em exame "ainda não
+  são autorizadas a funcionar pelo BC", podendo os pedidos
+  ser deferidos, indeferidos ou arquivados na análise de
+  mérito. Quem já atuava em 02/02/2026 e pediu até
+  30/10/2026 pode continuar prestando os serviços já
+  oferecidos até a conclusão da análise, sem ampliar para
+  novas modalidades (transição já registada na §10.59; a
+  formulação oficial entra agora).
+- **Encerramento em até trinta dias**: se o pedido for
+  indeferido ou arquivado definitivamente, a instituição
+  deve encerrar, em até trinta dias, a prestação de
+  serviços de ativos virtuais e de outros serviços sujeitos
+  à autorização do BC (art. 18 da Resolução BCB 519/2025) —
+  prazo e fundamento que os docs ainda não tinham. É o
+  relógio de saída do regime de transição: uma prova de
+  reservas de um emissor em transição tem, no limite, uma
+  data de validade imposta por este artigo.
+- **Instituições já autorizadas**: as regras de início ou
+  continuidade para instituições financeiras elegíveis
+  estão nos arts. 21 a 23 da Resolução BCB 520/2025,
+  detalhadas pela **Instrução Normativa BCB 701/2026**
+  (primeira entrada nos docs); após a análise documental,
+  cabe ao BC decidir se a instituição pode iniciar ou
+  continuar prestando os serviços.
+- A nota não traz contagens: os números da fila continuam
+  a vir das coletas secundárias (§10.59 e §3 abaixo). A
+  página das PSAV ligada pela nota não foi lida diretamente
+  nesta ronda (a leitura de texto não extraiu conteúdo);
+  o estado na fonte primária segue por verificar.
+
+### 3. Uma contagem divergente — cripto.press (12/12/2026)
+
+cripto.press, "Banco Central publica listas de empresas de
+cripto e avisa que pedido em exame não é autorização"
+(publicado em 12/12/2026, com fonte declarada Livecoins;
+lido integralmente em 13/12/2026): 120 sociedades
+solicitaram autorização, das quais **118 seguem em exame,
+uma teve o pedido indeferido e outra consta como
+arquivada**; segunda lista com 25 instituições. Diverge da
+coleta da Vault Capital de 04/12/2026 (§10.59: 119 em
+exame, 1 indeferido, 0 arquivadas, lista com "Última
+atualização: 06/11/2026"). A própria peça é internamente
+inconsistente: mais adiante afirma que, até a consulta de
+sexta-feira (11/12/2026), apenas uma corretora havia tido
+o pedido indeferido e os demais casos seguiam sob exame —
+sem mencionar a arquivada. E a consulta do Livecoins de
+11/12/2026, lida diretamente nesta ronda, diz o mesmo:
+apenas um pedido indeferido, os outros sob exame, sem
+contagem de arquivadas. Registado como divergência não
+resolvida entre fontes secundárias (118+1+1 vs. 119+1);
+não se afirma arquivamento nenhum sem a lista primária.
+Se um pedido tiver de facto passado a "arquivada" entre
+04/12 e 11/12/2026, é a primeira mudança de estado da fila
+desde 06/11/2026 — e o art. 18 da Res. BCB 519/2025
+(§2 acima) passaria a correr para essa sociedade.
+
+### 4. Não-novidades verificadas
+
+- **Open BRL**: buscas de 13/12/2026 repetem o anúncio de
+  27/11/2026 (CriptoMedios 09/12/2026, OneSafe, ChainAIWire,
+  criptoView com fontes de 06/12/2026); nenhuma reserva,
+  resgate, rede ou autorização nova. Nenhum anúncio novo da
+  B3 ou do BCB sobre a Open BRL localizado.
+- **3º Encontro do GTT da CVM (16/12/2026)**: Livecoins,
+  Let's Money, Brasil Inovador (ANCORD) e The Token Times
+  repetem a pauta já registada (§§10.38, 10.50, 10.53,
+  10.56, 10.59). Ler o encontro depois de 16/12.
+- **Drex na imprensa**: CryptoGuardz (documentos conferidos
+  em 11/12/2026), Vault Capital, Investidor10, Silverbullet
+  e datanomik.com (07/12/2026) repetem o registado. Nenhum
+  anúncio oficial novo do BCB sobre o Drex localizado.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projecto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 13/12/2026 12h45–12h46 -03 (13ª leitura idêntica) |
+| Página das PSAV | Duas listas públicas (SPSAV em atividade que pediram autorização; instituições autorizadas aptas, arts. 21–22 da Res. BCB 520/2025); caráter informativo, vale para a data da última atualização | BCB, nota de 11/12/2026, lida diretamente em 13/12/2026 |
+| Encerramento após indeferimento/arquivamento definitivo | Em até trinta dias, serviços de ativos virtuais e outros sujeitos à autorização do BC | BCB (11/12/2026), art. 18 da Resolução BCB 519/2025 |
+| Regras das instituições já autorizadas | Arts. 21 a 23 da Res. BCB 520/2025, detalhadas pela IN BCB 701/2026 | BCB, nota de 11/12/2026 |
+| Contagem divergente da fila SPSAV | 120 pedidos: 118 em exame, 1 indeferido, 1 arquivada; 25 instituições na segunda lista | cripto.press, 12/12/2026 (fonte declarada: Livecoins), lido em 13/12/2026 — internamente inconsistente, não verificado na lista primária |
+
+Não verificado: o estado atual da fila SPSAV na lista
+primária (a página das PSAV não foi lida diretamente nesta
+ronda; 119+1 em 04/12/2026 vs. 118+1+1 em 12/12/2026); a
+data de 15/12/2026 para o relatório da fase 2 (estimativa
+de terceiros, §10.50); composição final da reserva, regra
+e custo de resgate, destino dos juros e rede da Open BRL;
+autorização do BCB/CVM.
+
+### Referências desta secção
+
+- Banco Central do Brasil (2026), "Banco Central divulga
+  página com informações sobre instituições que operam no
+  mercado de ativos virtuais" (11/12/2026) —
+  `https://www.bcb.gov.br/detalhenoticia/21358/noticia`,
+  lida diretamente em 13/12/2026.
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 13/12/2026.
+- cripto.press (2026), "Banco Central publica listas de
+  empresas de cripto e avisa que pedido em exame não é
+  autorização" (12/12/2026; fonte declarada: Livecoins) —
+  `https://cripto.press/banco-central-publica-listas-empresas-cripto-pedido-exame-nao-autorizacao/`,
+  lido integralmente em 13/12/2026.
+- Livecoins (2026), "Banco Central do Brasil tem 2 listas
+  de empresas de criptomoedas e dá 30 dias para reprovadas
+  fecharem" (11/12/2026) — lido diretamente em 13/12/2026;
+  consulta de 11/12/2026: um pedido indeferido, demais sob
+  exame.
+- Mundo das Fintechs (2026), "BC abre página pública com as
+  prestadoras de ativos virtuais em atividade e aptas no
+  país" (11/12/2026; fonte: nota do BCB de 11/12/2026) —
+  lido em 13/12/2026.
+- CriptoNoticias BR (2026), agenda — via busca, cartão de
+  15/12/2026 inalterado (§10.50).
+- Livecoins, Let's Money, Brasil Inovador, The Token Times
+  (dez/2026), 3º Encontro do GTT — via busca, pauta já
+  registada.
+- CriptoMedios (09/12/2026), OneSafe, ChainAIWire,
+  criptoView (fontes de 06/12/2026), Open BRL — via busca,
+  material conhecido repetido.
+- CryptoGuardz, Vault Capital, Investidor10, Silverbullet,
+  datanomik.com (07/12/2026), Drex — via busca, material
+  conhecido repetido.
+- Log da ronda: `docs/research/2026-12-13-round-172.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte primária nova nos docs (nota
+do BCB de 11/12/2026, lida diretamente em 13/12/2026)
+publica a página das PSAV com as duas listas, o aviso de
+que pedido em exame não é autorização (Carolina Pancotto
+Bohrer, Deorf), o encerramento em até trinta dias após
+indeferimento ou arquivamento definitivo (art. 18 da Res.
+BCB 519/2025) e a IN BCB 701/2026 nos arts. 21–23 da Res.
+BCB 520/2025; (c) fonte independente nova (cripto.press,
+12/12/2026) contesta a contagem da §10.59 (118 em exame +
+1 indeferida + 1 arquivada vs. 119 + 1), divergência não
+resolvida e internamente inconsistente na própria peça. A
+página oficial imóvel (13ª leitura) não é, por si, facto
+novo. Esta ronda PODE ser proposta para um lote de upload
+nomeando estes factos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.63 Décima nona volta SGS (dez/2026): agregados idênticos em out/2026 e calendário primário confirma 28/12; fonte nova detalha o texto do PL 6.155/2026 artigo por artigo e outra, posterior, volta a tratar serviços essenciais como elegíveis à redução
+
+Décima nona volta da fila original (#1), abrindo a volta
+após a décima oitava (#1–#10, rondas 170–179) e
+atualizando a ronda 170 (§10.60). **FATO NOVO: SIM** —
+(c) fonte independente nova nos docs (Gerador DANFE,
+publicada em 09/12/2026 e atualizada em 13/12/2026 às
+14h57 UTC, lida integralmente nesta ronda) confirma a
+essencialidade rejeitada da §10.60 e traz o mapa de
+artigos do texto enviado à sanção, que os docs não
+tinham; (c) fonte posterior (RaniNewsTV, publicada em
+13/12/2026 às 18h39 UTC, lida integralmente) contesta
+esse ponto ao voltar a incluir serviços essenciais entre
+os elegíveis à redução. Sujeita ao upload hold do
+BankProof; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — re-coleta direta idêntica
+
+API SGS do BCB consultada diretamente em 13/12/2026
+(~16h45 -03), séries 1788, 27791, 27810, 27813, 27815 e
+7534, três últimas observações de cada uma: a última
+observação continua sendo out/2026, com os mesmos
+valores das rondas anteriores — base restrita
+438.019.276; M1 650.687.929; M2 7.910.949.081; M3
+14.266.116.876; M4 16.173.898.265 (R$ mil); K 1,47.
+Re-verificação idêntica não é, por si, fato novo. O
+calendário de divulgação estatística do BCB foi lido
+diretamente nesta ronda (na §10.57 a leitura direta só
+devolvera o invólucro do portal e a data vinha via
+busca): Estatísticas monetárias e de crédito de
+referência novembro de 2026 em 28/12/2026, às 03h30;
+referência dezembro de 2026 em 28/01/2027. O M1
+secundário do Trading Economics (653.296 milhões,
+out/2026) segue divergente do SGS 27791 (650.688
+milhões), divergência já registrada e não resolvida.
+
+### 2. O texto enviado à sanção, artigo por artigo (fonte nova)
+
+Gerador DANFE, "CIDE-Digital: o que muda para quem vende
+online" (publicado em 09/12/2026, atualizado em
+13/12/2026; lido integralmente nesta ronda) declara ter
+lido o texto final enviado à sanção (autógrafo de
+11/12/2026) e separa o que o PL 6.155/2026 diz do que é
+previsão. O autógrafo primário não foi lido diretamente
+nesta ronda (a leitura de texto do domínio da Câmara
+falhou); tudo abaixo é a leitura dessa fonte secundária,
+não verificação primária. Detalhes que os docs não
+tinham:
+
+- **Mapa de artigos do pacote:** Cide-Digital nos arts.
+  2º, 7º e 9º (hipóteses), art. 3º (objetivo), art. 13
+  (destinação, incluindo digitalização do SUS, que a
+  §10.57 não listava); perdas de crédito dos bancos
+  (DTA) nos arts. 14 e 15; CSLL dos bancos de 20% para
+  25% no art. 16; alíquotas do Imposto Seletivo de 2027
+  nos arts. 17 a 34; Sistema S no art. 35; IR de 5% na
+  fonte sobre LCI, LCA, CRI, CRA e LIG emitidas a partir
+  de 2027 nos arts. 36 a 38; vigência da Cide-Digital no
+  art. 40, I (primeiro dia do quarto mês após a
+  publicação; no projeto original era o art. 18);
+  pagamento mensal até o último dia útil do mês seguinte
+  (art. 10).
+- **Redução só por mão de obra, com artigo:** redução de
+  até 75% (5% → 1,25%) para uso intensivo de mão de obra
+  com carteira assinada no Brasil, nos termos de
+  regulamento ainda inexistente (art. 9º, § 3º); o Senado
+  tentou incluir a essencialidade do serviço e a Câmara
+  rejeitou — confirma, com o dispositivo, a conclusão da
+  §10.60. O Executivo pode baixar a alíquota por decreto
+  e depois restabelecê-la (art. 9º, §§ 1º e 2º).
+- **Base e exclusões nomeadas:** a base é a receita da
+  plataforma; o art. 7º, § 1º, IV exclui valores que
+  circulam na contabilidade e não pertencem à pessoa
+  jurídica, deixando na intermediação apenas a
+  remuneração auferida. O parágrafo único do art. 2º
+  exclui, entre outros: serviços financeiros e de
+  pagamento de instituição autorizada pelo BCB ou pela
+  CVM (I), telecomunicações (II), venda de estoque
+  próprio (III), criação de publicidade sem compra de
+  espaço nem uso de dados (IV), conteúdo licenciado
+  próprio (V), publicidade em site jornalístico próprio
+  (VI), intermediação de atividade física e bem-estar
+  (VII) e segurança da informação como atividade
+  principal (VIII). Receitas já sujeitas à
+  Cide-Tecnologia (Lei nº 10.168/2000) ficam fora
+  (art. 9º, § 4º). O contribuinte é o grupo (receita
+  global ≥ € 750 milhões e ≥ R$ 100 milhões no Brasil,
+  art. 2º, VI); cada empresa do grupo paga sobre a
+  própria receita (art. 5º, § 1º) e a Receita Federal
+  publicará a lista dos enquadrados (art. 5º, § 5º). A
+  retenção por empresa brasileira que paga plataforma
+  domiciliada no exterior (art. 4º, §§ 2º e 3º) já estava
+  na §10.57, agora com o dispositivo.
+- **Base constitucional:** a EC 143/2026 acrescenta o
+  § 5º ao art. 149 da Constituição (contribuição sobre
+  agentes de grande porte que prestem serviços digitais,
+  com a regra do art. 177, § 4º, I, a mesma da Cide dos
+  combustíveis — é ela que permite baixar e restabelecer
+  a alíquota por ato do Executivo, respeitados os 90
+  dias). Até 13/12/2026 o texto consolidado ainda não
+  estava no site do Planalto, segundo a fonte. Na leitura
+  do autor, se a lei for publicada só em 2027, a cobrança
+  fica para 2028 (anterioridade anual); o parecer do
+  relator no Senado registrou a pressa como forma de
+  preservar a anterioridade para 2027. Leitura de autor,
+  não fato.
+- **Estimativa de empresa e teto de repasse:** segundo a
+  fonte, citando reportagem do InvestNews (09/12/2026)
+  com declarações da empresa, o Mercado Livre estima que
+  a contribuição lhe custaria R$ 1,5 bilhão em 2027 e já
+  avisou que repassaria parte do custo aos lojistas —
+  estimativa da própria empresa, não fato. O teto
+  aritmético do repasse integral (cálculo da fonte, não
+  previsão): manter a receita líquida após 5% exige
+  aumento de cerca de 5,26% (1 ÷ 0,95); com 1,25%, cerca
+  de 1,27%.
+
+### 3. Fonte posterior contesta a essencialidade
+
+RaniNewsTV, "Câmara aprova taxa de 5% para big techs e
+imposto maior para bancos" (publicada em 13/12/2026 às
+18h39 UTC, lida integralmente nesta ronda), afirma que a
+redução de até 75% vale para empresas que empregam muita
+gente com carteira assinada no Brasil **ou prestam
+serviços considerados essenciais**. É a mesma leitura
+internamente inconsistente da Gestão em Foco registrada
+na §10.60, agora repetida por fonte nova e posterior às
+fontes que registram a rejeição da emenda de
+essencialidade (Método Crítico e RadarDigital, §10.60;
+Gerador DANFE, §2 acima). Registrado como contestação
+não resolvida na fonte primária: três fontes com o
+dispositivo ou o histórico da emenda contra duas que
+repetem a elegibilidade ampla. A mesma peça repete a
+estimativa de reforço de cerca de R$ 18 bilhões na
+receita da União em 2027, abaixo dos R$ 22 bilhões
+estimados inicialmente — conta já registrada nas
+§§10.57 e 10.60. Nenhuma sanção ou veto do PL
+6.155/2026 foi localizado até 13/12/2026 (~16h45 -03);
+prazo até 04/01/2027.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Agregados out/2026 (re-coleta) | Base 438.019.276; M1 650.687.929; M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265 (R$ mil); K 1,47 — idênticos | API SGS do BCB, direta, 13/12/2026 |
+| Próxima divulgação (nov/2026) | 28/12/2026, 03h30 | Calendário do BCB, lido diretamente em 13/12/2026 |
+| Mapa de artigos do PL 6.155/2026 | Cide arts. 2º/7º/9º/13; DTA arts. 14–15; CSLL art. 16; Imposto Seletivo arts. 17–34; Sistema S art. 35; IR títulos arts. 36–38; vigência art. 40, I | Gerador DANFE, atualizado em 13/12/2026 (secundária; autógrafo não lido) |
+| Redução da Cide-Digital | Até 75% (1,25%) só por mão de obra formal (art. 9º, § 3º); essencialidade rejeitada | Gerador DANFE, 13/12/2026 |
+| Contestação posterior | Redução também para serviços essenciais | RaniNewsTV, 13/12/2026 18h39 UTC |
+| Estimativa de empresa | R$ 1,5 bilhão em 2027 (Mercado Livre, via InvestNews 09/12/2026) | Gerador DANFE, citando InvestNews — estimativa, não fato |
+| Sanção/veto | Nenhum localizado até 13/12/2026 ~16h45 -03; prazo 04/01/2027 | Buscas desta ronda |
+
+Não verificado: texto primário do PL 6.155/2026
+(autógrafo de 11/12/2026) e da Mensagem 68/2026;
+sanção ou veto; elegibilidade de serviços essenciais na
+fonte primária; números fiscais finais; agregados de
+novembro de 2026 (esperados em 28/12/2026).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API SGS, séries 1788,
+  27791, 27810, 27813, 27815, 7534 — consultadas
+  diretamente em 13/12/2026; última observação out/2026.
+- Banco Central do Brasil (2026), "Calendário de
+  divulgação estatística" —
+  `https://bcb.gov.br/estatisticas/notas_calendario`,
+  lido diretamente em 13/12/2026.
+- Gerador DANFE (2026), "CIDE-Digital: o que muda para
+  quem vende online" (publicado em 09/12/2026,
+  atualizado em 13/12/2026) —
+  `https://www.geradordanfe.com.br/artigos/cide-digital-pl-6155-2026`,
+  lido integralmente em 13/12/2026.
+- RaniNewsTV (2026), "Câmara aprova taxa de 5% para big
+  techs e imposto maior para bancos" (13/12/2026) —
+  `https://raninewstv.com.br/camara-aprova-taxa-5-big-techs-imposto-bancos`,
+  lido integralmente em 13/12/2026.
+- Trading Economics (2026), M0/M1/M2/M3 do Brasil —
+  via busca em 13/12/2026; M1 divergente já registrado.
+- Log da ronda: `docs/research/2026-12-13-round-180.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(Gerador DANFE, atualizada em 13/12/2026) confirma a
+essencialidade rejeitada com o dispositivo (art. 9º,
+§ 3º) e traz o mapa de artigos do texto enviado à
+sanção, as exclusões nomeadas do art. 2º, a base do
+art. 7º, § 1º, IV, a destinação do art. 13 com
+digitalização do SUS e a base constitucional (art. 149,
+§ 5º, com o art. 177, § 4º, I); (c) fonte posterior
+(RaniNewsTV, 13/12/2026 18h39 UTC) contesta a
+essencialidade ao voltar a tratar serviços essenciais
+como elegíveis. A re-coleta idêntica dos agregados e a
+ausência de sanção não são, por si, fato novo. Esta
+ronda PODE ser proposta para um lote de upload nomeando
+estes fatos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.64 Décima nona volta MED/SPI (dez/2026): a série histórica do MED foi revista para baixo em 28 meses entre as coletas de 12h14 e ~17h14 de 13/12, sem mês novo; SPI imóvel
+
+Coleta direta em 13/12/2026 (~17h14 -03) dos quatro
+payloads do BCB, comparada byte a byte e campo a campo
+com a ronda 171 (13/12/2026 ~12h14 -03):
+
+### 1. Revisão histórica silenciosa do MED (fato novo)
+
+`EstatisticasFraudesPix(Database='')` continua com 58
+meses (jan/2022–out/2026), sem novembro de 2026, mas o
+payload **mudou**: SHA-256
+`4469b47fd092b96b31c4cdd3f7293833f709459df5d0b59b5a7fb5c499d2836e`
+contra `2c3953ad…61386` da ronda 171 — e uma re-coleta
+imediata reproduziu o hash novo exatamente, afastando
+artefato de transporte. **28 dos 58 meses foram revistos,
+todos para baixo**, de mai/2022 a out/2026. Totais da
+série inteira, ronda 171 → ronda 181: Pix contestados
+72.893.840 → 72.893.748 (**−92**); contestações aceitas
+15.852.209 → 15.852.195 (−14); rejeitadas −78; usuários
+com marcação de fraude −68; chaves com marcação −67;
+valor contestado aceito −R$ 52.596,47; devoluções
+integrais −4 (valor −R$ 1.351,80); parciais −5 (valor
+−R$ 6.365,89); residual não devolvido −R$ 24.712,04;
+não devolvidos por saldo insuficiente −4
+(−R$ 19.166,74); motivos diversos −1 (−R$ 1.000,00).
+O mês mais recente, out/2026, concentra a maior parte:
+contestados 4.072.650 → 4.072.635 (−15), aceitas
+350.141 → 350.133 (−8), usuários marcados 95.591 →
+95.571 (−20), chaves marcadas 98.246 → 98.225 (−21),
+valor aceito R$ 775.648.920,42 → R$ 775.630.551,49
+(−R$ 18.368,93); o percentual de devolução de out/2026
+segue 11,38%. Nos meses antigos o padrão típico é −1
+usuário e/ou −1 chave marcados (ex.: mai/2022, jun/2023,
+set–out/2023, dez/2023), compatível com remoção posterior
+de marcações ou expurgo de registros — **causa não
+declarada pelo BCB em fonte localizada nesta ronda;
+registrada como hipótese, não fato**. Nenhum campo subiu
+em nenhum mês.
+
+Leitura para o BankProof: uma série oficial de fraude
+pode ser reescrita retroativamente, em silêncio, horas
+depois de sete coletas idênticas — sem nota de revisão
+localizada. É exatamente o modo de falha que a ancoragem
+externa de hashes de snapshots endereça: quem guardou o
+hash `2c3953ad…` prova que o passado publicado mudou;
+quem só consulta a API hoje vê apenas o passado novo.
+Prova de passivos diária precisa do mesmo: snapshot
+assinado e ancorado fora do alcance de quem publica,
+com política de revisão declarada, ou a "prova" de ontem
+pode ser redefinida hoje sem deixar rastro.
+
+### 2. SPI imóvel
+
+Os três payloads do SPI seguem byte a byte idênticos aos
+da ronda 171: série diária com 2.231 dias, último
+12/12/2026 (265.944.638 Pix; R$ 41.790.361,41 mil; média
+R$ 157,14), SHA-256 `cea2b6f5…294a3` — o dia 13/12 ainda
+não publicado às ~17h14 -03; disponibilidade 69 meses,
+out/2026 em 99,99176% (mínimo normativo 99,9%), SHA-256
+`12793fe2…238ef`; interrupções só o evento de 22/08/2026
+de 10min55s, SHA-256 `11a78425…3d91`. Buscas desta ronda
+não localizaram novo comunicado do BCB sobre MED/SPI;
+resultados secundários (Creditômetro, atualizado há ~6
+dias; Cristiano Emidio, 05/12/2026; DigitalPlane;
+MeuFin, 13/12/2026) repetem o MED 2.0 obrigatório desde
+02/02/2026 e números até out/2026 já nos docs — nenhum
+registra a revisão acima.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| MED, meses | 58 (jan/2022–out/2026), sem nov/2026 | BCB Olinda direto, 13/12/2026 |
+| MED, hash novo | `4469b47f…2836e` (re-coleta idêntica) | BCB Olinda direto |
+| Meses revistos | 28 de 58, todos para baixo | Diff campo a campo vs. ronda 171 |
+| Contestados (série) | 72.893.840 → 72.893.748 (−92) | Diff vs. ronda 171 |
+| Valor aceito (série) | −R$ 52.596,47 | Diff vs. ronda 171 |
+| Out/2026 | 4.072.635 contestados; 350.133 aceitas; devolução 11,38% | BCB Olinda direto |
+| SPI diário | 2.231 dias; último 12/12/2026, 265.944.638 Pix — idêntico | BCB Olinda direto |
+| Disponibilidade | out/2026 99,99176% — idêntica | BCB Olinda direto |
+| Interrupções | Só 22/08/2026, 10min55s — idêntico | BCB Olinda direto |
+
+Não verificado: causa e data exata da revisão do MED
+(entre 12h14 e ~17h14 -03 de 13/12/2026); se haverá nota
+oficial de revisão; dados de nov/2026 (esperados em
+28/12/2026).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda,
+  `Pix_DadosAbertos/EstatisticasFraudesPix` e
+  `SPI/PixLiquidadosAtual`, `PixDisponibilidadeSPI`,
+  `PixInterrupcaoSPI` — consultadas diretamente em
+  13/12/2026; payloads brutos no `hidden_files/` da meta
+  (`*_2026-12-13_round181*.json`).
+- Banco Central do Brasil (2026), "Estatísticas do SPI —
+  v1", documentação Olinda —
+  `https://olinda.bcb.gov.br/olinda/servico/SPI/versao/v1/documentacao`
+  (via busca nesta ronda).
+- Log da ronda: `docs/research/2026-12-13-round-181.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valor alterado versus a última
+coleta: a série histórica do MED foi revista para baixo
+em 28 meses entre as rondas 171 e 181, com hash novo
+confirmado em re-coleta. A imobilidade do SPI não é, por
+si, fato novo. Esta ronda PODE ser proposta para um lote
+de upload nomeando este fato — sujeita ao upload hold
+vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.65 Décima nona volta Drex (dez/2026): página oficial imóvel na décima quarta leitura; a divergência da fila SPSAV fecha — a arquivada é a Frontrade (decisão de 08/12/2026, DOU de 10/12/2026, art. 16, I, "c" e "e", da Res. BCB 519/2025, sem análise de mérito) — e o art. 18 ganha o rol completo de obrigações de encerramento
+
+Décima nona volta da fila original (#3), atualizando a
+ronda 172 (§10.62). **FATO NOVO: SIM** — (e) item aberto
+fechado com evidência nova: a identidade e o fundamento
+do caso arquivado que a §10.62 registrou como divergência
+não resolvida (118 em exame + 1 indeferida + 1 arquivada,
+cripto.press 12/12/2026, vs. 119 + 1 da coleta de
+04/12/2026); e (c) fontes independentes novas nos docs
+(BitNotícias 10/12 e 11/12/2026; Livecoins 12/12/2026;
+OneSafe, conferido em 12/12/2026) que confirmam o
+arquivamento e detalham regras que os docs não tinham.
+Sujeita ao upload hold do BankProof (lote local entrelaça
+material excluído); nada foi enviado ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima quarta leitura idêntica (13/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+13/12/2026, 17h45–17h47 -03, incluindo as seções
+recolhidas expandidas: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" como título, sem link (o da fase 1 é link);
+nenhuma ocorrência de 2025, 2026, 2027, "Fase 3",
+"lançamento", "gravame" ou "Etapa 2"; "Notas à imprensa"
+com 2 itens; "Notícias" com 4 itens. Décima quarta leitura
+seguida sem alteração de conteúdo. Re-verificação idêntica,
+por si só, não é fato novo. A data estimada de 15/12/2026
+para o relatório (§10.50) segue sem confirmação oficial:
+a agenda da CriptoNoticias BR lida por busca nesta ronda
+mantém o cartão como "Data estimada · sem confirmação no
+calendário oficial", agora a 2 dias da data.
+
+### 2. A arquivada tem nome: Frontrade (08–10/12/2026)
+
+BitNotícias, "Banco Central do Brasil nega pedido de
+licença de empresa de criptomoedas e manda encerrar
+atividades em 30 dias" (publicado em 10/12/2026; lido
+integralmente em 13/12/2026), e Livecoins, "Quem era a
+corretora de criptomoedas com capital de R$ 100 mil
+arquivada pelo Banco Central" (12/12/2026; lido
+integralmente em 13/12/2026), convergem:
+
+- A **Frontrade Sociedade Prestadora de Serviços de
+  Ativos Virtuais Ltda.**, que pedira autorização na
+  modalidade intermediária e constava "Em exame" na lista
+  oficial de 06/11/2026, teve o processo de autorização
+  **arquivado por decisão de 08/12/2026, publicada no
+  Diário Oficial da União (DOU) em 10/12/2026**, na seção
+  de avisos do Deorf (BitNotícias; Livecoins confirma
+  datas e órgão). É a segunda baixa pública da fila.
+- O fundamento é o **art. 16, inciso I, alíneas "c" e
+  "e", da Resolução BCB 519/2025**: arquivamento **sem
+  análise de mérito**, por descumprimento de prazos para
+  complementar a instrução e entrega de documentos fora
+  do formato das normas (Livecoins, 12/12/2026). Arquivar
+  difere de indeferir (inciso II: reputação, falsidades,
+  omissões, falta de requisitos, com manifestação prévia).
+- O aviso oficial foi assinado pelo chefe substituto do
+  Deorf, Daniel Brito de Castro Bichuette (Livecoins).
+- Com isso, a contagem da cripto.press (118 + 1 + 1,
+  §10.62) fica **explicada**: entre a coleta de
+  04/12/2026 (119 em exame) e a consulta de 11/12/2026,
+  um pedido passou de "em exame" a "arquivado" — a
+  primeira mudança de estado da fila desde 06/11/2026.
+  A lista primária das PSAV continua sem leitura direta
+  nestas rondas; a contagem 118+1+1 segue sendo inferência
+  consistente de fontes secundárias, não leitura primária.
+- Datas do primeiro caso, que faltavam: a Higherway Tech
+  Soluções Ltda. teve o pedido de intermediária
+  **indeferido em 25/08/2026, com publicação no DOU em
+  28/09/2026** (BitNotícias, 10/12 e 11/12/2026).
+- BitNotícias (11/12/2026) registra ainda que levantamento
+  próprio de 01/12/2026 identificou pelo menos 37
+  companhias com movimentações nos processos ou
+  publicações de indicação de administradores — avanço de
+  etapa não é aprovação, como a nota do BCB de 11/12/2026
+  reforçou (§10.62).
+
+Para o BankProof: o relógio do art. 18 (§10.62) deixou de
+ser hipótese — corre, ou correrá, para uma sociedade
+nomeada, por falha de instrução, não de mérito. Uma prova
+de reservas de emissor em transição precisa carregar o
+estado do processo de autorização como dado datado e
+verificável, porque o estado muda por ato publicado em
+diário oficial sem que a lista pública mude no mesmo dia.
+
+### 3. O rol completo do encerramento (art. 18) e regras adjacentes
+
+BitNotícias, "Após reprovar pedidos de 2 empresas de
+criptomoedas para atuar no Brasil, Banco Central faz
+alerta a outras instituições" (11/12/2026; lido
+integralmente em 13/12/2026), detalha as obrigações do
+art. 18 da Resolução BCB 519/2025 no prazo de trinta dias
+contado do recebimento da notificação da decisão da qual
+não caiba mais recurso: (i) encerrar a prestação de
+serviços de ativos virtuais e outros sujeitos à
+autorização do BC; (ii) comunicar o encerramento aos
+clientes pelos mesmos canais de divulgação dos produtos;
+(iii) informar procedimentos e prazos para devolução dos
+ativos e liquidação das operações; (iv) transferir as
+criptomoedas dos clientes para instituições habilitadas
+indicadas pelos titulares; (v) devolver os recursos
+financeiros para contas bancárias ou de pagamento de
+titularidade dos usuários. Registra-se a divergência de
+formulação entre fontes secundárias: algumas contam os
+trinta dias da publicação no DOU (10/12/2026), outras da
+notificação sem recurso — a segunda é a que o texto do
+art. 18, tal como transcrito, sustenta; o termo inicial
+exato no caso concreto segue não verificado.
+
+OneSafe, "Brazil's Crypto Provider List: What Companies
+Should Check" (conferido em 12/12/2026; lido integralmente
+em 13/12/2026), acrescenta regras que os docs não tinham:
+as instituições já autorizadas elegíveis são bancos,
+Caixa, corretoras e distribuidoras de valores mobiliários
+e corretoras de câmbio (estas só para intermediação), nos
+arts. 20 a 22 da Resolução BCB 520/2025; instituição
+elegível que entra agora só pode iniciar serviços de
+ativos virtuais **90 dias após notificar o BCB** (art.
+21); e entidades estrangeiras já ativas tiveram 270 dias
+(art. 23) para transferir clientes e operações brasileiros
+a uma SPSAV brasileira ou instituição elegível, ou cessar
+— o prazo venceu em 30/10/2026. A mesma fonte repete a
+coleta da Vault Capital de 04/12/2026 sem a atualizar,
+confirmando que a contagem circulante continua defasada
+em relação ao arquivamento de 08/12/2026.
+
+### 4. Não-novidades verificadas
+
+- **Open BRL**: buscas de 13/12/2026 repetem o anúncio de
+  27/11/2026 (criptoView, fontes de 06/12/2026; OneSafe;
+  ChainAIWire; CriptoMedios 09/12/2026); nenhuma reserva,
+  resgate, rede ou autorização nova. Nenhum anúncio novo
+  da B3 ou do BCB sobre a Open BRL localizado.
+- **3º Encontro do GTT da CVM (16/12/2026)**: Livecoins,
+  Let's Money, Brasil Inovador (ANCORD) e The Token Times
+  repetem a pauta já registrada (§§10.38, 10.50, 10.53,
+  10.56, 10.59, 10.62). Ler o encontro depois de 16/12.
+- **Drex na imprensa**: CryptoGuardz (documentos
+  conferidos em 11/12/2026), Vault Capital, Investidor10,
+  Silverbullet e datanomik.com (07/12/2026) repetem o
+  registrado. Nenhum anúncio oficial novo do BCB sobre o
+  Drex localizado.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projeto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 13/12/2026 17h45–17h47 -03 (14ª leitura idêntica) |
+| Arquivamento SPSAV | Frontrade (intermediária): decisão de 08/12/2026, DOU de 10/12/2026, art. 16, I, "c" e "e", da Res. BCB 519/2025, sem análise de mérito | BitNotícias (10/12/2026) e Livecoins (12/12/2026), lidos em 13/12/2026 |
+| Indeferimento SPSAV | Higherway Tech Soluções Ltda. (intermediária): indeferido em 25/08/2026, DOU de 28/09/2026 | BitNotícias (10/12 e 11/12/2026) |
+| Obrigações de encerramento | 30 dias da notificação sem recurso: cessar serviços, comunicar clientes pelos mesmos canais, informar procedimentos/prazos, transferir cripto a instituições habilitadas indicadas, devolver recursos a contas dos titulares | BitNotícias (11/12/2026), art. 18 da Res. BCB 519/2025 |
+| Entrada de instituição já autorizada | Início só 90 dias após notificar o BCB; elegíveis nos arts. 20–22 da Res. BCB 520/2025; estrangeiras: 270 dias para transferir ou cessar (art. 23), vencidos em 30/10/2026 | OneSafe (conferido em 12/12/2026), lido em 13/12/2026 |
+
+Não verificado: o estado atual da fila SPSAV na lista
+primária (a página das PSAV não foi lida diretamente
+nesta ronda; 118+1+1 é inferência consistente, não
+leitura primária); o termo inicial exato dos trinta dias
+no caso Frontrade (publicação no DOU vs. notificação sem
+recurso); a data de 15/12/2026 para o relatório da fase 2
+(estimativa de terceiros, §10.50); composição final da
+reserva, regra e custo de resgate, destino dos juros e
+rede da Open BRL; autorização do BCB/CVM.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 13/12/2026.
+- BitNotícias (2026), "Banco Central do Brasil nega pedido
+  de licença de empresa de criptomoedas e manda encerrar
+  atividades em 30 dias" (10/12/2026) —
+  `https://bitnoticias.com.br/noticias/banco-central-do-brasil-reprova-empresa-de-criptomoedas/`,
+  lido integralmente em 13/12/2026.
+- BitNotícias (2026), "Após reprovar pedidos de 2 empresas
+  de criptomoedas para atuar no Brasil, Banco Central faz
+  alerta a outras instituições" (11/12/2026) —
+  `https://bitnoticias.com.br/regulacao/bc-lista-empresas-criptoativos-licenca-em-analise/`,
+  lido integralmente em 13/12/2026.
+- Livecoins (2026), "Quem era a corretora de criptomoedas
+  com capital de R$ 100 mil arquivada pelo Banco Central"
+  (12/12/2026) —
+  `https://livecoins.com.br/quem-era-a-corretora-de-criptomoedas-com-capital-de-r-100-mil-arquivada-pelo-banco-central/amp/`,
+  lido integralmente em 13/12/2026.
+- OneSafe (2026), "Brazil's Crypto Provider List: What
+  Companies Should Check" (conferido em 12/12/2026) —
+  `https://www.onesafe.io/blog/brazil-central-bank-crypto-provider-list-what-companies-check`,
+  lido integralmente em 13/12/2026.
+- CriptoNoticias BR (2026), agenda — via busca, cartão de
+  15/12/2026 inalterado (§10.50).
+- Livecoins, Let's Money, Brasil Inovador, The Token Times
+  (dez/2026), 3º Encontro do GTT — via busca, pauta já
+  registrada.
+- criptoView (fontes de 06/12/2026), OneSafe, ChainAIWire,
+  CriptoMedios (09/12/2026), Open BRL — via busca, material
+  conhecido repetido.
+- CryptoGuardz, Vault Capital, Investidor10, Silverbullet,
+  datanomik.com (07/12/2026), Drex — via busca, material
+  conhecido repetido.
+- Log da ronda: `docs/research/2026-12-13-round-182.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (e) Item aberto da §10.62 fechado com
+evidência nova: a arquivada da fila SPSAV é a Frontrade,
+decisão de 08/12/2026 publicada no DOU em 10/12/2026, art.
+16, I, "c" e "e", da Res. BCB 519/2025, sem análise de
+mérito (BitNotícias 10/12/2026; Livecoins 12/12/2026), o
+que explica a contagem 118+1+1; (c) fontes independentes
+novas detalham o rol de obrigações do art. 18, as datas
+do indeferimento da Higherway (25/08/2026; DOU
+28/09/2026), os 90 dias do art. 21 e os 270 dias do art.
+23 da Res. BCB 520/2025. A página oficial imóvel (14ª
+leitura) não é, por si, fato novo. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes fatos —
+sujeita ao upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem enviado
+agora).
+
+## 10.66 Vigésima volta SGS (dez/2026): a API do SGS não respondeu nesta ronda; fonte independente nova detalha penalidades, responsabilidade solidária, testes de localização e a destinação por cinco anos do PL 6.155/2026
+
+Vigésima volta da fila original (#1), abrindo a volta
+após a décima nona (#1–#10, rondas 180–189) e
+atualizando a ronda 180 (§10.63). **FATO NOVO: SIM** —
+(c) fonte independente nova nos docs (PPC Land, lida
+integralmente em 13/12/2026) traz material que os docs
+não tinham sobre o texto enviado à sanção: penalidades,
+responsabilidade solidária das empresas brasileiras do
+grupo, testes de localização dos três serviços, interface
+digital incluindo assistentes de IA, destinação do
+art. 13 por cinco anos e estimativa de empresa nova
+(iFood). Sujeita ao upload hold do BankProof; nada foi
+enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — API indisponível nesta ronda
+
+A API SGS do BCB foi consultada diretamente em
+13/12/2026 (~21h45–21h50 -03), séries 1788, 27791,
+27810, 27813, 27815 e 7534: cinco leituras expiraram
+(timeout) e uma devolveu HTTP 502; uma segunda tentativa
+na série 27791 devolveu a página "Application is not
+available" do portal. **Nenhum valor novo foi coletado
+nesta ronda** — os agregados vigentes nos docs seguem os
+da re-coleta da ronda 180, no mesmo dia (~16h45 -03):
+última observação out/2026, base restrita 438.019.276;
+M1 650.687.929; M2 7.910.949.081; M3 14.266.116.876;
+M4 16.173.898.265 (R$ mil); K 1,47. A busca desta ronda
+repete o Trading Economics com out/2026 (M0 438.019,28
+milhões, concordante com a base; M1 653.296 milhões,
+divergente do SGS 27791, divergência já registrada).
+Novembro de 2026 segue esperado em 28/12/2026, às 03h30
+(calendário do BCB lido diretamente na ronda 180). A
+indisponibilidade da API é registada como falha de
+coleta, não como ausência de mês novo verificada na
+fonte primária.
+
+### 2. O texto enviado à sanção — material novo (fonte nova)
+
+PPC Land, "Brazil's Congress passes 5% levy on big
+tech's ads, marketplaces and data" (lido integralmente
+em 13/12/2026; fontes primárias declaradas: Agência
+Senado, 11/12/2026, 11h45, e o projeto como protocolado
+em 07/12/2026). O autógrafo primário continua não lido
+diretamente; tudo abaixo é a leitura dessa fonte
+secundária. Detalhes que os docs não tinham:
+
+- **Identificação e tramitação:** o texto foi enviado à
+  sanção como PL 6.155-C/2026, Mensagem 68/2026; a
+  urgência foi aprovada em 08/12/2026 (REQ 4638/2026),
+  com 41 emendas de plenário na Câmara (09/12) e 22 no
+  Senado. A exposição de motivos falava em receita
+  global de pelo menos R$ 3 bilhões, mas o texto
+  operativo fixou € 750 milhões — inconsistência do
+  arquivo original registada pela fonte.
+- **Testes de localização (art. 5º):** atenção digital é
+  tributável quando o anúncio é exibido em dispositivo
+  de usuário localizado no Brasil (o teste é a tela, não
+  o anunciante nem quem fatura); intermediação, quando
+  ao menos uma parte está no Brasil; exploração de
+  dados, quando a pessoa descrita pelos dados está no
+  Brasil, ainda que o tomador esteja no exterior.
+  "Interface digital" inclui dispositivos conectados e
+  assistentes baseados em inteligência artificial.
+  Operação que toca mais de uma categoria é atribuída à
+  atividade preponderante (art. 7º), sob regras da
+  Receita Federal ainda inexistentes.
+- **Base — exclusões detalhadas:** saem da receita
+  bruta mensal os tributos sobre ela cobrados do
+  cliente, descontos incondicionais e serviços
+  cancelados, valores repassados a outro contribuinte
+  da Cide-Digital pela veiculação do mesmo anúncio, e
+  valores de terceiros em trânsito (incluída a parte do
+  vendedor no marketplace, §10.63). Na leitura da fonte,
+  cada intermediário acima dos limiares paga sobre o
+  que retém, não sobre o valor integral já tributado a
+  montante.
+- **Quem paga — precisão nova:** limiares testados no
+  ano-calendário anterior, em base de grupo; o limiar
+  brasileiro de R$ 100 milhões é corrigido anualmente
+  pelo IPCA; no primeiro ano de atividade os limiares
+  são proporcionais aos meses de operação; empresas
+  brasileiras do mesmo grupo de contribuinte estrangeiro
+  respondem solidariamente pela contribuição, multas e
+  juros; contribuinte estrangeiro deve registrar-se na
+  Receita Federal, nomear representante legal no Brasil
+  e entregar declarações. A retenção do art. 4º, na
+  leitura da fonte, alcança qualquer pessoa jurídica
+  brasileira que pague entidade estrangeira por esses
+  serviços, não só remessas a controladora.
+- **Penalidades (não estavam nos docs):** declaração
+  atrasada, R$ 100 mil por mês ou fração; informação
+  omitida, inexata ou incompleta, 3% do valor envolvido
+  com mínimo de R$ 100 mil; teto mensal de 5% da
+  receita bruta mensal sujeita à contribuição; valores
+  corrigidos anualmente pelo IPCA. Na versão protocolada,
+  a Receita Federal pode estimar a base com participação
+  estimada de usuários no Brasil, acessos, impressões,
+  receita global divulgada e indicadores de mercado.
+- **Destinação por cinco anos (art. 13):** conta única
+  do Tesouro, vinculada por cinco anos da publicação a
+  cinco áreas — proteção de crianças e adolescentes e
+  direitos dos brasileiros em ambientes digitais;
+  proteção de dados pessoais; prevenção de fraudes e
+  crimes por serviços digitais; políticas de saúde, com
+  saúde mental e digitalização do SUS em destaque
+  (§10.63 já registrava o SUS); e pluralismo online,
+  incluída a sustentabilidade econômica do jornalismo.
+  A entrega da destinação ganhou, no texto final, linhas
+  de financiamento reembolsável sob condições do CMN.
+- **Estimativas — divergência registada:** Agência
+  Câmara, cerca de R$ 29 bilhões em quatro anos para a
+  Cide-Digital (já na §10.60; média de ~R$ 7,25 bilhões
+  ao ano é cálculo da fonte); o relator no Senado,
+  segundo a Agência Senado citada, falou em cerca de
+  R$ 20 bilhões para o projeto inteiro — acima dos
+  ~R$ 18 bilhões de reforço de receita em 2027 das
+  §§10.57/10.60/10.63. Contas de naturezas e prazos
+  distintos, não reconciliadas aqui. Estimativa de
+  empresa nova nos docs: o iFood projetou 180 milhões
+  de pedidos a menos por ano (via Seletronic, segundo a
+  fonte) — projeção da empresa, não fato. A estimativa
+  do Mercado Livre (R$ 1,5 bilhão em 2027) já estava na
+  §10.63.
+- **Essencialidade — quarta fonte com o histórico:** a
+  fonte reconstrói a Emenda nº 1 do Senado ("ou da
+  essencialidade do serviço", proposta do senador
+  Efraim Filho citando aplicativos de entrega e
+  transporte, aceita em parte pelo relator) e a
+  rejeição na Câmara (emendas 2, 4, 6, 7, 8 e 9
+  aprovadas; 1, 3 e 5 rejeitadas). São agora quatro
+  fontes com dispositivo ou histórico contra duas que
+  repetem a elegibilidade ampla (§10.63). Nenhuma
+  sanção ou veto localizado até 13/12/2026 (~21h50
+  -03); prazo até 04/01/2027.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Agregados out/2026 | Sem re-coleta: API SGS indisponível (timeouts, HTTP 502, "Application is not available"); valores vigentes são os da ronda 180, mesmo dia | API SGS do BCB, tentativa direta 13/12/2026 |
+| Próxima divulgação (nov/2026) | 28/12/2026, 03h30 | Calendário do BCB, ronda 180 |
+| Penalidades Cide-Digital | R$ 100 mil/mês (atraso); 3% mín. R$ 100 mil (omissão); teto 5% da receita mensal; correção IPCA | PPC Land, lido 13/12/2026 (secundária) |
+| Responsabilidade | Solidária das empresas brasileiras do grupo; registro e representante legal do estrangeiro | PPC Land, 13/12/2026 |
+| Destinação art. 13 | Cinco áreas, vinculada por cinco anos da publicação | PPC Land, 13/12/2026 |
+| Estimativa projeto inteiro | ~R$ 20 bilhões (relator no Senado via Agência Senado) vs. ~R$ 18 bilhões/2027 já nos docs | PPC Land, 13/12/2026 |
+| Estimativa de empresa | 180 milhões de pedidos/ano a menos (iFood via Seletronic) — projeção | PPC Land, 13/12/2026 |
+| Sanção/veto | Nenhum localizado até 13/12/2026 ~21h50 -03; prazo 04/01/2027 | Buscas desta ronda |
+
+Não verificado: agregados de novembro de 2026 e
+re-coleta de outubro (API indisponível); texto primário
+do PL 6.155/2026 (autógrafo de 11/12/2026) e da
+Mensagem 68/2026; sanção ou veto; elegibilidade de
+serviços essenciais na fonte primária; números fiscais
+finais.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API SGS, séries 1788,
+  27791, 27810, 27813, 27815, 7534 — tentativa direta em
+  13/12/2026, sem resposta (timeouts/502); valores da
+  ronda 180 mantidos.
+- PPC Land (2026), "Brazil's Congress passes 5% levy on
+  big tech's ads, marketplaces and data" —
+  `https://ppc.land/brazils-congress-passes-5-levy-on-big-techs-ads-marketplaces-and-data/`,
+  lido integralmente em 13/12/2026.
+- SeuNegocioAqui (2026), "Funttel R$ 1,43 bi, Dividendos
+  RFB e PL 6.155 em PMEs" (13/12/2026) —
+  `https://seunegocioaqui.com.br/blog/funttel-143-bi-ia-consulta-rfb-dividendos-pl-6155-cide-digital-pmes-b2b-2026`,
+  lido integralmente em 13/12/2026; repete o estado do
+  PL (sanção pendente, prazo 04/01/2027), sem material
+  novo para esta seção.
+- Trading Economics (2026), M0/M1/M2/M3 do Brasil —
+  via busca em 13/12/2026; M1 divergente já registrado.
+- Log da ronda: `docs/research/2026-12-13-round-190.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(PPC Land, lida integralmente em 13/12/2026) traz
+penalidades, responsabilidade solidária, testes de
+localização, interface digital com assistentes de IA,
+destinação do art. 13 por cinco anos, estimativa do
+projeto inteiro (~R$ 20 bilhões) divergente da já
+registrada e estimativa de empresa nova (iFood); e é a
+quarta fonte com o histórico da rejeição da
+essencialidade. A falha de coleta da API SGS e a
+ausência de sanção não são, por si, fato novo. Esta
+ronda PODE ser proposta para um lote de upload nomeando
+estes fatos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.67 Vigésima volta MED/SPI (dez/2026): o endpoint do MED serve duas versões da série ao mesmo tempo — 12 coletas em minutos alternaram entre o hash pré-revisão e o hash revisto; SPI imóvel
+
+Coleta direta em 13/12/2026 (~22h14–22h16 -03) dos quatro
+payloads do BCB, comparada com a ronda 181 (~17h14 -03):
+
+### 1. Duas versões simultâneas da série do MED (fato novo)
+
+A primeira coleta de `EstatisticasFraudesPix(Database='')`
+nesta ronda devolveu SHA-256 `2c3953ad…61386` — o hash
+**anterior** à revisão silenciosa registada no §10.64
+(ronda 181), idêntico ao das rondas 161 e 171. A re-coleta
+imediata devolveu `4469b47f…2836e`, o hash revisto da
+ronda 181. Dez coletas adicionais em ~37 segundos
+(22h15m31–22h16m08 -03, com `Cache-Control: no-cache`,
+respostas `X-Cache: CONFIG_NOCACHE`, sem `ETag` nem
+`Last-Modified`) alternaram entre os dois: no total de 12
+coletas da ronda, **8 devolveram a versão antiga e 4 a
+versão revista**. Ambos os payloads têm 62.574 bytes e 58
+meses (jan/2022–out/2026, sem nov/2026); diferem nos
+mesmos 28 meses (mai/2022–out/2026) e nos mesmos totais
+quantificados no §10.64 (contestados −92, aceitas −14,
+usuários marcados −68, chaves −67, valor aceito
+−R$ 52.596,47 na versão revista).
+
+Isto **corrige a leitura do §10.64**: não houve (apenas)
+uma reescrita retroativa entre 12h14 e 17h14 — o endpoint
+serve **duas versões da mesma série simultaneamente**,
+presumivelmente réplicas/backends dessincronizados atrás
+do balanceador (mecanismo é hipótese; a alternância é
+fato medido). A hipótese das "ondas" do §10.43 — revisões
+em massa que sobem e descem entre coletas — ganha assim
+uma explicação mecânica testável: parte das "ondas" pode
+ter sido amostragem de réplicas diferentes, não revisões
+sucessivas da base. Não decide retroativamente cada onda
+passada (os hashes antigos nem sempre foram guardados),
+mas muda o protocolo de coleta: **uma coleta única não
+identifica "a" série**; é preciso amostrar várias vezes e
+registar o conjunto de hashes vivos. Para o BankProof, a
+lição reforça e precisa a do §10.64: sem snapshot assinado
+e ancorado externamente, nem sequer existe um passado
+único publicado — dois verificadores honestos, consultando
+a mesma API oficial no mesmo minuto, obtêm passados
+diferentes e ambos "oficiais". A prova de passivos precisa
+de versão identificável (hash + timestamp de ancoragem),
+não de "consultar a fonte".
+
+### 2. SPI imóvel
+
+Os três payloads do SPI seguem byte a byte idênticos aos
+da ronda 181: série diária com 2.231 dias, último
+12/12/2026 (265.944.638 Pix; R$ 41.790.361,41 mil; média
+R$ 157,14), SHA-256 `cea2b6f5…294a3` — o dia 13/12 ainda
+não publicado às ~22h14 -03; disponibilidade 69 meses,
+out/2026 em 99,99176% (mínimo normativo 99,9%), SHA-256
+`12793fe2…238ef`; interrupções só o evento de 22/08/2026
+(10m55s), SHA-256 `11a78425…3d91`. Busca secundária nesta
+ronda (guias de MED 2.0 atualizados em dez/2026) repete
+material já nos docs — MED 2.0 obrigatório desde
+02/02/2026, IN BCB 766, bloqueio imediato da Resolução
+BCB 559/2026 — sem release novo do BCB sobre MED/SPI
+localizado e sem qualquer registo da dupla versão.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 13/12/2026 ~22h14–22h16 -03, dois
+  hashes vivos), `SPI/PixLiquidadosAtual`,
+  `SPI/PixDisponibilidadeSPI`, `SPI/PixInterrupcaoSPI`
+  (coletas diretas na mesma janela). Payloads guardados
+  nos `hidden_files/` da meta (`*_2026-12-13_round191*`).
+- Banco Central do Brasil, dados abertos — "Estatísticas
+  de suspeitas de fraudes no Pix (MED)" (página do
+  recurso; dados publicados 30 dias após o fim do mês),
+  via busca em 13/12/2026.
+- Guias secundários de MED 2.0 (Americo Nunes;
+  Creditômetro; Cristiano Emidio, atualizado 05/12/2026;
+  Shipay, 02/12/2026; MeuFin, 13/12/2026), via busca em
+  13/12/2026 — material já conhecido, sem facto novo.
+- Log da ronda: `docs/research/2026-12-13-round-191.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valor mudou versus a última coleta
+— e voltou a mudar dentro da própria ronda: o endpoint do
+MED alterna entre duas versões da série (8/12 coletas na
+versão pré-revisão, 4/12 na revista); (d) correcção da
+leitura do §10.64 (reescrita única → dupla versão
+simultânea) e protocolo de coleta revisto. A imobilidade
+do SPI não é fato novo. Esta ronda PODE ser proposta para
+um lote de upload nomeando estes fatos — sujeita ao upload
+hold vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.68 Vigésima volta Drex (dez/2026): página oficial imóvel na décima quinta leitura; fonte nova nos docs (CEX Compare, 08/12/2026) traz os prazos de decisão do BCB na transição SPSAV — até 360 dias na fase 1 e 720 dias na fase 2 — e o Voto 108/2026-BCB
+
+Vigésima volta da fila original (#3), atualizando a
+ronda 182 (§10.65). **FATO NOVO: SIM** — (c) fonte
+independente nova nos docs (CEX Compare, publicado e
+verificado em 08/12/2026; lido integralmente em
+13/12/2026) detalha regras e datas que os docs não
+tinham sobre a transição SPSAV. Sujeita ao upload hold
+do BankProof (lote local entrelaça material excluído);
+nada foi enviado ao GitHub.
+
+### 1. Página oficial do piloto Drex — décima quinta leitura idêntica (13/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+13/12/2026, 22h45–22h47 -03, acordeões expandidos:
+"Fase 1 (Encerrada)" e "Fase 2 (Encerrada)";
+"Relatório do Piloto Drex fase 2 (em construção)" como
+título, sem link; nenhuma ocorrência de 2025, 2026,
+2027, "Fase 3", "lançamento", "gravame" ou "Etapa 2";
+"Notas à imprensa" com 2 itens; "Notícias" com 4 itens.
+Décima quinta leitura seguida sem alteração.
+Re-verificação idêntica, por si só, não é fato novo. A
+data estimada de 15/12/2026 para o relatório (§10.50)
+segue sem confirmação oficial: a agenda da
+CriptoNoticias BR lida por busca nesta ronda mantém o
+cartão como "Data estimada · sem confirmação no
+calendário oficial", agora a 2 dias da data.
+
+### 2. Prazos e regras da transição que os docs não tinham
+
+CEX Compare, "Autorização do Banco Central para
+exchanges (SPSAV): lista do BCB e situação de cada
+corretora" (publicado em 08/12/2026, dados verificados
+em 08/12/2026; lido integralmente em 13/12/2026;
+revisado por Jason Lee, segundo a própria página;
+conteúdo com links de afiliado, declarado), cruzando a
+lista oficial do BCB (atualização de 06/11/2026) com
+dez exchanges:
+
+- **Prazos de decisão**: o BCB tem **até 360 dias para
+  decidir a fase 1 e até 720 dias para a fase 2** do
+  processo de transição de quem já operava em
+  02/02/2026 (fase 1: comprovação da atividade,
+  controladores e capital mínimo, Res. BCB 519/2025).
+  Ou seja, a fila de 118 em exame (§10.65) pode
+  legalmente durar anos; "em exame" é um estado de
+  longa duração, não um trânsito breve.
+- **Proibição de operar com não autorizadas**: desde
+  **06/11/2026**, instituições reguladas pelo BCB não
+  podem operar com prestadoras de ativos virtuais não
+  autorizadas (art. 91 da Res. BCB 520/2025, alterado);
+  o **Voto 108/2026-BCB (22/09/2026)** adiou essa
+  proibição de 30/10/2026 para 06/11/2026 justamente
+  para publicar a lista oficial.
+- **Res. BCB 521/2025** (câmbio): pagamentos
+  internacionais, transferências para carteiras
+  autocustodiadas com titular identificado e compra e
+  venda de stablecoins tratadas como câmbio, com
+  **limite de US$ 100 mil** quando a contraparte não é
+  autorizada a operar câmbio.
+- **Res. BCB 520/2025 na transição**: o resumo da fonte
+  registra dever de **informar saldos de clientes,
+  custódia e prova de reservas** já na transição —
+  a prova de reservas nasce como reporte ao regulador,
+  não como prova pública verificável (cf. §10.65).
+- **Vínculo entidade↔exchange só pelo nome é
+  insuficiente**: a fonte recusa afirmar que "BBrasil"
+  e "BTGT Brasil" sejam Binance e Bitget (vínculo só
+  na imprensa, sem fonte oficial), e marca Gate e
+  Payward Brasil (controladora da Kraken) como vínculo
+  pelo nome, não confirmado pela exchange; Crypto.com
+  e Bitunix não constam da lista. Datas de migração
+  citadas: Bybit restringiu serviços em reais a contas
+  da Bybit Brasil desde 29/10/2026; Crypto.com encerrou
+  a conta em reais em 25/10/2026. A contagem da fonte
+  (120 pedidos, 119 em exame, 0 autorizadas até
+  08/12/2026) é anterior ao arquivamento da Frontrade
+  (§10.65) e não a atualiza.
+
+Para o BankProof: com prazos de 360/720 dias, o estado
+do processo de autorização (§10.65) é dado estrutural
+de longo prazo do objeto de prova — uma prova de
+reservas de emissor em transição precisa carregar fase,
+prazo legal restante e o vínculo entidade↔marca com o
+seu grau de confirmação, porque nome parecido não é
+identidade verificada.
+
+### 3. Não-novidades verificadas
+
+- **Open BRL**: buscas de 13/12/2026 repetem o anúncio
+  de 27/11/2026 (criptoView, fontes de 06/12/2026;
+  OneSafe; ChainAIWire; stnews.live; tml.news,
+  01/12/2026); nenhuma reserva, resgate, rede ou
+  autorização nova. Nenhum anúncio novo da B3 ou do BCB
+  sobre a Open BRL localizado.
+- **3º Encontro do GTT da CVM (16/12/2026)**: Livecoins,
+  Let's Money, Brasil Inovador (ANCORD), The Token
+  Times, DropsTab e Jornal Bitcoin (11/12/2026) repetem
+  a pauta já registrada. Ler o encontro depois de
+  16/12.
+- **Drex na imprensa**: CryptoGuardz (documentos
+  conferidos em 11/12/2026), Silva Lopes Advogados
+  (atualizado em 08/12/2026; lido integralmente —
+  repete o registrado: 55 participantes e 13 casos de
+  uso segundo a imprensa, gravames no 2º sem/2026 sem
+  entrega, retomada esperada em 2027), Vault Capital e
+  Cointelegraph repetem o conhecido. Nenhum anúncio
+  oficial novo do BCB sobre o Drex localizado.
+- **Fila SPSAV**: Vault Capital (coleta de 04/12/2026),
+  BitNotícias (11/12/2026) e Bitcoin P2P (24/11/2026)
+  repetem contagens já registradas; a lista primária
+  das PSAV continua sem leitura direta nestas rondas.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projeto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 13/12/2026 22h45–22h47 -03 (15ª leitura idêntica) |
+| Prazos de decisão SPSAV | Até 360 dias (fase 1) e até 720 dias (fase 2) da transição de quem já operava em 02/02/2026 | CEX Compare (08/12/2026), lido em 13/12/2026 |
+| Proibição art. 91 | Desde 06/11/2026 instituições do BCB não operam com PSAV não autorizadas; Voto 108/2026-BCB (22/09/2026) adiou de 30/10 para 06/11/2026 | CEX Compare (08/12/2026) |
+| Res. BCB 521/2025 | Ativos virtuais como câmbio; limite de US$ 100 mil com contraparte não autorizada a operar câmbio | CEX Compare (08/12/2026) |
+
+Não verificado: o estado atual da fila SPSAV na lista
+primária (118+1+1 segue inferência consistente, não
+leitura primária); o termo inicial exato dos trinta
+dias no caso Frontrade; a data de 15/12/2026 para o
+relatório da fase 2 (estimativa de terceiros, §10.50);
+composição final da reserva, regra e custo de resgate,
+destino dos juros e rede da Open BRL; autorização do
+BCB/CVM. Os prazos de 360/720 dias e o Voto 108/2026
+vêm de fonte secundária única nesta ronda — conferir no
+texto das resoluções/voto quando acessível.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 13/12/2026.
+- CEX Compare (2026), "Autorização do Banco Central
+  para exchanges (SPSAV): lista do BCB e situação de
+  cada corretora" (publicado e verificado em
+  08/12/2026) —
+  `https://cex-compare.com/pt-BR/insights/autorizacao-bcb-exchanges/`,
+  lido integralmente em 13/12/2026.
+- Silva Lopes Advogados (2026), "Drex: o que é o real
+  digital e em que fase está o projeto" (atualizado em
+  08/12/2026) — `https://silvalopes.adv.br/drex-real-digital-o-que-e/`,
+  lido integralmente em 13/12/2026; material conhecido.
+- CriptoNoticias BR (2026), agenda — via busca, cartão
+  de 15/12/2026 inalterado (§10.50).
+- Livecoins, Let's Money, Brasil Inovador, The Token
+  Times, DropsTab, Jornal Bitcoin (dez/2026), 3º
+  Encontro do GTT — via busca, pauta já registrada.
+- criptoView (fontes de 06/12/2026), OneSafe,
+  ChainAIWire, stnews.live, tml.news (01/12/2026),
+  Open BRL — via busca, material conhecido repetido.
+- CryptoGuardz, Vault Capital, Cointelegraph, Drex;
+  Vault Capital (04/12/2026), BitNotícias (11/12/2026),
+  Bitcoin P2P (24/11/2026), fila SPSAV — via busca,
+  material conhecido repetido.
+- Log da ronda: `docs/research/2026-12-13-round-192.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(CEX Compare, 08/12/2026, lido integralmente) traz os
+prazos de decisão da transição SPSAV (até 360 dias na
+fase 1, até 720 dias na fase 2), a proibição do art. 91
+da Res. BCB 520/2025 desde 06/11/2026 com o adiamento
+pelo Voto 108/2026-BCB (22/09/2026), o limite de
+US$ 100 mil da Res. BCB 521/2025 e o dever transitório
+de informar saldos, custódia e prova de reservas. A
+página oficial imóvel (15ª leitura) não é, por si, fato
+novo. Esta ronda PODE ser proposta para um lote de
+upload nomeando estes fatos — sujeita ao upload hold
+vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.69 Vigésima primeira volta SGS (dez/2026): sem mês novo de agregados localizado; o estoque de passivos dormentes do SVR entra nos docs — R$ 6,3 bilhões a receber em out/2026, crescendo apesar dos resgates — e as estimativas fiscais do PL 6.155/2026 divergem outra vez
+
+Vigésima primeira volta da fila original (#1), abrindo a
+volta após a vigésima (#1–#10, rondas 190–199) e
+atualizando a ronda 190 (§10.66). **FATO NOVO: SIM** —
+(c) fontes independentes novas nos docs, verificadas por
+excertos de busca em 14/12/2026 (leituras diretas de duas
+páginas expiraram por timeout da ferramenta, sem status
+HTTP da fonte; nada abaixo é afirmado como lido
+integralmente): a divulgação do BCB de 08/12/2026 sobre o
+Sistema de Valores a Receber (SVR) referente a out/2026,
+ausente dos docs até aqui, e divergências novas entre
+fontes sobre o PL 6.155/2026. Sujeita ao upload hold do
+BankProof; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — sem re-coleta primária nesta ronda
+
+Nenhuma busca desta ronda localizou agregados de
+nov/2026 nem revisão dos de out/2026; novembro segue
+esperado em 28/12/2026, às 03h30 (calendário do BCB lido
+na ronda 180). A API SGS não foi re-coletada nesta ronda:
+na ronda 190 ela estava indisponível (cinco timeouts, um
+HTTP 502, portal "Application is not available") e os
+valores vigentes nos docs seguem os da ronda 180
+(out/2026: base restrita 438.019.276; M1 650.687.929;
+M2 7.910.949.081; M3 14.266.116.876; M4 16.173.898.265
+R$ mil; K 1,47). Isto é registado como lacuna de coleta,
+não como ausência de mês novo verificada na fonte
+primária — a re-coleta fica para a próxima volta SGS ou
+para a divulgação de 28/12.
+
+### 2. SVR: o estoque de passivos dormentes (material novo)
+
+Segundo a divulgação do BCB de 08/12/2026, repercutida
+pela Agência Brasil (Wellton Máximo, 08/12/2026, 17h59) e
+por republicações contábeis de 10/12/2026 com números
+idênticos: em out/2026 havia **R$ 6,3 bilhões** disponíveis
+para resgate em bancos, administradoras de consórcios e
+outras instituições financeiras — 23.628.631 pessoas
+físicas com R$ 4,62 bilhões e 2.597.095 empresas com
+R$ 1,68 bilhão. O saldo cresceu cerca de 4,5% sobre
+set/2026 (R$ 6,03 bilhões), na sequência mai/2026
+R$ 6,24 bi; jun R$ 5,12 bi; jul R$ 5,65 bi; ago R$ 5,80 bi;
+set R$ 6,03 bi; out R$ 6,3 bi. Desde o início do sistema
+foram identificados R$ 23,34 bilhões, dos quais
+R$ 17,04 bilhões já devolvidos até out/2026; só em
+outubro os resgates somaram aproximadamente R$ 295
+milhões — ou seja, o estoque dormente **cresce apesar dos
+resgates**, porque novas remessas das instituições superam
+as devoluções. Uma fonte única e mais fraca (Alerta
+Trabalhador, dez/2026, excerto) distribui os beneficiários
+por faixa: 66,94% até R$ 10,00; 20,49% de R$ 10,01 a
+R$ 100; 10,22% de R$ 100,01 a R$ 1.000; 2,36% acima de
+R$ 1.000 — distribuição **não verificada** em fonte
+primária nesta ronda. A mesma fonte menciona solicitação
+automática via chave Pix CPF (conta Gov.br prata/ouro) e
+devolução via Pix em até 12 dias úteis; também por
+verificar na página oficial.
+
+**Lição de desenho para o BankProof:** uma prova de
+passivos que cubra só contas ativas subestima o passivo
+real. O SVR é evidência pública e quantificada de uma
+classe inteira de obrigações — saldos residuais de contas
+encerradas, tarifas estornadas, sobras de consórcio, cotas
+de cooperativas — que os titulares nem sabem que têm.
+Três consequências: (i) o conjunto de passivos provado
+precisa incluir contas dormentes/encerradas com saldo,
+não só a carteira ativa; (ii) a cauda é longa e miúda
+(maioria dos registros, se a distribuição se confirmar,
+vale até R$ 10), logo a prova tem de ser barata por folha
+e não pode excluir folhas pequenas por materialidade;
+(iii) o estoque agregado publicado pelo regulador
+(R$ 6,3 bi, com contagem de beneficiários) é um
+**termómetro externo** contra o qual a soma das provas
+individuais das instituições poderia ser conferida — se a
+soma provada dos passivos dormentes divergir do estoque
+do SVR, alguém está omitindo folhas. Nenhum dado de banco
+real individual é afirmado aqui; são agregados do sistema.
+
+### 3. PL 6.155/2026 — divergências novas, sem sanção localizada
+
+Nenhuma busca desta ronda localizou sanção ou veto; o
+estado segue "enviado à sanção em 11/12/2026", prazo de
+15 dias úteis (Gerador DANFE, atualizado 13/12/2026,
+excerto — fonte já nos docs, §10.63). Fontes novas nos
+docs divergem entre si, e a divergência fica registada
+sem resolução:
+
+- **Estimativa fiscal 2027:** R$ 22 bilhões mantidos pelo
+  governo mesmo após as mudanças do Senado (collector.com.tr,
+  republicação de 11/12/2026, excerto) contra "pelo menos
+  R$ 17,5 bilhões" de receitas extras (CliqueFatos,
+  atualizado 11/12/2026, excerto) — somando-se aos
+  ~R$ 18 bilhões e ~R$ 20 bilhões já registados (§10.66).
+  Quatro números, nenhum primário lido.
+- **Relator no Senado:** Renan Filho (MDB-AL) na maioria
+  das fontes (TechnologyNews, dez/2026; collector.com.tr)
+  contra Camilo Santana (PT-CE) numa fonte única
+  (Simplificando a Informação, 11/12/2026, excerto), que
+  também afirma que a Câmara **validou** as mudanças do
+  Senado — o contrário do registo consolidado nos docs
+  (rejeição das duas mudanças principais). Fonte única
+  contra várias: registada como divergência, não adotada.
+- **CSLL dos bancos:** 20% → 25% confirmado por fontes
+  novas (ContaImpostos/Agência Câmara, 11/12/2026;
+  SistemaKF, 11/12/2026), com vigência descrita como
+  "a partir de abril de 2027" ou "quatro meses após a
+  publicação" — as duas descrições só coincidem se a
+  publicação for em dezembro de 2026, o mesmo relógio da
+  Cide-Digital (§10.63).
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Agregados out/2026 | Sem re-coleta; valores da ronda 180 mantidos | Buscas de 14/12/2026; lacuna registada |
+| SVR out/2026 | R$ 6,3 bi a receber; PF 23.628.631 / R$ 4,62 bi; PJ 2.597.095 / R$ 1,68 bi | BCB 08/12/2026 via Agência Brasil (excerto) |
+| SVR evolução | mai 6,24; jun 5,12; jul 5,65; ago 5,80; set 6,03; out 6,3 (R$ bi) | Agência Brasil 08/12/2026 (excerto) |
+| SVR acumulado | R$ 23,34 bi identificados; R$ 17,04 bi devolvidos; ~R$ 295 mi resgatados em out/2026 | BCB via republicações 10/12/2026 (excertos) |
+| SVR por faixa | 66,94% até R$ 10 — fonte única fraca, não verificado | Alerta Trabalhador, dez/2026 (excerto) |
+| PL 6.155 estimativa | R$ 22 bi mantidos vs. ≥R$ 17,5 bi (vs. 18/20 já registados) | collector.com.tr; CliqueFatos (excertos) |
+| Sanção/veto | Nenhum localizado até 14/12/2026 ~02h43 -03 | Buscas desta ronda |
+
+Não verificado: agregados de nov/2026 e re-coleta de
+out/2026 na API; distribuição do SVR por faixa e
+solicitação automática na página oficial do BCB; texto
+primário do PL 6.155/2026 e Mensagem 68/2026; sanção/veto;
+estimativa fiscal final.
+
+### Referências desta seção
+
+- Agência Brasil (Wellton Máximo, 2026), "Recursos
+  esquecidos em bancos chegam a R$ 6,3 bi" (08/12/2026) —
+  via excertos de republicações (ibandce.com.br;
+  blogdocristianoalves.com.br), consultados em 14/12/2026.
+- Asahi Contábil / Planix / Solução Contabil (2026),
+  "Banco Central identifica R$ 6,3 bilhões em valores
+  esquecidos em outubro" (10/12/2026) — excertos,
+  números idênticos aos da Agência Brasil.
+- Alerta Trabalhador (2026), "Valores a Receber Banco
+  Central: R$ 6,3 Bilhões no Pix" (dez/2026) — excerto;
+  distribuição por faixa de fonte única, não verificada.
+- TechnologyNews (2026), "Semana que mudou o jogo
+  digital" (dez/2026) — excerto; leitura direta expirou.
+- ContaImpostos / Agência Câmara (2026), "Câmara conclui
+  votação de projeto do ajuste fiscal" (11/12/2026) —
+  excerto; leitura direta expirou.
+- collector.com.tr (2026), "Câmara aprova PL fiscal e
+  rejeita mudanças do Senado sobre bancos e big techs"
+  (11/12/2026) — excerto.
+- CliqueFatos (2026), "Texto vai à sanção de Lula com
+  CSLL dos bancos subindo a 25%" (atualizado 11/12/2026) —
+  excerto.
+- Simplificando a Informação (2026), "Câmara aprova
+  ajuste fiscal e texto vai à sanção de Lula" (11/12/2026)
+  — excerto; diverge do registo consolidado.
+- Gerador DANFE (2026), "CIDE-Digital: o que muda para
+  quem vende online" (atualizado 13/12/2026) — excerto;
+  fonte já registada em §10.63.
+- Log da ronda: `docs/research/2026-12-14-round-200.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos docs:
+a divulgação do BCB de 08/12/2026 sobre o SVR (estoque
+dormente de R$ 6,3 bi em out/2026, contagens de
+beneficiários, acumulado identificado/devolvido) entra nos
+docs pela primeira vez, com lição de desenho para a prova
+de passivos; e divergências novas entre fontes sobre a
+estimativa fiscal e a relatoria do PL 6.155/2026 ficam
+registadas. A ausência de mês novo de agregados e de
+sanção localizada não é, por si, fato novo. Esta ronda
+PODE ser proposta para um lote de upload nomeando estes
+fatos — sujeita ao upload hold vigente do BankProof (lote
+local entrelaça material excluído; nada proposto nem
+enviado agora).
+
+## 10.70 Vigésima primeira volta MED/SPI (dez/2026): a dupla versão do MED persiste ~5h depois (7/12 pré-revisão, 5/12 revista); fonte secundária nova nos docs (PayTribune, 06/12/2026) preserva uma terceira fotografia de out/2026, diferente das duas vivas; SPI imóvel
+
+Coleta direta em 14/12/2026 (~03h14 -03) dos quatro
+payloads do BCB, comparada com a ronda 191
+(13/12/2026 ~22h14 -03), seguindo o protocolo revisto
+no §10.67 (amostrar repetidamente e registar o conjunto
+de hashes vivos).
+
+### 1. Dupla versão do MED persiste (re-verificação)
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+em ~50 segundos (03h14m06–03h14m56 -03,
+`Cache-Control: no-cache`, `X-Cache: CONFIG_NOCACHE`)
+alternaram entre os mesmos dois hashes do §10.67:
+**7 devolveram a versão pré-revisão**
+(`2c3953ad…61386`) e **5 a versão revista**
+(`4469b47f…2836e`), ambas com 62.574 bytes e 58 meses
+(jan/2022–out/2026, sem nov/2026). Nenhuma terceira
+versão viva foi observada nesta amostragem. A
+persistência, ~5 horas depois da descoberta, é
+re-verificação com valores idênticos — por si só não é
+fato novo pelo gate — mas fecha a hipótese de uma
+janela transitória de propagação de minutos: a
+dessincronização dura pelo menos horas.
+
+### 2. Terceira fotografia de out/2026 em fonte secundária (fato novo)
+
+Busca secundária trouxe fonte nova nos docs:
+PayTribune (2026), "Payments in Brazil: systems,
+volumes, fees and regulators", publicado 06/12/2026
+(paytribune.com; excerto de busca lido em 14/12/2026 —
+a leitura direta da página expirou por timeout,
+registado como lacuna). O guia cita, atribuindo aos
+dados abertos do BCB: out/2026 com 4.072.790 Pix
+contestados, 350.165 contestações aceitas somando
+R$ 775,7 milhões e 11,38% do valor contestado
+devolvido; e set/2026 com 89.942 usuários e 91.716
+chaves com marcações de fraude. **Nenhum desses
+valores coincide com qualquer das duas versões vivas**:
+out/2026 hoje é 4.072.650 contestados / 350.141
+aceitas (pré-revisão) ou 4.072.635 / 350.133
+(revista); set/2026 é 87.200 usuários / 88.512 chaves
+(pré-revisão) ou 87.191 / 88.503 (revista). O valor
+4.072.790 coincide com o registado na ronda 51
+(09/12/2026) como valor anterior a uma revisão de −3.
+Ou seja: uma publicação secundária datada preserva uma
+**terceira fotografia** da mesma série oficial,
+anterior às duas vivas — evidência independente de que
+a série histórica do MED já teve pelo menos três
+estados publicados para os mesmos meses, sem nota de
+revisão localizada. Para o BankProof, reforça o
+§10.67: quem cita "o número oficial" sem hash e data
+de ancoragem cita um alvo móvel; citações secundárias
+datadas funcionam, sem querer, como testemunhas de
+versões desaparecidas.
+
+### 3. SPI imóvel
+
+Os três payloads do SPI seguem byte a byte idênticos
+aos da ronda 191: série diária com 2.231 dias, último
+12/12/2026 (265.944.638 Pix; R$ 41.790.361,41 mil;
+média R$ 157,14), SHA-256 `cea2b6f5…294a3` — o dia
+13/12 ainda não publicado às ~03h14 -03 de 14/12;
+disponibilidade 69 meses, out/2026 em 99,99176%,
+SHA-256 `12793fe2…238ef`; interrupções só o evento de
+22/08/2026 (10m55s), SHA-256 `11a78425…3d91`. Nenhum
+release novo do BCB sobre MED/SPI foi localizado na
+busca desta ronda; os demais resultados repetem
+material já nos docs (MED, agenda de segurança 2027,
+indicador de fraude).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 14/12/2026 ~03h14 -03, dois
+  hashes vivos), `SPI/PixLiquidadosAtual`,
+  `SPI/PixDisponibilidadeSPI`, `SPI/PixInterrupcaoSPI`
+  (coletas diretas na mesma janela). Payloads guardados
+  nos `hidden_files/` da meta (`*_2026-12-14_round201*`).
+- PayTribune (2026), "Payments in Brazil: systems,
+  volumes, fees and regulators", 06/12/2026,
+  paytribune.com — excerto de busca lido em 14/12/2026;
+  leitura direta expirou (timeout), valores citados
+  como excerto, não como página verificada.
+- Log da ronda: `docs/research/2026-12-14-round-201.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fonte independente nova nos docs
+(PayTribune, 06/12/2026) preserva valores de
+out/set/2026 diferentes das duas versões vivas do
+endpoint do MED — terceira fotografia da série,
+contestando a ideia de um passado oficial único. A
+persistência da dupla versão e a imobilidade do SPI
+são re-verificações, não fatos novos por si sós. Esta
+ronda PODE ser proposta para um lote de upload
+nomeando estes fatos — sujeita ao upload hold vigente
+do BankProof (lote local entrelaça material excluído;
+nada proposto nem enviado agora).
+
+## 10.71 Vigésima primeira volta Drex (dez/2026): página oficial imóvel na décima sexta leitura; a base normativa dos prazos SPSAV entra nos docs — Res. BCB 548/549 fixaram 1.080 dias (360+720), a Res. BCB 594/2026 manteve a autorização inicial e ampliou atos societários para 540 dias, e a Res. BCB 589/2026 reescreveu o art. 91 removendo a exceção de quem está em processo
+
+Vigésima primeira volta da fila original (#3),
+atualizando a ronda 192 (§10.68). **FATO NOVO: SIM** —
+(c) fontes independentes novas nos docs, lidas
+diretamente (Buckingham Capital Consulting, publicado
+em 30/10/2026 e revisto em 07/11/2026; Blue Consult,
+publicado em 17/11/2026 e atualizado em 01/12/2026;
+VASP Tracker, 31/10/2026; SpendNode, 30/11/2026), e
+(e) fechamento parcial do item aberto da ronda 192
+("confirmar os prazos de 360/720 dias e o Voto
+108/2026-BCB nos textos primários"): os prazos ganham
+base normativa nomeada e mecânica de relógio, e o
+art. 91 ganha a norma que o reescreveu. Os textos
+primários das resoluções continuam sem leitura direta
+nestas rondas — o que entra é a convergência de fontes
+secundárias independentes, registada como tal.
+Sujeita ao upload hold do BankProof (lote local
+entrelaça material excluído); nada foi enviado ao
+GitHub.
+
+### 1. Página oficial do piloto Drex — décima sexta leitura idêntica (14/12/2026)
+
+Re-leitura ao vivo de
+`bcb.gov.br/estabilidadefinanceira/piloto-drex` em
+14/12/2026, 04h02–04h03 -03, com os seis acordeões
+expandidos: "Fase 2 (Encerrada)" e "Fase 1
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" como título, sem link; nenhuma ocorrência
+de 2025, 2026, 2027, "Fase 3", "lançamento",
+"gravame"/"gravames" ou "Etapa 2"; "Notas à imprensa"
+com 2 itens; "Notícias" com 4 itens. Décima sexta
+leitura seguida sem alteração. Re-verificação
+idêntica, por si só, não é fato novo. A data estimada
+de 15/12/2026 para o relatório (§10.50) segue sem
+confirmação oficial: a agenda da CriptoNoticias BR
+lida por busca nesta ronda mantém o cartão como "Data
+estimada · sem confirmação no calendário oficial",
+agora a 1 dia da data.
+
+### 2. A base normativa dos prazos de decisão (360/720/1.080 dias)
+
+A ronda 192 registou os prazos a partir de fonte
+secundária única (CEX Compare) e deixou a confirmação
+primária em aberto. Três fontes novas nos docs,
+independentes entre si, convergem e nomeiam as normas:
+
+- **Quem fixou o quê.** Os prazos máximos de decisão
+  estão nas Resoluções BCB 317/2023 (Quadro I, atos de
+  liberação de risco III) e 108/2021 (Anexos I e II),
+  na redação das Resoluções BCB 548 e 594/2026
+  (Buckingham Capital Consulting, 30/10/2026, revisto
+  em 07/11/2026, lido diretamente). A autorização
+  inicial de quem já operava soma **até 1.080 dias —
+  360 na fase 1 e 720 na fase 2**; a de quem não
+  operava, **até 720 dias** (Buckingham; Blue Consult,
+  atualizado em 01/12/2026, lido diretamente; Vault
+  Capital, guia com normas até 04/12/2026, via busca).
+- **Res. BCB 594/2026 (30/09/2026, publicada e em
+  vigor em 02/10/2026)** deu nova redação ao Quadro I
+  da Res. 317 e aos Anexos I e II da Res. 108, mas
+  **manteve** os prazos da autorização inicial fixados
+  pelas Res. 548 e 549/2026 (1.080/720 dias) e
+  **ampliou de 360 para 540 dias** (+50%) os pedidos
+  societários das SPSAV: mudança de modalidade,
+  transferência ou alteração de controle, fusão, cisão
+  ou incorporação, alteração de objeto social e
+  autorização para operar câmbio (Mazzucco & Mello,
+  comunicação sobre a Res. 594, via excerto de busca
+  lido em 14/12/2026 — página não lida integralmente;
+  CriptoNoticias, 02/10/2026, via busca, concordante).
+  Pelo art. 3º, os prazos novos valem só para pedidos
+  protocolados a partir de 02/10/2026 — ou seja, quase
+  toda a fila da transição (protocolo até 30/10/2026)
+  já nasceu sob a tabela nova para atos societários,
+  mas a autorização inicial não mudou.
+- **A mecânica do relógio (Res. BCB 108/2021, art. 2º)**:
+  o prazo de análise só começa quando todos os
+  elementos estão apresentados; completa a instrução,
+  o BC informa o prazo ao interessado; depois, o prazo
+  pode ser suspenso **uma única vez** para
+  complementação (§ 3º) e de novo apenas se surgir
+  fato novo (§ 4º). Faltando elementos, o BC
+  "formalizará exigência, concedendo prazo para o
+  envio" (§ 1º) — o prazo da exigência não é fixo em
+  norma, é o que o ofício marcar (Blue Consult). A
+  exigência chega pelo BC Correio e a leitura vale na
+  abertura ou no **sexto dia** após a emissão, o que
+  vier primeiro (art. 7º, § 1º): o relógio corre mesmo
+  sem ninguém abrir a caixa de entrada.
+- **O rito das fases (IN BCB 704/2026)**: fase 1
+  instruída até 30/10/2026 (art. 9º — declarações de
+  controladores, demonstrações auditadas dos três
+  últimos exercícios, autorizações de acesso a dados);
+  fase 2 em **até 60 dias da manifestação favorável
+  sobre a fase 1, prorrogáveis por até 60 dias** a
+  pedido justificado (art. 10 e § 1º — capacidade
+  econômico-financeira, origem dos recursos, sumário
+  do plano de negócios, administradores; relatório de
+  asseguração razoável incluído pela IN BCB 739/2026).
+  A manifestação sobre a fase 1 encerra o período de
+  adequação: depois dela, a prestadora observa
+  plenamente a lei e as normas "ainda que não tenha
+  havido decisão final" (Res. BCB 520/2025, art. 88,
+  §§ 1º e 3º; Blue Consult; VASP Tracker).
+
+Para o BankProof: "em exame" não é um estado com data
+de saída — é um relógio que nem sequer começa antes
+da instrução completa, que pode suspender, e cuja
+leitura de notificações é presumida ao sexto dia. Uma
+prova que carregue o estado de autorização de um
+emissor precisa de distinguir, no mínimo: protocolado
+/ instrução completa (relógio correndo) / suspenso
+por exigência / fase 1 decidida (adequação encerrada,
+cumprimento pleno sem decisão final) / autorizado —
+porque cada estado tem obrigações diferentes, e o
+rótulo público único ("em exame") apaga todas elas.
+
+### 3. O art. 91 reescrito: a Res. BCB 589/2026 e o desaparecimento da exceção
+
+A ronda 192 registou a proibição desde 06/11/2026 e o
+adiamento pelo Voto 108/2026-BCB. O que faltava era a
+norma operante e o que ela mudou no texto:
+
+- A proibição vigente é a do art. 91 da Res. BCB
+  520/2025 **na redação da Res. BCB 589, de
+  23/09/2026** (VASP Tracker, 31/10/2026, lido
+  diretamente; CriptoMedios, via busca: assinada em
+  23/09, publicada no DOU dias depois, nova redação
+  com efeito desde 01/10/2026 e a vedação a partir de
+  06/11/2026). Instituições financeiras, de pagamento
+  e demais autorizadas pelo BCB não podem realizar ou
+  viabilizar operações de ativos virtuais cuja
+  contraparte seja prestadora **não autorizada a
+  funcionar no país**, ressalvadas as formas
+  expressamente admitidas pela própria resolução. O
+  alcance inclui negociação, intermediação e custódia,
+  operações de câmbio, abertura e manutenção de contas
+  de pagamento e transações usadas para viabilizar
+  essas operações.
+- **A mudança decisiva**: a redação original do
+  art. 91 vedava a partir de 30/10/2026 e excluía as
+  prestadoras autorizadas **"ou em processo de
+  autorização"**; a redação nova **não menciona mais
+  quem está em processo** (VASP Tracker). O Voto
+  108/2026 justificou a semana extra (30/10 →
+  06/11/2026) para sistematizar e publicar a lista
+  oficial das instituições em transição — mas, nas
+  palavras da fonte, **nem a resolução nem o voto
+  dizem como as instituições devem tratar as empresas
+  da lista**. A nota do BCB de 09/11/2026 (§10.62)
+  afirma que as listadas podem operar porque pediram
+  autorização; o texto da vedação, lido ao pé da
+  letra, só admite contrapartes autorizadas. As duas
+  afirmações coexistem sem norma que as reconcilie
+  localizada até esta ronda.
+- **Reporte de reservas com data para mudar**: desde
+  o protocolo até a conclusão da fase 1, a sociedade
+  envia ao BCB informações de clientes, saldos,
+  custódia e **provas de reservas** (Res. 520,
+  art. 88, III; Blue Consult; Buckingham). A
+  Res. BCB 589 **reformulou esses deveres de reporte
+  a partir de 01/01/2027** e estendeu-os a bancos e
+  corretoras que prestam serviços de ativos virtuais
+  (Buckingham). Ou seja: a prova de reservas como
+  reporte ao regulador (§10.68) tem uma segunda
+  versão normativa marcada para daqui a 18 dias, cujo
+  conteúdo ainda não entrou nestes docs.
+
+Para o BankProof: o estado "em exame na lista de
+transição" é juridicamente ambíguo de propósito ou
+por omissão — opera por nota interpretativa, não por
+exceção textual. Um objeto de prova pública não pode
+herdar essa ambiguidade: precisa de declarar a base
+do estado que afirma (autorização, lista de transição
+com data, nota do regulador) do mesmo modo que
+declara a data do saldo. E o reporte de 01/01/2027 é
+o próximo marco verificável do desenho oficial de
+prova de reservas no Brasil.
+
+### 4. Open BRL: a reserva ganha nome (LFT) e custódia, sem regra nova
+
+SpendNode (30/11/2026, lido diretamente), citando
+Broadcast Notícias via Investalk do Banco do Brasil:
+o lastro da Open BRL seria **principalmente títulos
+públicos federais de curto prazo indexados à Selic
+(LFTs)**, com uma alocação em caixa para subscrições
+e resgates fora do horário comercial; os títulos
+ficariam **em custódia na B3**; o percentual de caixa
+não estava decidido e pode variar. A mesma fonte
+regista discussão com o BCB sobre uso em liquidação e
+garantia nos mercados tradicionais, **sem autorização
+concedida** para essa extensão. É detalhe novo nos
+docs (LFT e custódia nomeadas), mas continua a ser
+intenção reportada de novembro, não regra publicada:
+composição final, regra e custo de resgate, destino
+dos juros, rede e autorização seguem em aberto
+(§10.68). Buscas desta ronda repetem o anúncio de
+27/11/2026 sem acréscimo (Alphaday, atualizado em
+13/12/2026, via busca; CriptoMedios; criptoView).
+
+### 5. Não-novidades verificadas
+
+- **Drex na imprensa**: CryptoGuardz (documentos
+  conferidos em 11/12/2026), Silva Lopes Advogados
+  (atualizado em 08/12/2026), Vault Capital e
+  Cointelegraph repetem o conhecido. Nenhum anúncio
+  oficial novo do BCB sobre o Drex localizado.
+- **3º Encontro do GTT da CVM (16/12/2026)**: Let's
+  Money, Brasil Inovador (ANCORD), The Token Times e
+  Xpectrus (10/12/2026) repetem a pauta já registrada
+  (Piloto DLT às 9h40, ações tokenizadas às 11h40,
+  programa da CVM de 09/12/2026). Ler o encontro
+  depois de 16/12.
+- **Fila SPSAV**: nenhuma contagem nova localizada;
+  118 em exame + 1 arquivada (Frontrade) + 1
+  indeferida (Higherway) segue a inferência
+  consistente da §10.65, sem leitura direta da lista
+  primária.
+- Sem afirmação de solvência sobre nenhuma instituição
+  nomeada; dados sintéticos apenas no projeto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "Encerrada"; relatório da fase 2 "em construção" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa, 4 notícias | BCB, lida ao vivo em 14/12/2026 04h02–04h03 -03 (16ª leitura idêntica) |
+| Prazos de decisão SPSAV | Até 1.080 dias (360 fase 1 + 720 fase 2) para quem já operava; até 720 dias para nova; base Res. BCB 317/108 na redação das Res. 548/594 | Buckingham (30/10/2026, rev. 07/11/2026) e Blue Consult (atual. 01/12/2026), lidos diretamente |
+| Res. BCB 594/2026 | 30/09/2026, em vigor 02/10/2026; mantém autorização inicial; atos societários e câmbio 360 → 540 dias; art. 3º: só pedidos a partir de 02/10/2026 | Mazzucco & Mello (excerto de busca); CriptoNoticias 02/10/2026 (busca) |
+| Relógio e exigência | Prazo começa com instrução completa; suspensão uma vez + fato novo; leitura no BC Correio presumida ao 6º dia | Blue Consult (Res. BCB 108/2021, art. 2º e art. 7º), lido diretamente |
+| Fase 2 do pedido | Até 60 dias da manifestação favorável na fase 1, prorrogáveis por 60 | Blue Consult (IN BCB 704/2026, art. 10), lido diretamente |
+| Art. 91 vigente | Redação da Res. BCB 589/2026 (23/09/2026); vedação desde 06/11/2026; exceção "em processo de autorização" removida; tratamento das listadas não dito na norma nem no voto | VASP Tracker (31/10/2026), lido diretamente |
+| Reporte de reservas | Saldos, custódia e provas de reservas ao BCB desde o protocolo até o fim da fase 1 (Res. 520, art. 88, III); deveres reformulados pela Res. 589 a partir de 01/01/2027, estendidos a bancos/corretoras | Blue Consult; Buckingham, lidos diretamente |
+| Reserva da Open BRL | Principalmente LFTs (curto prazo, Selic) + caixa para resgate fora de hora; títulos em custódia na B3; % de caixa indeciso | SpendNode (30/11/2026, citando Broadcast), lido diretamente |
+
+Não verificado: os textos primários das Res. BCB
+548/549/589/594/2026 e do Voto 108/2026-BCB (a
+convergência é de fontes secundárias independentes);
+o conteúdo dos deveres de reporte que a Res. 589
+faz vigorar em 01/01/2027; o estado atual da fila
+SPSAV na lista primária; a data de 15/12/2026 para o
+relatório da fase 2 (estimativa de terceiros, §10.50);
+composição final da reserva, regra e custo de
+resgate, destino dos juros e rede da Open BRL.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 14/12/2026.
+- Buckingham Capital Consulting (2026), "Brazil
+  Crypto Licence 2026: BCB VASP Authorisation"
+  (publicado em 30/10/2026, revisto em 07/11/2026) —
+  `https://www.buckinghamcapitalconsulting.com/post/brazil-crypto-licence-2026`,
+  lido diretamente em 14/12/2026.
+- Blue Consult (2026), "Ofício de exigência do BC e a
+  fase 2 do pedido de PSAV" (publicado em 17/11/2026,
+  atualizado em 01/12/2026) —
+  `https://blueconsult.com.br/oficio-exigencia-banco-central-fase-2-psav/`,
+  lido diretamente em 14/12/2026.
+- VASP Tracker (2026), "Brazil's Crypto Authorisation
+  Deadline Passes Without Extension" (31/10/2026) —
+  `https://vasptracker.com/en/news/2026-10-31-brazil-crypto-authorisation-deadline-passes-without-extension/`,
+  lido diretamente em 14/12/2026.
+- SpendNode (2026), "B3 and Six Financial Firms Plan
+  Real Stablecoin for 24/7 Settlement" (30/11/2026) —
+  `https://www.spendnode.io/blog/b3-and-six-financial-firms-plan-real-stablecoin-for-24-7-settlement/`,
+  lido diretamente em 14/12/2026.
+- Mazzucco & Mello (2026), "Resolução BCB nº 594
+  Revisa Prazos de Análise do Banco Central e Amplia
+  para 540 dias os de Operações Societárias de
+  Prestadoras de Serviços de Ativos Virtuais" —
+  `https://br-mm.com/resolucao-bcb-no-594/`, excerto
+  de busca lido em 14/12/2026 (página não lida
+  integralmente).
+- CriptoNoticias (02/10/2026), Res. BCB 594; Vault
+  Capital (normas até 04/12/2026), prazos; CriptoMedios,
+  Res. BCB 589 e Open BRL; Alphaday (atualizado em
+  13/12/2026), Open BRL — via busca, concordantes ou
+  material conhecido repetido.
+- CryptoGuardz (conferido em 11/12/2026), Silva Lopes
+  Advogados (08/12/2026), Vault Capital, Cointelegraph,
+  Drex; Let's Money, Brasil Inovador, The Token Times,
+  Xpectrus (10/12/2026), 3º Encontro do GTT; CriptoNoticias
+  BR, agenda (cartão de 15/12/2026 inalterado) — via
+  busca, material conhecido repetido.
+- Log da ronda: `docs/research/2026-12-14-round-202.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos
+docs, lidas diretamente (Buckingham, 30/10/2026;
+Blue Consult, atualizado em 01/12/2026; VASP Tracker,
+31/10/2026; SpendNode, 30/11/2026), e (e) fechamento
+parcial do item aberto da ronda 192: os prazos de
+360/720 dias ganham base normativa (Res. BCB 317/108
+na redação das Res. 548/594; total de 1.080 dias; nova
+SPSAV 720 dias), a Res. BCB 594/2026 (30/09/2026)
+mantém a autorização inicial e amplia atos
+societários/câmbio para 540 dias só para pedidos a
+partir de 02/10/2026, o relógio da Res. 108 só corre
+com instrução completa e suspende uma vez (+ fato
+novo) com leitura presumida ao sexto dia, a fase 2 é
+instruída em 60+60 dias (IN BCB 704, art. 10), o
+art. 91 vigente é a redação da Res. BCB 589/2026
+(23/09/2026) sem a exceção de quem está em processo
+de autorização — e nem a norma nem o Voto 108/2026
+dizem como tratar as empresas da lista de transição
+—, o reporte de saldos/custódia/provas de reservas
+(Res. 520, art. 88, III) é reformulado pela Res. 589
+a partir de 01/01/2027, e a reserva da Open BRL ganha
+nome e custódia (LFTs + caixa, títulos na B3, % de
+caixa indeciso). A página oficial imóvel (16ª
+leitura) não é, por si, fato novo. Esta ronda PODE
+ser proposta para um lote de upload nomeando estes
+fatos — sujeita ao upload hold vigente do BankProof
+(lote local entrelaça material excluído; nada
+proposto nem enviado agora).
+
+## 10.72 Vigésima segunda volta SGS (dez/2026): sem mês novo de agregados localizado; fonte secundária nova confirma os agregados de out/2026 arredondados e outra detalha a decomposição fiscal do PL 6.155/2026 (R$ 18 bi em 2027, R$ 76,2 bi até 2030)
+
+Vigésima segunda volta da fila original (#1), abrindo a
+volta após a vigésima primeira (#1–#10, rondas 200–209) e
+atualizando a ronda 200 (§10.69). **FATO NOVO: SIM** —
+(c) fontes independentes novas nos docs, lidas diretamente
+em 14/12/2026: Aposente aos 40 (página atualizada há
+3 dias segundo o índice de busca; URL datada de jan/2026,
+conteúdo com dados de out/2026) e CG em Foco (matéria
+sobre a conclusão da votação em 11/12/2026). Sujeita ao
+upload hold do BankProof; nada foi enviado ao GitHub.
+
+### 1. Agregados M1–M4 e K — confirmação secundária, sem mês novo
+
+Nenhuma busca desta ronda localizou agregados de
+nov/2026 nem revisão dos de out/2026; novembro segue
+esperado em 28/12/2026, às 03h30 (calendário do BCB lido
+na ronda 180). A API SGS não foi re-coletada nesta ronda
+(lacuna registada, como na ronda 200; valores vigentes
+nos docs seguem os da ronda 180: base restrita
+438.019.276; M1 650.687.929; M2 7.910.949.081;
+M3 14.266.116.876; M4 16.173.898.265 R$ mil; K 1,47).
+
+A fonte nova Aposente aos 40, "Quanto Dinheiro Existe no
+Mundo? Valores em Dólar e Real" (aposenteaos40.org, lida
+diretamente em 14/12/2026), atribui às estatísticas
+monetárias oficiais do BCB de out/2026: base monetária
+R$ 438 bilhões; M1 R$ 650,7 bilhões; M2 R$ 7,9 trilhões
+(poupança R$ 1,0 tri); M3 R$ 14,3 trilhões (cotas de
+fundos R$ 6,0 tri); M4 R$ 16,2 trilhões (títulos públicos
+federais com o público R$ 1,9 tri). Os valores arredondados
+coincidem com a coleta primária da ronda 180 — confirmação
+independente (critério c), não valor novo. Os componentes
+arredondados (poupança, fundos, títulos) entram como
+ordem de grandeza secundária, não verificados na fonte
+primária nesta ronda. As estimativas globais da mesma
+página (broad money mundial ~US$ 144 tri etc.) não são
+adotadas: sem metodologia primária citada por agregado.
+
+Lição mantida: a razão M4/base (~37×) e M1/base (K 1,47)
+mostram que a maior parte do "dinheiro amplo" é passivo
+do sistema financeiro e títulos públicos em poder do
+público — exatamente o perímetro que uma prova de
+passivos precisa declarar (quais agregados cobre, quais
+não), sob pena de provar M1 e anunciar M4.
+
+### 2. PL 6.155/2026 — decomposição fiscal nova, sem sanção localizada
+
+Nenhuma busca desta ronda localizou sanção ou veto; o
+estado segue "enviado à sanção em 11/12/2026", prazo de
+15 dias úteis até 04/01/2027 (já registado). A fonte nova
+CG em Foco, "Câmara conclui votação da Cide-Digital;
+texto vai à sanção" (cgemfoco.com.br, lida diretamente em
+14/12/2026), decompõe a estimativa do governo de forma
+ausente dos docs: **R$ 18 bilhões em 2027 e R$ 76,2
+bilhões acumulados até 2030**; só a alta da CSLL dos
+bancos (20%→25%) renderia R$ 5 bilhões em 2027; o IR de
+5% sobre rendimentos de FII/Fiagro, R$ 4 bilhões; a
+retenção do Sistema S (3,5%→7%), R$ 1,5 bilhão em 2027.
+O total de R$ 18 bi coincide com uma das estimativas já
+registadas e diverge dos R$ 22 bi / ≥R$ 17,5 bi da ronda
+200 — divergência mantida sem resolução. A mesma fonte
+regista: conversão de perdas (DTA) restrita, no texto do
+Senado, aos empréstimos rurais, com aproveitamento
+escalonado 2027–2040; Imposto Seletivo com efeitos a
+partir de 02/02/2027 e 0,5% sobre concursos de
+prognósticos; e a PEC 26/2026 (corte de despesas) já
+aprovada em primeiro turno na Câmara, aguardando o
+segundo turno e destaques — estado não registado nos
+docs até aqui (a PEC só constava como origem, §10.57).
+
+### 3. SVR — sem divulgação nova localizada
+
+As buscas desta ronda só devolveram a divulgação de
+out/2026 (BCB 08/12/2026, §10.69) e republicações dela
+(ex.: O Especialista/Safra, excerto, com os mesmos
+R$ 6,3 bi / R$ 23,34 bi / R$ 17,04 bi) e a de set/2026
+(R$ 6,03 bi, divulgada 10/11/2026). Nenhum estoque de
+nov/2026 localizado — ausência de busca, não ausência
+verificada na página primária.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos
+docs, lidas diretamente (Aposente aos 40, confirmando os
+agregados de out/2026 arredondados e seus componentes;
+CG em Foco, decompondo a estimativa fiscal do
+PL 6.155/2026 e registando o primeiro turno da
+PEC 26/2026 na Câmara). Sem mês novo de agregados, sem
+sanção/veto e sem SVR novo localizados — isso, sozinho,
+não seria fato novo. Esta ronda PODE ser proposta para
+um lote de upload nomeando estes fatos — sujeita ao
+upload hold vigente do BankProof (lote local entrelaça
+material excluído; nada proposto nem enviado agora).
+
+## 10.73 Vigésima segunda volta MED/SPI (dez/2026): surge uma terceira versão viva da série do MED (hash `83157d70…b6625`, 8/12 coletas) ao lado da revista (4/12), sem a pré-revisão na amostragem; o SPI publica 13/12 e revê 12/12 em alta
+
+Coleta direta em 14/12/2026 (~08h14–08h16 -03) dos
+quatro payloads do BCB, comparada com a ronda 201
+(14/12/2026 ~03h14 -03), seguindo o protocolo do
+§10.67 (amostrar repetidamente e registar o conjunto
+de hashes vivos).
+
+### 1. Terceira versão viva do MED (fato novo)
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+em ~63 segundos (08h14m58–08h16m01 -03,
+`Cache-Control: no-cache`, `X-Cache: CONFIG_NOCACHE`)
+alternaram entre dois hashes, mas **não os mesmos do
+§10.70**: **8 devolveram um hash novo nos docs,
+`83157d70516f…91b6625`**, e **4 a versão revista
+`4469b47f…2836e`**; a versão pré-revisão
+`2c3953ad…61386`, dominante nas rondas 191 e 201, não
+apareceu nesta amostragem. Todas com 62.574 bytes e
+58 meses (jan/2022–out/2026, sem nov/2026).
+
+A versão nova difere da revista em apenas **12 campos
+em 5 meses** (mar, jul, ago, set e out/2026), todos
+pequenas reduções de contagens: out/2026 passa de
+4.072.635 para **4.072.634 Pix contestados**
+(rejeitadas 3.722.502 → 3.722.501; aceitas imóveis em
+350.133); set/2026 de 3.746.703 para 3.746.702;
+ago/2026 de 3.177.230 para 3.177.228; jul/2026 de
+3.128.705 para 3.128.704 (usuários marcados 85.815 →
+85.814, chaves 86.942 → 86.941); mar/2026 de
+2.925.075 para 2.925.074. Face à pré-revisão, a versão
+nova acumula as revisões em baixa já registadas e
+acrescenta estas. Ou seja, em ~29 horas o endpoint
+serviu pelo menos **três versões vivas** da mesma
+série histórica, sem nota de revisão localizada — e a
+amostragem de 12 coletas não prova que a pré-revisão
+desapareceu, só que não foi servida nesta janela.
+Para o BankProof, é a demonstração empírica continuada
+do §10.67: sem snapshot ancorado por hash e instante,
+"o número oficial" do MED não é um valor, é uma
+distribuição de versões.
+
+### 2. SPI: dia novo e revisão do dia anterior (fato novo)
+
+A série diária avançou: **13/12/2026 publicado** com
+199.100.898 Pix (canal primário 198.488.783, secundário
+612.115), total R$ 25.131.719,63 mil, média R$ 126,23;
+série com 2.232 dias, SHA-256 `6f124a89…4644fa6`. E
+**12/12/2026 foi revisto em alta**: 265.944.638 →
+265.983.356 Pix (+38.718, todo no canal primário),
+total R$ 41.790.361,41 mil → R$ 41.800.755,20 mil,
+média R$ 157,14 → R$ 157,16 — o padrão já registado de
+o dia mais recente subir quando o seguinte entra.
+Disponibilidade (69 meses, out/2026 em 99,99176%,
+SHA-256 `12793fe2…238ef`) e interrupções (só
+22/08/2026, 10m55s, SHA-256 `11a78425…3d91`) seguem
+byte a byte idênticas às da ronda 201.
+
+### 3. Busca secundária
+
+A busca desta ronda não trouxe release novo do BCB
+sobre MED/SPI; os resultados repetem material já nos
+docs (prazos do MED/MED 2.0, agregados jan–out/2026
+já registados, ex.: aktium.com.br, consultado
+11/12/2026, cujos agregados conferem com a versão
+nova da série: jan–out/2026 soma 31.664.778
+contestados e 2.876.323 aceitas).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 14/12/2026 ~08h14 -03, dois
+  hashes vivos, um novo nos docs),
+  `SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+  `SPI/PixInterrupcaoSPI` (coletas diretas na mesma
+  janela). Payloads guardados nos `hidden_files/` da
+  meta (`*_2026-12-14_round211*`).
+- Log da ronda: `docs/research/2026-12-14-round-211.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (a/b) Terceira versão viva da série
+do MED servida pelo endpoint (hash novo, valores
+alterados em 5 meses face à versão revista) e, no SPI,
+publicação de 13/12/2026 com revisão em alta de
+12/12/2026. Disponibilidade e interrupções imóveis são
+re-verificação, não fato novo. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes fatos —
+sujeita ao upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem enviado
+agora).
+
+## 10.74 Vigésima segunda volta Drex (dez/2026): página oficial imóvel na décima sétima leitura; o conteúdo do reporte de 2027 entra nos docs — IN BCB 713/2026 (documentos 5711 diário e 5710 mensal de provas de reservas), arts. 90-A/90-B, a virada de 31/12/2026–08/01/2027 sem regra de transição localizada e o reporte cambial C212
+
+Ronda 212 (14/12/2026, ~08h44 -03), vigésima segunda
+volta da fila, item #3 (atualiza a ronda 202, §10.71).
+Fecha parcialmente o item aberto da ronda 202 — "o
+conteúdo dos deveres de reporte que a Res. 589 faz
+vigorar em 01/01/2027" — por fontes secundárias
+independentes lidas diretamente (Blue Consult, dois
+artigos publicados em 19/10 e 23/11/2026, ambos
+atualizados em 01/12/2026; Pinheiro Neto Advogados,
+alerta sobre as Res. BCB 588/589, lido diretamente).
+Os textos primários seguem sem leitura direta.
+
+### 1. Página oficial do piloto Drex — décima sétima leitura idêntica
+
+Lida ao vivo em 14/12/2026, 08h44–08h46 -03, seis
+acordeões expandidos: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" sem link clicável; nenhuma menção a
+2025/2026/2027, "Fase 3", "lançamento", "gravame" ou
+"Etapa 2" (só "Etapa 1: Iniciada"); 2 notas à
+imprensa e 4 notícias. Idêntica à leitura da ronda
+202 — re-verificação, não fato novo. O cartão de
+agenda de 15/12/2026 (CriptoNoticias, data estimada
+e sem confirmação oficial) segue inalterado na
+busca desta ronda; a imprensa do Drex (CryptoGuardz
+conferido em 11/12/2026, Silva Lopes atualizado em
+08/12/2026, Vault Capital, Cointelegraph) repete o
+conhecido.
+
+### 2. O reporte que já existe: IN BCB 713/2026, documentos 5711 e 5710
+
+A data de 01/01/2027 não inaugura o envio (Blue
+Consult, 19/10/2026, atual. 01/12/2026). A SPSAV que
+já operava em 02/02/2026 e protocolou o pedido envia
+dados desde o protocolo até a conclusão da fase 1
+(Res. BCB 520/2025, art. 88, III), detalhados pela
+**Instrução Normativa BCB 713/2026, de 27/02/2026**,
+em dois documentos XML pelo Sistema de Transferência
+de Arquivos, com cadastro no Unicad, diretor
+responsável e empregado apto a responder ao
+supervisor (art. 6º):
+
+- **Documento 5711 (custódia)**: apurado todo dia às
+  23h59 (Brasília), enviado em até 3 dias úteis;
+  total custodiado por conta própria ou de terceiros,
+  no país ou no exterior, em quantidade e valor
+  financeiro, total por cliente e saldos contábeis
+  nas rubricas da norma (entre elas as contas
+  1.8.4.45 de operações com ativos virtuais).
+- **Documento 5710 (provas de reservas e staking)**:
+  apurado no último dia de cada mês, enviado em até
+  5 dias úteis; demonstrações verificáveis das
+  reservas por ativo e total de ativos de clientes
+  destinados a staking, se houver.
+
+A alínea "a" do mesmo inciso manda ainda os dados de
+clientes e usuários ao Cadastro de Clientes do
+Sistema Financeiro Nacional. Para o BankProof, o
+desenho relevante: a prova de reservas brasileira já
+nasce **mensal, por ativo, ao supervisor, com
+defasagem de até 5 dias úteis** — não pública, sem
+tolerância normativa para diferença entre registro
+próprio e carteira na rede (Blue Consult,
+23/11/2026: a prova mede existência e a norma não
+fixa tolerância), e com teto de 5% para ativo
+próprio admitido dentro da carteira de clientes,
+livre e identificado (Res. 520, art. 30, § 3º).
+
+### 3. O que muda em 01/01/2027: arts. 90-A e 90-B, sem periodicidade no texto
+
+A Res. BCB 589/2026 (23/09/2026, DOU de 25/09/2026)
+tem duas vigências (art. 2º): 01/10/2026 para o
+art. 91 (§10.71) e **01/01/2027** para o resto. O
+rol das alíneas "b" a "e" do art. 88, III (saldos
+contábeis, custódia discriminada por ativo e por
+cliente, provas de reservas por ativo, staking) não
+muda — Pinheiro Neto confirma que a 589 não altera
+o rol; o que sai do texto são as periodicidades
+"diariamente"/"mensalmente". O novo **art. 90-B**
+remete forma e demais condições à disciplina do
+BCB, e o novo **art. 90-A** estende o dever às
+instituições elegíveis do art. 20 (bancos, Caixa,
+DTVM, CTVM e corretoras de câmbio): a partir do
+início da prestação do serviço (art. 21) ou
+imediatamente, para quem já atuava em 02/02/2026
+(art. 22). O motivo, no Voto 108/2026-BCB
+(22/09/2026) segundo a Blue Consult: periodicidades
+fixas impedem ajustar a frequência às necessidades
+de supervisão e a padronização melhora a
+comparabilidade. Espera-se nova IN alterando ou
+substituindo a 713 (Pinheiro Neto); na consulta da
+Blue Consult ao sistema de normativos em
+15/11/2026, nenhuma norma definia ainda
+periodicidade, formato (5710/5711 mantidos ou
+substituídos) ou transição.
+
+### 4. A virada do ano é o ponto cego: 31/12/2026 vence depois da vigência nova
+
+Com os prazos da IN 713: última data-base sob as
+regras atuais em 31/12/2026 (quinta-feira); o 5711
+desse dia vence em 06/01/2027 e o **5710 de dezembro
+vence em 08/01/2027 — já sob o regime reescrito**,
+sem regra de transição localizada que diga se essa
+remessa segue a IN 713 ou o regime novo (Blue
+Consult, 23/11/2026; contagem sem feriado bancário
+local, 01/01/2027 como feriado nacional). É o mesmo
+padrão do art. 91 (§10.71): a norma muda o dever e
+deixa a fronteira entre regimes para confirmação
+caso a caso com o supervisor. Para um objeto de
+prova, a lição é direta: **toda série de provas
+precisa de regra de fronteira versionada** — qual
+regime rege a data-base, qual rege o envio, e o que
+acontece com a remessa que atravessa a virada.
+
+### 5. O terceiro conjunto: reporte cambial C212 desde as operações de 03/11/2026
+
+Separado do reporte de custódia, o arquivo cambial
+mensal (documento C212/ACAM212) vence até o dia 5
+do mês seguinte para operações a partir de
+**03/11/2026** (Res. BCB 277/2022, art. 82-A, na
+redação da Res. BCB 574/2026, de 18/06/2026, DOU de
+22/06/2026; IN BCB 756/2026 ajustou a IN 693/2025
+para a data-base de novembro de 2026), alcançando
+também as SPSAV em transição (Res. 520, art. 29,
+§ 5º). Conteúdo: data, cliente, ativo, quantidade e
+valor de referência em reais; finalidade e
+contrapartes no exterior nos pagamentos
+internacionais; identificação do proprietário da
+carteira autocustodiada e se é origem ou destino
+(art. 76-A, § 5º — autocustódia não vira irregular,
+vira visível ao supervisor); total mensal de
+compras, vendas e trocas de stablecoins por cliente.
+A primeira remessa (operações de novembro) venceu em
+dezembro de 2026. Deveres vizinhos que não são envio
+ao BCB: travel rule entre prestadoras (art. 44;
+implantação em duas etapas de 365 dias, art. 89,
+obrigatória para SPSAV autorizadas a partir de
+02/02/2028), auditoria independente bienal com
+relatório público no site da prestadora (art. 30,
+III e § 1º) e guarda de registros por no mínimo
+cinco anos (art. 45, II) — todos novos nos docs
+nesta ronda.
+
+### 6. Não-novidades verificadas
+
+- **Fila SPSAV**: nenhuma contagem nova; Vault
+  Capital (lista consultada em 04/12/2026: 120
+  pedidos, 119 em exame, 1 indeferido, 0 autorizados,
+  73 intermediárias/46 corretoras/1 custodiante, 25
+  instituições do art. 22) e CEX Compare (08/12/2026)
+  repetem o registrado; lista primária segue sem
+  leitura direta e a inferência 118+1+1 da §10.65
+  segue sem reconciliação com a contagem 119+1.
+- **Open BRL**: buscas repetem o anúncio de
+  27/11/2026 e a reserva LFT + caixa da §10.71
+  (CriptoMedios, Alphaday atualizado em 13/12/2026,
+  OneSafe, criptoView); sem regra nova de reserva,
+  resgate, rede ou autorização localizada.
+- Sem afirmação de solvência sobre nenhuma
+  instituição nomeada; dados sintéticos apenas no
+  projeto.
+
+### Valores verificados nesta ronda
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Página oficial do piloto Drex | Fases 1 e 2 "(Encerrada)"; relatório da fase 2 "(em construção)" sem link; sem 2025/2026/2027/"Fase 3"/"lançamento"/"gravame"/"Etapa 2"; 2 notas, 4 notícias | BCB, lida ao vivo em 14/12/2026 08h44–08h46 -03 (17ª leitura idêntica) |
+| Documentos de reporte atuais | 5711 diário (23h59, até 3 dias úteis) e 5710 mensal de provas de reservas/staking (último dia do mês, até 5 dias úteis), XML via STA, Unicad + diretor responsável | Blue Consult (19/10/2026, atual. 01/12/2026), lido diretamente; IN BCB 713/2026, de 27/02/2026 |
+| Regime de 01/01/2027 | Rol das alíneas "b"–"e" inalterado; periodicidades fora do texto; art. 90-B remete forma/condições ao BCB; art. 90-A estende às elegíveis do art. 20 (início do serviço ou imediatamente) | Blue Consult (19/10 e 23/11/2026) e Pinheiro Neto, lidos diretamente; Res. BCB 589/2026, DOU 25/09/2026 |
+| Virada do ano | Última data-base atual 31/12/2026; 5711 vence 06/01/2027; 5710 de dezembro vence 08/01/2027, já sob o regime novo, sem transição localizada | Blue Consult (23/11/2026, atual. 01/12/2026), lido diretamente |
+| Reporte cambial | C212 mensal até o dia 5, operações desde 03/11/2026; autocustódia identificada; stablecoins por cliente/mês | Blue Consult (19/10/2026); Res. BCB 277/2022 art. 82-A na redação da Res. 574/2026; IN BCB 756/2026 |
+| Deveres vizinhos | Travel rule obrigatória p/ autorizadas desde 02/02/2028 (arts. 44/89); auditoria bienal pública (art. 30, III); registros ≥5 anos (art. 45, II); ativo próprio em carteira de clientes ≤5% (art. 30, § 3º) | Blue Consult (19/10 e 23/11/2026), lidos diretamente |
+
+Não verificado: textos primários das Res. BCB
+548/549/574/588/589/594/2026, da IN BCB 713/2026 e
+do Voto 108/2026-BCB (convergência de secundárias
+independentes); se o BCB já publicou a disciplina
+do art. 90-B depois de 15/11/2026; o estado atual
+da fila SPSAV na lista primária; a data de
+15/12/2026 para o relatório da fase 2 (estimativa
+de terceiros); composição final, resgate, juros e
+rede da Open BRL.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 14/12/2026.
+- Blue Consult (2026), "Supervisão do BC a partir de
+  2027: o que a SPSAV vai reportar" (publicado em
+  19/10/2026, atualizado em 01/12/2026) —
+  `https://blueconsult.com.br/supervisao-banco-central-2027-o-que-spsav-reporta/`,
+  lido diretamente em 14/12/2026.
+- Blue Consult (2026), "Prova de reservas em
+  01/01/2027: o que preparar em dezembro" (publicado
+  em 23/11/2026, atualizado em 01/12/2026) —
+  `https://blueconsult.com.br/prova-de-reservas-01-01-2027-preparar-dezembro/`,
+  lido diretamente em 14/12/2026.
+- Pinheiro Neto Advogados (2026), alerta sobre as
+  Resoluções BCB nº 588 e nº 589 —
+  `https://www.pinheironeto.com.br/conhecimento-juridico/alerta/banco-central-publica-as-resolucoes-bcb-no-588-e-no-589-com-alteracoes-a-regulacao-do-mercado-de-ativos-virtuais`,
+  lido diretamente em 14/12/2026.
+- CriptoNoticias BR, agenda (cartão de 15/12/2026
+  inalterado); CryptoGuardz (conferido em
+  11/12/2026), Silva Lopes Advogados (08/12/2026),
+  Vault Capital, Cointelegraph, Drex; Vault Capital
+  (04/12/2026) e CEX Compare (08/12/2026), fila
+  SPSAV; CriptoMedios, Alphaday (13/12/2026),
+  OneSafe, criptoView, Open BRL — via busca,
+  material conhecido repetido.
+- Log da ronda: `docs/research/2026-12-14-round-212.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (c) Fontes independentes novas nos
+docs, lidas diretamente (Blue Consult, 19/10 e
+23/11/2026, atualizados em 01/12/2026; Pinheiro
+Neto, alerta Res. 588/589), e (e) fechamento parcial
+do item aberto da ronda 202: o conteúdo do reporte
+de 2027 — IN BCB 713/2026 com documentos 5711
+(diário) e 5710 (mensal, provas de reservas por
+ativo), rol inalterado com periodicidades removidas,
+arts. 90-A/90-B estendendo o dever às elegíveis e
+remetendo forma/condições ao BCB, virada
+31/12/2026–08/01/2027 sem transição localizada,
+reporte cambial C212 desde operações de 03/11/2026,
+travel rule obrigatória desde 02/02/2028, auditoria
+bienal pública e teto de 5% de ativo próprio. A
+página oficial imóvel (17ª leitura) não é, por si,
+fato novo. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes fatos — sujeita ao
+upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem
+enviado agora).
+
+## 10.75 Vigésima terceira volta SGS (dez/2026): a base monetária de nov/2026 já aparece em média diária (R$ 437,9 bi, +0,54% sobre out) antes dos agregados M1–M4; o PL 6.155/2026 ganha o desenho do crédito compensável e a crítica de referibilidade da Cide-Digital
+
+Ronda 220 (14/12/2026, ~12h43 -03), vigésima terceira
+volta da fila, item #1 (atualiza a ronda 210, §10.72).
+**FATO NOVO: SIM** — (b) valor de mês novo para a base
+monetária em média diária e (c) fontes independentes
+novas nos docs, lidas diretamente em 14/12/2026
+(CEIC Data; Lacerda Gama Advogados, publicado
+14/12/2026; Consultor Jurídico/ConJur, publicado
+14/12/2026). Sujeita ao upload hold do BankProof;
+nada foi enviado ao GitHub.
+
+### 1. Base monetária de nov/2026 em média diária — mês novo, agregados ainda não
+
+A CEIC Data, "Brazil Monetary Base: Daily Average"
+(ceicdata.com, fonte declarada: Banco Central do
+Brasil; página recolhida em 13/12/2026, lida
+diretamente em 14/12/2026), já apresenta **nov/2026:
+R$ 437.908,920 milhões em média diária**, contra
+R$ 435.548,291 milhões em out/2026 — alta de
+**+0,54%** no mês (cálculo desta ronda). Componentes
+em média diária de nov/2026: moeda emitida
+R$ 384.453,446 milhões e reservas bancárias
+R$ 53.455,474 milhões, cuja soma reproduz o total.
+A mesma página lista, para nov/2026, moeda emitida
+de R$ 389.278,970 milhões e reservas bancárias de
+R$ 53.061,536 milhões (soma R$ 442.340,506 milhões;
+a página não rotula explicitamente "fim de período"
+nesses dois itens relacionados — inferência desta
+ronda, não adotada como saldo oficial).
+
+Isto não contradiz o calendário da ronda 180
+(agregados de novembro esperados em 28/12/2026):
+a base tem divulgação semanal (IES) e a média diária
+do mês fecha antes da nota mensal de agregados.
+O que segue **sem mês novo localizado** é o bloco
+M1–M4/K de nov/2026 — nenhuma busca desta ronda o
+localizou, e os valores vigentes nos docs seguem os
+de out/2026 da ronda 180 (base restrita fim de
+período 438.019.276; M1 650.687.929; M2
+7.910.949.081; M3 14.266.116.876; M4
+16.173.898.265 R$ mil; K 1,47), confirmados em
+arredondamento na ronda 210. A API SGS não foi
+re-coletada nesta ronda (lacuna registada).
+
+Lição para o objeto de prova: "o mês fechou" não é
+um instante único — cada série tem a sua cadência de
+publicação (semanal para a base, mensal para os
+agregados), e uma prova datada precisa declarar
+**qual vintage de cada série** ela usa, sob pena de
+misturar base de novembro com M1 de outubro no mesmo
+denominador do multiplicador K.
+
+### 2. PL 6.155/2026 — o crédito compensável desenhado e o prazo que pode vencer antes do regulamento
+
+Sem sanção ou veto localizado nesta ronda; o estado
+segue "enviado à sanção em 11/12/2026" (Mensagem
+68/2026, prazo até 04/01/2027, já registado). A fonte
+nova Lacerda Gama Advogados, "PL nº 6.155/2026 vai à
+sanção" (publicado em 14/12/2026, lido diretamente),
+detalha o que os docs só nomeavam:
+
+- **Crédito compensável (perdas com créditos
+  inadimplidos):** opção até **31/12/2026**,
+  irrevogável, sobre todo o saldo não excluído nessa
+  data; vedada a instituições sob intervenção,
+  liquidação, RAET ou falência; efeitos a partir de
+  2027; Fazenda com cinco anos para verificar.
+  Utilização por compensação limitada a **5% do valor
+  original ao ano de 2027 a 2030 e 8% de 2031 a
+  2040**, sem atualização e sem cessão; ressarcimento
+  do saldo a partir de 2041 com desconto de 50%; em
+  falência/liquidação, vira crédito presumido da
+  Lei 12.838/2013. O texto não define se o crédito é
+  calculado com CSLL de 20% ou de 25%, nem trata de
+  compensação com contribuições previdenciárias/CBS.
+  Regulamentação por Receita Federal, CMN e BCB em
+  até 30 dias da publicação — **se a lei sair no fim
+  de dezembro, a opção pode ter de ser exercida antes
+  do regulamento**.
+- **Cide-Digital:** redução de até **75%** por
+  regulamento para uso intensivo de mão de obra com
+  vínculo no Brasil (art. 9º) — resolve em favor dos
+  75% uma das divergências registadas; penalidades de
+  R$ 100 mil/mês de atraso de declaração e 3% do
+  omitido (mínimo R$ 100 mil, teto de 5% da receita
+  mensal); arrecadação à **Conta Única do Tesouro**,
+  sem fundo próprio (art. 13).
+- **Calendário de efeitos:** Cide-Digital e CSLL dos
+  bancos no primeiro dia do quarto mês após a
+  publicação; Sistema S e IRRF sobre títulos em
+  01/01/2027; Imposto Seletivo em 02/02/2027.
+  Publicada a lei só em 2027, Cide-Digital, IRRF e IS
+  (anterioridade anual) só poderiam ser exigidos em
+  2028, a opção pelo crédito compensável perderia o
+  objeto e a CSLL (só noventena) não seria afetada.
+- Estimativa citada do relator no Senado: até
+  **R$ 20 bilhões em 2027** — mais um número no
+  conjunto divergente já registado (17,5/18/22),
+  mantido sem resolução.
+
+### 3. A crítica de referibilidade — ConJur, 14/12/2026
+
+O Consultor Jurídico, "Tributaristas apontam furos
+jurídicos em PL que taxa big techs" (publicado em
+14/12/2026, lido diretamente), ouve Leandro Martins
+(FGV-SP) e Alina Miyake (Tendências/USP): o critério
+de "uso intensivo" de mão de obra não é definido em
+lei (risco de legalidade/isonomia e de discriminação
+contra estrangeiras); a incidência sobre exploração
+de dados mesmo sem serviço prestado no Brasil
+(art. 5º, III) levanta dúvida territorial; a
+responsabilidade solidária de empresas do mesmo
+grupo (art. 5º, § 3º) contrariaria o CTN por exigir
+vínculo direto com a operação; o arbitramento da
+base pela Receita (usuários, acessos, receita global)
+é frágil em legalidade/capacidade contributiva; e,
+sobretudo, a **referibilidade**: no Tema 914 (2025,
+Cide-Tecnologia), o STF validou a Cide pela
+finalidade da intervenção e pela aplicação integral
+na área prevista — aqui a arrecadação vai à Conta
+Única, sem fundo nem percentuais por área, e parte
+financia digitalização do SUS/saúde mental, próximas
+de serviço público geral. Para o BankProof, o
+paralelo é o mesmo do §10.74: **destinação declarada
+sem mecanismo de verificação é promessa, não prova**
+— vale para a Cide e vale para qualquer prova de
+solvência que declare finalidade sem trilha auditável
+do uso.
+
+Não verificado: textos primários do PL/autógrafo e
+da Mensagem 68/2026; sanção/veto; M1–M4/K de
+nov/2026 na fonte primária (esperados em
+28/12/2026); saldo de fim de período da base em
+nov/2026 na fonte primária; SVR de nov/2026 (sem
+busca dedicada nesta ronda). Sem afirmação de
+solvência sobre nenhuma instituição nomeada.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (b) Base monetária de
+nov/2026 em média diária (R$ 437.908,920 milhões,
++0,54% sobre out/2026; CEIC/fonte BCB, lida
+diretamente) — mês novo antes dos agregados
+M1–M4/K; (c) fontes independentes novas lidas
+diretamente (Lacerda Gama, 14/12/2026: desenho do
+crédito compensável, opção até 31/12/2026 podendo
+preceder o regulamento, redução de 75% da
+Cide-Digital, Conta Única sem fundo, calendário de
+efeitos e consequência de publicação em 2027;
+ConJur, 14/12/2026: crítica de referibilidade sob o
+Tema 914/STF). Sem sanção/veto e sem M1–M4 de
+novembro localizados — isso, sozinho, não seria fato
+novo. Esta ronda PODE ser proposta para um lote de
+upload nomeando estes fatos — sujeita ao upload hold
+vigente do BankProof (lote local entrelaça material
+excluído; nada proposto nem enviado agora).
+
+## 10.76 Vigésima terceira volta MED/SPI (dez/2026): coleta primária idêntica à da ronda 211 (mesmos dois hashes vivos do MED, SPI imóvel); fonte independente nova nos docs (creditometro.com.br, 07/12/2026) confirma os agregados arredondados, mas o seu "cerca de três quartos por saldo insuficiente" não confere com a série primária (46,9%)
+
+Coleta direta em 14/12/2026 (~13h14 -03) dos quatro
+payloads do BCB, comparada com a ronda 211
+(14/12/2026 ~08h14 -03), seguindo o protocolo do
+§10.67 (amostrar repetidamente e registar o conjunto
+de hashes vivos).
+
+### 1. Coleta primária — re-verificação, não fato novo
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+em ~38 segundos (13h14m14–13h14m52 -03,
+`Cache-Control: no-cache`, `X-Cache: CONFIG_NOCACHE`)
+alternaram entre os **mesmos dois hashes** da ronda
+211: **7 devolveram `83157d70516f…91b6625`** e **5 a
+versão revista `4469b47f…2836e`**; a pré-revisão
+`2c3953ad…61386` outra vez não apareceu na amostragem
+(ausência na amostragem, não prova de desaparecimento).
+Todas com 62.574 bytes e 58 meses (jan/2022–out/2026,
+sem nov/2026). O SPI também está imóvel: série diária
+com 2.232 dias até 13/12/2026 (199.100.898 Pix,
+SHA-256 `6f124a89…4644fa6`), disponibilidade com
+69 meses até out/2026 (99,99176%, SHA-256
+`12793fe2…238ef`) e interrupções só com 22/08/2026
+(10m55s, SHA-256 `11a78425…3d91`) — byte a byte
+idênticos aos da ronda 211. Ou seja: ~5 horas depois,
+o conjunto de versões vivas do MED não mudou e nenhum
+dia novo do SPI entrou (14/12 ainda não publicado às
+13h14 -03). Isto é re-verificação com valores
+idênticos — **não é fato novo** pelo gate.
+
+### 2. Fonte independente nova nos docs — creditometro.com.br (07/12/2026)
+
+Lida diretamente nesta ronda: "Golpe do Pix: como
+pedir o dinheiro de volta pelo MED"
+(creditometro.com.br, publicado em 07/12/2026;
+números declarados como conferidos em 07/12/2026
+contra os dados abertos do BCB). Não constava nos
+docs. O que ela confirma, em valores arredondados,
+contra a soma própria desta ronda sobre as duas
+versões vivas da série primária (jan–out/2026):
+
+- Contestados: 31,67 milhões na fonte; soma primária
+  31.664.778 (versão `83157d70…`) / 31.664.784
+  (versão `4469b47f…`) — confere no arredondamento, e
+  o arredondamento esconde a diferença de 6 casos
+  entre as duas versões vivas.
+- Aceitas: 2,88 milhões (9,1%) na fonte; soma primária
+  2.876.323 nas duas versões — confere.
+- Valor aceito: R$ 6,49 bilhões na fonte; soma
+  primária R$ 6.488.275.431,43 — confere.
+- Devolvido: R$ 855,1 milhões (13,2%) na fonte; soma
+  primária (integral + parcial) R$ 855.086.826,76,
+  13,18% do valor aceito — confere. A fonte diz ainda
+  que em 2025 a parcela devolvida foi 9,0%; a soma
+  primária de jan–dez/2025 dá 8,96% — confere no
+  arredondamento.
+- Bloqueio cautelar de out/2026: a fonte diz que os
+  bancos liberaram R$ 5,01 bilhões bloqueados por
+  cautela e devolveram R$ 159 milhões; a série
+  primária regista R$ 5.014.556.252,65 liberados
+  (1.346.019 Pix) e R$ 158.963.474,78 devolvidos
+  (1.080.401 Pix) — confere.
+
+O que **não confere**: a fonte afirma que "cerca de
+três quartos do valor aceito não voltaram por saldo
+insuficiente". Na soma primária jan–out/2026, o valor
+não devolvido por saldo insuficiente é
+R$ 3.043.509.348,67, ou seja **46,9% do valor
+aceito** — o maior motivo isolado, mas longe de três
+quartos (o total não devolvido por todos os motivos é
+86,8% do aceito; o saldo insuficiente é 54,0% desse
+total não devolvido, também não três quartos). A
+divergência fica registada como tal: a fonte
+secundária acerta nos agregados que cita da base e
+erra na fração que interpreta dela. Para o BankProof,
+é o mesmo padrão dos instantâneos divergentes já
+registados (§10.43 e seguintes): citação secundária
+sem hash nem instante de coleta não substitui a série
+primária ancorada — e mesmo a série primária, como
+mostra o item 1, só é um valor com snapshot.
+
+A fonte cita ainda, como referência do fluxo do MED,
+o "Guia de implementação dos procedimentos de
+devolução no Pix, com ênfase no MED", versão 4.4
+(jul/2026), do BCB — referência que não constava nos
+docs; o texto primário do guia não foi lido nesta
+ronda (fica como item aberto).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 14/12/2026 ~13h14 -03, dois
+  hashes vivos, os mesmos da ronda 211),
+  `SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+  `SPI/PixInterrupcaoSPI` (coletas diretas na mesma
+  janela, byte a byte idênticas às da ronda 211).
+  Payloads guardados nos `hidden_files/` da meta
+  (`*_2026-12-14_round221*`).
+- creditometro.com.br (2026), "Golpe do Pix: como
+  pedir o dinheiro de volta pelo MED", publicado em
+  07/12/2026, lido diretamente em 14/12/2026 —
+  https://www.creditometro.com.br/blog/golpe-do-pix-como-pedir-dinheiro-de-volta-med
+- Log da ronda: `docs/research/2026-12-14-round-221.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fonte independente nova
+nos docs, lida diretamente (creditometro.com.br,
+07/12/2026), confirmando os agregados jan–out/2026 e
+o bloqueio cautelar de out/2026 em valores
+arredondados, com uma divergência registada (o "cerca
+de três quartos por saldo insuficiente" contra os
+46,9% da soma primária) e a referência nova ao Guia
+do MED v4.4 (jul/2026). A coleta primária idêntica à
+da ronda 211 é re-verificação, não fato novo. Esta
+ronda PODE ser proposta para um lote de upload
+nomeando estes fatos — sujeita ao upload hold vigente
+do BankProof (lote local entrelaça material excluído;
+nada proposto nem enviado agora).
+
+## 10.77 Vigésima terceira volta Drex/tokenização (dez/2026): página oficial imóvel na décima oitava leitura; Portaria CVM/PTE nº 269/2026 (10/12/2026, DOU de 14/12/2026) amplia o Grupo de Trabalho de Tokenização para 150 dias contados da publicação da Resolução CVM 249
+
+### 1. Página oficial do piloto Drex — décima oitava leitura idêntica (14/12/2026)
+
+Leitura ao vivo em 14/12/2026, 13h44–13h45 -03, seis
+acordeões expandidos: "Fase 1 (Encerrada)" e "Fase 2
+(Encerrada)"; "Relatório do Piloto Drex fase 2 (em
+construção)" sem link; sem 2025/2026/2027/"Fase 3"/
+"lançamento"/"gravame"/"Etapa 2"; 2 notas à imprensa,
+4 notícias; nenhuma data de lançamento. Idêntica à
+ronda 212 — re-verificação, **não é fato novo**.
+
+### 2. Portaria CVM/PTE nº 269/2026 — fato datado novo
+
+BitNotícias (publicado em 14/12/2026, lido diretamente
+nesta ronda) noticia a Portaria CVM/PTE nº 269, de
+10/12/2026, publicada no Diário Oficial da União em
+14/12/2026 e assinada pelo presidente da CVM, Otto
+Eduardo Fonseca de Albuquerque Lobo. O texto primário
+da portaria não foi lido diretamente (o link da fonte
+leva à página geral da Imprensa Nacional); o conteúdo
+abaixo é o da fonte secundária, registado como tal:
+
+- O Grupo de Trabalho de Tokenização (GTT), criado
+  pela Portaria CVM/PTE nº 177 (17/07/2026) com
+  duração original de 120 dias da instalação (+30 de
+  prorrogação), passa a ter duração de **150 dias
+  contados da publicação da Resolução CVM nº 249**
+  (14/10/2026) — ou seja, até 13/03/2027 por cálculo
+  desta ronda (a fonte diz "aproximadamente meados de
+  março de 2027"), prorrogável por mais 30 dias
+  mediante solicitação fundamentada da coordenação
+  (até 12/04/2027 no mesmo cálculo; a fonte diz
+  "extensão até abril").
+- O marco inicial muda: o encerramento vincula-se à
+  resolução do Programa Piloto DLT, não à instalação
+  do grupo. O GTT reúne 14 componentes organizacionais
+  da CVM, com participação possível de entidades
+  governamentais, associações, autorreguladores e
+  especialistas; atribuições incluem experiências
+  internacionais, sandbox, riscos cibernéticos e
+  possíveis mudanças legais/regulatórias.
+- Contexto já registado nos docs e repetido pela
+  fonte: 11 propostas recebidas para o Piloto DLT;
+  token não muda a natureza jurídica do valor
+  mobiliário; participação no piloto não é autorização
+  comercial; operações experimentais sem efeitos
+  jurídicos/patrimoniais fora do ambiente; relatório
+  público de avaliação previsto na Resolução 249.
+
+Para o BankProof: enquanto a página do Drex segue
+imóvel e sem relatório da fase 2, a frente de
+tokenização que anda com norma, prazo e atas é a da
+CVM — e agora com prazo reancorado numa data pública
+verificável (14/10/2026 + 150 dias). É o mesmo padrão
+do §10.74: o objeto de prova útil nasce de obrigação
+com data-base e prazo, não de anúncio. O 3º Encontro
+com o Mercado do GTT (16/12/2026, já registado)
+ocorre dois dias depois desta publicação.
+
+Não novo nesta ronda: buscas Drex/Open BRL/SPSAV
+repetem material registado (CryptoGuardz conferido
+11/12/2026; Silva Lopes atualizado 08/12/2026; Vault
+Capital; CriptoMedios/CoinMarketCap/CoinDesk sobre o
+anúncio Open BRL de 27/11/2026; Blue Consult sobre
+5710/5711 e a virada de 01/01/2027, já no §10.74);
+card estimado da CriptoNoticias para 15/12/2026
+(relatório da fase 2) segue sem confirmação oficial;
+nenhum anúncio novo do BCB sobre Drex localizado;
+nenhuma disciplina nova do art. 90-B localizada nas
+buscas desta ronda.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "Piloto Drex" —
+  `https://www.bcb.gov.br/estabilidadefinanceira/piloto-drex`,
+  lida ao vivo em 14/12/2026, 13h44–13h45 -03 (18ª
+  leitura idêntica).
+- BitNotícias (2026), "CVM amplia prazo para
+  desenvolvimento de regras de tokenização",
+  publicado em 14/12/2026, lido diretamente em
+  14/12/2026 —
+  https://bitnoticias.com.br/regulacao/cvm-agenda-tokens-2027-11-propostas/
+  (noticia a Portaria CVM/PTE nº 269, de 10/12/2026,
+  DOU de 14/12/2026; texto primário não lido).
+- Log da ronda: `docs/research/2026-12-14-round-222.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Evento datado novo desde
+a ronda 212: Portaria CVM/PTE nº 269/2026 publicada no
+DOU em 14/12/2026, reancorando o prazo do GTT em 150
+dias da publicação da Resolução CVM 249 (até
+13/03/2027, +30 possíveis), via fonte secundária lida
+diretamente, com texto primário ainda por ler. A
+página oficial imóvel é re-verificação, não fato novo.
+Esta ronda PODE ser proposta para um lote de upload
+nomeando estes fatos — sujeita ao upload hold vigente
+do BankProof (lote local entrelaça material excluído;
+nada proposto nem enviado agora).
+
+## 10.78 Vigésima quarta volta SGS (dez/2026): a decomposição de fluxo da base monetária de nov/2026 fecha em +R$ 4.321,232 mi (excluído o subconjunto fundos) — candidato a Δ de fim de período, a confirmar no SGS primário; M1–M4/K de novembro seguem por publicar e o PL 6.155/2026 segue sem sanção localizada
+
+Coleta de 14/12/2026, ~17h43 -03 (ronda 230, abre a
+vigésima quarta volta da fila no #1). A ronda 220
+registou a média diária da base de nov/2026
+(R$ 437.908,920 mi) e os componentes não rotulados
+moeda emitida R$ 389.278,970 mi + reservas bancárias
+R$ 53.061,536 mi (soma R$ 442.340,506 mi, inferência
+de fim de período). Esta ronda lê directamente a
+página de fluxo da mesma família CEIC (fonte declarada:
+Banco Central do Brasil; página rastreada em
+13/12/2026), ausente dos docs:
+
+| Factor condicionante (nov/2026) | R$ mi |
+|---|---:|
+| Títulos federais — mercado secundário | +78.122,685 |
+| Títulos federais — mercado primário | −81.373,083 |
+| Depósitos — total | +40.841,829 |
+| — dos quais: fundos de investimento | +8.841,575 |
+| Títulos do Tesouro (Treasury Securities) | −16.891,541 |
+| Operações do sector externo | −17.822,566 |
+| Outras contas | +1.383,910 |
+| Assistência financeira de liquidez | +59,998 |
+
+Aritmética desta ronda: somando todos os factores
+**excepto** o subconjunto "fundos de investimento"
+(que está dentro de "depósitos — total"; somá-lo
+duplicaria), o total é **+R$ 4.321,232 mi**. Se esse
+total for a variação de fim de período da base
+(identidade padrão dos factores condicionantes), o
+saldo implícito de out/2026 seria
+442.340,506 − 4.321,232 = R$ 438.019,274 mi e, com a
+moeda emitida de out/2026 já registada
+(R$ 382.055,285 mi), as reservas bancárias implícitas
+de out/2026 seriam R$ 55.963,989 mi. Isto é
+**inferência registada como tal, não facto oficial**:
+nem o rótulo "fim de período" dos componentes de
+novembro nem o saldo de outubro foram lidos numa
+fonte primária nesta ronda; a confirmação exige a
+recolha primária no SGS (lacuna que se mantém desde
+a ronda 220). O que é facto da fonte: os oito valores
+de fluxo acima, com o secundário a inverter de
+−R$ 6.404,622 mi (out/2026) para +R$ 78.122,685 mi
+(nov/2026), quase anulado pelo primário
+(−R$ 81.373,083 mi): a expansão líquida de novembro,
+na leitura da CEIC, veio sobretudo de depósitos
+(+R$ 40.841,829 mi), não de títulos.
+
+Para o BankProof: é a mesma lição de desenho das
+rondas anteriores, agora com números — um total
+publicado sem a decomposição assinada e sem o
+denominador (média diária vs fim de período) não é
+verificável por terceiros; a prova tem de carregar
+factores, sinais, subconjuntos marcados como
+subconjuntos e a identidade que os liga ao Δ do
+saldo, ou o verificador soma o subconjunto duas
+vezes e "confirma" um número errado com aritmética
+certa.
+
+Não novo nesta ronda: nenhum M1–M4/K de nov/2026
+localizado (valores de out/2026 da ronda 180 mantêm-se,
+K 1,47; nota mensal esperada em 28/12/2026); nenhuma
+sanção/veto do PL 6.155/2026 localizada (prazo
+04/01/2027 já registado; ppc.land, onesafe.io e
+ennw.org repetem material já nos docs); a média diária
+da CEIC repete os valores da ronda 220 sem alteração.
+
+### Referências desta seção
+
+- CEIC Data (2026), "Brazil Monetary Base: Change:
+  Federal Securities: Secondary Market" (fonte
+  declarada: Central Bank of Brazil; página rastreada
+  em 13/12/2026), lida directamente em 14/12/2026 —
+  https://www.ceicdata.com/en/brazil/monetary-base-flow/monetary-base-change-federal-securities-secondary-market
+- Log da ronda: `docs/research/2026-12-14-round-230.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (b) Valores novos/mudados
+face à última recolha do tópico: a decomposição de
+fluxo da base de nov/2026 (oito factores, secundário
++R$ 78.122,685 mi contra −R$ 6.404,622 mi em outubro)
+não constava dos docs; a soma sem o subconjunto
+fundos (+R$ 4.321,232 mi) e os saldos implícitos de
+outubro são cálculo/inferência desta ronda, marcados
+como tal. Esta ronda PODE ser proposta para um lote
+de upload nomeando estes factos — sujeita ao upload
+hold vigente do BankProof (lote local entrelaça
+material excluído; nada proposto nem enviado agora).
+
+## 10.79 Vigésima quarta volta MED/SPI (dez/2026): coleta primária outra vez idêntica (mesmos dois hashes vivos, agora 6/6; SPI imóvel); alegação de falha do SPI na manhã de 14/12 só numa fonte staging sem corroboração — registada como não verificada; fonte nova nos docs (cristianoemidio.adv.br, 05/12/2026) traz a camada judicial do MED, com o "9,3% em 2025" já reconciliado no §10.18
+
+Coleta direta em 14/12/2026 (~18h15 -03) dos quatro
+payloads do BCB, comparada com a ronda 221
+(14/12/2026 ~13h14 -03), seguindo o protocolo do
+§10.67.
+
+### 1. Coleta primária — re-verificação, não fato novo
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+em ~45 segundos (18h14m59–18h15m44 -03) alternaram
+entre os **mesmos dois hashes** das rondas 211/221:
+**6 devolveram `83157d70516f…91b6625`** e **6 a versão
+revista `4469b47f…2836e`** (na ronda 221 foram 7/5);
+a pré-revisão outra vez não apareceu na amostragem
+(ausência na amostragem, não prova de
+desaparecimento). Todas com 62.574 bytes e 58 meses
+(jan/2022–out/2026, sem nov/2026). O SPI também está
+imóvel: série diária com 2.232 dias até 13/12/2026
+(SHA-256 `6f124a89…4644fa6`), disponibilidade com
+69 meses até out/2026 (99,99176%, SHA-256
+`12793fe2…238ef`) e interrupções só com 22/08/2026
+(10m55s, SHA-256 `11a78425…3d91`) — byte a byte
+idênticos aos das rondas 211/221. Re-verificação com
+valores idênticos — **não é fato novo** pelo gate.
+
+### 2. Alegação de falha do SPI em 14/12 — não verificada
+
+Buscas desta ronda devolveram, datada de hoje, uma
+peça em staging.ecloudms.com ("Pix está fora do ar?
+Usuários relatam problema em transação nesta segunda
+(14)", via busca; rastreada ~2h antes da coleta)
+afirmando reclamações no Downdetector entre 9h e 12h
+(Banco Central 1.908; Nubank 1.260; Inter 447; Banco
+do Brasil 431; Itaú 364; Bradesco 355; Caixa 304;
+Santander 152; PicPay 109) e que o BCB confirmou em
+comunicado problemas técnicos no SPI na manhã de
+14/12, já resolvidos. **Nenhuma corroboração foi
+localizada**: buscas pela nota do BCB e pela frase
+atribuída só devolveram a própria peça; o endpoint
+oficial de interrupções coletado às ~18h15 -03 segue
+só com 22/08/2026; e a mesma fonte já apareceu datada
+no futuro nas rondas 131/141 e foi descartada como não
+fiável. Fica registada como **alegação não verificada
+de fonte única staging**, não como evento do trilho:
+se houve interrupção do SPI na manhã de 14/12, ela
+ainda não consta do endpoint oficial nem de nota
+localizável do BCB — acompanhar na próxima volta #2
+se o endpoint ganha o evento ou se surge confirmação
+primária. Para o BankProof é o padrão já registado:
+relato de canal e alegação de trilho são objetos
+diferentes, e só o segundo, ancorado, entra na prova.
+
+### 3. Fonte nova nos docs — a camada judicial do MED
+
+Lida diretamente nesta ronda: Cristiano Emidio,
+"De cada R$ 100 levados em golpe no Pix, só R$ 9
+voltam. Para onde vai o resto? (Banco Central)"
+(cristianoemidio.adv.br, publicado/atualizado em
+05/12/2026). Não constava nos docs. O número de
+cabeçalho — "em 2025, foram recuperados em média
+9,3% do valor contestado", atribuído ao BCB — já
+está reconciliado no §10.18 (ronda 23/§10.18: é a
+média do período até 14/10/2025; a soma primária
+jan–dez/2025 desta ronda dá 8,96% do valor aceito,
+R$ 696.090.316,06 sobre R$ 7.770.162.785,29, igual
+nas duas versões vivas) — repetição, não fato novo.
+O que a fonte acrescenta aos docs, como relato
+secundário com textos primários por ler (sem números
+de processo na página): (i) TJMT, em 2026, manteve
+condenação de banco que não impediu sequência de nove
+Pix fraudulentos — devolução de R$ 14,8 mil e
+R$ 5 mil de danos morais; (ii) Terceira Turma do STJ,
+em julho/2026, no golpe da falsa central: sem
+transações incompatíveis com o perfil do cliente, o
+banco não responde; (iii) TJSP divulgou caso de golpe
+do falso advogado com R$ 10 mil de danos morais por
+vítima além do ressarcimento; (iv) o enquadramento
+CDC art. 14 + Súmula 479 do STJ e o Manual de
+Penalidades do Regulamento do Pix como as duas vias
+de consequência (perante o BCB e perante o cliente).
+Para o BankProof: a prova de solvência não decide
+responsabilidade por fraude, mas o desenho do objeto
+tem de saber que o trilho já aloca perda por três
+camadas — MED (devolve o que restou), penalidade
+regulatória e responsabilidade civil objetiva
+temperada pelo perfil — e que o protocolo do MED com
+data/hora é, na prática judicial relatada, a peça
+probante central: o mesmo requisito de âncora temporal
+que a prova exige dos saldos.
+
+Não novo nesta ronda: aktium/ecarts/creditometro/
+seucreditodigital repetem material registado; D24 via
+busca regista degradações de canal de instituições em
+14/12/2026 (home banking), sem confirmação oficial de
+falha do SPI; nenhum mês novo do MED (nov/2026
+esperado em 28/12/2026).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 14/12/2026 ~18h15 -03, dois
+  hashes vivos, os mesmos das rondas 211/221),
+  `SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+  `SPI/PixInterrupcaoSPI` (coletas diretas na mesma
+  janela, byte a byte idênticas às das rondas 211/221).
+  Payloads guardados nos `hidden_files/` da meta
+  (`*_2026-12-14_round231*`).
+- Emidio, Cristiano (2026), "De cada R$ 100 levados em
+  golpe no Pix, só R$ 9 voltam. Para onde vai o resto?
+  (Banco Central)", cristianoemidio.adv.br,
+  publicado/atualizado em 05/12/2026, lido diretamente
+  em 14/12/2026 —
+  https://cristianoemidio.adv.br/conteudos/golpes-e-bancos/golpe-no-pix-por-que-o-dinheiro-quase-nunca-volta
+  (casos TJMT/STJ/TJSP como relatados; textos primários
+  não lidos, sem números de processo na página).
+- staging.ecloudms.com (2026), "Pix está fora do ar?
+  Usuários relatam problema em transação nesta segunda
+  (14)", via busca em 14/12/2026 —
+  http://staging.ecloudms.com/materia/pdf/9791
+  (alegação não verificada, fonte única; ver item 2).
+- Log da ronda: `docs/research/2026-12-14-round-231.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fonte independente nova
+nos docs, lida diretamente (cristianoemidio.adv.br,
+05/12/2026), acrescentando a camada judicial do MED
+(TJMT 2026, STJ Terceira Turma jul/2026, TJSP, como
+relatados, primários por ler), com o "9,3% em 2025"
+conferido contra a soma primária (8,96% jan–dez/2025)
+e já reconciliado no §10.18. A coleta primária
+idêntica e a alegação staging de falha do SPI em
+14/12 (não verificada, sem corroboração) não são
+fato novo. Esta ronda PODE ser proposta para um lote
+de upload nomeando estes fatos — sujeita ao upload
+hold vigente do BankProof (lote local entrelaça
+material excluído; nada proposto nem enviado agora).
+
+## 10.80 Vigésima quarta volta Drex/tokenização (dez/2026): sem anúncio novo do BCB localizado; fonte nova nos docs (OpenZcash, lida diretamente) põe a privacidade/sigilo da Open BRL como a pergunta sem resposta — divulgação seletiva por chave de visualização como desenho — e outra fonte nova (cryptoregulations.net, revista em 14/12/2026) traz itens de gestão de risco do CMN ainda ausentes dos docs, com contagens SPSAV já defasadas
+
+Coleta de 14/12/2026, ~18h44 -03 (ronda 232, vigésima
+quarta volta da fila, #3; atualiza a ronda 222).
+
+### 1. Fonte nova nos docs — OpenZcash sobre a Open BRL
+
+"Open BRL e a privacidade de dados" (openzcash.org,
+lido diretamente em 14/12/2026; autor e data de
+publicação não constam na página como lida). O anúncio
+de 27/11/2026 e a divisão de papéis repetem material
+registado; o que a fonte acrescenta aos docs é a
+análise, registada como análise da fonte, não como
+fato oficial:
+
+- **Concentração de papéis**: a mesma entidade operaria
+  a negociação, o registro/depósito central, a emissão
+  da moeda de liquidação (via seu banco) e a custódia
+  dos títulos públicos do lastro, com regras definidas
+  por comitê dos participantes incumbentes; quem entra
+  depois segue padrão que não ajudou a construir.
+- **Float**: nada no material divulgado indica
+  remuneração do detentor; com lastro em títulos
+  indexados à Selic, o rendimento das reservas tende a
+  ficar na estrutura do emissor/sócios (leitura da
+  fonte).
+- **Rede não nomeada**: pública ou permissionada segue
+  sem resposta no material divulgado; cada caminho
+  resolve um problema e cria outro (composição com
+  protocolos abertos vs. circuito institucional fechado).
+- **Privacidade como pergunta central**: em rede
+  pública, posições/estratégias seriam reconstruíveis
+  por observadores (risco de front-running, tensão com
+  o sigilo do art. 1º da Lei Complementar 105/2001 e
+  com a LGPD, Lei 13.709/2018); em rede permissionada,
+  a exposição passa a valer entre concorrentes no
+  mesmo livro. O anúncio trata de prevenção à lavagem
+  e segurança cibernética, não de sigilo transacional —
+  "foi exatamente nesse ponto que o Drex parou"
+  (avaliação da fonte).
+- **Desenho proposto pela fonte**: provas de
+  conhecimento zero com chaves de visualização
+  (entrada; completa sem poder de gasto) como
+  divulgação seletiva por construção — sigilo perante
+  terceiros, acesso integral à supervisão, em paralelo
+  ao desenho da LC 105/2001 (sigilo não oponível ao
+  Banco Central). Opinião/compliance da fonte, não
+  norma nem compromisso do emissor.
+
+Para o BankProof: é a mesma distinção que o objeto de
+prova precisa — provar solvência sem expor posições
+individuais, com acesso de supervisão separado do
+acesso público. A fonte confirma, de fora, que
+"transparência total" e "sigilo" não são os únicos
+dois estados: há um terceiro, divulgação seletiva
+verificável, e é nele que a prova de passivos vive.
+Nenhum compromisso de privacidade da Open BRL é
+afirmado aqui; a pergunta segue aberta para o
+1º trimestre de 2027.
+
+### 2. Fonte nova nos docs — cryptoregulations.net (revista em 14/12/2026)
+
+"Brasil Cryptocurrency Regulation 2026" (lido
+diretamente em 14/12/2026; página declara revisão em
+14/12/2026). Itens ausentes dos docs, como relatados
+pela fonte secundária, textos primários não lidos:
+
+- Atas publicadas em 16/11/2026 mostrariam aprovação
+  pelo CMN, em 24/09/2026, de regra alterando a
+  Resolução 4.557 (operações com ativos virtuais e
+  tokens e prestação de serviços de ativos virtuais
+  entram na estrutura de gestão de riscos) e a
+  Resolução 4.606 (perfil de risco simplificado), com
+  a resolução resultante **ainda não publicada até
+  14/12/2026** segundo a fonte.
+- Resolução CMN 5.349, de 25/11/2026, vigência
+  01/07/2027, retiraria as SPSAV do âmbito das
+  Resoluções 4.557/4.606, deixando sua gestão de
+  riscos às regras do BCB (como relatado).
+- Solução de Consulta Cosit 218 (05/11/2026, publicada
+  06/11/2026): comprar/vender/trocar stablecoins no
+  exterior não seria, por si, operação de câmbio para
+  fins do imposto sobre operações de câmbio (como
+  relatado).
+
+Divergência registada: as contagens SPSAV da fonte
+(120 pedidos, 119 em exame, 1 recusado; 24 instituições
+do art. 22) estão defasadas face aos docs — a fila já
+tem 118 em exame + 1 arquivada (Frontrade, decisão de
+08/12/2026) + 1 indeferida, e 25 instituições do
+art. 22 (§10.65 e rondas seguintes). "Revista em
+14/12" não significa coletada em 14/12: a data de
+revisão da página não é data-base dos números.
+
+### 3. Não-novidades verificadas
+
+- Nenhum anúncio novo do BCB sobre Drex, relatório da
+  fase 2 ou disciplina nova do art. 90-B localizado nas
+  buscas desta ronda; card estimado da CriptoNoticias
+  para 15/12/2026 segue sem confirmação oficial.
+- Programa do 3º Encontro do GTT (16/12/2026, 9h–13h,
+  Insper, híbrido) conferido na página da ANBIMA lida
+  diretamente: painéis e palestrantes batem com o já
+  registado (a página numera dois "Painel 3", 11h e
+  11h40 — detalhe tipográfico da fonte, sem efeito).
+- Fila SPSAV: Vault Capital atualizada com coleta de
+  14/12/2026 repete 120 pedidos (118 em exame, 1
+  indeferido, 1 arquivado Frontrade, 0 autorizados) e
+  25 instituições do art. 22 — idêntico ao registado;
+  re-verificação, não fato novo.
+- Buscas Drex/Open BRL repetem CryptoGuardz (conferido
+  11/12/2026), Silva Lopes (08/12/2026), Vault Capital
+  e CriptoMedios sobre o anúncio de 27/11/2026.
+
+### Referências desta seção
+
+- OpenZcash (2026), "Open BRL e a privacidade de
+  dados", openzcash.org, lido diretamente em
+  14/12/2026 (autor/data não constam na página como
+  lida) — https://openzcash.org/legal/read/open-brl-privacidade-de-dados
+- cryptoregulations.net (2026), "Brazil
+  Cryptocurrency Regulation 2026: Laws and Licensing",
+  página revista em 14/12/2026, lida diretamente em
+  14/12/2026 — https://cryptoregulations.net/brazil
+  (itens CMN/Cosit como relatados; primários não
+  lidos; contagens SPSAV defasadas, ver item 2).
+- ANBIMA (2026), "Participe do 3º encontro do GT de
+  Tokenização da CVM", lido diretamente em 14/12/2026 —
+  https://www.anbima.com.br/pt_br/noticias/participe-do-3-encontro-do-gt-de-tokenizacao-da-cvm.htm
+- Log da ronda: `docs/research/2026-12-14-round-232.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fontes independentes
+novas nos docs, lidas diretamente: OpenZcash (análise
+de privacidade/sigilo da Open BRL e desenho de
+divulgação seletiva por chave de visualização) e
+cryptoregulations.net revista em 14/12/2026 (itens
+CMN 4.557/4.606, Resolução CMN 5.349 e Cosit 218 como
+relatados, primários por ler; contagens SPSAV da fonte
+defasadas face aos docs). Sem anúncio novo do BCB
+localizado; programa do GTT e fila SPSAV são
+re-verificação. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes fatos — sujeita ao
+upload hold vigente do BankProof (lote local entrelaça
+material excluído; nada proposto nem enviado agora).
+
+## 10.81 Vigésima quinta volta SGS (dez/2026): a recolha primária no SGS fecha a lacuna das rondas 220/230 — em 14/12 o SGS mensal ainda termina em out/2026, enquanto a CEIC já publica nov/2026; e o perímetro metodológico da Nota Técnica nº 48 entra nos docs (sistemas emissores, cooperativas, exclusões do M2/M3/M4)
+
+Coleta de 14/12/2026, ~23h13–23h20 -03 (ronda 240,
+abre a vigésima quinta volta da fila no #1). Três
+resultados, por ordem de força:
+
+### 1. Recolha primária SGS: sem novembro no SGS mensal; identidade de outubro exacta
+
+API primária do BCB (`api.bcb.gov.br`, padrão
+documentado no Portal de Dados Abertos), séries
+1786, 1787, 1788, 27791 (M1), 27810 (M2), 27815 (M4)
+e 7534 (K), lidas directamente nesta ronda: **todas
+terminam em 01/10/2026** — nenhum valor de
+nov/2026 no SGS mensal em 14/12/2026, coerente com
+a nota mensal esperada em 28/12/2026. As séries
+1785 (base média) e 27813 (M3) devolveram HTTP 403
+na leitura de texto desta ronda (lacuna registada,
+sem recuperação por browser; os valores de outubro
+já constam dos docs). Valores primários de
+out/2026 (R$ mil): papel-moeda em circulação
+(1786) 382.055.285; reservas bancárias (1787)
+55.963.991; base restrita (1788) 438.019.276;
+M1 650.687.929; M2 7.910.949.081;
+M4 16.173.898.265; K 1,47. A identidade fecha ao
+milhar: 382.055.285 + 55.963.991 = 438.019.276.
+Isto confirma, na fonte primária, o saldo de
+outubro que a ronda 230 tinha apenas inferido da
+decomposição de fluxo da CEIC (implícito
+438.019,274 R$ mi e reservas implícitas
+55.963,989 R$ mi — diferença de 0,002 R$ mi,
+R$ 2 mil, face ao primário, atribuível a
+arredondamento dos factores). E expõe a assimetria
+de canal: a CEIC (fonte declarada BCB) já publica
+componentes e fluxos de nov/2026 (§10.75, §10.78)
+que o SGS mensal ainda não serve — "publicado"
+depende do canal, e uma prova que cite "o BCB"
+sem canal, série e data-base não é reproduzível.
+O candidato de fim de período de novembro
+(442.340,506 R$ mi) continua inferência até o SGS
+o servir.
+
+### 2. Perímetro metodológico (Nota Técnica nº 48) — ausente dos docs até aqui
+
+Fontes novas nos docs, lidas directamente:
+Sago Investimentos, "Agregados Monetários: O Que
+São M1, M2, M3 e M4" (publicado 06/12/2026);
+Ipeadata, série BM12_M2NCN12 (fonte
+Bacen/Notas Imprensa/Moeda, actualizada
+07/12/2026; M2 out/2026 R$ 7.910.949,081 mi —
+confere com o primário, re-verificação); e os
+metadados primários do Portal de Dados Abertos
+do BCB para as séries novas de meios de pagamento
+amplos (dataset 27807-sgs). O que entra de novo:
+
+- A classificação segue a **Nota Técnica nº 48 do
+  BCB**, revisão metodológica divulgada em 2018:
+  séries novas a partir da Nota de Imprensa de
+  ago/2018 (data-base jul/2018), revisão histórica
+  desde dez/2001 (metadados primários). O comentário
+  do Ipeadata data a reformulação de forma
+  divergente ("implantada a partir do levantamento
+  dos saldos de julho de 2001", séries desde
+  jul/1988) — divergência registada sem resolução;
+  o texto primário da Nota 48 não foi lido nesta
+  ronda.
+- O critério de ordenamento deixou de ser o grau
+  de liquidez e passou a ser o **sistema emissor**
+  (Ipeadata): M1–M4 são perímetros de emissores,
+  não degraus puros de liquidez — uma prova sobre
+  "liquidez" que trate M4 como "M1 mais líquido
+  alargado" lê mal o agregado.
+- **Cooperativas de crédito dentro do perímetro**:
+  depósitos à vista de cooperativas no M1 e
+  depósitos a prazo de cooperativas no M2
+  (Ipeadata; Sago confirma o M1).
+- **Exclusões do M2**: LFs, LCAs e LCIs em custódia
+  das instituições financeiras emissoras ficam fora,
+  e títulos privados em poder de **não residentes**
+  são excluídos (metodologia MFSM 2016, via
+  Ipeadata). O Sago regista a exclusão análoga no
+  M4 (carteira de residentes do sector não
+  financeiro; não residentes fora).
+- **M3 não é "todos os fundos"**: só as modalidades
+  cambial, renda fixa e multimercado; fundos de
+  acções, de dívida externa e de quotas de fundos
+  (FIC) estão excluídos por não serem emissores de
+  liquidez (metadados primários BCB).
+- **M4 só com títulos federais registados no
+  Selic**, e o reconhecimento como quase-moeda é
+  deliberadamente restrito porque o Tesouro não
+  integra o SFN (metadados primários BCB).
+
+Para o BankProof: o perímetro é parte do enunciado.
+Um total M2/M3/M4 sem a lista de inclusões e
+exclusões (cooperativas dentro, não residentes
+fora, modalidades de fundos, só Selic) não é
+verificável — dois verificadores honestos com
+perímetros diferentes "confirmam" totais diferentes
+com a mesma aritmética, tal como no subconjunto
+fundos da §10.78.
+
+### 3. Divergência didáctica sobre a base — PMPP vs papel-moeda em circulação
+
+Duas fontes didácticas novas nos docs, lidas
+directamente, divergem na definição da base:
+Capriata Cursos, "Moeda e Política Monetária"
+(actualizado ~30/11/2026 pela contagem da busca;
+data não lida na página) define BM = PMPP +
+reservas bancárias; Quebrando Questões (Q2),
+"Funções da moeda e agregados monetários M1 a M4"
+(actualizado 09/12/2026), na questão FGV 2024,
+define a base como papel-moeda **emitido** (em
+poder do público e nos caixas dos bancos) +
+reservas no BCB. Os metadados primários (datasets
+1786/1788-sgs) dizem: base = moeda **em
+circulação** + reservas bancárias. As duas
+definições didácticas só coincidem se "reservas"
+incluir o encaixe em espécie dos bancos
+(BM = PMPP + encaixes = PMC + reservas no BCB);
+sem declarar onde o caixa dos bancos entra, a
+mesma fórmula soma-o uma vez, duas ou nenhuma.
+É a versão definicional do erro de subconjunto da
+§10.78, e fica registada como tal; nenhuma das
+fontes didácticas é autoridade sobre a série.
+
+Não novo nesta ronda: nenhum M1–M4/K de nov/2026
+no SGS nem nas buscas (out/2026 mantém-se, K 1,47;
+nota esperada 28/12/2026); nenhuma sanção/veto do
+PL 6.155/2026 localizada (prazo 04/01/2027 já
+registado; cgemfoco, lucascanuto, bittarantunes,
+dailyjournal e onesafe repetem material já nos
+docs); CEIC repete os valores de nov/2026 das
+§10.75/§10.78 sem alteração; Ipeadata M0 média
+(BM12_M0MN12, actualizada 07/12/2026) termina em
+out/2026 (435.548,291 R$ mi), idêntico ao registado.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), SGS API — séries
+  1786, 1787, 1788, 27791, 27810, 27815, 7534
+  (últimas 3–10 observações; 1785 e 27813 com
+  HTTP 403 nesta leitura), lidas directamente em
+  14/12/2026 — https://api.bcb.gov.br/dados/serie/bcdata.sgs.1786/dados/ultimos/10?formato=json
+  (padrão documentado em
+  https://dadosabertos.bcb.gov.br/dataset/1786-sgs).
+- Banco Central do Brasil (2026), Portal de Dados
+  Abertos — datasets 1786-sgs, 1788-sgs e
+  27807-sgs (metadados das séries novas de meios
+  de pagamento amplos; Nota de Imprensa ago/2018,
+  revisão desde dez/2001; modalidades de fundos do
+  M3; só Selic no M4), lidos directamente em
+  14/12/2026 — https://dadosabertos.bcb.gov.br/dataset/27807-sgs
+- Sago Investimentos (2026), "Agregados Monetários:
+  O Que São M1, M2, M3 e M4", publicado
+  06/12/2026, lido directamente em 14/12/2026 —
+  https://www.sagoinvestimentos.com.br/post/agregados-monetarios
+  (Nota Técnica nº 48; cooperativas no M1; M4 só
+  residentes do sector não financeiro).
+- Ipeadata (2026), "Meio de pagamento ampliado -
+  M2 - fim de período" (BM12_M2NCN12; fonte
+  Bacen/Notas Imprensa/Moeda; actualizado
+  07/12/2026), lido directamente em 14/12/2026 —
+  https://www.ipeadata.gov.br/series/BM12_M2NCN12?limit=120
+  (sistema emissor; cooperativas; exclusões
+  LF/LCA/LCI em custódia do emissor e não
+  residentes, MFSM 2016; datação divergente da
+  reformulação).
+- Capriata Cursos (2026), "Moeda e Política
+  Monetária: o que você precisa entender", lido
+  directamente em 14/12/2026 —
+  https://capriatacursos.com.br/blog/moeda-e-politica-monetaria/
+  (BM = PMPP + reservas).
+- Quebrando Questões (2026), "Funções da moeda e
+  agregados monetários M1 a M4", actualizado
+  09/12/2026, lido directamente em 14/12/2026 —
+  https://cursos.quebrandoquestoes.com.br/blog/conhecimentos-bancarios/moeda-politica-monetaria-politica-fiscal/moeda-funcoes-e-agregados-monetarios.html
+  (base = papel-moeda emitido incl. caixas dos
+  bancos + reservas no BCB, via questão FGV 2024).
+- Log da ronda: `docs/research/2026-12-14-round-240.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (e) Fecho da lacuna de
+recolha primária aberta desde a ronda 220: o SGS
+mensal lido directamente em 14/12/2026 ainda
+termina em out/2026 em todas as séries lidas, a
+identidade de outubro fecha ao milhar e o saldo
+inferido na ronda 230 fica confirmado a R$ 2 mil;
+a assimetria CEIC (novembro) vs SGS (outubro) fica
+documentada. (c) Fontes independentes novas nos
+docs, lidas directamente: Sago (06/12/2026),
+Ipeadata BM12_M2NCN12 (07/12/2026), Capriata e
+Quebrando Questões (09/12/2026), mais os metadados
+primários 27807-sgs — perímetro da Nota Técnica
+nº 48 (sistemas emissores, cooperativas dentro,
+exclusões do M2/M3/M4) ausente dos docs até aqui, e
+a divergência didáctica PMPP vs papel-moeda em
+circulação. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes factos — sujeita ao
+upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem
+enviado agora).
+
+## 10.82 Vigésima quinta volta MED/SPI (dez/2026): MED serve 12/12 coletas num só hash e o SPI segue imóvel; a alegação de falha do SPI na manhã de 14/12 continua sem evento oficial; fontes novas nos docs — Pardi e Morais (14/12/2026) contrasta os ~90% relatados num desvio interno com os 13,4% do MED e propõe o percentual devolvido por instituição, e a TripleTrad (21/11/2026) é conferida na soma primária
+
+Coleta direta em 14/12/2026 (~23h44 -03) dos quatro
+payloads do BCB, comparada com a ronda 231
+(14/12/2026 ~18h15 -03), seguindo o protocolo do
+§10.67.
+
+### 1. Coleta primária — distribuição muda, valores não
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+devolveram **todas o mesmo hash**
+`83157d70516f…91b6625` (62.574 bytes, 58 meses,
+jan/2022–out/2026, sem nov/2026) — nas rondas
+211/221 o mesmo endpoint alternava entre esse hash e
+a versão revista `4469b47f…2836e` (6/6 na ronda
+231). A versão revista **não apareceu nesta
+amostragem**; ausência numa amostragem de 12 não
+prova desaparecimento (pode ser afinidade de
+balanceamento ou janela), e nenhum valor novo entrou:
+o hash servido é um dos dois já registados. O SPI
+segue byte a byte idêntico às rondas 211/221/231:
+série diária com 2.232 dias até 13/12/2026 (SHA-256
+`6f124a89…4644fa6`), disponibilidade com 69 meses
+até out/2026 (99,99176%, SHA-256 `12793fe2…238ef`)
+e interrupções só com 22/08/2026 (10m55s, SHA-256
+`11a78425…3d91`). Em particular, **~14 horas depois
+da alegada falha da manhã de 14/12 (§10.79, item 2),
+o endpoint oficial de interrupções continua sem
+nenhum evento de 14/12**, e as buscas desta ronda
+não localizaram nota do BCB nem corroboração
+independente — só a mesma peça staging, agora
+datada de 15/12 no cabeçalho. A alegação segue
+**não verificada**; o que mudou é só o tempo
+decorrido sem ancoragem oficial, o que enfraquece,
+sem refutar, a hipótese de interrupção do trilho
+(degradações de canal D24 em 14/12 seguem registadas
+à parte). Re-verificação — **não é fato novo** pelo
+gate, salvo como registo de amostragem.
+
+### 2. Fonte nova nos docs — recuperação assimétrica
+
+Lida diretamente nesta ronda: Danilo Pardi e Afonso
+Morais, "Golpe contra o banco: 90% volta. Contra
+você, 13%" (pardimorais.com.br, publicado em
+14/12/2026). O caso de fundo — desvio de ~R$ 140
+milhões de conta interna via Pix com ~90%
+recuperados segundo a imprensa, sem confirmação
+oficial de valores — já está nos docs (§11.6.14 do
+doc 11 e voltas seguintes); o que a peça acrescenta
+é a **síntese comparativa e a proposta**: jan–set/
+2026 do MED somam, na conta dos autores, R$ 5,74 bi
+reconhecidos e R$ 766,8 mi devolvidos (13,4%), com
+R$ 2,77 bi não devolvidos por saldo insuficiente —
+**conferido nesta ronda na soma primária da versão
+servida**: R$ 5.712.644.879,94 aceitos e
+R$ 766.815.325,44 devolvidos, 13,42% (a diferença
+no aceito é da ordem da revisão entre versões da
+série, §10.67). A tese dos autores — o dinheiro é
+rastreável, mas não é rastreado com a mesma força
+quando o prejuízo é do cliente — é opinião
+argumentada, não fato; registam eles próprios os
+contra-argumentos (escala, Polícia Federal, detecção
+pelo próprio banco, 90% vindo da imprensa). A
+proposta concreta, nova nos docs: o BCB publicar,
+**por instituição, o percentual de valor devolvido
+no MED**, e não só contagens de contestações. Para
+o BankProof é o mesmo princípio do objeto de prova
+aplicado ao trilho de fraude: agregado sem
+decomposição por instituição não permite distinguir
+esforço de recuperação de sorte de saldo — uma prova
+de solvência diária e um percentual de devolução por
+instituição são, neste sentido, o mesmo desenho de
+transparência. A peça cita ainda, via Portal 6
+(13/12/2026, primário não lido), indenização de
+R$ 5 mil a morador de Goiânia cuja chave Pix de CPF
+exibia alerta de golpe sem prova das marcações —
+o erro simétrico do sistema antifraude, registado
+como relato secundário.
+
+### 3. Fonte nova nos docs — TripleTrad conferida
+
+Lida diretamente nesta ronda: Eky Barradas,
+"Golpes do Pix: 100 estatísticas de fraudes digitais
+em 2026" (tripletrad.com.br, 21/11/2026). Não
+constava nos docs. O número de cabeçalho — R$ 7,94
+bi reconhecidos em 12 meses até set/2026, 12,0%
+devolvidos — confere em ordem e percentual com a
+soma primária desta ronda (out/2025–set/2026:
+R$ 7.915.857.329,72 aceitos, R$ 951.310.234,21
+devolvidos, 12,02%; a diferença de ~R$ 24 mi no
+aceito é compatível com a versão da série vigente
+em novembro, antes das revisões registadas no
+§10.67). O restante da peça é compilação de fontes
+já nos docs ou fora do objeto (Anuário FBSP 2026,
+estelionato por UF) e não foi incorporado além deste
+registo de conferência.
+
+Não novo nesta ronda: creditometro/aktium/ecarts/
+cristianoemidio repetem material registado; nenhum
+mês novo do MED (nov/2026 esperado em 28/12/2026).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas diretas em 14/12/2026 ~23h44 -03, um só
+  hash, um dos dois das rondas 211/221/231),
+  `SPI/PixLiquidadosAtual`, `SPI/PixDisponibilidadeSPI`,
+  `SPI/PixInterrupcaoSPI` (coletas diretas na mesma
+  janela, byte a byte idênticas às das rondas
+  211/221/231). Payloads guardados nos `hidden_files/`
+  da meta (`*_2026-12-14_round241*`).
+- Pardi, Danilo; Morais, Afonso (2026), "Golpe contra
+  o banco: 90% volta. Contra você, 13%",
+  pardimorais.com.br, publicado em 14/12/2026, lido
+  diretamente em 14/12/2026 —
+  https://pardimorais.com.br/golpe-caixa-90-por-cento-med-13/
+  (caso dos ~R$ 140 mi e Portal 6 como relatados;
+  primários não lidos nesta ronda).
+- Barradas, Eky (2026), "Golpes do Pix: 100
+  estatísticas de fraudes digitais em 2026",
+  tripletrad.com.br, publicado/atualizado em
+  21/11/2026, lido diretamente em 14/12/2026 —
+  https://www.tripletrad.com.br/golpes-do-pix/
+- Log da ronda: `docs/research/2026-12-14-round-241.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a)/(c) Publicação nova
+de 14/12/2026 lida diretamente (Pardi e Morais),
+ausente dos docs, trazendo a síntese 90% relatados
+vs 13,4% do MED (conferido: 13,42% na soma
+primária), a proposta de percentual devolvido por
+instituição e o relato Portal 6 de 13/12/2026; (c)
+fonte independente nova nos docs (TripleTrad,
+21/11/2026) conferida na soma primária (12,02% em
+12 meses até set/2026). A coleta primária sem
+valores novos (12/12 num só hash já conhecido; SPI
+imóvel; alegação de falha de 14/12 ainda sem evento
+oficial) não é fato novo. Esta ronda PODE ser
+proposta para um lote de upload nomeando estes fatos
+— sujeita ao upload hold vigente do BankProof (lote
+local entrelaça material excluído; nada proposto nem
+enviado agora).
+
+## 10.83 Vigésima quinta volta Drex/tokenização (dez/2026): nenhum relatório da fase 2 localizado na data estimada de 15/12; fonte nova nos docs distingue depósito tokenizado, stablecoin e ponte — recibos BRL1/BRL1.p de novembro mostram o que uma prova on-chain prova e o que não prova
+
+### 1. Sem anúncio novo do BCB localizado
+
+Buscas em 15/12/2026 (~00h13 -03, madrugada do dia da
+data estimada) não localizaram relatório da fase 2 do
+piloto Drex, anúncio novo do BCB, nem disciplina do
+art. 90-B. O card da CriptoNoticias para 15/12/2026
+segue marcado "Data estimada · sem confirmação no
+calendário oficial", sem selo oficial — a estimativa
+continua não confirmada, e a ausência na madrugada
+não a refuta nem a confirma; verificar ao longo do
+dia e na próxima volta #3. O 3º Encontro GTT da CVM
+segue marcado para 16/12/2026 (programa já registado).
+A Portaria CVM/PTE nº 269/2026 (10/12/2026, DOU
+14/12/2026) continua conhecida só pela BitNotícias
+(primário não lido; buscas repetem o material
+registado: GTT por 150 dias desde a publicação da
+Resolução CVM 249 em 14/10/2026, +30 possíveis).
+Tracker SPSAV da Vault Capital coletado em
+14/12/2026 repete 120 pedidos (118 em exame,
+1 indeferido, 1 arquivado, 0 autorizados) e 25
+instituições do art. 22 — sem mudança, não é fato
+novo.
+
+### 2. Fonte nova nos docs — depósito tokenizado ≠ stablecoin ≠ ponte
+
+Lida diretamente nesta ronda: "Which blockchains do
+financial institutions use for tokenized deposits?"
+(abvere624344.substack.com, publicado em
+12/12/2026; autor não identificado na página lida).
+Não constava nos docs. O que entra:
+
+- **Distinção de objeto de prova.** Depósito
+  tokenizado continua passivo do banco emissor;
+  stablecoin vale pela reserva, estrutura jurídica e
+  promessa de resgate do emissor (distinção atribuída
+  a discurso publicado pelo BIS em junho de 2026,
+  primário não lido nesta ronda). A cadeia diz onde
+  procurar o registo; os termos do produto dizem quem
+  deve o quê a quem. Para o BankProof: a prova de
+  passivos de um depósito tokenizado e a prova de
+  reserva de uma stablecoin são objetos diferentes,
+  e um recibo on-chain não substitui nenhum dos dois.
+- **Três arquiteturas lado a lado** (como relatadas):
+  JPM Coin em Ethereum/Base com acesso restrito a
+  contrapartes vetadas (infraestrutura pública, uso
+  restrito); Tokenised Deposit Service do HSBC em
+  blockchain privada do próprio banco; piloto Drex
+  em Hyperledger Besu com transações de atacado
+  simuladas (nota técnica do BCB citada, primário não
+  lido nesta ronda) — exemplo de piloto, separado dos
+  dois serviços bancários.
+- **Ponte BRL1/BRL1.p com recibos casados.** A fonte
+  casa, pelo ID de mensagem LayerZero (GUID), dois
+  eventos independentes de novembro de 2026:
+  16/11/2026, 20 BRL1 travados no cofre-ponte na
+  Polygon e 20 BRL1.p cunhados na Rayls; 23/11/2026,
+  302,908512 BRL1.p queimados e exatamente
+  302,908512 BRL1 libertados para uma carteira
+  (valor bruto 302908512000000000000 unidades
+  mínimas, 18 decimais em cada token, segundo a
+  fonte). Não é uma viagem de ida e volta: são duas
+  mensagens distintas. Limites declarados pela
+  própria fonte: os registos públicos mostram a
+  ponte a devolver BRL1 na Polygon; não mostram a
+  rota de depósito Sovereign da Rayls, crédito em
+  conta fiduciária, nem o lastro agregado da ponte
+  ao longo do tempo. Aviso de leitura de explorador:
+  filtrar pelo contrato emissor além do nome do
+  evento (o recibo de retorno também tem movimentos
+  USDr com evento "Transfer").
+
+Para o BankProof, a lição é de desenho de prova: um
+par de recibos casados prova um evento de ponte
+naquele instante; não prova solvência, reserva
+agregada nem resgatabilidade em reais. É a mesma
+fronteira entre prova de um evento e prova de um
+estado que a árvore de soma de Merkle com âncora
+diária tenta fechar — e que nenhum explorador de
+blocos fecha sozinho.
+
+### 3. Segunda fonte nova — mapa regional de CBDCs
+
+Lida diretamente: Finthy, "Central Bank Digital
+Currencies in Latin America" (finthy.com, publicado
+04/08/2025, atualizado 08/12/2026). Não constava nos
+docs. Confirma, com ligações aos documentos dos
+próprios bancos centrais, o estado já registado do
+Drex (fase 1 jul/2023–out/2024, 16 consórcios;
+prioridade estratégica sem data de lançamento no
+relatório de riscos de 2025 do BCB; sem carteira
+para o público) e acrescenta o contraste regional:
+México em pesquisa/Project Agorá sem peso digital;
+Chile sem decisão de emitir (relatórios de mai/2022
+e mar/2024); CBDCs de varejo vivas só no Caribe
+(Sand Dollar, Bahamas, nacional desde out/2020;
+JAM-DEX, Jamaica, desde 2022), com adoção como a
+parte difícil. Nenhuma grande economia latino-
+americana lançou CBDC até ao fim de 2026, segundo a
+fonte. Registado como testemunha independente
+secundária; primários citados não relidos nesta
+ronda.
+
+### Referências desta seção
+
+- "Which blockchains do financial institutions use
+  for tokenized deposits?" (2026),
+  abvere624344.substack.com, publicado em
+  12/12/2026, lido diretamente em 15/12/2026 —
+  https://abvere624344.substack.com/p/which-blockchains-do-financial-institutions
+  (recibos Polygon/Rayls/LayerZero como relatados
+  pela fonte; primários on-chain não relidos nesta
+  ronda).
+- Finthy (2025, atualizado 08/12/2026), "Central
+  Bank Digital Currencies in Latin America",
+  finthy.com, lido diretamente em 15/12/2026 —
+  https://finthy.com/blog/categories/regulations/central-bank-digital-currencies/
+- CriptoNoticias, Agenda Cripto e Regulatória
+  (card de 15/12/2026 estimado, sem confirmação
+  oficial, visto em busca em 15/12/2026) —
+  https://www.criptonoticias.com.br/agenda
+- Log da ronda: `docs/research/2026-12-15-round-242.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fontes independentes
+novas nos docs lidas diretamente em 15/12/2026: o
+artigo de 12/12/2026 sobre depósitos tokenizados
+(distinção depósito/stablecoin/ponte e recibos
+BRL1/BRL1.p de 16 e 23/11/2026 com limites
+declarados) e o mapa Finthy revisto em 08/12/2026
+(contraste regional de CBDCs). Não é fato novo: a
+ausência de relatório da fase 2 na madrugada de
+15/12, o card estimado inalterado, a Portaria
+269/2026 só via BitNotícias e a contagem SPSAV
+idêntica de 14/12. Esta ronda PODE ser proposta
+para um lote de upload nomeando estes fatos —
+sujeita ao upload hold vigente do BankProof (lote
+local entrelaça material excluído; nada proposto
+nem enviado agora).
+
+## 10.84 Vigésima sexta volta SGS (dez/2026): a nota metodológica primária da reformulação de 2001 entra nos docs e resolve a divergência de datação da §10.81 — são duas reformulações, não uma; posição de custódia, Cosif e perímetro versionado
+
+Coleta de 15/12/2026, ~04h13–04h20 -03 (ronda 250,
+abre a vigésima sexta volta da fila no #1). Valores
+mensais sem novidade (re-verificação, não é fato
+novo): SGS primário lido diretamente — 1786
+(papel-moeda em circulação) termina em 01/10/2026
+com 382.055.285; 27791 (M1) out/2026 650.687.929;
+27810 (M2) out/2026 7.910.949.081; 7534 (K)
+out/2026 1,47 (R$ mil onde aplicável) — idênticos
+aos da §10.81, sem nov/2026 no SGS mensal. A série
+27815 (M4) devolveu HTTP 403 nesta leitura (lacuna
+registada; valor de outubro já consta dos docs).
+
+### 1. Fonte primária nova nos docs — a reformulação de 2001
+
+Lida diretamente nesta ronda: Banco Central do
+Brasil, "Reformulação dos Meios de Pagamento —
+Notas Metodológicas" (bcb.gov.br, PDF
+nm-meiospagamplp.pdf; data de publicação não lida
+na página extraída — o texto descreve a
+reformulação implantada a partir dos saldos de
+julho de 2001, com séries históricas desde julho
+de 1988). Não constava nos docs. O que entra:
+
+- **Resolve a divergência da §10.81.** A §10.81
+  registou sem resolução que o Ipeadata data a
+  reformulação em jul/2001 (séries desde jul/1988)
+  enquanto os metadados primários das séries novas
+  falam da Nota de Imprensa de ago/2018 (revisão
+  desde dez/2001) e a Nota Técnica nº 48. A nota
+  primária de 2001 confirma a datação do Ipeadata
+  para a **primeira** reformulação: foi ela que
+  trocou o critério de ordenamento do grau de
+  liquidez para os **sistemas emissores** (M1 =
+  instituições emissoras de haveres estritamente
+  monetários; M2 acrescenta emissões primárias de
+  instituições depositárias; M3 acrescenta fundos
+  de renda fixa e compromissadas registradas no
+  Selic; M4 acrescenta títulos públicos de alta
+  liquidez). A revisão de 2018 (Nota Técnica nº 48,
+  séries novas) é uma **segunda** reformulação
+  sobre a primeira. Corrigir a leitura da §10.81
+  que atribuía o critério de sistema emissor à
+  Nota 48: o critério é de 2001; 2018 ampliou
+  instituições e instrumentos (metadados primários
+  já registados).
+- **Perímetro da época ≠ perímetro atual.** Na nota
+  de 2001: cooperativas de crédito **ainda não
+  incluídas** no consolidado monetário "por
+  restrições operacionais" (hoje estão dentro do
+  M1/M2, §10.81); M4 incluía tesouros nacional,
+  estaduais e municipais (hoje só títulos federais
+  registrados no Selic, §10.81); fundos eram só os
+  de renda fixa supervisionados pelo BCB com
+  demonstrativos Cosif, excluídos os recursos do
+  governo central (hoje cambial, renda fixa e
+  multimercado, §10.81); instituições depositárias
+  listadas nominalmente, e financeiras não
+  depositárias (arrendamento mercantil, corretoras,
+  distribuidoras) tratadas como empresas do setor
+  produtivo. Ou seja: "M2" sem vintage metodológico
+  não é um objeto único — a mesma sigla cobre
+  perímetros diferentes em 2001 e em 2018+.
+- **Posição de custódia, não de carteira.** A
+  reformulação adotou a posição de custódia do
+  público não emissor para todos os haveres,
+  porque o critério de carteira subestimava quem
+  detém títulos via compromisso de revenda: o
+  detentor relevante é quem pode demandar moeda,
+  líquido de compromissos de recompra/revenda.
+  Para o BankProof: um total de passivos também
+  precisa declarar a posição (custódia vs carteira,
+  bruto vs líquido de compromissos) — dois totais
+  honestos diferem só pela posição, como diferem
+  pelo perímetro.
+- **Fonte contábil e preço dos haveres.** Dados
+  contábeis do Cosif como fonte principal (antes:
+  informações extracontábeis diárias e mapas de
+  detentores); títulos prefixados pelo valor
+  presente ajustado por competência (antes valor
+  de face com conta retificadora); cotas de fundos
+  pelo patrimônio líquido ajustado (PL + resultado
+  a apropriar), porque o lucro só se apropria nos
+  balanços semestrais. Foi, segundo a nota, a
+  alteração de maior impacto quantitativo. Para o
+  BankProof: a regra de avaliação (face vs presente,
+  PL vs PL ajustado) é parte do enunciado da prova,
+  não detalhe de implementação.
+- **Por que títulos públicos no M4.** A nota
+  justifica a inclusão da dívida mobiliária pública
+  (incomum internacionalmente) pelas
+  especificidades brasileiras e restringe o
+  reconhecimento: só registrados no Selic, porque
+  o Tesouro não integra o SFN — a mesma frase que
+  os metadados de 2018 repetem (§10.81), ou seja,
+  herdada de 2001, não criada em 2018.
+
+### 2. Leitura para o BankProof
+
+Um agregado monetário publicado carrega pelo menos
+quatro coordenadas sem as quais não é reproduzível:
+canal/série/data-base (§10.81), perímetro de
+emissores e exclusões (§10.81), **vintage
+metodológico** (2001 vs 2018, esta seção) e
+**posição e avaliação** (custódia vs carteira;
+face vs valor presente; PL vs PL ajustado, esta
+seção). A prova de passivos do BankProof deve
+declarar as quatro: `methodology_vintage`,
+`holder_position_basis` e `valuation_basis` ao lado
+do perímetro já registado. Sem isso, um verificador
+de 2001 e um de 2018 "confirmam" M2 diferentes com
+a mesma aritmética — e nenhum dos dois está errado,
+estão a provar objetos diferentes com o mesmo nome.
+
+Não novo nesta ronda: nenhum valor mensal de
+nov/2026 no SGS (out/2026 mantém-se; nota esperada
+28/12/2026 já registada); buscas repetem Sago,
+Capriata e Quebrando Questões já nos docs; o
+Copom de 09/12/2026 (Selic mantida, segundo a
+imprensa localizada) é contexto macro já fora do
+perímetro desta fila e não foi adotado como fato
+desta ronda.
+
+### Referências desta seção
+
+- Banco Central do Brasil, "Reformulação dos Meios
+  de Pagamento — Notas Metodológicas" (série Notas
+  Técnicas; reformulação implantada a partir dos
+  saldos de jul/2001, séries históricas desde
+  jul/1988; data de publicação não lida na página
+  extraída), lido diretamente em 15/12/2026 —
+  https://www.bcb.gov.br/ftp/infecon/nm-meiospagamplp.pdf
+  (critério de sistemas emissores; cooperativas
+  fora do consolidado monetário por restrições
+  operacionais; M4 com tesouros estaduais e
+  municipais; posição de custódia do público não
+  emissor; Cosif; valor presente; PL ajustado).
+- Banco Central do Brasil (2026), SGS API — séries
+  1786, 27791, 27810, 7534 (últimas observações;
+  27815 com HTTP 403 nesta leitura), lidas
+  diretamente em 15/12/2026 —
+  https://api.bcb.gov.br/dados/serie/bcdata.sgs.1786/dados/ultimos/10?formato=json
+  (padrão documentado no Portal de Dados Abertos).
+- Log da ronda: `docs/research/2026-12-15-round-250.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (e) Fecho da divergência
+de datação deixada aberta na §10.81: a nota
+metodológica primária da reformulação de 2001,
+lida diretamente em 15/12/2026, confirma que o
+critério de sistemas emissores é de 2001 (séries
+desde jul/1988) e que a revisão de 2018/Nota
+Técnica nº 48 é uma segunda reformulação — com
+correção da atribuição registada na §10.81.
+(c) Fonte primária nova nos docs com material
+ausente: perímetro de 2001 (cooperativas fora,
+tesouros estaduais/municipais no M4, governo
+central excluído dos fundos), posição de custódia
+vs carteira, Cosif e regras de avaliação (valor
+presente, PL ajustado). Não é fato novo: os
+valores mensais idênticos de out/2026 e a ausência
+de nov/2026 no SGS. Esta ronda PODE ser proposta
+para um lote de upload nomeando estes fatos —
+sujeita ao upload hold vigente do BankProof (lote
+local entrelaça material excluído; nada proposto
+nem enviado agora).
+
+## 10.85 Vigésima sexta volta MED/SPI (dez/2026): o SPI publica nov/2026 a 100,00000% e a janela de interrupções esvazia — o evento de 22/08/2026 sai da janela de três meses; MED imóvel 12/12; fontes novas nos docs (advogadossa.com.br, 09/12/2026; Pouyam, 11/12/2026)
+
+Coleta direta em 15/12/2026 (~04h43 -03) dos quatro
+payloads do BCB/Olinda, comparada com a ronda 241
+(14/12/2026 ~23h44 -03), seguindo o protocolo do
+§10.67.
+
+### 1. Coleta primária — mês novo do SPI, MED imóvel
+
+- **Disponibilidade do SPI: mês novo.** O payload
+  `PixDisponibilidadeSPI` passou de 69 para **70
+  meses** (fev/2021–nov/2026; SHA-256
+  `b2e7fb3a…ef93d4`): **nov/2026 = 100,00000%**
+  (mínimo normativo 99,90%), com out/2026 inalterado
+  em 99,99176%. É a publicação mensal de novembro,
+  antes da data de 28/12/2026 registada para os
+  dados do MED — os dois calendários não coincidem:
+  a descrição do recurso no Portal de Dados Abertos
+  (lida via busca nesta ronda) diz que os eventos de
+  indisponibilidade são divulgados mensalmente até o
+  dia 20 de cada mês. Como o índice é apurado sobre
+  os últimos três meses (§11.5 do doc 11), nov/2026
+  a 100% é aritmeticamente consistente com o evento
+  de 22/08/2026 (10m55s) saindo da janela set–nov:
+  ele explica ago–out/2026 (~99,991%) e já não entra
+  em novembro.
+- **Interrupções: janela vazia.** `PixInterrupcaoSPI`
+  passou de 2 registos (evento de 22/08/2026 +
+  TOTAL 10m55s, SHA-256 `11a78425…3d91`) para **1
+  registo** — só a linha TOTAL, com interrupção "-"
+  (SHA-256 `e7c56a88…05d2`). Ou seja: na janela de
+  três meses agora servida não há evento nenhum. A
+  alegada falha do SPI na manhã de 14/12/2026
+  (§10.79/§10.82, fonte staging única) continua sem
+  evento oficial e sem nota do BCB localizada nas
+  buscas desta ronda — mas com uma ressalva nova de
+  método: se a divulgação de eventos é mensal (até
+  dia 20), a ausência de um evento de 14/12 num
+  payload de 15/12 é evidência mais fraca do que as
+  rondas anteriores supunham; a verificação decisiva
+  é o payload de janeiro (janela out–dez/2026). A
+  alegação segue **não verificada**, nem confirmada
+  nem refutada por esta coleta. Degradações de canal
+  D24 em 14/12 (excertos de busca: Inter, Itaú,
+  Bradesco) seguem registadas à parte, como
+  incidentes de instituição, não do trilho.
+- **MED: imóvel.** Doze coletas de
+  `EstatisticasFraudesPix(Database='')` devolveram
+  todas o mesmo hash `83157d70516f…91b6625`
+  (62.574 bytes, 58 meses, jan/2022–out/2026, sem
+  nov/2026) — segunda amostragem seguida 12/12 num
+  só dos dois hashes conhecidos; a versão revista
+  `4469b47f…2836e` outra vez não apareceu, o que
+  continua sem provar desaparecimento. Série diária
+  do SPI byte a byte idêntica à da ronda 241
+  (2.232 dias até 13/12/2026, SHA-256
+  `6f124a89…4644fa6`; 14/12 ainda não publicado).
+
+### 2. Fonte nova nos docs — a escada pós-negativa
+
+Lida diretamente nesta ronda: "MED negado: como
+contestar e recuperar o Pix em 2026"
+(advogadossa.com.br, publicado em 09/12/2026; autor
+não identificado na página lida). Não constava nos
+docs. Os números de cabeçalho repetem a compilação
+eCarts de 05/12/2026 já registada (jan–out/2026:
+31,7 milhões de pedidos, 90,92% rejeitados,
+R$ 855,1 milhões devolvidos de R$ 6,49 bilhões
+reconhecidos, R$ 3,04 bilhões não devolvidos por
+saldo insuficiente) — conferem com a soma primária
+já registada, sem valor novo. O que a peça acrescenta
+é a **escada de escalonamento pós-negativa** como
+desenho institucional: motivo da negativa por
+escrito com linha do tempo → reanálise com boletim
+de ocorrência → ouvidoria (até 10 dias úteis, Res.
+CMN 4.860/2020 e Res. BCB 28/2020, citados pela
+peça) → reclamação ao BCB (inclusive contra a
+instituição recebedora, sem conta nela; a reclamação
+não bloqueia valores, mas entra na supervisão) →
+consumidor.gov.br/Procon → Juizado Especial Cível
+(Súmula 479 do STJ, CDC art. 14). Para o BankProof:
+é a mesma lição do §10.82 vista do outro lado — sem
+registo ancorado e motivo declarado por instituição,
+cada degrau da escada reconstrói a prova do zero; um
+percentual devolvido por instituição e uma negativa
+com motivo padronizado são objetos de transparência
+complementares. Registado como relato secundário,
+não verificado nos primários nesta ronda: prejuízo
+médio de R$ 1.960 por golpe (atribuído a pesquisa
+GASA/INCC divulgada em dez/2026) e a leitura de que
+a Lei nº 15.397/2026 (já nos docs, §11.6 do doc 11)
+dispensou desde 04/05/2026 a autorização formal para
+investigar estelionato.
+
+### 3. Fonte nova nos docs — taxonomia de evidência de pane
+
+Lida diretamente nesta ronda: "Pix fora do ar? Como
+verificar se uma transferência caiu" (pouyam.com,
+publicado em 11/12/2026; autor não identificado na
+página lida). Não constava nos docs. Sem números
+novos; o que entra é a **taxonomia de evidência**
+aplicável às alegações de pane que estas voltas vêm
+registando: relatos de usuários (Downdetector,
+10/12/2026 10h54, no exemplo da peça) medem
+experiência reportada, sem denominador nem método de
+amostragem; disponibilidade do SPI, do DICT e do app
+de uma instituição são componentes distintos e não
+intercambiáveis; um índice alto num período é
+compatível com interrupção curta dentro dele; e uma
+alegação robusta de pane exige intervalo, componente
+e constatação atribuível. É o critério que separa,
+nestes docs, "degradação de canal D24" de "evento do
+SPI" — agora com fonte externa nomeada em vez de só
+prática interna das rondas.
+
+Não novo nesta ronda: creditometro/aktium/ecarts/
+cristianoemidio/tripletrad/pardimorais repetem
+material registado; nenhum mês novo do MED
+(nov/2026 esperado em 28/12/2026); buscas não
+localizaram nota do BCB sobre 14/12.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), API Olinda —
+  `SPI/PixDisponibilidadeSPI` (70 meses, nov/2026
+  100,00000%), `SPI/PixInterrupcaoSPI` (1 registo,
+  TOTAL "-"), `SPI/PixLiquidadosAtual` (2.232 dias,
+  idêntico à ronda 241),
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas, um só hash conhecido), coletados
+  diretamente em 15/12/2026 ~04h43 -03. Payloads
+  guardados nos `hidden_files/` da meta
+  (`*_2026-12-15_round251*`).
+- Banco Central do Brasil, Portal de Dados Abertos —
+  recurso "Eventos de indisponibilidade do SPI"
+  (divulgação mensal até o dia 20 de cada mês),
+  descrição lida via busca em 15/12/2026 —
+  https://dadosabertos.bcb.gov.br/fr/dataset/estatisticas-do-spi-sistema-de-pagamentos-instantaneos/resource/65257f46-4e20-475c-93d9-f769a3722d1d
+- "MED negado: como contestar e recuperar o Pix em
+  2026", advogadossa.com.br, publicado em
+  09/12/2026, lido diretamente em 15/12/2026 —
+  http://advogadossa.com.br/artigos/med-negado-recuperar-pix/
+  (números via eCarts 05/12/2026; GASA/INCC e Lei
+  15.397/2026 como relatados, primários não lidos).
+- "Pix fora do ar? Como verificar se uma
+  transferência caiu", pouyam.com, publicado em
+  11/12/2026, lido diretamente em 15/12/2026 —
+  https://www.pouyam.com/pt/guides/brazil-pix-bank-app-outage-transfer-status
+- Log da ronda: `docs/research/2026-12-15-round-251.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (b) Valor novo na coleta
+primária: nov/2026 da disponibilidade do SPI
+publicado a 100,00000% (69→70 meses) e janela de
+interrupções esvaziada (o evento de 22/08/2026 saiu
+da janela de três meses; TOTAL "-"), com a ressalva
+de método de que a divulgação mensal até o dia 20
+enfraquece a leitura da ausência de evento de
+14/12/2026 neste payload. (c) Fontes independentes
+novas nos docs, lidas diretamente: advogadossa.com.br
+(09/12/2026, escada pós-negativa do MED) e Pouyam
+(11/12/2026, taxonomia de evidência de pane). Não é
+fato novo: MED 12/12 no mesmo hash, série diária
+idêntica, ausência de nov/2026 do MED. Esta ronda
+PODE ser proposta para um lote de upload nomeando
+estes fatos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído;
+nada proposto nem enviado agora).
+
+## 10.86 Vigésima sexta volta Drex/tokenização (dez/2026): nenhum relatório da fase 2 localizado na manhã de 15/12; fontes novas nos docs — Silva Lopes Advogados (atualizado 08/12/2026) e Coindaro sobre a Open BRL — separam o que é estado registado, o que é expectativa de mercado e o que continua sem regra de emissor
+
+**Estado em 15/12/2026 ~05h13 -03.** Buscas pt/en
+(Drex relatório fase 2; Portaria CVM/PTE 269/2026;
+Brazil Drex 15/12/2026) não localizaram relatório
+da fase 2 nem anúncio novo do BCB. O card da
+CriptoNoticias para 15/12 continua marcado como
+data estimada, sem confirmação no calendário oficial
+— a ausência na manhã do dia estimado não confirma
+nem refuta uma publicação posterior no mesmo dia;
+fica registada como verificação com hora, não como
+facto sobre o dia inteiro. A Portaria CVM/PTE
+nº 269/2026 continua conhecida só via BitNotícias
+(14/12/2026); o texto primário no DOU continua por
+ler nesta ronda.
+
+### Silva Lopes Advogados (atualizado 08/12/2026)
+
+Fonte independente nova nos docs, lida diretamente
+em 15/12/2026 (publicado 09/06/2026, atualizado
+08/12/2026). Confirma o estado registado — piloto
+encerrado, plataforma desligada em nov/2025, sem
+carteira nem pagamentos em Drex para o público,
+retomada esperada pelo mercado em 2027 com foco em
+reconciliação de gravames — e acrescenta duas
+precisões úteis ao desenho BankProof:
+
+1. **Gravame como problema de unicidade.** A fonte
+   define a reconciliação como cruzamento de
+   registos dispersos (registradoras, depositárias,
+   cartórios, instituições) para evitar que o mesmo
+   ativo seja dado em garantia mais de uma vez. É o
+   análogo, no lado do colateral, do problema de
+   completude no lado dos passivos: uma prova sobre
+   um registo só vale com o perímetro dos registos
+   cruzados declarado — `collateral_registry_scope`
+   e `double_pledge_check_scope` como campos, não
+   como narrativa.
+2. **Expectativa ≠ cronograma oficial.** A fonte
+   atribui a retomada em 2027 à imprensa
+   especializada e regista que não há data definida
+   para versão pública; a previsão de segundo
+   semestre de 2026 para a primeira entrega é
+   apresentada como anúncio de ago/2025, sem
+   confirmação de cumprimento. Nos docs, datas
+   deste tipo entram com `date_basis`
+   (anunciada/esperada/confirmada) e
+   `date_source`, nunca como prazo firme.
+
+Limite da fonte: página institucional de escritório
+de advocacia, sem autor individual identificado na
+leitura; serve como confirmação independente do
+estado, não como fonte primária do BCB.
+
+### Coindaro — Open BRL (lido diretamente 15/12/2026)
+
+Fonte independente nova nos docs. Sintetiza Valor
+Econômico/CoinDesk/BitNotícias/Cointelegraph sobre
+a Open BRL (anúncio 27/11/2026; meta 1º tri/2027
+atribuída a executivo da B3 via Valor, sem data no
+comunicado conjunto). Pontos que acrescentam aos
+docs, todos como relatados pela fonte (primários
+não lidos nesta ronda):
+
+1. **Governança em camadas com estado.** B3 opera
+   a plataforma no lançamento; comité dos
+   participantes define governança, regras,
+   padrões e preços; possível cisão para empresa
+   independente quando a rede crescer; financiamento
+   pelos participantes sem valor divulgado. Para o
+   BankProof: `operator`, `governance_body`,
+   `pricing_authority` e `spin_off_state` são
+   campos separados — quem opera não é quem fixa
+   preço nem quem audita.
+2. **Predecessor sem destino declarado.** O projeto
+   anterior (anunciado 16/12/2025 para o 1º sem/
+   2026, referido como B3RL) não é mencionado no
+   comunicado da Open BRL, e a fonte relata que a
+   B3 não respondeu se a Open BRL o substitui ou
+   coexiste. Campo: `predecessor_disposition`
+   (substituído/coexistente/sem resposta) — a
+   ausência de resposta é um estado registável, não
+   um vazio a preencher por inferência.
+3. **Liquidação de ações tokenizadas pode nascer
+   lenta.** Segundo a fonte (via Cointelegraph),
+   ações tokenizadas na B3 começariam no início de
+   2027 no mesmo livro das ações ordinárias,
+   mantendo a liquidação em dois dias úteis no
+   início. Ou seja: tokenização do ativo sem
+   atomicidade do pagamento — o DvP atómico é uma
+   propriedade a provar por operação, não uma
+   consequência do formato token.
+4. **Vazio regulatório do emissor, nomeado.** As
+   Resoluções BCB 519/520/521/2025 (vigência
+   02/02/2026) regulam prestadores, não emissores
+   locais de stablecoin em reais; a forma jurídica
+   da Open BRL (produto equiparado a depósito,
+   instrumento de pagamento ou outra) continua
+   aberta na fonte, e é ela que decide regras de
+   reserva e quem pode deter o token. Campo:
+   `issuer_legal_form_state` (definida/pendente),
+   porque a prova de reservas exigível depende
+   dessa classificação prévia.
+5. **Contagens de mercado divergentes, preservadas
+   como divergência.** A fonte justapõe, via
+   CoinDesk: oferta de moedas pareadas ao real
+   acima de US$ 140 mi (Fintrender, maio) contra
+   ~US$ 71 mi verificados on-chain em cinco moedas
+   (DIA) — perímetros diferentes, não erro a
+   corrigir escolhendo um número. Nos docs entram
+   os dois com perímetro e fonte, nunca uma média.
+
+Não reproduzidos: nomes de instituições parceiras
+além do já registado nos docs, valores de mercado
+de terceiros sem verificação primária nesta ronda,
+e qualquer alegação sobre solvência de instituição
+nomeada (nenhuma foi feita pelas fontes lidas).
+
+### Referências desta seção
+
+- Silva Lopes Advogados (2026), "Drex: o que é o
+  real digital e em que fase está em 2026",
+  publicado 09/06/2026, atualizado 08/12/2026, lido
+  diretamente em 15/12/2026 —
+  https://silvalopes.adv.br/drex-real-digital-o-que-e/
+- Coindaro (2026), "Brazil real stablecoin Open
+  BRL: B3 and six banks, 2027", lido diretamente em
+  15/12/2026 (data de publicação não lida na página
+  extraída) —
+  https://www.coindaro.com/b3-open-brl-brazil-real-stablecoin/
+- CriptoNoticias, Agenda Cripto e Regulatória
+  (card Drex 15/12/2026, data estimada sem
+  confirmação oficial), via busca em 15/12/2026 —
+  https://www.criptonoticias.com.br/agenda
+- Log da ronda: `docs/research/2026-12-15-round-252.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fontes independentes
+novas nos docs, lidas diretamente: Silva Lopes
+Advogados (atualizado 08/12/2026 — gravame como
+unicidade de registo, expectativa 2027 sem data
+oficial) e Coindaro (Open BRL — governança em
+camadas, predecessor B3RL sem destino declarado,
+liquidação T+2 inicial relatada, vazio de regra do
+emissor, contagens divergentes preservadas). Não é
+fato novo: ausência de relatório da fase 2 na manhã
+de 15/12, Portaria 269/2026 ainda só via
+BitNotícias. Esta ronda PODE ser proposta para um
+lote de upload nomeando estes fatos — sujeita ao
+upload hold vigente do BankProof (lote local
+entrelaça material excluído; nada proposto nem
+enviado agora).
+
+## 10.87 Vigésima sétima volta SGS/meios de pagamento (dez/2026): M1 mensal imóvel em out/2026; o fato novo é de perímetro estatístico — EPAE passa a somar TED ao Pix a partir da divulgação de 15/12/2026 e a IN BCB 793/2026 impõe retificação retroativa de dados de pagamentos desde o 1º tri/2023
+
+Ronda 260, 15/12/2026. SGS série 27791 (M1, saldo em
+final de período) relida diretamente na API do BCB em
+15/12/2026: último mês continua out/2026,
+650.687.929 (R$ mil), idêntico à ronda 250 — não é
+fato novo, é re-verificação; nenhum valor de nov/2026
+localizado nesta ronda. Os fatos novos são de
+metodologia/perímetro das estatísticas de pagamentos,
+que é a mesma família de problema dos agregados
+(§10.84: vintage, perímetro e base de posição):
+
+1. **EPAE amplia o perímetro: Pix + TED.** O BCB
+   anunciou em 11/12/2026 que, a partir da divulgação
+   das 9h30 de 15/12/2026, as Estatísticas de
+   Pagamento por Atividade Econômica (EPAE) passam a
+   contemplar, além do Pix, as operações liquidadas
+   via TED; o próprio BCB avisa que Pix e TED têm
+   perfis de uso distintos e que a participação
+   relativa dos setores pode mudar (nota do BCB de
+   11/12/2026, reproduzida por LegisMap e lida
+   diretamente em 15/12/2026; a página primária
+   bcb.gov.br/detalhenoticia/21356/nota não extraiu
+   texto nesta leitura — lacuna registada). Let's
+   Money (12/12/2026, lido diretamente) acrescenta o
+   contexto: EPAE mensal desde out/2025, só Pix até
+   agora, dados desde nov/2020, 23 setores (21 seções
+   CNAE + pessoas físicas + "Outros"), até 529 fluxos
+   mensais; a versão só-Pix exclui canceladas/
+   devolvidas, saques, mesmo titular e Pix
+   intra-instituição (só SPI). Não localizado nesta
+   ronda: se a série histórica será recalculada com
+   TED ou se haverá quebra de série declarada.
+   Lição BankProof: toda série publicada carrega
+   `perimeter_vintage` e `break_in_series` — somar
+   um instrumento novo sem declarar a quebra faz uma
+   mudança de perímetro parecer mudança de
+   comportamento, exatamente o risco que uma prova de
+   passivos corre ao mudar o perímetro de contas.
+2. **Retificação retroativa obrigatória (IN BCB
+   793/2026).** BitNotícias (15/12/2026, lido
+   diretamente; primário DOU não lido nesta ronda)
+   relata: Instrução Normativa BCB nº 793, de
+   14/12/2026, vigência 04/01/2027, atualiza o
+   leiaute do Documento 6209 (informações de
+   pagamentos de varejo e canais ao Decem) para a
+   versão V2.0.8; reclassifica canais (descrição de
+   operações via API, identificação de agência/posto
+   físico) e cria a categoria 99 (processos internos,
+   rotinas sistémicas, operações por colaboradores em
+   nome de clientes, obrigações próprias); adequação
+   do 1º tri/2027 até 01/04/2027 e retificação
+   histórica desde o 1º tri/2023 até 30/07/2027;
+   classificada de baixo impacto, sem AIR. Lição
+   BankProof: o regulador trata reclassificação como
+   evento com prazo e alcance retroativo declarados —
+   uma prova pública precisa do equivalente:
+   `layout_version`, `reclassification_scope`,
+   `restatement_deadline` e a regra de que valores
+   republicados nunca apagam a versão anterior
+   (append-only com supersessão declarada).
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "BC amplia
+  estatísticas de pagamentos e passa a incluir
+  operações via TED", nota de 11/12/2026, reproduzida
+  em LegisMap, "Notícias BC, em 11.12.2026", lida
+  diretamente em 15/12/2026 —
+  https://legismap.com.br/conteudos/artigos-e-noticias/noticias-bc-em-11-12-2026
+  (primário: https://www.bcb.gov.br/detalhenoticia/21356/nota,
+  texto não extraído nesta leitura).
+- Let's Money (2026), "A partir do dia 15, BC soma
+  TED ao Pix em dados de pagamento", publicado
+  12/12/2026, lido diretamente em 15/12/2026 —
+  https://www.letsmoney.com.br/banco-central/bc-ted-estatisticas-pagamento-atividade-economica/
+- BitNotícias (2026), "Banco Central publica novas
+  regras que afetam informações do Pix e exige
+  revisão de dados desde 2023", publicado
+  15/12/2026, lido diretamente em 15/12/2026 —
+  https://bitnoticias.com.br/noticias/banco-central-publica-novas-regras-que-afetam-o-pix/
+- BCB SGS série 27791 via API, lida diretamente em
+  15/12/2026 (out/2026: 650687929) —
+  https://api.bcb.gov.br/dados/serie/bcdata.sgs.27791/dados/ultimos/3?formato=json
+- Log da ronda: `docs/research/2026-12-15-round-260.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Publicações datadas
+novas nos docs: ampliação da EPAE (anúncio
+11/12/2026, efeito na divulgação de 15/12/2026) e
+IN BCB 793/2026 (14/12/2026, vigência 04/01/2027,
+retificação desde o 1º tri/2023). Não é fato novo:
+M1 de out/2026 idêntico à ronda 250. Esta ronda
+PODE ser proposta para um lote de upload nomeando
+estes fatos — sujeita ao upload hold vigente do
+BankProof (lote local entrelaça material excluído;
+nada proposto nem enviado agora).

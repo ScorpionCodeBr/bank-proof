@@ -6,42 +6,44 @@ and the ground rules in [CONTRIBUTING.md](CONTRIBUTING.md)
 (synthetic data only, cite sources, small PRs, one idea each).
 
 When you pick one, open an issue titled with the task name and label
-it `good-first`, so two people do not do the same task. The Lean
-tasks also follow the rules in [CHALLENGE.md](CHALLENGE.md).
+it `good-first`, so two people do not do the same task.
 
-## 1. Prove the `foldPath_append` helper lemma (Lean)
+## 1. Add a property test for inclusion soundness on grouped trees
 
-**File:** `formal/BankProofChallenge.lean` (lines ~203–212)
+**Files:** `tests/test_merkle_properties.py`
 
-The challenge file has 9 `sorry`s: 2 helper lemmas and 7 theorems.
-`foldPath_append` is the smallest open proof — a good first step
-into the challenge. Read the comment above the lemma and the
-definitions of `foldPath` it uses.
-
-**Acceptance criteria**
-
-- `lean formal/BankProofChallenge.lean` still exits 0.
-- The file has 8 `sorry` warnings instead of 9 (one fewer).
-- `#print axioms foldPath_append` shows no `sorryAx`.
-- No theorem statement was weakened or changed.
-
-## 2. Prove `root_sum_eq_leaf_sum` (Lean, warm-up theorem)
-
-**File:** `formal/BankProofChallenge.lean` (lines ~264–266)
-
-Theorem 1 of the paper ([paper/paper.md](paper/paper.md), Section 5):
-the root's sum equals the sum of the leaf balances. The challenge
-table in [CHALLENGE.md](CHALLENGE.md) marks it as the warm-up. Do
-task 1 first if you want the helper lemmas in place.
+`test_inclusion_soundness_random` already checks tampered proofs on
+sub-floor and grouped trees, but only for the balances the random
+generator produces. Add a case that builds a grouped tree (≥ 16
+leaves) where two accounts share the same balance, and checks that
+swapping their proofs still fails — the proof is bound to the
+account id, not just to the balance.
 
 **Acceptance criteria**
 
-- `lean formal/BankProofChallenge.lean` still exits 0, with one
-  fewer `sorry` warning.
-- `#print axioms root_sum_eq_leaf_sum` shows no `sorryAx` and no
-  axiom other than Lean's standard axioms (`propext`, `Classical.choice`,
-  `Quot.sound`).
-- No theorem statement was weakened or changed.
+- The new test uses stdlib `random` with a fixed seed (no new
+  dependencies) and passes with the rest of the suite
+  (`python -m pytest tests/ -q`).
+- It asserts that a proof issued for account A does not verify for
+  account B, even when A and B have equal balances.
+
+## 2. Add a golden vector for a grouped tree (≥ 16 leaves)
+
+**Files:** `tests/vectors/merkle-vectors.json`,
+`tests/test_merkle_properties.py`
+
+The golden vectors pin the encoding byte-for-byte, but all current
+cases are sub-floor trees (1–5 leaves). Add a grouped case: 16
+leaves with fixed balances, its root from the implementation, and
+the test that reads the file (`test_golden_vectors_file`) already
+covers it — just add the entry and confirm the suite passes.
+
+**Acceptance criteria**
+
+- The new entry's root equals the root the implementation computes
+  for those exact balances (generate it, do not invent it).
+- `python -m pytest tests/ -q` passes, including
+  `test_golden_vectors_file`.
 
 ## 3. Add inclusion-proof verification to the Merkle sum tree (Python)
 

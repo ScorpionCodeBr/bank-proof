@@ -33,9 +33,11 @@ For readers who are not bankers, not accountants, or not programmers.
   it as liquid (e.g. a bond worth 100 counts as 85).
 - **Encumbered asset** — an asset pledged as collateral; it cannot
   also be counted as freely available liquidity.
-- **Lean** — a proof assistant: software that checks mathematical
-  proofs step by step, mechanically. BankProof wants the same
-  rigour for accounting invariants.
+- **Machine-checked proof** — a proof whose every step is checked
+  mechanically by software. BankProof wants the same rigour for
+  accounting invariants; its checker is the hardened Python
+  verifier (Lean was tried for this role and removed on 2026-12-10
+  — see `CHALLENGE.md`).
 - **Attestation** — a signed statement by an independent party
   (auditor, custodian) confirming a fact, with legal liability
   if it is false.

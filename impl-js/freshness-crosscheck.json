@@ -1,0 +1,537 @@
+{
+  "cases": [
+    {
+      "name": "fresh_pass",
+      "age_hours": 12,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "PASS",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 12h -> FRESH"
+      ]
+    },
+    {
+      "name": "boundary_36h_fresh",
+      "age_hours": 36,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "PASS",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 36h -> FRESH"
+      ]
+    },
+    {
+      "name": "just_past_36h_stale",
+      "age_hours": 36.5,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 36.5h -> STALE"
+      ]
+    },
+    {
+      "name": "boundary_168h_stale",
+      "age_hours": 168,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 168h -> STALE"
+      ]
+    },
+    {
+      "name": "just_past_168h_missing",
+      "age_hours": 168.5,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 168.5h -> MISSING"
+      ]
+    },
+    {
+      "name": "missing_beats_fail",
+      "age_hours": 500,
+      "verdict": "FAIL",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 500h -> MISSING"
+      ]
+    },
+    {
+      "name": "stale_never_pass",
+      "age_hours": 100,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 100h -> STALE"
+      ]
+    },
+    {
+      "name": "stale_buffer_breach_shows_stale",
+      "age_hours": 100,
+      "verdict": "BUFFER_BREACH",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 100h -> STALE"
+      ]
+    },
+    {
+      "name": "fresh_buffer_breach",
+      "age_hours": 1,
+      "verdict": "BUFFER_BREACH",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "BUFFER_BREACH",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 1h -> FRESH"
+      ]
+    },
+    {
+      "name": "fresh_fail",
+      "age_hours": 1,
+      "verdict": "FAIL",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "FAIL",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 1h -> FRESH"
+      ]
+    },
+    {
+      "name": "fresh_incomplete",
+      "age_hours": 1,
+      "verdict": "INCOMPLETE",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "INCOMPLETE",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 1h -> FRESH"
+      ]
+    },
+    {
+      "name": "fresh_disputed",
+      "age_hours": 1,
+      "verdict": "DISPUTED",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "DISPUTED",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 1h -> FRESH"
+      ]
+    },
+    {
+      "name": "fresh_superseded_never_pass",
+      "age_hours": 1,
+      "verdict": "SUPERSEDED",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "SUPERSEDED",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 1h -> FRESH"
+      ]
+    },
+    {
+      "name": "stale_superseded",
+      "age_hours": 100,
+      "verdict": "SUPERSEDED",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "SUPERSEDED",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 100h -> STALE"
+      ]
+    },
+    {
+      "name": "missing_superseded_shows_missing",
+      "age_hours": 500,
+      "verdict": "SUPERSEDED",
+      "dependencies": [],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 500h -> MISSING"
+      ]
+    },
+    {
+      "name": "inherit_stale_attestation",
+      "age_hours": 2,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "attestation",
+          "STALE"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [
+        "attestation"
+      ],
+      "expected_reasons": [
+        "snapshot age 2h -> FRESH",
+        "dependency attestation is STALE"
+      ]
+    },
+    {
+      "name": "inherit_missing_source",
+      "age_hours": 2,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "SGS",
+          "MISSING"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [
+        "SGS"
+      ],
+      "expected_reasons": [
+        "snapshot age 2h -> FRESH",
+        "dependency SGS is MISSING"
+      ]
+    },
+    {
+      "name": "inherit_stale_then_missing",
+      "age_hours": 2,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "attestation",
+          "STALE"
+        ],
+        [
+          "SGS",
+          "MISSING"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [
+        "attestation",
+        "SGS"
+      ],
+      "expected_reasons": [
+        "snapshot age 2h -> FRESH",
+        "dependency attestation is STALE",
+        "dependency SGS is MISSING"
+      ]
+    },
+    {
+      "name": "inherit_missing_then_stale_recorded",
+      "age_hours": 2,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "SGS",
+          "MISSING"
+        ],
+        [
+          "attestation",
+          "STALE"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [
+        "SGS",
+        "attestation"
+      ],
+      "expected_reasons": [
+        "snapshot age 2h -> FRESH",
+        "dependency SGS is MISSING",
+        "dependency attestation is STALE"
+      ]
+    },
+    {
+      "name": "own_missing_stale_dep_recorded",
+      "age_hours": 500,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "attestation",
+          "STALE"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [
+        "attestation"
+      ],
+      "expected_reasons": [
+        "snapshot age 500h -> MISSING",
+        "dependency attestation is STALE"
+      ]
+    },
+    {
+      "name": "own_stale_missing_dep",
+      "age_hours": 100,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "valuation",
+          "MISSING"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "MISSING",
+      "expected_freshness": "MISSING",
+      "expected_inherited_from": [
+        "valuation"
+      ],
+      "expected_reasons": [
+        "snapshot age 100h -> STALE",
+        "dependency valuation is MISSING"
+      ]
+    },
+    {
+      "name": "fresh_dependencies_no_inherit",
+      "age_hours": 2,
+      "verdict": "PASS",
+      "dependencies": [
+        [
+          "attestation",
+          "FRESH"
+        ],
+        [
+          "SGS",
+          "FRESH"
+        ]
+      ],
+      "policy": null,
+      "expected_label": "PASS",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 2h -> FRESH"
+      ]
+    },
+    {
+      "name": "custom_policy_tighter",
+      "age_hours": 30,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": {
+        "snapshot_max_age_pass_hours": 24,
+        "snapshot_max_age_stale_hours": 72
+      },
+      "expected_label": "STALE",
+      "expected_freshness": "STALE",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 30h -> STALE"
+      ]
+    },
+    {
+      "name": "custom_policy_looser",
+      "age_hours": 200,
+      "verdict": "PASS",
+      "dependencies": [],
+      "policy": {
+        "snapshot_max_age_pass_hours": 240,
+        "snapshot_max_age_stale_hours": 720
+      },
+      "expected_label": "PASS",
+      "expected_freshness": "FRESH",
+      "expected_inherited_from": [],
+      "expected_reasons": [
+        "snapshot age 200h -> FRESH"
+      ]
+    }
+  ],
+  "attestation": [
+    {
+      "age_days": null,
+      "expected": "MISSING"
+    },
+    {
+      "age_days": 0,
+      "expected": "FRESH"
+    },
+    {
+      "age_days": 7,
+      "expected": "FRESH"
+    },
+    {
+      "age_days": 7.5,
+      "expected": "STALE"
+    },
+    {
+      "age_days": 30,
+      "expected": "STALE"
+    }
+  ],
+  "valuation": [
+    {
+      "age_days": null,
+      "expected": "MISSING"
+    },
+    {
+      "age_days": 0,
+      "expected": "FRESH"
+    },
+    {
+      "age_days": 90,
+      "expected": "FRESH"
+    },
+    {
+      "age_days": 90.5,
+      "expected": "STALE"
+    },
+    {
+      "age_days": 365,
+      "expected": "STALE"
+    }
+  ],
+  "display_matrix": [
+    {
+      "freshness": "FRESH",
+      "verdict": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "freshness": "FRESH",
+      "verdict": "BUFFER_BREACH",
+      "expected": "BUFFER_BREACH"
+    },
+    {
+      "freshness": "FRESH",
+      "verdict": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "freshness": "FRESH",
+      "verdict": "INCOMPLETE",
+      "expected": "INCOMPLETE"
+    },
+    {
+      "freshness": "FRESH",
+      "verdict": "DISPUTED",
+      "expected": "DISPUTED"
+    },
+    {
+      "freshness": "FRESH",
+      "verdict": "SUPERSEDED",
+      "expected": "SUPERSEDED"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "PASS",
+      "expected": "STALE"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "BUFFER_BREACH",
+      "expected": "STALE"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "FAIL",
+      "expected": "FAIL"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "INCOMPLETE",
+      "expected": "INCOMPLETE"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "DISPUTED",
+      "expected": "DISPUTED"
+    },
+    {
+      "freshness": "STALE",
+      "verdict": "SUPERSEDED",
+      "expected": "SUPERSEDED"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "PASS",
+      "expected": "MISSING"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "BUFFER_BREACH",
+      "expected": "MISSING"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "FAIL",
+      "expected": "MISSING"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "INCOMPLETE",
+      "expected": "MISSING"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "DISPUTED",
+      "expected": "MISSING"
+    },
+    {
+      "freshness": "MISSING",
+      "verdict": "SUPERSEDED",
+      "expected": "MISSING"
+    }
+  ],
+  "default_policy": {
+    "policy_version": "0.2",
+    "snapshot_max_age_pass_hours": 36,
+    "snapshot_max_age_stale_hours": 168,
+    "attestation_max_age_days": 7,
+    "valuation_max_age_days": 90,
+    "publication_window_hours": 24,
+    "anchor_type": "supervisor_mirror+public_ledger",
+    "justification": "36h = daily cadence + 12h publication tolerance (one missed day); 7d attestation and 90d valuation windows are council defaults, not Basel rules."
+  }
+}

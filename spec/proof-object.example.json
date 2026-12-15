@@ -1,5 +1,6 @@
 {
   "bank": "Synthetic Bank S.A. (EXAMPLE - NOT A REAL BANK)",
+  "snapshot_id": "synthetic-demo-2026-12-06",
   "timestamp": "2026-12-06T23:00:00-03:00",
   "currency": "USD",
   "assets_total": 1000000000,
@@ -14,10 +15,101 @@
   "net_cash_outflows_30d": 250000000,
   "available_stable_funding": 850000000,
   "required_stable_funding": 780000000,
-  "liabilities_merkle_root": "see output of python -m bankproof.demo",
+  "liabilities_merkle_root": "7c65ce54cbe494780420611cc3eb6ec94d0f57c6785abc213456699abc52d062",
   "liabilities_total_committed": 920000000,
   "liabilities_leaf_count": 12400,
+  "tree_depth": 10,
+  "hash_function": "SHA-256",
+  "encoding_version": 1,
+  "key_id": "demo-key-2026-12-06",
+  "snapshot_salt": "0000000000000000000000000000000000000000000000000000000000000000",
+  "k_anonymity": 16,
+  "privacy_floor_met": true,
+  "coverage": {
+    "coverage_count": 0,
+    "coverage_value": 0,
+    "note": "Synthetic example: no depositor verification measured; 0% coverage is published honestly rather than omitted."
+  },
   "previous_snapshot_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "bank_signature": null,
+  "archivist_receipt": null,
+  "anchor": null,
+  "example_inclusion_proof": {
+    "account_ref": "acct-00000",
+    "account_id": "48c1ab53cca0f5c27336394135540391",
+    "balance": 91206,
+    "group_leaf_hashes": [
+      "510f6d02b8d8d43c77a411680659a4fe66113211a09ec7c17c19f428d8f83b02",
+      "463fd20f78a03233341884b6b67b8114b4869b1cf82d71322ab5ed9ba6f49d3b",
+      "d9a12b3e0c66818e2cc698b88f784ab37452d19e26bb85686bf49f4dfbe40a3d",
+      "0731e759b477471aeb9a708b5978c6bc66f5ed11e131a2c00c4941e06ae3d2bd",
+      "9bd1667804e2bce76c494761ddf0e2580e5424c0accd8e7654bd20037f37102d",
+      "d1ecac96f14c9dc8320eccee9216833817db609a3fcf286a0b93d51e65ce28a9",
+      "2e51a5d1244094608ae422ba778a5e4facf6b342ad31236b7eae24fad951d6d9",
+      "702900b95f3a9390080e56ba0c100e6d7acb75544d2c8ad8a585b729983f38db",
+      "b63e382377c0635be31baf780eeaa3f748a4ecf5737082f1a350fb671a3f3376",
+      "9fccc9f6c47a55fa612023df99d4beea84e3424bd0c2e4c8ca77653e949b8888",
+      "0e4f8d485d841a711d89aef2e23bcd5470a77103339cc8bac73c5634ef04bd19",
+      "755382f706d16feaa8b5a85ad720ce2963b86924f86a68e0b245801fc328f413",
+      "7373a1d7b051c646970beac6d0b7a69566fb16a6dbca98e5434d8dc3d782ccd7",
+      "e00c78c0690214d3df3f7b2b9efc8a6af321fd8a5cb19bcfd294ba82e2a61d23",
+      "48531974e3c2fd60651bbd9bb6cbc964261efefd34c3e647aa312986e89b2b6d",
+      "125c42626a64e2ee4ecdd254fbd5d8e7a5bac654b3b40807e372457dc3ad2897"
+    ],
+    "group_sum": 1234878,
+    "main_proof": [
+      {
+        "direction": "R",
+        "sibling_hash": "9786ce39151a24ee3815bcca5fcf2edf1eb6b0f7d1d089b921c9210d67ec550f",
+        "sibling_sum": 1435180
+      },
+      {
+        "direction": "R",
+        "sibling_hash": "152349cec9b723e29314379de6ed47ab2927f01a3945ecb041e22729e22d815a",
+        "sibling_sum": 2664362
+      },
+      {
+        "direction": "R",
+        "sibling_hash": "b4726c22c2128464d682e7000a092401d4a46ed77d1d1d8cb5c3edd180d3b894",
+        "sibling_sum": 4895702
+      },
+      {
+        "direction": "L",
+        "sibling_hash": "e5d261ff9f54d936f74dac9d46e438b712a4d8b0c855d38abbad0f746aa10409",
+        "sibling_sum": 9517058
+      },
+      {
+        "direction": "R",
+        "sibling_hash": "5e9b096cde92b8c3fb42925a42bf88ca676dd6b949d67f7c6448d451d199c90e",
+        "sibling_sum": 18818509
+      },
+      {
+        "direction": "L",
+        "sibling_hash": "bd7e19de9daefb94209364ff5e98e0199248c859033a4f4a89b683ac02c34ac5",
+        "sibling_sum": 37392068
+      },
+      {
+        "direction": "R",
+        "sibling_hash": "780b3cb56c731ea6a66619c9321d18ef66ad8505ec59b4d2860c00b830ae5b7d",
+        "sibling_sum": 78394369
+      },
+      {
+        "direction": "L",
+        "sibling_hash": "fd3ee437d92d0c106bde9666a0637cbc19b3fc8958aab93a7fe372555a366d8f",
+        "sibling_sum": 149736331
+      },
+      {
+        "direction": "R",
+        "sibling_hash": "26b3a48ffd20186e27579042c7422e54a541ec0741347ebf8b2cb8c527593fdf",
+        "sibling_sum": 8905358
+      },
+      {
+        "direction": "L",
+        "sibling_hash": "34244b4ca841d5dd76af0d70e6bb52e5d3282895ba578c43b06fd5758136987d",
+        "sibling_sum": 607006185
+      }
+    ]
+  },
   "verdict": "PASS",
-  "notes": "Synthetic example only. All figures invented for demonstration."
+  "notes": "Synthetic example only. All figures invented for demonstration. Root, tree_depth, k_anonymity and the example inclusion proof were regenerated from the demo (python -m bankproof.demo) under canonical encoding v1 with Stage 1 grouping (K=16). The snapshot_salt here is the demo default (32 zero bytes); a real snapshot MUST use a fresh random 32-byte salt. bank_signature, archivist_receipt and anchor are null in this example: no archivist/anchor infrastructure exists yet, so verify_snapshot() reports this object INCOMPLETE (root not independently recomputed without the leaf list; receipt/anchor/signature missing). The 'verdict' field above is the illustrative verdict on the REPORTED ratios, not the proof-object verification verdict."
 }

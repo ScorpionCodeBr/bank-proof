@@ -31,7 +31,7 @@ estão ligadas por três pontos:
 
 1. **O gatilho.** Toda a arquitectura de resolução depende de
    detectar a inviabilidade *antes* da insolvência contabilística
-   (FSB, Atributo-Chave 3.1). Uma prova pública e contínua de
+   (FSB, Atributo-Chave 3.1). Uma prova pública e diária de
    passivos é um sensor para esse gatilho — o oposto do balanço
    trimestral auditado que só revela o buraco depois de feito.
 2. **A avaliação.** A indemnização "nenhum credor pior do que na
@@ -328,7 +328,7 @@ Secção IV do Capítulo III (EMI §§32–34):
   liquidation" — e é também o ponto onde o projecto mais precisa
   de números credíveis: a indemnização depende de uma avaliação
   contrafactual (o que a liquidação pagaria), que hoje ninguém
-  consegue produzir em tempo real. Ver §14.10.
+  consegue produzir no momento da avaliação. Ver §14.10.
 - **Revisão judicial (EMI §53, KA 5):** decisões judiciais sobre
   actos da Autoridade de Resolução limitam-se ao exame da
   legalidade, e os recursos têm sempre efeito suspensivo.
@@ -548,6 +548,512 @@ e comunicados do FGC.
   fundo de resolução (§14.5.4) — a governança do fundo é parte do
   regime de resolução, não um detalhe.
 
+  **O que a Operação Cliente Fantasma alega (round 98;
+  relatório de 210 páginas da PF, via Times Brasil | CNBC,
+  a partir do documento obtido pelo Estadão; indiciamento
+  não é condenação):** o mecanismo teria sido desenhado para
+  induzir ao erro quatro destinatários — BCB, Judiciário,
+  credores e Coaf — mantendo clientes invisíveis: contas
+  alegadamente não informadas ao Cadastro de Clientes do
+  Sistema Financeiro (CCS), ou informadas com atraso, com
+  mensagens internas tratando o envio ao CCS como medida
+  capaz de prejudicar os negócios; protecção patrimonial
+  contra bloqueios judiciais alegadamente oferecida como
+  diferencial comercial, mediante remuneração, a clientes
+  que valorizavam a "não visibilidade perante o sistema";
+  informações sobre medidas judiciais e investigações
+  sigilosas alegadamente repassadas a clientes e parceiros;
+  operações atípicas alegadamente não comunicadas ao Coaf.
+  A operação é desdobramento das operações Alcaçaria e
+  Tai-Pan, que identificaram movimentações estimadas em
+  R$ 25 bilhões ligadas a recursos do crime organizado,
+  incluindo mais de R$ 1 bilhão em depósitos em espécie
+  entre 2021 e 2024, em parte destinados ao exterior por
+  meio de criptoactivos. Os actos documentados remontam
+  pelo menos a maio de 2021; a PF avalia enquadramento no
+  artigo 5º da Lei nº 7.492/1986 (apropriação ou desvio de
+  valores de clientes). Uma inspecção do BCB concluída em
+  dezembro de 2024 já tinha identificado 25 apontamentos
+  de deficiências nos controlos. O Globo, via Matriz de
+  Risco, descreve o arranjo alegado: o saldo do cliente
+  era transferido para uma conta garantia e a instituição
+  emprestava-lhe o mesmo valor, de modo que a conta
+  aparecia zerada para eventuais bloqueios judiciais.
+  **O que o balancete público mostra (round 98; Matriz de
+  Risco, a partir dos balancetes do BCB, documento 4010):**
+  o dinheiro dos clientes estava no balanço — R$ 1,5
+  bilhão em contas pré-pagas na SCMEPP em setembro de
+  2026, lastreados por R$ 1,6 bilhão em operações
+  compromissadas (109%), com o indicador de saldo protegido
+  no máximo. O ataque à C&M aparece no balancete: as
+  reservas livres da SCMEPP no BCB caíram de R$ 438
+  milhões em maio de 2025 para R$ 5 milhões em junho, e o
+  resultado de junho foi negativo em R$ 116 milhões na
+  SCMEPP e R$ 87 milhões na SCD; cerca de R$ 160 milhões
+  dos R$ 541 milhões desviados foram recuperados nas
+  primeiras 48 horas. Depois do ataque, a instituição
+  encolhe: o saldo das contas caiu do pico de R$ 3,2
+  bilhões (outubro de 2024) para R$ 1,5 bilhão (setembro de
+  2026), e o volume de transacções de pagamento de R$ 26,9
+  bilhões (dezembro de 2025) para R$ 17,4 bilhões
+  (setembro de 2026). No segundo semestre de 2025, cerca
+  de R$ 118 milhões saíram do património como remuneração
+  aos sócios (R$ 55 milhões distribuídos pela SCD em
+  novembro, R$ 60 milhões declarados pela SCMEPP em
+  dezembro, R$ 56 milhões ainda a pagar em setembro de
+  2026). **Mecânica da liquidação (Lei nº 6.024/1974):**
+  suspensão das acções e execuções, vencimento antecipado
+  das obrigações, aviso do liquidante com prazo de 20 a 40
+  dias para declaração dos créditos (arts. 18 e 22), e o
+  dinheiro de terceiros não integra o espólio, podendo ser
+  recuperado por pedido de restituição (art. 34; Lei
+  nº 11,101/2005, art. 85); canal publicado:
+  liquidacao@moneyp.com.br, telefone 4003-8389; até às
+  21h10 de 4 de dezembro de 2026 não tinha sido localizado
+  aviso com prazo específico nos canais oficiais. Os actos
+  foram publicados no DOU em 7 de dezembro de 2026
+  (Comunicados nº 46.437, 46.438 e 46.439). O BCB abre
+  ainda inquérito sobre as causas da liquidação e a
+  responsabilidade dos administradores (art. 41).
+  **A pegada nos fundos (round 108; UOL Economia, 7 dez
+  2026, a partir de documentos enviados à CVM entre 4 e 7
+  de dezembro):** pelo menos 54 fundos ou classes já se
+  tinham manifestado até 7 de dezembro; nove carteiras
+  informaram R$ 1,26 bilhão em créditos endossados pela
+  BMP em 30 de novembro, já descontadas as provisões —
+  dois fundos ligados à Solfácil concentram R$ 805,4
+  milhões desse total (Solfácil VII R$ 728,4 milhões,
+  87,5% do património líquido; Solfácil II R$ 77 milhões,
+  95,9%), embora nesses dois os devedores paguem
+  directamente aos fundos, sem passar pela BMP; a maior
+  concentração é a do TKO I, R$ 162,9 milhões, 99,8% da
+  Classe A. Pelo menos três fundos (Ironwood Consig Multi
+  I, Storrberg, Saque FGTS) informaram que a BMP recebia e
+  repassava as parcelas dos devedores e suspenderam novos
+  investimentos, amortizações e compras de recebíveis; o
+  fundo JP MM pôs a continuidade ou a liquidação a voto
+  dos cotistas até 22 de dezembro. Fora dos fundos, a
+  Vitrify contou a BMP em pelo menos 105 operações de
+  securitização com R$ 8,1 bilhões de saldo devedor em 3
+  de dezembro — em 63 (R$ 3 bilhões) como banco
+  depositário ou titular das contas de recebimento ou de
+  garantia, em 33 (R$ 4,3 bilhões) como credora original
+  ou endossante; saldo devedor não é dinheiro depositado
+  na BMP, e o levantamento não informa quanto havia
+  efectivamente nessas contas. Daniel Coquieri (Liqi),
+  citado pelo UOL, contou 168 FIDCs que declararam uma
+  entidade BMP como cedente em informações à CVM de
+  setembro a novembro, R$ 22 bilhões de património em
+  outubro, cerca de R$ 8,9 bilhões em créditos atribuídos
+  à BMP nos 135 com percentuais consistentes e BMP com
+  pelo menos metade da carteira em 53. As três contagens
+  — 157 (PSNA), 168 (Liqi) e 171 (Matriz de Risco) —
+  diferem por universo, data e definição de exposição
+  (cedente, endossante ou conta de pagamento) e nenhuma
+  fonte as reconcilia ainda; concordam no mecanismo: o
+  risco corre pelo caminho do pagamento, não pelo
+  crédito — se o dinheiro do devedor tinha de passar pelas
+  contas da BMP para chegar ao fundo. Do lado dos
+  credores, o informativo da Barroso Advogados Associados
+  (datado de 9 de dezembro, publicado a 10, lido
+  directamente no round 108) regista a liquidação ainda
+  em fase inicial — levantamento de activo e passivo e
+  identificação de credores antes do aviso oficial — mas
+  já é possível protocolar pedidos de restituição, e a
+  prova exigida é exactamente uma prova de registo:
+  contrato da conta, extractos que provem o saldo em 4 de
+  dezembro de 2026, documentos que provem a segregação
+  contabilística (o valor registado como passivo perante
+  o titular, não como caixa próprio) e memória de cálculo
+  de conciliação. Não há prazo estimável de devolução, e
+  qualquer previsão divulgada pela instituição não tem
+  eficácia jurídica. O aviso do liquidante com prazo
+  específico para declaração de créditos continuava por
+  localizar nesta ronda.
+
+  **Quarta contagem, mecânica do caminho e ofício da
+  ANFIDC (round 118; 11 dez 2026).** A retrospectiva 2026
+  da indústria de FIDCs da Uqbar (Ronan Messias, publicada
+  a 11 de dezembro de 2026, lida directamente) regista que
+  em apenas quatro dias 63 FIDCs publicaram fatos
+  relevantes sobre a liquidação da BMP, elevando para pelo
+  menos 175 o número de fundos com vínculos identificados
+  com o grupo — muitos dos quais não constavam como
+  expostos nos informes mensais de outubro. São agora
+  quatro contagens por reconciliar (157 PSNA, 168 Liqi,
+  171 Matriz de Risco, 175 Uqbar), e a mais recente é a
+  maior: exposição que só aparece quando o fundo a anuncia
+  não estava em registo nenhum que alguém lesse. Contexto
+  da mesma fonte: PL recorde de R$ 959,7 mil milhões em
+  outubro de 2026, 4.339 fundos, e 120 fundos operacionais
+  (R$ 72,2 mil milhões de último PL conhecido) ausentes da
+  base de informes mensais em setembro. Na mecânica, o
+  mapeamento da Credit Guide noticiado pelo Televendas &
+  Cobrança (dezembro de 2026, lido directamente; origem
+  Valor Econômico) mostra por que trocar de bancarizadora
+  não liberta o fluxo antigo: nos fundos de antecipação
+  do saque-aniversário do FGTS, a Caixa, agente operador
+  do FGTS, paga as parcelas não ao fundo mas à conta do
+  banco emissor da CCB, que repassa em até um dia útil —
+  cinco fundos (Via Invest II, Poupacred, NXFS, Ironwood
+  Consig Multi I, FGTS MT II) têm R$ 480 milhões cedidos
+  pela BMP, todos com compras e amortizações suspensas até
+  assembleia, e a Caixa esclarece em nota que, na
+  liquidação extrajudicial, os repasses permanecem
+  direcionados à instituição originária, sob gestão do
+  liquidante; no Via Invest II, a substituta (QI SCD) só
+  assume operações novas, não as CCBs antigas. No NTZ
+  Consignado Público, os descontos em folha vão para conta
+  escrow em nome da BMP SCMEPP dada em garantia ao fundo,
+  e tirar o fluxo de lá exige transferir o código de
+  desconto para outra instituição com aprovação dos
+  cotistas — até lá, o dinheiro continua a entrar na conta
+  da liquidada. A maior exposição de gestora no top-35 da
+  Credit Guide era a Régia Capital, cerca de R$ 1,4 mil
+  milhões e o maior número de classes, mas só como agente
+  bancarizador, sem fluxos financeiros pela BMP e sem
+  novas aquisições desde julho de 2026 — exposição no
+  nome, não no caminho. Do lado dos credores, a ANFIDC
+  (Associação Nacional dos Participantes em FIDCs)
+  informou a 9 de dezembro de 2026 (noticiado pelo JBR,
+  lido directamente) ter enviado ofício ao liquidante da
+  BMP, com cópia ao BCB, pedindo a liberação dos saldos
+  dos fundos em contas de pagamento, prazos e
+  procedimentos de restituição e esclarecimentos sobre
+  pagamentos posteriores ao decreto; o fundamento é o
+  art. 12 da Lei nº 12.865/2013 — recursos em contas de
+  pagamento são patrimônio separado, não integram os
+  activos da liquidada nem pagam as suas dívidas ou
+  despesas de liquidação — e a orientação do Manual do
+  Liquidante do BCB de transferir a gestão das contas de
+  pagamento o mais rapidamente possível ou devolver os
+  saldos. A segregação que a lei já declara está a ser
+  exigida por ofício, fundo a fundo, depois do facto.
+  **O outro lado da mesma liquidação — Conta Pronta e as
+  comissões (round 178; Portas, dez 2026, lido directamente):**
+  a liquidante da Conta Pronta é a Converse Administração de
+  Falências e Empresas em Recuperação Ltda. (Ato nº 1.397/2026;
+  termo legal 5 de outubro de 2026), ainda na fase inicial de
+  identificação de credores e levantamento de bens e dívidas,
+  sem informações individualizadas sobre saldos nem prazos ou
+  procedimentos de restituição; o BCB não informou se há falta
+  de recursos para cobrir os saldos dos clientes, e o número de
+  corretores afectados e o volume de comissões pendentes não
+  foram divulgados. O Creci-SP notificou Secovi, Abrainc, CBIC
+  e Cofeci defendendo que construtoras e imobiliárias que
+  escolheram a Conta Pronta como intermediária assumam as
+  comissões que não chegaram aos corretores. A análise jurídica
+  ouvida pelo Portas distingue quatro posições do dinheiro —
+  já creditado na conta do corretor (património separado, art.
+  12 da Lei nº 12.865/2013, sem teto, mas sem garantia de
+  reposição se faltarem recursos), em trânsito entre
+  instituições (art. 12-A), aguardando liberação da imobiliária,
+  ou ainda não pago (aparecer no sistema não prova pagamento) —
+  e a responsabilidade muda em cada uma. É a mesma lição do
+  BMP vista do lado do credor pequeno: a segregação legal só
+  protege quem consegue provar, com registos datados, em que
+  estágio e em cuja titularidade o dinheiro estava no instante
+  do decreto — exactamente o registo que uma prova pública de
+  passivos tornaria verificável antes, não reconstruível depois
+  por ofício e por disputa contratual.
+  **Contraste europeu — a capacidade de absorver perdas
+  também vence (round 188; EBA, dashboard MREL semestral
+  de 2 dez 2026, dados de 30 jun 2026, via Valeuroscope,
+  dez 2026, lido directamente, e MondoVisione, 2 dez
+  2026):** requisitos médios externos de MREL (com o
+  combined buffer) de 28,6% dos RWA para G-SIIs, 28,4%
+  para top-tier/fished e 24,6% para as restantes;
+  recursos externos de cerca de 34,5% do TREA na amostra
+  constante, com shortfall agregado de cerca de
+  €500 milhões (contra €600 milhões em dez 2025) — mas
+  €247 mil milhões de passivos elegíveis (19% do total)
+  precisam de ser rolados nos 12 meses seguintes porque
+  o prazo residual cai abaixo de um ano e deixam de
+  contar para o MREL antes de vencerem contratualmente
+  (dashboard anterior: €231 mil milhões). Bail-in é a
+  estratégia preferida para 95% dos RWA cobertos, mas
+  só 63% das decisões (37% transferência); a variação
+  face à edição anterior reflecte sobretudo mudanças de
+  estratégia num Estado-Membro, incluindo reclassificação
+  para liquidação. Lição para o BankProof: um rácio de
+  solvência num instante não diz quando a capacidade de
+  absorção expira — o snapshot devia carregar o perfil
+  de vencimento/elegibilidade dos passivos que contam
+  para a absorção, não só o seu total no dia da foto.
+  Perímetros EBA e SRB (dashboard H1 2026 de 11 dez
+  2026, já registado) diferem e não se somam.
+  **Actualização round 198 (14 dez 2026) — três
+  relógios da capacidade de absorção:** (i) *elegibilidade*
+  — o requisito médio de subordinação no mesmo dashboard
+  EBA é de 21,7% dos RWA para G-SIIs e 21,3% para
+  top-tier/fished (SCLA, dez 2026, via excerto de busca;
+  anexo estatístico de 1,76 MB não lido), ou seja, nem
+  todo o MREL conta igual: a parte subordinada é menor
+  que o requisito externo total; (ii) *opção do emissor*
+  — AInvest (11 dez 2026, via excerto de busca, citando
+  Bloomberg/Morgan Stanley) regista o diferencial de
+  yield entre AT1 de reset alto e baixo no nível mais
+  estreito em mais de quatro anos, próximo de zero,
+  contra mais de 3 pontos percentuais em 2023, com
+  dispersão europeia em mínimo recorde: o mercado
+  precifica perto de zero a opção do banco de não
+  resgatar na primeira call, tratando um perpétuo como
+  nota de cinco anos; (iii) *reversibilidade jurídica*
+  — no caso Yes Bank (decisão de 15 out 2026 já
+  registada), Bar and Bench e The Freedom Press
+  (nov 2026, via excertos de busca) registam pedidos de
+  revisão do RBI e do banco em 13 nov 2026 e do governo
+  central em 17 nov 2026, e petição de contempt do
+  trustee dos obrigacionistas protocolada em 6 nov
+  2026, com restauração dos títulos ainda pendente.
+  Lição: um montante de absorção sem data de perda de
+  elegibilidade, sem data/reset de call e sem estado
+  jurídico (vigente, anulado, em revisão) é um número
+  sem relógio — o snapshot devia carregar os três.
+
+  **Actualização round 208 (14 dez 2026) — o relógio
+  jurídico tem data, e o cupão corre sem ele:** no caso
+  Yes Bank, a Suprema Corte indiana adiou em 8 dez 2026
+  a audiência do contempt do Axis Trustee para a semana
+  de 19 jan 2027, depois de informada dos pedidos de
+  revisão (13 e 17 nov 2026, já registados na ronda 198)
+  (LiveLawBiz, publicado 8 dez 2026, actualizado 9 dez,
+  lido directamente; Emerging Market Monitor, 10 dez
+  2026, lido directamente). O trustee alegou em audiência
+  que o cupão vencido em 26 out 2026 não foi pago e que
+  o seguinte vence em 26 dez 2026 — ou seja, a audiência
+  cai depois de um segundo cupão; as duas séries pagam
+  9% e 9,50% (Emerging Market Monitor). Restaurar, pelo
+  aviso do trustee de 28 out 2026 (três dias para
+  cumprir), significa repor os títulos nos livros e no
+  registo de debenturistas, reactivar os ISIN via
+  NSDL/CDSL, reverter write-off e cancelamento e voltar
+  a BSE/NSE — nada disso tinha acontecido nas fontes
+  lidas, e o banco mantém, pelos termos, discricionariedade
+  sobre cupões (divulgação de 24 out 2026, via Emerging
+  Market Monitor). Lição de desenho, continuação dos
+  três relógios da ronda 198: o estado jurídico de um
+  passivo de absorção não é binário (vigente/anulado) —
+  tem calendário próprio (revisão pendente, contempt
+  adiado, cupões a vencer no intervalo) e um registo
+  operacional (ISIN activo/inactivo, em livros/fora de
+  livros, cotado/deslistado). Um snapshot que conte o
+  AT1 como capacidade sem esses três estados conta como
+  absorção um título que o detentor não pode cobrar nem
+  vender. **Fecho de item aberto da ronda 198:** a página
+  primária da EBA (press release de 2 dez 2026, lida
+  directamente nesta ronda) confirma em fonte primária
+  a subordinação média de 21,7% dos RWA (G-SIIs) e
+  21,3% (top-tier/fished) registada na ronda 198 via
+  excerto SCLA, bem como 28,6%/28,4%/24,6%, €247 mil
+  milhões (19%) a rolar em 12 meses e bail-in 95% dos
+  RWA / 63% das decisões; o anexo estatístico em PDF
+  (1,76 MB) continua por ler integralmente.
+
+
+  **Actualização round 218 (14 dez 2026) — a liquidação
+  não desliga as outras habilitações, e o contrato vivo
+  fica sem instrução:** dez dias depois da liquidação
+  extrajudicial do conglomerado BMP (4 dez 2026, já
+  registada), o Ministério do Trabalho e Emprego
+  cancelou a habilitação do BMP para oferecer crédito
+  consignado com desconto em folha na plataforma
+  Crédito do Trabalhador — despacho de 8 dez 2026
+  publicado no Diário Oficial da União em 14 dez 2026
+  (UOL Notícias, 14 dez 2026, lido directamente). A
+  decisão, segundo a fonte, não orienta trabalhadores
+  com contratos já assinados, nem informa o que
+  acontecerá com parcelas em andamento ou propostas em
+  análise. Lição de desenho: a resolução de uma
+  instituição não é um acto único — habilitações
+  sectoriais noutros órgãos (aqui, um ministério, não
+  o BCB) desligam-se em datas próprias, e cada
+  desligamento pode deixar contratos vivos sem regra
+  pública de transição. Para o snapshot/prova, o
+  estado relevante não é só «em liquidação desde X»:
+  é o inventário de autorizações por órgão, com data
+  de desligamento e regra de transição por produto —
+  sem isso, o credor/trabalhador descobre o seu estado
+  por ausência de instrução, que é a forma mais cara
+  de incerteza. Não verificado nesta ronda: o texto
+  integral do despacho no DOU, o número de contratos
+  de consignado vivos e o destino das parcelas.
+
+  **Actualização round 228 (14 dez 2026) — receivership
+  queniano como contraste de desenho:** o Central Bank of
+  Kenya (CBK) nomeou a Kenya Deposit Insurance Corporation
+  (KDIC) receiver da African Banking Corporation Limited
+  (ABC Bank) por 12 meses, com efeito em 14 dez 2026, ao
+  abrigo das Secções 43(1), 43(2) e 53(1) do Kenya Deposit
+  Insurance Act Cap. 487C (Kenya News Agency e People
+  Daily, 14 dez 2026, lidos directamente; comunicado
+  primário do CBK não lido integralmente). Segundo o CBK
+  citado, pressões de liquidez desde 26 nov 2026 —
+  levantamentos sustentados e aumento de créditos
+  não produtivos — e tentativas de liquidez/investidores
+  estratégicos insuficientes precederam a incapacidade de
+  cumprir obrigações no curso normal em 11 dez 2026; a
+  KDIC assume gestão/controlo excluindo o conselho e
+  aconselha o CBK sobre a estratégia de resolução.
+  Lição comparada: aqui o fundo garantidor é também o
+  receiver e o prazo (12 meses) e o gatilho legal são
+  públicos no dia da intervenção — três estados que uma
+  prova/snapshot deve carregar quando existirem:
+  `resolution_authority`, `resolution_deadline` e
+  `trigger_basis`, em vez de só «em resolução». Sem
+  esses campos, depositantes de jurisdições diferentes
+  lêem o mesmo rótulo para regimes com relógios e
+  poderes distintos. Não verificado nesta ronda:
+  moratória/pagamentos a depositantes, cobertura KDIC
+  aplicável ao caso, rácios de liquidez/capital e
+  destino (venda, transferência ou liquidação) — números
+  de fontes secundárias não lidas directamente ficam
+  fora. Nenhuma afirmação de solvência/insolvência além
+  do acto regulatório citado.
+
+  **Actualização round 238 (14 dez 2026) — moratória e
+  cobertura fecham dois itens abertos da round 228:**
+  fontes novas lidas directamente (African Bulletin 24,
+  Amina Yusuf, 14 dez 2026; OneSafe, página de orientação
+  actualizada 14–15 dez 2026, que cita os documentos
+  primários da KDIC sem os reproduzir integralmente;
+  Restructuring News, Daniel Vnuk, 14 dez 2026). Segundo
+  essas fontes: (i) a KDIC declarou moratória sobre os
+  passivos desde 14 dez 2026 (Secção 50(2) segundo a
+  OneSafe) — nenhum depósito, de qualquer tipo de conta,
+  é pago e nenhuma reclamação de outros credores é
+  satisfeita até à retoma das operações normais; os juros
+  dos depósitos ficam limitados à Central Bank Rate e os
+  prazos de reclamação judicial ficam suspensos;
+  (ii) a cobertura KDIC é de até KSh 500.000 por
+  depositante por banco (contas no mesmo banco somam uma
+  só reclamação), mas o pagamento dos depósitos segurados
+  só ocorre se o CBK colocar o banco em liquidação — não
+  durante o receivership, porque o banco ainda pode ser
+  resolvido por outra via; saldos acima do limite seriam
+  pagos depois, a partir de recuperações; (iii) mutuários
+  devem continuar a servir os empréstimos nos termos
+  existentes durante o receivership. Lição de desenho:
+  «em resolução» sem o estado de pagamento é enganador —
+  uma prova/snapshot deve carregar, quando existirem,
+  `payout_state` (moratória activa desde quando, o que
+  está congelado), `insurance_trigger` (o evento que
+  dispara o pagamento do fundo — aqui, liquidação, não
+  receivership) e `interest_cap_basis`; sem isso, o
+  depositante lê «coberto até X» como «recebo X agora»,
+  quando o regime diz «recebe X só num ramo do futuro».
+  É o mesmo erro de leitura que um FGC sem data de
+  pagamento produziria no Brasil. Não verificado nesta
+  ronda: os textos primários integrais da KDIC
+  (declaração de moratória e comunicado), a estratégia/
+  destino escolhido e qualquer calendário de actualizações
+  além dos 12 meses. Nenhuma afirmação de
+  solvência/insolvência além dos actos regulatórios
+  citados; nenhum dado real de clientes.
+
+
+  **Actualização round 248 (15 dez 2026) — capital
+  anunciado não é capital reconhecido, e o tecto em
+  projecto não é o tecto vigente:** fonte nova lida
+  directamente (BusinessDay NG, Faith Omoboye,
+  15 dez 2026) fecha, em termos qualitativos, o item
+  dos rácios deixado aberto na round 228: segundo a
+  fonte, a deterioração já era visível nas divulgações
+  anteriores à intervenção — liquidez abaixo do mínimo
+  estatutário meses antes de dezembro, créditos não
+  produtivos mais do que duplicados face a dez/2024,
+  depósitos em queda entre mar e jun/2026 e capital
+  abaixo dos mínimos — e uma emissão de direitos
+  anunciada em mar/2026 como subscrita acima do alvo
+  tinha, nas divulgações seguintes, a formalização do
+  capital ainda em curso. Os valores da instituição
+  não são reproduzidos aqui (regra de dados sintéticos
+  do projecto); fica a trajectória e a lição de
+  desenho: um snapshot/prova deve distinguir
+  `capital_announced` de `capital_recognised` (com
+  `capital_recognition_state`: subscrito, pago,
+  formalizado, aceite pelo supervisor), porque contar
+  capital anunciado como capital existente é a forma
+  mais educada de inflar o numerador. Segunda fonte
+  lida directamente (Kenyan Mirror, 14 dez 2026):
+  existe um projecto de subida do tecto de cobertura
+  KDIC para o dobro do valor vigente, ainda não
+  promulgado — lição gémea: `insurance_cap` deve
+  carregar `insurance_cap_state` (vigente vs projecto),
+  senão o depositante lê o tecto futuro como protecção
+  presente, o mesmo erro de leitura da round 238 com
+  outra roupa. Contexto registado pelas duas fontes:
+  primeiro receivership de banco comercial queniano
+  desde o Chase Bank (abr/2016). Não verificado nesta
+  ronda: primários CBK/KDIC integrais, texto do
+  projecto de subida do tecto, estratégia/destino.
+  Nenhuma afirmação de solvência/insolvência além dos
+  actos regulatórios citados; nenhum dado real de
+  clientes.
+
+
+  **Actualização round 258 (15 dez 2026) — perímetro,
+  aprovações conjuntivas e calendário de capital:**
+  três fontes novas lidas directamente (Khusoko,
+  "Central Bank Places ABC Bank Under Receivership",
+  14 dez 2026, actualizado 15 dez 2026; Westlands
+  Connect, "ABC Bank Receivership and What It Means for
+  Depositors", 15 dez 2026; Dealroom News, "Kenya's
+  central bank seizes ABC Bank after liquidity crisis",
+  dez 2026), ausentes dos docs. Segundo essas fontes:
+  (i) **o perímetro da resolução não é o grupo nem o
+  nome** — uma corretora queniana com nome semelhante e
+  a subsidiária ugandesa do grupo declararam-se
+  entidades jurídicas separadas e não afectadas, e o
+  Bank of Uganda afirmou que o receivership não se
+  estende à subsidiária, que continua operacional e a
+  cumprir os requisitos regulatórios (Khusoko); lição:
+  `resolution_perimeter` deve listar entidades incluídas
+  e excluídas por identificador jurídico, porque
+  depositantes lêem o nome comercial, não o CNPJ — é o
+  `scope_version`/`scope_exclusions` de §14.11(c)
+  aplicado à resolução, não só ao snapshot;
+  (ii) **aprovações de mudança de controlo são
+  conjuntivas** — a autoridade da concorrência queniana
+  aprovou em out/2026 a aquisição de controlo por um
+  investidor, mas o CBK nunca aprovou e a operação nunca
+  se completou, sem divulgação de participação ou preço
+  (Khusoko e Dealroom, concordantes); lição:
+  `control_change_state` por autoridade (concorrência,
+  supervisor prudencial, outras), porque «aprovado»
+  sem dizer por quem lê-se como resgate fechado — gémeo
+  do inventário de autorizações por órgão registado
+  acima para o BMP; (iii) **o mínimo de capital tem
+  calendário** — o receivership caiu 17 dias antes do
+  degrau legal de 31 dez 2026 previsto no Business Laws
+  (Amendment) Act, 2024, com novo degrau no fim de
+  2029, e fontes citadas contam mais de uma dúzia de
+  bancos ainda abaixo do degrau de 2026 nas divulgações
+  de setembro (Westlands Connect, citando Think Business
+  Africa, 12 dez 2026); lição: um snapshot deve carregar
+  `capital_requirement_next` e `capital_requirement_date`
+  ao lado do mínimo vigente, porque passar hoje e falhar
+  um degrau já legislado é uma forma de solvência com
+  prazo de validade que a foto do dia esconde;
+  (iv) **compensação depositante-mutuário** — segundo a
+  Westlands Connect, qualquer pagamento a depositante
+  que também tenha empréstimo é reduzido pelo que deve,
+  e o receivership não cancela dívidas; lição:
+  `payout_basis` deve declarar se o tecto segurado é
+  bruto ou líquido de compensação, senão «coberto até X»
+  sobrestima o recebimento de quem é simultaneamente
+  credor e devedor da mesma instituição. Valores da
+  instituição não reproduzidos (regra de dados
+  sintéticos); limiares citados são os da lei, não do
+  banco. Não verificado nesta ronda: primários CBK/KDIC
+  integrais, texto do Business Laws (Amendment) Act,
+  2024, estratégia/destino e a alegada tentativa de
+  aquisição por banco de primeira linha relatada por
+  terceiros com base em fontes internas (não registada
+  como facto). Nenhuma afirmação de
+  solvência/insolvência além dos actos regulatórios
+  citados; nenhum dado real de clientes.
+
 O que o caso mostra, do ponto de vista da resolução:
 
 1. **O regime vigente consegue liquidar, mas não consegue
@@ -701,3 +1207,286 @@ O que o caso mostra, do ponto de vista da resolução:
   Via Gazeta Mercantil, PSNA, Marca Legal, Investidor10,
   Atom Educacional e Cláudio Dantas — registado como
   reportado na imprensa, não verificado em fonte primária.
+  Actualização round 98 (10 dez 2026, lida directamente):
+  PSNA, "BMP liquidation: what changes for fintechs, FIDCs
+  and…", 4 dez 2026 (actualizado 7 dez); Times Brasil |
+  CNBC, "PF aponta ocultação de clientes e ativos no BMP"
+  (relatório de 210 páginas da Operação Cliente Fantasma,
+  via Estadão); Matriz de Risco, "Liquidação do BMP: um
+  olhar de fora usando os dashboards do blog" (balancetes
+  do BCB, documento 4010); Coletto Advogados, "Liquidação
+  da BMP: o que acontece com seu dinheiro?" (canal do
+  liquidante; última checagem 4 dez 2026, 21h10).
+  Actualização round 178 (13 dez 2026, lida directamente):
+  Portas, "Conta Pronta: quem vai pagar as comissões dos
+  corretores após a liquidação da fintech?", dez 2026
+  (portas.com.br) — liquidante Converse Administração de
+  Falências e Empresas em Recuperação Ltda., Ato nº
+  1.397/2026, termo legal 5 out 2026, fase inicial sem
+  prazos de restituição; Creci-SP notificou Secovi,
+  Abrainc, CBIC e Cofeci; quatro posições do dinheiro da
+  comissão e responsabilidade em cada uma (arts. 12 e 12-A
+  da Lei nº 12.865/2013); número de corretores afectados,
+  volume pendente e eventual falta de recursos não
+  divulgados. Actualização round 188 (13 dez 2026):
+  European Banking Authority, "Latest EBA MREL dashboard
+  shows stable requirements and continued preference for
+  bail-in as resolution strategy", 2 dez 2026 (dados de
+  30 jun 2026), via MondoVisione (2 dez 2026) e
+  Valeuroscope, "MREL: bank resolution is decided before
+  the crisis, in financial markets and bank governance",
+  dez 2026 (valeuroscope.substack.com, lido directamente)
+  — requisitos 28,6%/28,4%/24,6% dos RWA, recursos
+  ~34,5% do TREA, shortfall ~€500 milhões, €247 mil
+  milhões (19%) a rolar em 12 meses por perda de
+  elegibilidade abaixo de um ano de prazo residual,
+  bail-in 95% dos RWA e 63% das decisões.
+  Actualização round 198 (14 dez 2026, via excertos de
+  busca — leitura integral indisponível nesta ronda por
+  timeout da ferramenta de leitura, registado como tal):
+  SCLA, "EBA MREL Dashboard Details Stable Capital
+  Requirements, Ongoing Reliance on Bail-In, and EUR
+  247 Billion Refinancing Needs", dez 2026
+  (scla.world) — subordinação média 21,7% dos RWA
+  (G-SIIs) e 21,3% (top-tier/fished), jun 2026;
+  AInvest, "Investors in AT1 Bonds Understate Risk of
+  Missed Repayments", 11 dez 2026 (ainvest.com),
+  citando Bloomberg/Morgan Stanley — diferencial
+  high/low-reset mais estreito em >4 anos, perto de
+  zero, vs. >3 p.p. em 2023; Bar and Bench, "Yes Bank,
+  RBI seek review of Supreme Court verdict quashing
+  ₹8,415 crore AT1 bond write-down", nov 2026
+  (barandbench.com) e The Freedom Press, "Centre files
+  review petition in SC over Yes Bank bonds case",
+  20 nov 2026 (thefreedompress.in, via IANS) — revisões
+  de 13 e 17 nov 2026, contempt de 6 nov 2026,
+  restauração pendente.
+  Actualização round 208 (14 dez 2026, fontes lidas
+  directamente): European Banking Authority, "Latest EBA
+  MREL dashboard shows stable requirements and continued
+  preference for bail-in as resolution strategy", press
+  release, 2 dez 2026 (eba.europa.eu) — confirma em fonte
+  primária subordinação 21,7%/21,3% dos RWA, requisitos
+  28,6%/28,4%/24,6%, €247 mil milhões (19%) a rolar,
+  bail-in 95% dos RWA/63% das decisões; anexo PDF de
+  1,76 MB não lido integralmente. LiveLawBiz, "Yes Bank
+  AT-1 Bond Write-Off: Supreme Court Defers Contempt Plea
+  Hearing After Review Petitions Filed", publicado 8 dez
+  2026, actualizado 9 dez 2026 (livelawbiz.com) —
+  adiamento para a semana de 19 jan 2027, cupão de 26 out
+  2026 não pago segundo o trustee, próximo em 26 dez
+  2026, aviso de 28 out 2026. Emerging Market Monitor,
+  "Yes Bank's AT-1 Contempt Hearing Now Lands After the
+  December Coupon", 10 dez 2026
+  (emergingmarketmonitor.com) — séries a 9% e 9,50%,
+  mecânica de restauração (livros, registo, ISIN
+  NSDL/CDSL, BSE/NSE), discricionariedade de cupão
+  divulgada em 24 out 2026.
+  Actualização round 218 (14 dez 2026, fonte lida
+  directamente): UOL Notícias, "BMP perde habilitação
+  para oferecer consignado após ser liquidado pelo
+  BC", 14 dez 2026 (noticias.uol.com.br) — Ministério
+  do Trabalho e Emprego cancela habilitação para
+  consignado na plataforma Crédito do Trabalhador,
+  despacho de 8 dez 2026 publicado no DOU em 14 dez
+  2026, sem orientação sobre contratos assinados,
+  parcelas em andamento ou propostas em análise;
+  texto integral do despacho e número de contratos
+  vivos não verificados.
+  Actualização round 228 (14 dez 2026, fontes lidas
+  directamente): Kenya News Agency (Wangari Ndirangu),
+  "CBK places ABC Bank under receivership over liquidity
+  pressures", 14 dez 2026 (kenyanews.go.ke); People Daily
+  (Ndiritu Wanjiru), "CBK appoints receiver for ABC Bank
+  for 12 months amid liquidity crisis", 14 dez 2026
+  (peopledaily.digital) — CBK nomeia KDIC receiver da
+  African Banking Corporation Limited por 12 meses desde
+  14 dez 2026, Secções 43(1), 43(2) e 53(1), Kenya
+  Deposit Insurance Act Cap. 487C; pressões desde
+  26 nov 2026, incapacidade de cumprir obrigações em
+  11 dez 2026 segundo o CBK citado; comunicado primário
+  do CBK, moratória, cobertura e destino não verificados.
+  Actualização round 238 (14 dez 2026, fontes lidas
+  directamente): African Bulletin 24 (Amina Yusuf),
+  "Kenya places ABC Bank in receivership and freezes
+  deposits for up to 12 months", 14 dez 2026
+  (africanbulletin24.com); OneSafe, "ABC Bank in
+  Receivership: What Kenyan Businesses Do Now", 2026
+  (onesafe.io, documentos verificados 14 dez 2026, cita
+  KDIC Declaration of Moratorium e KDIC FAQs de
+  14 dez 2026, kdic.go.ke — primários não lidos
+  integralmente); Restructuring News (Daniel Vnuk),
+  "Kenya's ABC Bank Enters Receivership as NPLs Double",
+  14 dez 2026 (restructuring.news) — moratória desde
+  14 dez 2026 (sem pagamento de depósitos nem de outros
+  credores, juros limitados à Central Bank Rate, prazos
+  suspensos), cobertura KDIC até KSh 500.000 por
+  depositante por banco pagável só em liquidação, não em
+  receivership; estratégia/destino e primários integrais
+  não verificados.
+  Actualização round 248 (15 dez 2026, fontes lidas
+  directamente): BusinessDay NG (Faith Omoboye),
+  "Kenya places ABC Bank under receivership after
+  liquidity crisis", 15 dez 2026 (businessday.ng) —
+  trajectória de deterioração nas divulgações
+  anteriores (liquidez abaixo do mínimo meses antes,
+  NPLs mais do que duplicados vs dez/2024, depósitos
+  em queda mar–jun/2026), emissão de direitos de
+  mar/2026 anunciada como oversubscribed com
+  formalização ainda em curso nas divulgações
+  seguintes, primeiro receivership comercial desde o
+  Chase Bank (abr/2016); valores da instituição não
+  reproduzidos. Kenyan Mirror, "CBK places ABC Bank
+  under receivership, first lender to enter
+  receivership since 2016", 14 dez 2026
+  (kenyanmirror.com) — projecto de subida do tecto
+  KDIC para o dobro, ainda não promulgado.
+  Actualização round 258 (15 dez 2026, fontes lidas
+  directamente): Khusoko, "Central Bank Places ABC Bank
+  Under Receivership", 14 dez 2026, actualizado 15 dez
+  2026 (khusoko.com) — afiliadas de nome semelhante e
+  subsidiária ugandesa separadas e não afectadas segundo
+  o Bank of Uganda citado, aprovação da autoridade da
+  concorrência em out/2026 sem aprovação do CBK nem
+  conclusão da mudança de controlo; Westlands Connect,
+  "ABC Bank Receivership and What It Means for
+  Depositors", 15 dez 2026 (westlandsconnect.com) —
+  degrau de capital de 31 dez 2026 do Business Laws
+  (Amendment) Act, 2024 e novo degrau no fim de 2029,
+  mais de uma dúzia de bancos abaixo do degrau nas
+  divulgações de setembro segundo Think Business Africa
+  (12 dez 2026), pagamento a depositante-mutuário
+  reduzido pelo que deve; Dealroom News, "Kenya's
+  central bank seizes ABC Bank after liquidity crisis",
+  dez 2026 (dealroom.co) — confirma aprovação da
+  concorrência sem aprovação do CBK e operação não
+  completada. Primários CBK/KDIC integrais e texto da
+  lei de 2024 não verificados; valores da instituição
+  não reproduzidos.
+
+## 14.11 Anti-window-dressing (fase 2, conselho — Conselheiro 5)
+
+> Deliberação fase 1, item 14 (C3-P4, C5-P1/P2/P3); consenso fase 2
+> do Conselheiro 5, item 14 — APLICAR COM EMENDA (parcial). Esta
+> secção aplica os sub-itens (a)–(d). O sub-item (e), a tabela de
+> consequências, foi **REJEITADO na forma proposta** (desempate
+> D3) e sobrevive apenas como proposta de desenho sem números no
+> novo `docs/16-enforcement-proposal.md` — não aqui, e nunca com
+> os números 50/100 pb como valores calibrados.
+
+Cada sub-item abaixo fecha uma forma distinta de o banco escolher
+o instante ou o denominador que o favorece — o *cherry-picking*.
+Nenhum deles é uma norma vigente: são requisitos de desenho do
+snapshot v0.2, a especificar em `docs/02`, `docs/03`, `docs/05`,
+`docs/06` e `spec/` pelos conselheiros responsáveis por esses
+arquivos; esta secção regista o desenho económico e a sua
+fundamentação, e o que fica em aberto.
+
+### (a) Série de 30 dias no snapshot (C3-P4)
+
+Cada snapshot carrega `cet1_avg_30d`, `cet1_min_30d`,
+`lcr_avg_30d`, `lcr_min_30d`. **FAIL se o mínimo de 30 dias violar
+o mínimo, ainda que o valor do dia passe.** Sem a série, o banco
+só precisa de estar solvente no dia da foto. Precedentes: LIQ1
+(LCR como média de observações diárias, DIS85); padrão revisto de
+G-SIB de 16 out 2026 (médias no ano, frequência diária para itens
+"jogáveis").
+
+**Questão de desenho em aberto:** se o instante T é intradiário
+(ver (b)), a série de 30 dias é a série dos valores **em T**
+(instantes aleatórios de cada dia), não dos fechos — a especificar
+no snapshot v0.2. Se a série usasse os fechos, o banco poderia
+estar solvente em T e insolvente no fecho (ou o inverso), e o
+snapshot diria as duas coisas.
+
+### (b) Instante aleatório de snapshot (C5-P1)
+
+> **Snapshot instant (anti-cherry-picking).** The snapshot
+> instant T is drawn at random by the independent verifier at the
+> start of the publication day from the day's business hours,
+> using a seed committed before the day begins and revealed ex
+> post with the snapshot. Liabilities **and** assets are frozen
+> and signed at the same instant T; a correction is a new
+> versioned snapshot that supersedes, never an in-place edit. A
+> snapshot whose liabilities and assets carry different instants
+> is FAILED (scope). The draw is published with the snapshot
+> (`snapshot_instant`, `instant_draw_seed`, `instant_drawn_by`)
+> so any third party can check that T was drawn before the numbers
+> were known, not chosen after they were seen.
+
+Base: Kim et al. (2025, *IEEE Access* 13, 77445–77455) — snapshot
+cherry-picking; `docs/09` §9.5.9 (Binance 09/12/2026: mesmo root,
+reservas −300 BTC entre leituras). Protocolo completo — quem
+sorteia, onde o compromisso é publicado, quem verifica a revelação
+— a escrever em `docs/06` §3.2 antes de o requisito entrar no
+snapshot v0.2 (com o compromisso prévio do instante de C2,
+`H(instante ‖ nonce)` publicado no início do dia e revelado ex
+post). **Custo operacional registado:** congelar passivos e ativos
+no mesmo instante T intradiário exige fecho intradiário — a medir
+no piloto, não assumido como zero.
+
+### (c) Denominador declarado e versionamento de âmbito (C5-P3)
+
+Campos obrigatórios no snapshot (em
+`spec/balance-sheet.schema.json` + `docs/02` §2.5):
+
+```json
+"liabilities_basis": "gross",
+"netted_items": [],
+"scope_version": "v0.1",
+"scope_exclusions": []
+```
+
+Regras: `liabilities_basis` é `"gross"` ou `"net"`; se `"net"`,
+`netted_items` lista cada item compensado com valor e fundamento.
+`scope_version` identifica a versão do âmbito (que entidades, que
+produtos, que jurisdições entram em L); `scope_exclusions` lista
+cada exclusão com justificação. **Mudança de âmbito ou de
+denominador sem justificação publicada → FAILED — Inv. 8
+(scope).** Base: relatório Mazars de dez/2022 sobre a Binance
+(101% vs ~97% conforme o denominador); Bybit retirou o USDe do
+relatório de 01/12/2026 sem explicação. O denominador é onde a
+mentira mais barata mora — mudar o que se conta sem mudar os
+números.
+
+### (d) Qualidade das reservas / grupo próprio (C5-P2, Invariante 10c)
+
+Campos novos no snapshot, por classe material de ativo e no total
+(em `docs/05`, `src/bankproof/ratios.py` e `docs/02`, Inv. 10c):
+
+```json
+"own_group_share": 0.0,
+"cet1_ex_group": 0.0,
+"hqla_ex_group": 0.0,
+"related_party_note": ""
+```
+
+Regra: por classe material, declarar a fração de créditos contra
+o próprio grupo, controladores e partes relacionadas
+(`own_group_share`, 0–1). Publicar `CET1_ex_group` (CET1
+excluídos os créditos contra o grupo próprio) e `HQLA_ex_group`
+(HQLA excluídos os mesmos). Se `own_group_share > 10%` em
+qualquer classe material, ou no total, o snapshot carrega a flag
+`RELATED_PARTY_CONCENTRATION` e o dashboard exibe os rácios
+ex-grupo ao lado dos rácios cheios — o rácio cheio sem o ex-grupo
+é a forma de esconder concentração. Base: Backpack/BP, 31,39% das
+reservas (`docs/09` §9.5.11); caso Master como forma extrema
+(ativos "no papel" contra o próprio grupo). Ressalva: "grupo
+próprio / parte relacionada" precisa de definição normativa (a
+propor: a do conglomerado prudencial do BCB) — até lá, o campo usa
+a definição declarada pelo banco no próprio snapshot
+(`related_party_note`), e a mudança da definição sem justificação
+é FAILED (scope), como em (c).
+
+### Relevância para a resolução
+
+Os quatro sub-itens são insumos do gatilho de resolução (§14.1,
+art. 4º do PLP 281/2019) e da avaliação independente (art. 33):
+um gatilho que o banco pode escolher o instante ou o denominador
+não é um gatilho — é uma fotografia posada. A série de 30 dias
+impede a solvência de um só dia; o instante aleatório impede a
+escolha do instante; o denominador versionado impede a mudança
+silenciosa do que se conta; os rácios ex-grupo impedem que a
+solvência seja um empréstimo a si próprio. Nenhum deles substitui
+a resolução — que decide e executa, com poderes que só a lei dá
+(§14.10.7).

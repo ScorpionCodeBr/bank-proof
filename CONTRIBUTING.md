@@ -22,7 +22,8 @@ and be willing to be corrected.
 ## Good first contributions
 
 See [GOOD_FIRST_ISSUES.md](GOOD_FIRST_ISSUES.md) — 8 concrete starter
-tasks with acceptance criteria, from proving a Lean helper lemma to
+tasks with acceptance criteria, from adding a property test to the
+Merkle verifier to
 adding edge-case tests, translating a doc, or citing the Basel
 Framework paragraph behind every minimum. In short:
 
@@ -33,7 +34,8 @@ Framework paragraph behind every minimum. In short:
   zero RWA, encumbered HQLA).
 - Challenge an assumption in the threat model — with a concrete
   attack and a concrete fix.
-- Improve the Lean sketch in `formal/`.
+- Add a property test for the Merkle verifier in
+  `tests/test_merkle_properties.py` (stdlib `random`, fixed seeds).
 
 ## Ground rules
 

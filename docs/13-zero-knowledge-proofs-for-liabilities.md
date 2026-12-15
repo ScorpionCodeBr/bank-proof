@@ -40,16 +40,191 @@ de 2027, relê o rastreador ethproofs e os benchmarks CSP ao vivo à
 noite (75,3% abaixo de 10 s; tabela inalterada, com a coluna de
 auditoria agora registada), fecha o registo do RISC Zero 3.1.0 (a
 falsificação de recibos Groth16 e o remendo como migração) e dá
-local de publicação à LPOR (IEEE ICBC 2026). Actualizado na ronda 90
-(10 dez 2026), décima volta do tópico #1 (SGS) com verificação
-suplementar do tópico #10: a discrepância da Pethoa fica **resolvida**
-— a página do ePrint foi lida directamente após o fim do cooldown e
-confirma o registo existente (autores, datas e resumo DPoA), refutando
-uma afirmação divergente relatada numa ronda anterior; o PDF continua
-por ler (bloqueado), mas o resumo verificado basta para fechar o item.
-Nenhum
-dado real de banco, nenhuma afirmação sobre a solvência de um banco
-nomeado.*
+local de publicação à LPOR (IEEE ICBC 2026). Actualizado na ronda
+79 (10 dez 2026), oitava volta do tópico #10: publica-se a
+especificação leanSPHINCS (9 dez 2026, repositório
+ethereum/lean-sphincs — esquema de assinaturas baseado em hashes,
+formalizado em Lean 4, com os números primários registados e a
+inversão da imprensa secundária corrigida), a Anthropic bloqueia a
+criptanálise assistida por IA nos seus modelos (9 dez 2026), o
+prazo do Chrome para as chaves de AC em ECDSA P-256 fica datado
+(15 mar 2027), o aviso da NSA ganha número (PP-26-4956) e o
+calendário CNSA 2.0, e o rastreador ethproofs é relido ao vivo de
+manhã (75,7% abaixo de 10 s; tabela CSP inalterada pela terceira
+leitura seguida). Actualizado na ronda 89 (10 dez 2026), nona volta
+do tópico #10: a ACDC #193 (10 dez) corta quatro EIPs da Hegotá e
+discute o pq-orbit (o caminho mais rápido para o consenso
+pós-quântico, Q1 2027); o repositório leanSPHINCS mexe-se (nova
+commit, gas de execução revisto para ≤ 82 988); a PQ-EL Breakout #1
+(8 dez) salta a Bogota DevNet 3 e escolhe o SETSELFDELEGATE; a
+EIP-8141 passa a referir a leanSPHINCS (PR #12826) e nasce a
+EIP-8291 (privacy pool pós-quântica); o rastreador ethproofs é
+relido ao vivo à tarde (75,7% abaixo de 10 s; tabela CSP inalterada
+pela quarta leitura seguida); o PDF da Pethoa continua bloqueado
+(Turnstile em três sessões/rotas nesta ronda; leitura directa do
+PDF devolveu 403; a página do artigo entrou em cooldown no
+iacr.org até às 17:01 UTC, por isso a verificação de uma
+discrepância no registo da Pethoa fica para a próxima ronda).
+Actualizado na ronda 90 (10 dez 2026), décima volta do
+tópico #1 (SGS) com verificação suplementar do tópico #10: a
+discrepância da Pethoa fica **resolvida** — a página do ePrint
+foi lida directamente após o fim do cooldown e confirma o
+registo da ronda 79 (autores, datas e resumo DPoA), refutando
+a afirmação divergente da ronda 89; o PDF continua por ler
+(bloqueado), mas o resumo verificado basta para fechar o item.
+Actualizado na ronda 99 (11 dez 2026, 02:37 UTC), décima volta do
+tópico #10: a especificação da hegota-devnet-0 é lida directamente
+(alvo: sexta-feira 11 dez; ainda por lançar às 02:37 UTC; a
+ratificação do âmbito EL fica para a ACDE #251, 17 dez, e não para
+a ACDE de 10 dez, como a ronda 89 deixava em aberto); o repositório
+leanSPHINCS mexe-se de novo (gas de execução revisto para
+≤ 82 952) e ganha uma primeira implementação independente em Rust
+(`leansphincs` 0.1.0, Symbolic Software, 10 dez); a figura dos
+7 740 bytes fica esclarecida — é a versão do rascunho da EIP-8141,
+não a especificação nova — o que corrige o enquadramento de
+"inversão" das rondas 79/89; Buterin propõe (X, 10 dez) passar as
+duas camadas para SHA3-384 em 2027–2028, com ramos de Merkle de
+48 bytes; o rastreador ethproofs é relido ao vivo (75,7% abaixo de
+10 s; tabela CSP inalterada pela quinta leitura seguida); e um
+artigo novo (Tan et al., arXiv 2611.04701) mede o risco de
+miscompilação nos zkVMs SP1 e Jolt.
+Actualizado na ronda 109 (11 dez 2026, 12:37 UTC), décima
+primeira volta do tópico #10: a Banca d'Italia publica (9 dez)
+o Estudo n.º 98 da série "Mercati, infrastrutture, sistemi di
+pagamento" — modelo de transferências interbancárias
+confidenciais com provas ZK e divulgação selectiva ao
+supervisor, com protótipo Groth16/BN254 medido (Tiberi,
+Marcelli & Lasorella, arXiv 2608.28529); a hegota-devnet-0
+avança na checklist (EELS#4161 e EELS#4084 fundidos, imagens de
+sete clientes EL e quatro CL publicadas) mas o lançamento
+continua por confirmar às 12:37 UTC, com o test release EELS e
+a Hive pendentes; as notas da ACDC #193 (EIPsInsight, 11 dez)
+confirmam SFI/DFI, a EIP-8483 como headliner, o PQ-DC fora do
+caminho próximo e a escolha PQ-Gasper vs PQ Orbit em paralelo;
+o repositório leanSPHINCS mexe-se outra vez (116 commits, novo
+directório `audit/`, gas inalterado) e nasce um desafio C/Plutus
+para verificar leanSPHINCS (improve.blue #76, 11 dez), adiado
+por decisão expressa até ao fim da auditoria; o rastreador
+ethproofs é relido ao vivo (75,7% abaixo de 10 s; tabela CSP
+inalterada pela sexta leitura seguida). Actualizado na ronda
+119 (11 dez 2026, 22:37 UTC), décima segunda volta do tópico
+#10: a checklist da hegota-devnet-0 fecha quase toda — EIP-8141
+congelada em `2a8d5a46` (PR-12912 fundido a 11 dez, leanSPHINCS
+presa ao commit e03316d, verificador P256 removido), EELS#4167 e
+EELS#4175 fundidos, test release `tests-hegota-devnet@v0.1.0`
+publicado a 11 dez e cinco CL a passar — mas a página continua
+sem registar o lançamento às 22:37 UTC, com sys-asm#60 aberto e
+a corrida Hive v0.1.0 pendente; o directório `audit/` da
+leanSPHINCS é lido (um único ficheiro, `audit-scope.md`, com
+nove perguntas e uma exclusão expressa: adversários multi-chave
+e quânticos ficam para módulos separados) e o repositório mexe-se
+(commit e9adf0e, 123 commits); o rastreador ethproofs é relido
+ao vivo (75,7% abaixo de 10 s; tabela CSP inalterada pela sétima
+leitura seguida). Actualizado na ronda 129 (12 dez 2026,
+07:37 UTC), décima terceira volta do tópico #10: a
+hegota-devnet-0 continua sem registo primário de lançamento
+na manhã seguinte ao dia-alvo (checklist inalterada:
+sys-asm#60 aberto, corrida Hive v0.1.0 pendente, cinco CL a
+passar); menos de duas horas depois de a EIP-8141 ficar
+presa à leanSPHINCS de hashes de 18 bytes, o PR #90 do
+repositório (kevaundray, 11 dez 21:01 UTC) propõe hashes de
+20 bytes — 159 bits, assinatura de 6 732 B, limites de
+assinatura muito mais apertados — e continua por fundir,
+com a main ainda nos 18 bytes (commit ed97c8c, 124
+commits); o rastreador ethproofs é relido ao vivo (75,8%
+abaixo de 10 s; tabela CSP inalterada pela oitava leitura
+seguida). Actualizado na ronda 139 (12 dez 2026, 17:37 UTC),
+décima quarta volta do tópico #10, que **fecha a décima
+quarta volta da fila**: o PR #90 continua por fundir mas a
+discussão mexeu-se a 12 dez (contraproposta de tag
+`leanSPHINCS:160-v1`; tabela de asn-d6 com limites de vida
+útil a bits de segurança reduzidos) e a main avançou para
+127 commits sem mudar parâmetros; a GenLayer Foundation
+prometeu (11 dez) 1 000 000 GEN ao ethpq.org (1 179
+resultados fundidos de 202 contribuidores a 10 dez); regista-se
+o exemplo de produção da Bitso (certificado mensal zk-SNARK
+via Proven, só BTC/ETH, árvore de Merkle de passivos —
+descrição da empresa, sem afirmação de solvência aqui); a
+hegota-devnet-0 continua sem registo primário de lançamento
+(5.ª leitura) e a tabela CSP está inalterada pela nona leitura.
+Actualizado na ronda 149 (13 dez 2026, 03:37 UTC), décima
+quinta volta do tópico #10, que **fecha a décima quinta volta
+da fila**: nasce a proposta E-SHRINCS (12 dez 2026, tópico
+30740 no Ethereum Magicians — chave-raiz leanSPHINCS sem estado
+mais uma chave efémera WOTS+C rotativa por cadeia, payload de
+autenticação de 606 B no L1 contra 7 812 B da leanSPHINCS pura,
+com patches de prova de conceito para go-ethereum, Rabby e
+Viem); as notas da PQ-CL Breakout #9 (11 dez) fixam o
+congelamento da API do contrato de registo para terça-feira,
+devnets 5 (Gasper) e 6 (Orbit) para a semana seguinte e a
+decisão do caminho de consenso apontada à ACDC de 22 dez; o
+PR #90 da leanSPHINCS continua por fundir e a hegota-devnet-0
+continua sem registo primário de lançamento (6.ª leitura).
+Actualizado na ronda 159 (13 dez 2026, 09:14 UTC), décima
+sexta volta do tópico #10, que **fecha a décima sexta volta
+da fila**: uma análise independente nova (Alphaday, sobre a
+entrevista de Ferrante ao Bankless de 7 dez) disseca a
+alegação de que a prova ZK diária da Backpack permite a
+qualquer pessoa provar a sua solvência — a criptografia
+prova o lado dos passivos (soma e não-negatividade, sem
+garantia de inclusão de todos os utilizadores), enquanto o
+lado dos activos é a soma que a própria empresa faz das
+carteiras listadas, com o token próprio BP a 32,56% das
+reservas declaradas; a prova de 13 dez 00:20 UTC foi
+verificada directamente no servidor da OtterSec (válida,
+total de passivos US$ 384 228 928,87). E a ERC-8553
+(chaves Winternitz encadeadas, actualização de 12 dez)
+fixa duas regras de rotação — sem recurso ao antecessor
+quando a resolução não está em vigor, e ausência de anúncio
+não é permissão para continuar a assinar — contrastando o
+seu modelo de recuperação com o do E-SHRINCS. A
+hegota-devnet-0 continua sem registo primário de lançamento
+(7.ª leitura). Actualizado na ronda 169 (13 dez 2026,
+14:14 UTC), décima sétima volta do tópico #10, que **fecha
+a décima sétima volta da fila**: fonte independente nova
+(Pigfox, 12 dez 2026) formula a prova de solvência como
+controlo estreito de engenharia — modelo contabilístico e
+fronteira de entidade antes da criptografia, balanço por
+categorias com provas por categoria, folha de passivos com
+separação de domínio e unidades menores, controlo de
+activos distinto de conhecimento de endereços, e passagem
+de atestações pontuais a garantia contínua com séries
+históricas; ZK melhora privacidade e compressão, não
+corrige contabilidade fraca. Hegota-devnet-0 relida
+directamente: sem registo primário de lançamento (8.ª
+leitura). Actualizado na ronda 179 (13 dez 2026,
+19:15 UTC), décima oitava volta do tópico #10, que **fecha a
+décima oitava volta da fila**: dois avaliadores independentes
+divergem sobre a mesma prova diária (um aprova-a como
+critério de segurança; outro, revisto em 12 dez, regista
+ausência de publicação padrão de prova de reservas), e o
+fundo de seguro/backstop por trás dela é de tamanho não
+divulgado e não auditado, com socialização de perdas em
+out/2025 segundo a fonte nova; entra também a ZKSL
+(Oliveira, nov/2025, Zenodo), zkTLS+zkVM para crédito a
+PME brasileiras, cuja prova autentica a origem dos dados,
+não a sua completude nem verdade. Hegota-devnet-0 relida:
+sem registo primário de lançamento (9.ª leitura).
+Actualizado na ronda 189 (13 dez 2026), décima nona volta
+do tópico #10, que **fecha a décima nona volta da fila**:
+a fonte primária citada na ronda 179 (Tekedia, 14 out
+2025) foi lida directamente e confirma os números, mas
+descreve liquidação da própria equidade negativa, não
+socialização entre utilizadores — e uma segunda fonte
+(Phemex, 21 out 2025) regista a investigação da empresa
+a negar perdas socializadas e a anunciar compensação;
+o TLSNotary (17 jun 2026) fixa que zkTLS é protocolo de
+verificador designado: a prova só convence a testemunha,
+e a portabilidade vem da atestação assinada de um
+notário em quem se confia; e a regra final do OCC
+(Bulletin 2026-50, 21 out 2026, eficaz 18 jan 2027)
+mostra a regulação de stablecoins a exigir reservas,
+relatórios e auditorias sem nomear tecnologia ZK — a
+prova ZK fica camada entre atestações, não substituta.
+Hegota-devnet-0 relida: sem registo primário de
+lançamento (10.ª leitura).
+Nenhum dado real de banco, nenhuma afirmação sobre a solvência
+de um banco nomeado.*
 
 ## 13.1 O que a prova de passivos precisa afirmar — e o que o ZK acrescenta
 
@@ -344,8 +519,11 @@ banco.
 - **Zhou, Cai, Chen, Zhang & Kan (2026).** "Pethoa: Dynamic
   Proofs of Assets for Hidden Address Sets on Account-Based
   Blockchains", IACR ePrint 2026/2982, anunciado a 23 nov 2026.
-  Yangrui Zhou, Dongliang Cai, Yuxuan Chen, Liang Zhang e Haibin
-  Kan. O lado dos activos do problema dinâmico: o **DPoA
+  Yangrui Zhou, Dongliang Cai, Yuxuan Chen (Universidade de
+  Fudan), Liang Zhang (Universidade de Ciência e Tecnologia de
+  Hong Kong) e Haibin Kan (Universidade de Fudan). Pré-impressão;
+  recebido a 22 nov 2026, aprovado a 23 nov 2026; licença CC BY;
+  categoria Applications. O lado dos activos do problema dinâmico: o **DPoA
   (Dynamic Private Proof of Assets)** prova a posse e a
   pertença ao estado de um conjunto escondido de endereços
   em cadeia, separando a geração da prova numa fase de
@@ -357,34 +535,117 @@ banco.
   para milhares de endereços leva **vários minutos numa GPU
   NVIDIA RTX 5090**, enquanto a actualização dinâmica precisa
   de **apenas alguns segundos por bloco e corre inteiramente
-  num CPU de 14 núcleos**. Citado aqui via o resumo do ePrint;
-  o artigo completo não foi lido directamente nesta ronda.
-  **Actualização da ronda 90 — discrepância resolvida; registo
-  existente confirmado.** A página do artigo
-  (`eprint.iacr.org/2026/2982`) foi lida directamente pelo navegador
-  ao vivo em 10 dez 2026, 17:38–17:40 UTC (após o fim do cooldown das
-  17:01 UTC; a primeira tentativa devolveu apenas o texto "Your
-  request was blocked.", sem widget de Turnstile; a página completa
-  carregou depois de a aba mudar para um novo navegador/rota). O que a
-  página mostra confirma o registo existente em todos os pontos:
-  autores Yangrui Zhou, Dongliang Cai, Yuxuan Chen (Fudan), Liang
-  Zhang (HKUST) e Haibin Kan (Fudan); History 2026-11-22 received,
-  2026-11-23 approved, sem data separada de publicação ("Preprint.");
-  resumo DPoA — prova estática convencional de vários minutos numa GPU
-  NVIDIA RTX 5090, actualização dinâmica de apenas alguns segundos por
-  bloco num CPU de 14 núcleos — sem menção a árvore de Merkle esparsa
-  nem a compromissos de Pedersen. A afirmação divergente relatada na
-  ronda anterior (Jintao Zhou et al.; recebido 7 dez, publicado 8 dez;
-  resumo com Merkle esparsa e Pedersen) fica **refutada** e é retirada
-  dos itens em aberto: tratava-se de um relato de segunda mão não
-  verificado, não de um segundo registo da fonte. O item em aberto
-  fecha-se nesta ronda. O PDF continua por ler (não foi descarregado
-  nesta ronda; o bloqueio do PDF mantém-se como facto separado), por
-  isso os detalhes internos da construção além do resumo continuam por
-  verificar. Para
+  num CPU de 14 núcleos**. **Actualização da ronda 79:** o
+  resumo foi lido directamente na página do ePrint
+  (10 dez 2026, via navegador) e os dados acima — autores,
+  afiliações, datas de recepção/aprovação, licença, categoria
+  e palavras-chave (Proof of Assets, Zero knowledge proof,
+  Blockchain) — ficam agora verificados contra a fonte
+  primária, não só contra a notícia do IACR. O PDF continua
+  bloqueado pelo Cloudflare Turnstile (várias tentativas em
+  dois navegadores nesta ronda, com reinício do desafio sem
+  sucesso), por isso os detalhes internos da construção além
+  do resumo continuam por verificar; o resumo não menciona
+  árvores de Merkle nem prova de passivos como construção
+  separada. **Actualização da ronda 89 — PDF continua bloqueado
+  e surge uma discrepância por verificar.** O PDF foi tentado
+  de novo nesta ronda: a leitura directa devolveu HTTP 403, e
+  o navegador ao vivo encontrou o Cloudflare Turnstile em três
+  sessões/rotas distintas (cliques repetidos na caixa "Verify
+  you are human" sem sucesso; Ray IDs a67db16319cbc777,
+  a67db2b7cd42c777, a67db5581c19f177, entre outros), sem que o
+  PDF abrisse. **Discrepância por verificar, NÃO registada
+  como facto:** o agente do navegador afirmou ter lido a página
+  do artigo e relatou autores, datas e resumo diferentes dos
+  verificados na ronda 79 (Jintao Zhou, Jiajun Cai, Yan Chen,
+  Shuo Zhang e Qiuhong Kan; recebido a 7 dez, publicado a
+  8 dez; resumo com árvore de Merkle esparsa, compromissos de
+  Pedersen e medições de 37,5 s / 0,6 s por entrada / 0,13 s).
+  Isto contradiz o registo da ronda 79, lido directamente na
+  página do ePrint (Yangrui Zhou, Dongliang Cai, Yuxuan Chen,
+  Liang Zhang, Haibin Kan; recebido a 22 nov, aprovado a
+  23 nov; DPoA com minutos em RTX 5090 vs segundos por bloco
+  em CPU de 14 núcleos). Uma tentativa de verificação da página
+  do artigo foi bloqueada porque o iacr.org entrou em cooldown
+  após bloquear acesso automatizado, até às 17:01 UTC de
+  10 dez (14:01 -03). O registo da ronda 79 mantém-se como o
+  verificado; a afirmação divergente NÃO entra nos docs até
+  ser confirmada por leitura directa da página — a verificação
+  fica para a próxima ronda, após o fim do cooldown. **Actualização
+  da ronda 90 — discrepância resolvida; registo da ronda 79
+  confirmado.** A página do artigo
+  (`eprint.iacr.org/2026/2982`) foi lida directamente pelo
+  navegador ao vivo em 10 dez 2026, 17:38–17:40 UTC (após o fim
+  do cooldown das 17:01 UTC; a primeira tentativa devolveu
+  apenas o texto "Your request was blocked.", sem widget de
+  Turnstile; a página completa carregou depois de a aba mudar
+  para um novo navegador/rota). O que a página mostra confirma
+  o registo da ronda 79 em todos os pontos: autores Yangrui
+  Zhou, Dongliang Cai, Yuxuan Chen (Fudan), Liang Zhang (HKUST)
+  e Haibin Kan (Fudan); History 2026-11-22 received,
+  2026-11-23 approved, sem data separada de publicação
+  ("Preprint."); resumo DPoA — prova estática convencional de
+  vários minutos numa GPU NVIDIA RTX 5090, actualização
+  dinâmica de apenas alguns segundos por bloco num CPU de 14
+  núcleos — sem menção a árvore de Merkle esparsa nem a
+  compromissos de Pedersen. A afirmação divergente da ronda 89
+  (Jintao Zhou et al.; recebido 7 dez, publicado 8 dez; resumo
+  com Merkle esparsa e Pedersen) fica **refutada** e é retirada
+  dos itens em aberto: tratava-se de um relato de segunda mão
+  não verificado, não de um segundo registo da fonte. O item
+  aberto da ronda 89 fecha-se nesta ronda. O PDF continua por
+  ler (não foi descarregado nesta ronda; o bloqueio do PDF
+  mantém-se como facto separado), por isso os detalhes internos
+  da construção além do resumo continuam por verificar. Para
   o BankProof, é o complemento do Notus no lado dos activos: a
   cadência diária exige provas que se actualizam, não provas
   que se refazem (§13.5, ponto 12).
+- **Ruiter (2026).** "Proving the Assets Behind a Token: Daily
+  NAV Pushes on Ethereum, and a Zero-Knowledge Reserve Proof
+  over Custodian-Signed Statements", 4 nov 2026 (scottruiter.com).
+  Uma raiz de confiança diferente para a prova de reservas de
+  fundos tokenizados: em vez de confiar nos feeds de NAV/reserva
+  assinados pela rede de oráculos (Chainlink) sobre a palavra do
+  emissor — 31 rondas de seis feeds, cada um a actualizar
+  aproximadamente de 24 em 24 horas — o custodiante assina
+  declarações de detenção por conta, como já faz para o
+  administrador do fundo, e o emissor prova em conhecimento zero
+  que declarações recentes e distintas suficientes para o activo
+  certo somam pelo menos a oferta em cadeia do token. Os números
+  das contas e o tamanho de cada detenção ficam privados. O
+  circuito é construído para 8 declarações (EdDSA, Poseidon,
+  Groth16) e medido; o artigo discute ainda o zkTLS para
+  custodiantes que não queiram assinar. Para o BankProof, é a
+  variante "declarações assinadas pelo custodiante" da prova de
+  activos — aplicável onde existe um custodiante que já assina,
+  e um contraste útil com a Pethoa (que prova a posse contra o
+  estado público da cadeia, sem custodiante). Citado via a página
+  do autor; o artigo completo não foi lido directamente nesta
+  ronda. **Actualização da ronda 89:** fonte localizada nesta
+  ronda; o trabalho é de 4 nov 2026, anterior à ronda 79, e entra
+  agora como uma construção independente nova para os docs.
+- **Eati (2026).** Eati, Hari Priya, "A Comparative Study of
+  Proof of Reserve Schemes with Post-Quantum Security Analysis",
+  dissertação de mestrado, Youngstown State University, 2026
+  (OhioLINK ETD). Revisão exaustiva de quinze esquemas de prova
+  de reserva de bolsas de criptomoedas contra quatro critérios
+  (completude e outros) e três problemas abertos que nenhum
+  sistema actual resolve em simultâneo: o problema do ataque de
+  exclusão, o problema do setup de confiança e o problema da
+  computação quântica. A comparação de zk-SNARK, zk-STARK,
+  Bulletproofs e Plonky2/3 conclui que **só o Plonky2/3 cumpre
+  os requisitos da era pós-quântica e do setup de confiança** e
+  constitui uma abordagem viável para a completude de passivos
+  pelo compromisso de contagem de utilizadores; a validação é
+  feita por benchmarking em Rust no Ohio Supercomputer Center.
+  **Atenção:** o texto completo tem a divulgação adiada a
+  pedido do autor até 1 maio 2027 — citado aqui apenas pelo
+  resumo e pelos metadados do OhioLINK, não pelo texto. A
+  conclusão "só Plonky2/3" é a tese do autor, não um resultado
+  verificado por esta ronda; fica registada como tal, e em
+  tensão aparente com o §13.3.7 (o Plonky2 é o único sistema
+  auditado da tabela CSP, mas aparece como "não mantido").
+  **Actualização da ronda 89:** fonte localizada nesta ronda.
 - **Mohamed & Karame (2026).** "Mitigating Collusion in Proofs
   of Liabilities", *ACM AsiaCCS 2026*, pp. 1598–1614,
   doi:10.1145/3779208.3805974; arXiv:2603.12990 (mar 2026).
@@ -771,6 +1032,30 @@ os sistemas de pagamento — é um programa, não um circuito fixo.
   fonte: SP1 v6.10.0, RISC Zero v3.1.0, OpenVM v2.1.0, Jolt
   v0.3.0-alpha, Noir 1.0.0 — nenhuma versão nova registada
   entre 5 e 9 dez 2026.
+- **Verificação de versões, 10 dez 2026 (actualização da ronda
+  79).** A verificação de 5 dez da Wavect continua a ser a
+  última publicada (página relida via pesquisa nesta ronda;
+  a mesma lista: SP1 v6.10.0 de 23 out, RISC Zero v3.1.0 de
+  10 nov, OpenVM v2.1.0 de 4 nov, Jolt v0.3.0-alpha de 1 out
+  2025) — nenhuma versão nova de zkVM registada entre 5 e
+  10 dez 2026. O arquivo ZK Tech do B3Pay confirma a mesma
+  linha até 6 dez; nada mais recente foi localizado nesta
+  ronda.
+- **Verificação de versões, 10 dez 2026 (actualização da ronda
+  89).** A verificação de 5 dez da Wavect continua a ser a
+  última publicada — nenhuma versão nova de zkVM registada
+  entre 5 e 10 dez 2026. A comparação de zkVMs do B3Pay, relida
+  directamente nesta ronda, confirma a mesma linha até 16 out
+  2026 (SP1 v6.9.0, RISC Zero 3.0, OpenVM v2.0.2, Jolt alpha) e
+  não acrescenta nenhuma versão mais recente. **Jolt com hashes
+  perto de concluído (1 dez 2026, Justin Thaler, a16z Frontier,
+  via TokenTrace/WEEX):** a versão de Jolt baseada em hashes
+  está perto de concluída, com provas esperadas de várias
+  centenas de KB; a versão Grid Jolt de conhecimento zero
+  (baseada em reticulados) dará conhecimento zero estatístico.
+  É um estado de desenvolvimento, não um lançamento — não muda
+  a verificação de versões acima — e é anterior à ronda 79,
+  localizado agora.
 - **Rastreador ethproofs, segunda leitura ao vivo de 9 dez 2026
   (21:06 UTC) — actualização da ronda 69.** A corrida continua
   na fase 2 de 5, com os mesmos 8 provadores avaliados e os
@@ -786,6 +1071,102 @@ os sistemas de pagamento — é um programa, não um circuito fixo.
   voltou a mexer-se (401 560 → 401 488), por o rastreador
   trabalhar sobre uma janela móvel — a subida de 0,7 pontos
   está dentro do ruído da janela, não é uma tendência medida.
+- **Rastreador ethproofs, terceira leitura ao vivo, manhã de
+  10 dez 2026 (06:37 UTC) — actualização da ronda 79.** A
+  corrida continua na fase 2 de 5, com os mesmos 8 provadores
+  avaliados e os mesmos 3 elegíveis (ZisK 4x5090, ZisK 2x5090,
+  Pico 3.2 4x5090). Desempenho agregado: **401 496 blocos
+  avaliados, 75,7% de sucessos abaixo de 10 s** (1,56%
+  "atordoados", 0,07% "paralisados", 22,7% offline) — **acima
+  da meta de ≥70%**, contra 75,3% na leitura das 21:06 UTC de
+  9 dez (401 488 blocos). Total de provas 310 226, das quais
+  303 966 elegíveis (98%). Elegibilidade semanal inalterada
+  (ZisK 4x5090 81%, zkDTVM 1x5090 19%, ZisK 2x5090 19%, Pico
+  3.2 4x5090 15%, os restantes 0%). Custos dos líderes
+  inalterados (ZisK 4x5090 US$ 0,0023; Pico 3.2 4x5090
+  US$ 0,0037; ZisK 2x5090 US$ 0,0017). O aviso das rondas 59
+  e 69 mantém-se: o denominador voltou a mexer-se (401 488 →
+  401 496), por o rastreador trabalhar sobre uma janela móvel
+  — a subida de 0,4 pontos está dentro do ruído da janela,
+  não é uma tendência medida.
+- **Rastreador ethproofs, quarta leitura ao vivo, tarde de
+  10 dez 2026 (16:38 UTC) — actualização da ronda 89.** A
+  corrida continua na fase 2 de 5, com os mesmos 8 provadores
+  avaliados e os mesmos 3 elegíveis (ZisK 4x5090, ZisK 2x5090,
+  Pico 3.2 4x5090). Desempenho agregado: **401 488 blocos
+  avaliados, 75,7% de sucessos abaixo de 10 s** (1,56%
+  "atordoados", 0,07% "paralisados", 22,7% offline) — **acima
+  da meta de ≥70%**, igual aos 75,7% da leitura das 06:37 UTC
+  do mesmo dia (401 496 blocos). Total de provas 310 231
+  (eram 310 226), das quais 303 987 elegíveis (98%; eram
+  303 966). Elegibilidade semanal inalterada (ZisK 4x5090 81%,
+  zkDTVM 1x5090 19%, ZisK 2x5090 19%, Pico 3.2 4x5090 15%, os
+  restantes 0%). Custos dos líderes inalterados (ZisK 4x5090
+  US$ 0,0023; Pico 3.2 4x5090 US$ 0,0037; ZisK 2x5090
+  US$ 0,0017). O aviso das rondas 59, 69 e 79 mantém-se: o
+  denominador voltou a mexer-se (401 496 → 401 488), por o
+  rastreador trabalhar sobre uma janela móvel — os totais
+  mexeram-se por unidades e o sub-10 s ficou idêntico, ou
+  seja, ruído da janela, não tendência medida.
+- **Rastreador ethproofs, quinta leitura ao vivo, madrugada de
+  11 dez 2026 (02:37 UTC) — actualização da ronda 99.** A
+  corrida continua na fase 2 de 5, com os mesmos 8 provadores
+  avaliados e os mesmos 3 elegíveis (ZisK 4x5090, ZisK 2x5090,
+  Pico 3.2 4x5090). Desempenho agregado: **401 392 blocos
+  avaliados, 75,7% de sucessos abaixo de 10 s** (1,57%
+  "atordoados", 0,07% "paralisados", 22,7% offline) — **acima
+  da meta de ≥70%**, igual aos 75,7% das leituras de 10 dez
+  (401 488 blocos às 16:38 UTC). Total de provas 310 161
+  (eram 310 231), das quais 303 871 elegíveis (98%; eram
+  303 987). Elegibilidade semanal inalterada (ZisK 4x5090 81%,
+  zkDTVM 1x5090 19%, ZisK 2x5090 19%, Pico 3.2 4x5090 15%, os
+  restantes 0%). Custos dos líderes inalterados (ZisK 4x5090
+  US$ 0,0023; Pico 3.2 4x5090 US$ 0,0037; ZisK 2x5090
+  US$ 0,0017). O aviso das rondas 59, 69, 79 e 89 mantém-se: o
+  denominador voltou a mexer-se (401 488 → 401 392), por o
+  rastreador trabalhar sobre uma janela móvel — os totais
+  mexeram-se por unidades e o sub-10 s ficou idêntico, ou
+  seja, ruído da janela, não tendência medida.
+- **Rastreador ethproofs, sexta leitura ao vivo, 11 dez 2026
+  (12:37 UTC) — actualização da ronda 109.** Mesmos 8
+  provadores avaliados e mesmos 3 elegíveis (ZisK 4x5090,
+  ZisK 2x5090, Pico 3.2 4x5090), fase 2 de 5. Desempenho
+  agregado: **401 464 blocos, 75,7% abaixo de 10 s** (1,57%
+  "atordoados", 0,07% "paralisados", 22,6% offline) — acima
+  da meta de ≥70%, igual aos 75,7% da madrugada. Total de
+  provas 310 295 (eram 310 161), elegíveis 303 976 (98%;
+  eram 303 871). Elegibilidade semanal e custos dos líderes
+  inalterados. O denominador mexeu-se outra vez
+  (401 392 → 401 464): janela móvel, ruído, não tendência.
+- **Rastreador ethproofs, sétima leitura ao vivo, 11 dez 2026
+  (22:37 UTC) — actualização da ronda 119.** Mesmos 8
+  provadores avaliados e mesmos 3 elegíveis, fase 2 de 5.
+  Desempenho agregado: **401 424 blocos, 75,7% abaixo de 10 s**
+  (1,58% "atordoados", 0,06% "paralisados", 22,6% offline) —
+  acima da meta de ≥70%. Total de provas 310 299 (eram
+  310 295), elegíveis 303 970 (98%; eram 303 976).
+  Elegibilidade semanal e custos dos líderes inalterados. O
+  denominador desceu (401 464 → 401 424): janela móvel, ruído,
+  não tendência.
+- **Rastreador ethproofs, oitava leitura ao vivo, 12 dez 2026
+  (07:37 UTC) — actualização da ronda 129.** Mesmos 8
+  provadores avaliados e mesmos 3 elegíveis, fase 2 de 5.
+  Desempenho agregado: **401 432 blocos, 75,8% abaixo de 10 s**
+  (1,56% "atordoados", 0,06% "paralisados", 22,6% offline) —
+  acima da meta de ≥70%; o sub-10 s sobe 0,1 p.p. face às
+  três leituras anteriores (75,7%). Total de provas 310 356
+  (eram 310 299), elegíveis 304 086 (98%; eram 303 970).
+  Elegibilidade semanal e custos dos líderes inalterados.
+  Janela móvel: variação registada como mudança de valor,
+  não como tendência medida.
+- **Rastreador ethproofs, nona leitura ao vivo, 12 dez 2026
+  (17:37 UTC) — actualização da ronda 139.** Mesmos 8
+  provadores avaliados e mesmos 3 elegíveis, fase 2 de 5.
+  Desempenho agregado: **401 448 blocos, 75,8% abaixo de 10 s**
+  (1,55% "atordoados", 0,01% "paralisados", 22,6% offline).
+  Total de provas 310 610 (eram 310 356), elegíveis 304 388
+  (98%; eram 304 086). Janela móvel: mudança de valor, não
+  tendência.
 
 ### 13.3.7 A viragem dos corpos pequenos (2022–2026)
 
@@ -929,6 +1310,138 @@ que o hardware faz depressa.
   PCS baseado em hashes (WHIR) sobre o corpo da BN254 é
   afectado por ele é uma pergunta que o aviso não responde —
   fica registada, não respondida (ver §13.5, ponto 14).
+- **Benchmarks do lado do cliente — terceira leitura, manhã de
+  10 dez 2026 (actualização da ronda 79).** Os resultados de
+  2 nov 2026 estão **inalterados** na releitura ao vivo
+  (ethproofs.org/csp-benchmarks, 06:38 UTC): os mesmos 15
+  sistemas, os mesmos números — terceira leitura seguida sem
+  mudança (rondas 59, 69 e 79). As colunas de auditoria e de
+  manutenção confirmam-se (só o Plonky2 "auditado"; Plonky2 e
+  Cairo-M "não mantidos"; ProveKit com campo BN254). A tabela
+  continua sem Plonky3 nem Stwo, e a divergência Ligetron
+  (Q1'26 diz conhecimento zero sim; a tabela diz não) continua
+  sem resolução.
+- **Benchmarks do lado do cliente — quarta leitura, tarde de
+  10 dez 2026 (actualização da ronda 89).** Os resultados de
+  2 nov 2026 estão **inalterados** na releitura ao vivo
+  (ethproofs.org/csp-benchmarks, 16:38 UTC): os mesmos 15
+  sistemas, os mesmos números — quarta leitura seguida sem
+  mudança (rondas 59, 69, 79 e 89). As colunas de auditoria e de
+  manutenção confirmam-se (só o Plonky2 "auditado"; Plonky2 e
+  Cairo-M "não mantidos"; ProveKit com campo BN254; Ligetron
+  "não" em conhecimento zero). A tabela continua sem Plonky3
+  nem Stwo, e a divergência Ligetron continua sem resolução. A
+  linha "last updated" da página voltou a sair truncada na
+  leitura e não é afirmada aqui.
+- **Benchmarks do lado do cliente — quinta leitura, madrugada de
+  11 dez 2026 (actualização da ronda 99).** Os resultados de
+  2 nov 2026 estão **inalterados** na releitura ao vivo
+  (ethproofs.org/csp-benchmarks, 02:38 UTC): os mesmos 15
+  sistemas, os mesmos números — quinta leitura seguida sem
+  mudança (rondas 59, 69, 79, 89 e 99). As colunas de auditoria e de
+  manutenção confirmam-se (só o Plonky2 "auditado"; Plonky2 e
+  Cairo-M "não mantidos"; ProveKit com campo BN254; Ligetron
+  "não" em conhecimento zero). A tabela continua sem Plonky3
+  nem Stwo, e a divergência Ligetron continua sem resolução. A
+  linha "last updated" da página voltou a sair truncada na
+  leitura e não é afirmada aqui.
+- **Tan, Xuan et al. (2026).** "Proving the Wrong Program:
+  Miscompilations as a Threat to zkVM Guarantees", arXiv
+  2611.04701v1, submetido a 3 nov 2026 — o primeiro estudo
+  empírico do risco de miscompilação para as garantias dos
+  zkVMs. Um zkVM prova que o binário compilado correu bem; se
+  o compilador compila mal, um zkVM correcto produz uma prova
+  válida de um cálculo diferente do código-fonte do
+  programador. Os autores reúnem 88 miscompilações conhecidas
+  do rustc e do LLVM com reprodutores em Rust (recuperando os
+  gatilhos de 60 dos 124 bugs de LLVM reportados só como LLVM
+  IR, com um agente de LLM); 48 das 88 fazem o guest
+  comprometer um output errado no SP1 e 46 no Jolt, incluindo
+  os mesmos 15 bugs do rustc nos dois. Para o BankProof, isto
+  pesa directamente na decisão em aberto entre adoptar um zkVM
+  (SP1/RISC Zero/Jolt) e construir um circuito à mão (§13.6,
+  Stage 2): a garantia do zkVM herda a correcção do
+  compilador, e o custo de um erro do compilador é uma prova
+  válida de um programa errado — um modo de falha que um
+  circuito escrito à mão não tem (mas que troca por risco de
+  erro de implementação próprio). Citado via o resumo do
+  arXiv; o texto completo não foi lido directamente nesta
+  ronda.
+- **Benchmarks do lado do cliente — sexta leitura, 11 dez 2026
+  (actualização da ronda 109).** Resultados de 2 nov 2026
+  **inalterados** na releitura ao vivo (12:37 UTC): mesmos 15
+  sistemas, mesmos números — sexta leitura seguida sem mudança
+  (rondas 59, 69, 79, 89, 99 e 109). Só o Plonky2 "auditado";
+  Plonky2 e Cairo-M "não mantidos"; ProveKit com campo BN254;
+  Ligetron "não" em conhecimento zero. Sem Plonky3 nem Stwo.
+- **Benchmarks do lado do cliente — sétima leitura, 11 dez 2026
+  (actualização da ronda 119).** Releitura ao vivo (22:37 UTC)
+  **inalterada**: mesmos 15 sistemas e mesmos números (Binius64
+  67 ms, Flock 34 ms, ProveKit 1,9 s, ProveKit-Groth16 200
+  bytes, Jolt 3,4 s, RISC Zero 18,5 s, todos a 2 048 B) —
+  sétima leitura seguida sem mudança (rondas 59, 69, 79, 89,
+  99, 109 e 119). Só o Plonky2 "auditado"; sem Plonky3 nem Stwo.
+- **Benchmarks do lado do cliente — oitava leitura, 12 dez
+  2026 (actualização da ronda 129).** Releitura ao vivo
+  (07:37 UTC) **inalterada**: mesmos 15 sistemas e mesmos
+  números (Binius64 67 ms, Flock 34 ms, ProveKit 1,9 s,
+  ProveKit-Groth16 200 bytes, Jolt 3,4 s, RISC Zero 18,5 s,
+  todos a 2 048 B) — oitava leitura seguida sem mudança
+  (rondas 59, 69, 79, 89, 99, 109, 119 e 129). Só o
+  Plonky2 "auditado"; sem Plonky3 nem Stwo.
+- **Benchmarks do lado do cliente — nona leitura, 12 dez
+  2026 (actualização da ronda 139).** Releitura ao vivo
+  (17:37 UTC) **inalterada**: mesmos 15 sistemas e mesmos
+  números — nona leitura seguida sem mudança. Só o Plonky2
+  "auditado"; sem Plonky3 nem Stwo.
+- **Banca d'Italia (2026), Estudo n.º 98 — um banco central
+  desenha ZK interbancário (actualização da ronda 109).**
+  Marcelli, Lasorella & Tiberi, "Trasferimenti interbancari
+  riservati con prove a conoscenza zero (Zero-Knowledge
+  Proofs) e divulgazione selettiva", série *Mercati,
+  infrastrutture, sistemi di pagamento*, 9 dez 2026 (anúncio
+  lido directamente em bancaditalia.it; texto em inglês, 37
+  pp. segundo a Spaziocrypto). Modelo, não sistema adoptado
+  nem piloto: opiniões dos autores. Confidencialidade
+  regulada, não anonimato — quem origina o pagamento fica
+  publicamente identificável e responsável; destinatário e
+  montante ficam escondidos dos observadores não autorizados;
+  conservação de valor, ausência de dupla despesa e
+  autorização são verificáveis a partir do registo sem revelar
+  os dados; os dados cifrados estão ligados por um vínculo
+  criptográfico aos valores verificados pela prova, para o
+  supervisor reconstruir montante e contraparte com a garantia
+  de que correspondem ao pagamento liquidado. O protótipo dos
+  mesmos autores (Tiberi, Marcelli & Lasorella, "Relaxed
+  Sender Anonymity for CBDC Interbank Settlement: A
+  Zero-Knowledge Approach on Permissioned EVM", arXiv
+  2608.28529, submetido a 28 ago 2026, v2 a 4 set; resumo lido
+  directamente) corre em Hyperledger Besu/QBFT com Groth16
+  sobre BN254, compromissos Poseidon numa árvore de Merkle
+  incremental, cifragem ECIES multi-destinatário e um contrato
+  NoteRegistry append-only; cinco nós (três bancos comerciais,
+  operador banco central, depositária de valores); liquidação
+  ponta-a-ponta 8–16 s, verificação ~1 ms (~220 mil gas),
+  geração da prova 4–12 s em ARM comum. Limites declarados
+  pelos autores: confidencialidade do destinatário só ao nível
+  do protocolo — o NoteRegistry do protótipo usa eventos
+  indexados pelo dono, o que expõe o destinatário (corrigível
+  com difusão uniforme de eventos); Groth16 exige setup de
+  confiança por circuito; e, segundo a leitura da
+  Spaziocrypto, a chave do supervisor decifra o registo
+  inteiro (não é divulgação mínima campo a campo) e é o alvo
+  de maior valor do desenho — os autores recomendam cifragem
+  por limiar, rotação, revogação e registo de auditoria das
+  decifragens, fora do âmbito do estudo. Para o BankProof há
+  duas leituras: (i) a arquitectura "público verifica a
+  validade, supervisor vê o detalhe, ninguém vê o resto" é a
+  mesma forma da prova de passivos com divulgação selectiva —
+  agora com assinatura de autores de um banco central; (ii) a
+  escolha Groth16/BN254 colide com o aviso de insegurança da
+  BN254 de 6 dez registado no §13.5, ponto 14 — um desenho de
+  2026 sobre uma curva marcada insegura na mesma semana em que
+  o estudo sai é exactamente o risco de longevidade que o
+  ponto 14 regista.
 - **Diamond & Posen (2023).** "Succinct Arguments over Towers of
   Binary Fields", IACR ePrint 2023/1784, publicado no
   *EUROCRYPT 2025*. O sistema Binius: SNARKs sobre torres de
@@ -999,7 +1512,33 @@ da ronda 69:** a releitura nocturna da tabela (9 dez 2026) não
 muda esta conclusão — o ProveKit continua a ser o único sistema
 que cumpre os três critérios — mas acrescenta-lhe um asterisco:
 o campo do ProveKit é a BN254, a curva que a EF declarou
-insegura a 6 dez 2026 (ver §13.5, ponto 14).
+insegura a 6 dez 2026 (ver §13.5, ponto 14). **Actualização da
+ronda 79:** a terceira leitura (manhã de 10 dez 2026) confirma
+a tabela sem mudança — o ProveKit continua a ser o único
+sistema triplo, com o mesmo asterisco da BN254. A mesma semana
+traz um paralelo fora da tabela: a especificação leanSPHINCS,
+publicada a 9 dez 2026, é um esquema de assinaturas baseado em
+hashes com a especificação formal escrita em Lean 4 e provas
+anexadas — o mesmo padrão "hashes + Lean" que o ponto 1 do
+§13.5 recomenda para a prova de passivos, aplicado agora a
+assinaturas. Não é um sistema de prova de passivos e não muda
+a prateleira; mostra que o padrão recomendado já está a ser
+usado pela Ethereum Foundation para a peça que substitui as
+curvas (ver §13.5, ponto 14).
+**Actualização da ronda 89:** a quarta leitura (tarde de
+10 dez 2026) confirma a tabela sem mudança — o ProveKit
+continua a ser o único sistema triplo, com o mesmo asterisco
+da BN254. A mesma tarde traz um paralelo novo fora da tabela:
+a EIP-8291 (9 dez 2026, Cyimon), a primeira privacy pool
+pós-quântica proposta para o Ethereum, usa provas STARK de
+propriedade (Cairo/Stwo) verificadas em cadeia via EIP-8288
+(leanPCS), compromissos baseados em hashes, nullifiers e
+árvores de Merkle, e cifra ML-KEM-768 + ChaCha20-Poly1305 —
+com a autenticação externa a cargo da leanSPHINCS (EIP-8288).
+Não é um sistema de prova de passivos e não muda a prateleira;
+mostra que a pilha que o ponto 1 do §13.5 recomenda (hashes,
+STARK, nada de curvas) já está a ser composta para privacidade
+em cadeia (ver §13.5, ponto 14).
 Segundo, a coluna "pós-quântico" não é um detalhe
 futurista para um sistema que pretende guardar provas de solvência
 durante anos: uma prova guardada hoje com Groth16 pode ser
@@ -1158,7 +1697,7 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     ou duas linhas) — valores que deviam entrar no transcript
     e não entravam, permitindo forjar provas de afirmações
     impossíveis. O contraponto em curso: a LayerZero Research
-    verificou formalmente em Lean a expansão de bytecode do
+    verificou formalmente (prova verificada por máquina) a expansão de bytecode do
     Jolt (60 das 67 instruções RISC-V, ~2,5 meses de trabalho)
     contra um modelo de referência derivado da especificação
     Sail — a verificação formal de zkVMs deixou de ser uma
@@ -1193,8 +1732,8 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     foi uma migração, exactamente como o ponto 11 prevê para
     uma versão fixada do sistema de prova. O OpenVM v2.1.0
     (5 nov 2026) soma o outro lado da mesma lição: verificação
-    STARK opcional com um **verificador Swirl certificado em
-    Lean** e cinco avisos corrigidos, dois de severidade Alta.
+    STARK opcional com um **verificador Swirl com prova
+    verificada por máquina** e cinco avisos corrigidos, dois de severidade Alta.
     E o ataque quântico a reticulados de 30 nov não mudou os
     parâmetros do Lattice Jolt (Thaler, 2 dez 2026): os
     parâmetros, não o nome da família, carregam a segurança.
@@ -1313,6 +1852,1087 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     e 128 bits (ProveKit) corre sobre esse corpo, e o aviso
     diz respeito a logaritmos discretos de emparelhamento, não
     a PCS baseados em hashes (ver §13.3.7).
+    **Actualização da ronda 79 — a terceira semana começa com
+    o congelamento a materializar-se.** (a) **A especificação
+    leanSPHINCS foi publicada a 9 dez 2026** (repositório
+    `ethereum/lean-sphincs`, criado a 7 dez; leitura directa
+    do README nesta ronda): esquema de assinaturas sem estado,
+    baseado em hashes, derivado do SLH-DSA, com WOTS+C e
+    Keccak-256; especificação normativa em Lean 4
+    (`formal/Scheme/Spec.lean`), com prova de segurança
+    anexada, assinador de referência em Python e verificador
+    de referência em EVM. Parâmetros: FORS `k=16, a=10`,
+    hipertree `h=18+5+5`, WOTS+C `v=36, w=16, T=340`;
+    **143 bits SUF-CMA no modelo da permutação aleatória**;
+    assinatura de **5 646 bytes**; chaves de 36 bytes
+    (pública) e 32 bytes (semente secreta); mensagem de 36
+    bytes; execução em EVM ≤ 82 109 gas (812 chamadas
+    Keccak-256); piso de calldata de 390 040 gas (após
+    Glamsterdam, absorve a execução); limites de 340 000
+    assinaturas (utilizadores comuns) / 32 610 000
+    (utilizadores automatizados). O repositório avisa: **sob
+    auditoria, pode mudar por razões de segurança, não usar
+    em produção** — as auditorias começaram a 10 dez
+    (Trent Van Epps, via CryptoNews). **Correcção de um erro
+    da imprensa secundária, registada aqui para não herdar o
+    número errado:** a Crypto Briefing (9 dez, 21:56 UTC)
+    escreve que as assinaturas da nova especificação têm
+    ~7 740 bytes e são ~27% menores do que a versão da
+    EIP-8141 — está invertido; 5 646 é que é ~27% menor do
+    que 7 740, e a CryptoNews e o resumo da ACDT #106 (\"~5,7
+    KB\") confirmam o número primário. A chave pública de
+    32 bytes que alguma imprensa cita é a semente secreta; a
+    pública tem 36 bytes. (b) **ACDT #106, 7 dez 2026:**
+    congelamento suave das duas especificações até ao fim do
+    dia; XMSS de camada única; 144 bits de segurança
+    (resumo da reunião — o repositório diz 143 bits SUF-CMA,
+    que é o número autoritativo para a especificação);
+    retirada da FOCIL da Hegotá (EthLabs, 3 dez) e da EIP
+    7709; três EIPs essenciais (8298, 8151, 8163); discutiu-se
+    lançamento em março com mainnet em abril — em tensão com
+    a meta de 1.º trimestre de 2027 do blogue da EF, que
+    continua a ser a data registada. A hegota-devnet-0 é
+    esperada para 11 dez (ainda não lançada nesta ronda).
+    (c) **A Anthropic bloqueou a criptanálise assistida por IA
+    nos seus modelos (9 dez 2026, Aviatrix):** as políticas de
+    uso passam a proibir o desenvolvimento de novos ataques
+    contra algoritmos criptográficos largamente usados e os
+    seus fundamentos matemáticos, no Claude Opus 5.5, Fable
+    5.2 e Mythos 5.2. É a primeira resposta operacional de um
+    dos dois laboratórios que vai além da declaração conjunta
+    de 5 dez — e é uma resposta de contenção da capacidade,
+    não de divulgação do achado. (d) **O prazo do Chrome para
+    a P-256 fica datado: 15 mar 2027.** A partir dessa data o
+    Chrome deixa de confiar em chaves de autoridade de
+    certificação em ECDSA P-256 (secp256r1); os sítios cujas
+    cadeias dependam dessas AC mostram um interstitial de
+    página inteira. O detalhe que importa: a regra atinge as
+    chaves de AC na cadeia, não o certificado folha do sítio
+    — uma folha P-256 emitida por uma intermédia P-384 ou RSA
+    continua a funcionar. Cerca de 27,5% dos novos certificados
+    TLS de novembro foram assinados por AC emissoras com
+    chaves P-256 (ctlogs.dev, via SQ Magazine); a
+    BleepingComputer encontrou chaves de AC P-256 nas cadeias
+    da Google, da Cloudflare, da OpenAI, da API da Anthropic
+    e do FBI. A Google diz que não existe ataque prático
+    contra a P-256; a ligação entre esta decisão e o achado de
+    dezembro não está estabelecida (FireCompass, 9 dez 2026).
+    A Mozilla publicou o seu próprio plano para acelerar a
+    transição pós-quântica do Firefox. (e) **O aviso da NSA
+    ganha número e o calendário ganha datas.** O aviso de 2 dez
+    é o **PP-26-4956**, \"Immediate Actions to Push Toward
+    Post-Quantum\". O NIST declarou a 3 dez que avaliou os
+    resultados da Anthropic, mantém a confiança nas suas
+    normas pós-quânticas e vai publicar um calendário de
+    descontinuação revisto e mais agressivo para os algoritmos
+    vulneráveis a quânticos. Duas datas CNSA 2.0 por trás do
+    aviso: a partir de 1 jan 2027 as novas aquisições têm de
+    ser conformes com a CNSA 2.0 (CNSSP 15), e até 31 dez 2030
+    o equipamento que não suportar a CNSA 2.0 tem de ser
+    retirado. O destino recomendado: ML-KEM-1024 para
+    estabelecimento de chaves, ML-DSA-87 para assinaturas,
+    AES-256, SHA-384 ou SHA-512; como recurso provisório,
+    P-384 para ECDH e ECDSA, RSA e Diffie-Hellman de 3072 bits
+    ou mais. (f) **O grupo que reviu os artigos de
+    reticulados fica identificado:** o Cryptography Incident
+    Review Group, painel de 21 criptógrafos académicos e da
+    indústria, incluindo Dan Boneh e Matthew Green; a Anthropic
+    partilhou os resultados com vários membros a 16 nov e o
+    grupo publicou a sua avaliação inicial a 30 nov, no mesmo
+    dia dos artigos. (g) **Nomeações com ressalvas — nada de
+    oficial até à manhã de 10 dez.** Bruce Schneier escreveu
+    a 3 dez, citando uma fonte não identificada, que a ECC
+    P-256 tinha sido \"quebrada\", com a sua própria ressalva
+    de que não conhecia os detalhes técnicos — é um relato de
+    fonte única, registado como tal. O director executivo da
+    Cloudflare terá dito aos engenheiros para assumirem que o
+    RSA também é afectado (via The Next Web). Nenhuma fonte
+    oficial nomeou as curvas afectadas até esta ronda; as
+    propostas dos programadores do Bitcoin para assinaturas
+    resistentes a quânticos continuam previstas para o fim de
+    janeiro de 2027. Consequência para o BankProof: a semana
+    acrescenta uma **data de acção concreta fora do mundo das
+    criptomoedas** (15 mar 2027, Chrome/P-256) e um **artefacto
+    formal em Lean 4** (leanSPHINCS) ao mesmo padrão que o
+    ponto 1 recomenda — e acrescenta também uma contenção de
+    capacidade (o bloqueio da Anthropic) que mostra que o
+    risco percebido é a descoberta assistida por IA, não só o
+    computador quântico. A lista de curvas sob reavaliação não
+    muda (BN254, BLS12-381, secp256k1 com ressalvas); a P-256
+    entra agora como a curva com uma data de expiração
+    comercial, não como uma curva confirmada como quebrada.
+    **Actualização da ronda 89 — o dia em que a Hegotá foi
+    cortada e o consenso ganhou um caminho.** (a) **ACDC #193,
+    10 dez 2026, 14:00 UTC:** quatro EIPs cortadas da Hegotá —
+    EIP-7805 (FOCIL), EIP-8334, EIP-8383 e EIP-8411, todas
+    "declined" (Forkcast, 15:05 UTC); EIP-8365 (travar novos
+    validadores com credenciais de levantamento 0x00) e
+    EIP-8483 (registo de material pós-quântico) passam a
+    "scheduled"; EIP-8015 continua agendada; EIP-8148 continua
+    em consideração. A FOCIL era a funcionalidade principal da
+    fork desde 19 fev; os seus proponentes (Thomas Thiery e
+    Jihoon Song) já tinham retirado o apoio na ACDE de 3 dez,
+    com o motivo registado nas notas: "novos ataques clássicos
+    à criptografia vindos de laboratórios de IA de fronteira".
+    Vitalik Buterin, no X após a chamada: os programadores
+    concordaram em remover os EIPs não críticos da H* "para
+    abrir caminho a uma actualização rápida para o consenso
+    PQAI". (b) **pq-orbit, 10 dez 2026, 13:54 UTC (Ethlabs —
+    Francesco, Barnabé e Caspar, com contributos de vários
+    programadores nucleares incluindo Buterin):** o caminho mais
+    rápido conhecido para um consenso pqai, com a Q1 2027 como
+    meta. A leanXMSS tem assinaturas de ~2,2 KB contra 96 bytes
+    da BLS (~23× maiores) e não agrega nativamente; por isso
+    só um número limitado de validadores atesta por época —
+    estimativas iniciais de 8 000 a 16 000. Na configuração de
+    exemplo, 7 168 validadores com os maiores saldos efectivos
+    atestam em cada época e 1 024 são sorteados dos restantes;
+    todos continuam a propor blocos e, em média, todos ganham o
+    que ganham hoje. A proposta sugere subir o saldo efectivo
+    máximo de 2 048 para 8 192 ETH para incentivar a
+    consolidação; em rede, 8 000 atestantes por época são ~256
+    votos por slot e ~0,55 MB de assinaturas por slot, com um
+    tecto de bloco de 1 024 assinaturas (~2,2 MB). A troca é
+    segurança económica mais baixa até a participação se
+    consolidar — no cenário de baixa consolidação, o núcleo
+    detém ~60% da participação e reverter a finalidade custaria
+    ~8,8 milhões de ETH contra ~14,3 milhões hoje. É um degrau
+    temporário até à leanVM; a alternativa pq-gasper espera
+    pela leanVM e atrasa cerca de um trimestre (1.º semestre de
+    2027). Ainda não há EIP para o pq-orbit; as especificações
+    e uma implementação em Prysm estão em curso. A proposta foi
+    discutida longamente na ACDC #193, no mesmo dia. (c)
+    **PQ-EL Breakout #1, 8 dez 2026 (leitura directa das notas
+    no ethereum-magicians):** a Bogota DevNet 3 é saltada; o
+    próximo alvo é a hegota-devnet-0, devnet conjunta EL+CL,
+    para o fim da semana (11 dez). A EIP-7851 (SETSELFDELEGATE)
+    foi escolhida em vez da EIP-8298 (SETCODEFROM) como
+    candidata da Hegotá, por receio dos desconhecidos da
+    SETCODEFROM e da pressão do calendário — com a ressalva de
+    que a escolha tem de ser validada com carteiras e o
+    ecossistema em 1–2 semanas. O congelamento dos parâmetros
+    SLH-DSA fica para 11 dez; a Kevaundray começa a procurar
+    auditores para a construção e as implementações (Python,
+    Solidity/Geese, Lean Sphinx) a 9 dez, com a conclusão
+    apontada a sexta-feira (11 dez). A EIP-8288 reserva o
+    esquema leanSTARK e mantém-no inválido até se definir o
+    hash de que depende. O âmbito EL da Hegotá seria ratificado
+    na ACDE de 10 dez. (d) **O repositório leanSPHINCS mexe-se
+    desde a ronda 79 (leitura directa, 10 dez 2026, 16:39 UTC):**
+    commit actual 1758c48e152ca22317b8e680242301505db44a19 (era
+    164608fbb6652e77625b1d024ab85a8c738d808e), 111 commits (eram
+    104), 48 estrelas (eram 33), 6 forks (eram 2). O gas de
+    execução em EVM foi revisto de ≤ 82 109 para **≤ 82 988
+    gas (chamada quente; +2 500 a frio; 812 chamadas
+    Keccak-256)**; os restantes parâmetros não mudam
+    (assinatura 5 646 B; chaves 36 B pública / 32 B semente
+    secreta; 143 bits SUF-CMA). O aviso "sob auditoria" mantém-se.
+    Uma medição independente separada (KBryan, via Ethereum
+    Research Daily, 9 dez 13:01): o `LEANSPHINCS_VERIFIER`
+    custa cerca de 14 k gas por frame de prova — é uma medição
+    por frame no contexto da EIP-8141, não o custo de
+    verificação de uma assinatura completa do repositório; não
+    confundir os dois números. (e) **A EIP-8141 passa a
+    referir a leanSPHINCS (PR #12826, fundido a 9 dez 2026,
+    11:48):** a EIP passa a especificar a leanSPHINCS pelo seu
+    crate leanVM; o rework das claims (#12867) foi fundido a
+    9 dez 17:05 e depois revertido; a proposta de subir o
+    `MAX_VERIFY_GAS` para 300 000 (#12644) continua em debate.
+    (f) **EIP-8291, a primeira privacy pool pós-quântica
+    (9 dez 2026, Cyimon, rascunho):** usa chaves baseadas em
+    hashes (Cairo Poseidon), provas STARK de propriedade
+    geradas com Cairo e Stwo e verificadas em cadeia via
+    EIP-8288 (leanPCS), compromissos baseados em hashes,
+    nullifiers e árvores de Merkle, e cifra ML-KEM-768 +
+    ChaCha20-Poly1305 para as notas; a autenticação externa usa
+    a leanSPHINCS (EIP-8288). Requer a EIP-8288 e não redefine
+    nem a leanPCS nem a leanSPHINCS. (g) **A meta da EF para o
+    fim de 2027 ganha conteúdo (Four Pillars, 10 dez 2026, via
+    OneBitBay, leitura directa):** a resistência quântica até
+    ao fim de 2027 cobre três sistemas — assinaturas ECDSA das
+    contas, assinaturas BLS dos votos dos validadores e
+    compromissos KZG dos blobs de dados. Um verificador
+    leanSPHINCS seria implantado dentro de um a dois meses, sem
+    hard fork. Cerca de 733 000 validadores activos a 9 dez,
+    com ~23 000 assinaturas por slot de 12 s. A pq-devnet-1
+    (27 nov: 10 000 validadores, 20 nós) e a **pq-devnet-2
+    (8 dez: 65 536 validadores, 182 nós, 8 clientes de
+    consenso, leanXMSS desde a génese)** ficam confirmadas por
+    fonte independente — o lançamento da pq-devnet-2, que a
+    ronda 79 deixava por verificar, está agora confirmado. A
+    9 dez, 8 510 validadores com ~270 000 ETH ainda tinham
+    credenciais de levantamento BLS antigas sem endereço de
+    levantamento em camada de execução associado. A equipa
+    pós-quântica da EF estima que as contas potencialmente
+    abandonadas com chaves públicas expostas detêm cerca de
+    0,1% da oferta de ETH; a **EIP-8425** propõe uma via de
+    recuperação para essas contas congeladas: o dono provaria
+    em conhecimento zero que conhece a seed phrase original
+    da carteira, sem a revelar — e recuperar a chave privada a
+    partir da chave pública não daria ao atacante essa frase.
+    (h) **"Urgent mode" para actualizações (PR de 9 dez 2026,
+    Barnabas Busa, aberto, não fundido):** uma actualização de
+    segurança chegaria à mainnet 21 dias depois da primeira
+    testnet, contra pelo menos 40 dias nas regras actuais, para
+    ameaças publicamente conhecidas que só uma actualização de
+    protocolo resolve — "por exemplo, um primitivo
+    criptográfico como o ECDSA tornar-se praticamente
+    quebrável". Nada decidido. (i) **A PANews repete o erro
+    dos 7 740 bytes (10 dez):** "as chaves públicas têm 32
+    bytes e as assinaturas aproximadamente 7 740 bytes, cerca
+    de 27% menores do que a versão citada no rascunho da
+    EIP-8141" — a mesma inversão da Crypto Briefing, agora com
+    o erro adicional da chave pública de 32 bytes (é a semente
+    secreta). A correcção da ronda 79 fica confirmada como
+    necessária: o erro está a propagar-se na imprensa
+    secundária. (j) **Continua sem nomeação oficial das curvas.**
+    A verificação de factos da AInvest (9 dez) confirma que
+    nenhuma das duas declarações nomeia algoritmos; o debate
+    público continua a ser a inferência de Valsorda a partir da
+    linha de inventário da NSA (contestada por Nadim Kobeissi).
+    A sha256calc (9 dez) acrescenta que o bloqueio de
+    criptanálise da Anthropic afecta menos de 0,006% das sessões
+    do Opus, e que o criptógrafo Paul Grubbs (Universidade de
+    Michigan) criticou os falsos positivos para investigação
+    académica legítima. A hegota-devnet-0 continua por lançar
+    nesta ronda (esperada para 11 dez); a próxima chamada de
+    consenso está proposta para terça-feira, 22 dez. Consequência
+    para o BankProof: o dia 10 dez transforma a semana de
+    "congelamento publicado" em "corte de âmbito e caminho de
+    consenso datado" — a Hegotá fica mínima (só transacções
+    com frames e o SETSELFDELEGATE, na prática) e o consenso
+    ganha uma proposta concreta com números (pq-orbit) em vez
+    de uma direcção. Para a prova de passivos, o ponto que
+    importa é o mesmo da ronda 79, agora com mais uma
+    confirmação: a pilha recomendada (hashes + Lean + STARK)
+    é a pilha que a Ethereum está a compor em produção — e a
+    EIP-8425 mostra um uso de ZK que interessa directamente
+    ao projecto: provar o conhecimento de um segredo sem o
+    revelar, como via de recuperação. A lista de curvas sob
+    reavaliação não muda; a BN254 continua a ser a curva
+    marcada como insegura.
+    **Actualização da ronda 99 — a véspera do lançamento da
+    hegota-devnet-0 e a correcção dos 7 740 bytes.** (a)
+    **hegota-devnet-0 — especificação lida directamente
+    (notes.ethereum.org, 11 dez 2026, 02:37 UTC):** alvo de
+    lançamento sexta-feira 11 dez 2026 (reafirmado na PQ-CL
+    #8; a bogota-devnet-3 é saltada); às 02:37 UTC a devnet
+    **ainda não tinha lançado** — dois itens da checklist
+    pré-lançamento continuam por fechar (a actualização do
+    spec/testes `eips/bogota/eip-7851` para a EIPs#12853, via
+    EELS#4161, e a precificação dos bytes de frame da EIP-8141
+    ao floor, via EELS#4167) e o test release EELS e a suite
+    Hive continuam pendentes; só a imagem Lodestar
+    (`ethpandaops/lodestar:hegota-devnet-0`) está disponível
+    para testes iniciais; a implementação Heze da Prysm
+    (EIP-8483) está em revisão (prysm#18028) e a Nimbus aponta
+    directamente para sexta-feira no trunk. O âmbito combina a
+    Heze reescopada (EIP-8483, EIP-8015, EIP-8365; FOCIL
+    removida dos specs da Heze na consensus-specs#5927) com o
+    subconjunto Bogota só-PQ (EIP-8141 com `leanSPHINCS` não
+    agregada em frames `PROOF`, EIP-7851 `SETSELFDELEGATE`,
+    EIP-8151 restrição do `ecRecover`, contratos de sistema e
+    execution requests da EIP-8483). A EIP-8483 está alinhada
+    nas duas camadas numa leanXMSS de árvore única de **144
+    bits** (leanVM `bindings-v0.23.0-beta.3`: chave pública de
+    36 B, assinatura de 1 894 B; `pq_data` de 72 B no
+    validador e 36 B no builder); a consensus-specs
+    `v1.7.0-beta.6` foi etiquetada a 10 dez (Heze: EIP-8015,
+    EIP-8365 e EIP-8483). A **ratificação do âmbito EL da
+    Hegotá fica para a ACDE #251, a 17 dez** — a página da
+    devnet lista-a como pendente da ACDC #193 (10 dez) e da
+    ACDE #251 (17 dez). Isto fecha o item em aberto da ronda
+    89 ("ratificação na ACDE de 10 dez"): não houve ratificação
+    EL a 10 dez; a data é 17 dez. (b) **A figura dos 7 740
+    bytes fica esclarecida — correcção do enquadramento das
+    rondas 79/89:** a página da hegota-devnet-0 regista que a
+    EIP-8141 (`spec@4ac9c0fd`) usa assinaturas de **7 740
+    bytes** (`d44d2fd4`), "pendente da actualização dos
+    parâmetros de 144 bits para as assinaturas de **5 646
+    bytes**" do `bindings-v0.23.0-beta.3`. Ou seja, 7 740 é a
+    figura da versão do rascunho da EIP-8141, e 5 646 é a
+    figura da especificação nova da leanSPHINCS — os dois
+    números referem-se a duas versões diferentes, não a um
+    número certo e um número errado. A Crypto Briefing e a
+    PANews erram ao atribuir os 7 740 bytes (e a chave pública
+    de 32 bytes, que é a semente secreta) **à especificação
+    nova**; a figura de 7 740 em si existe no rascunho da EIP.
+    A correcção da ronda 79 mantém-se válida no seu alvo
+    (a especificação nova tem 5 646 B e chave pública de 36 B),
+    mas o registo de "erro invertido" fica aqui corrigido para
+    "figura do rascunho atribuída à especificação nova". A
+    CryptoNews (10 dez, leitura via pesquisa) confirma a
+    distinção pelo outro lado: "a nova especificação Lean 4
+    pede 5 646 bytes por assinatura, cerca de 27% menos do que
+    os 7 740 bytes da versão a que a EIP ainda faz
+    referência". (c) **O repositório leanSPHINCS mexe-se de
+    novo (leitura directa, 11 dez 2026, 02:37 UTC):** commit
+    actual 28e21de4740a7028094fc8ceb29faa6fbd8fcdd3 (era
+    1758c48e152ca22317b8e680242301505db44a19), 112 commits (eram
+    111), 52 estrelas (eram 48), 7 forks (eram 6). O gas de
+    execução em EVM foi revisto de ≤ 82 988 para **≤ 82 952
+    gas (chamada quente; +2 500 a frio; 812 chamadas
+    Keccak-256)** — a segunda revisão em menos de 24 horas;
+    os restantes parâmetros não mudam (assinatura 5 646 B;
+    chaves 36 B pública / 32 B semente secreta; 143 bits
+    SUF-CMA). O aviso "sob auditoria" mantém-se; nenhum
+    auditor foi nomeado e a conclusão apontada a 11 dez (PQ-EL
+    Breakout #1) não está confirmada. (d) **Primeira
+    implementação independente da leanSPHINCS — Symbolic
+    Software, `leansphincs` 0.1.0, 10 dez 2026 (leitura
+    directa do blogue):** implementação pura em Rust, `no_std`,
+    com dupla licença MIT/Apache-2.0, que proíbe `unsafe` em
+    todo o crate e iguala as chaves e assinaturas da
+    especificação Lean 4 byte a byte. Segue o
+    `formal/Scheme/Spec.lean` no commit 164608f — ou seja, a
+    implementação está presa a um commit anterior ao actual
+    (28e21de) e pode divergir se a especificação mexer; o
+    autor avisa que a especificação ainda pode mudar antes do
+    congelamento. Medições próprias: assinatura em ~5,8 ms num
+    só núcleo em Rust puro; verificação com exactamente 829
+    permutações Keccak-f[1600], independente da mensagem;
+    5 646 bytes contra 7 856 da SLH-DSA-128s (−28%). O artigo
+    explica ainda porque é que hashes de 18 bytes (144 bits)
+    dão 143 bits de segurança apesar do limite de aniversário
+    de 72 bits: a leanSPHINCS nunca depende da resistência
+    simples a colisões — cada hash é temperado por `P` e preso
+    a um endereço único, e a falsificação exige igualar um
+    alvo específico, por isso os limites escalam com a largura
+    total de 144 bits. Isto resolve a nota "144 bits vs 143
+    bits SUF-CMA" das rondas 79/89: são dois objectos
+    diferentes (144 bits é a largura do hash; 143 bits é a
+    segurança SUF-CMA demonstrada), e o mecanismo que os liga
+    fica agora registado. (e) **Buterin propõe SHA3-384 para
+    as duas camadas, 2027–2028 (X, 10 dez 2026; via
+    crypto.news, BeInCrypto e ETH Updates):** "Temos de fazer
+    uma grande ronda de mudanças em 2027–2028. Quero que seja
+    a última ronda." A proposta é passar o hashing da camada de
+    execução (hoje Keccak-256) e da camada de consenso (hoje
+    SHA-256) para SHA3-384 — a mesma permutação Keccak-f[1600]
+    com saída de 384 bits — subindo a resistência teórica a
+    colisões clássicas de 128 para 192 bits. Os ramos de Merkle
+    passariam de 32 para 48 bytes (40 bytes como mínimo
+    alternativo), ou seja, +25% a +50% no material de hash dos
+    caminhos de prova. Buterin quer ainda rever o hashing das
+    chaves de armazenamento, a EVM e o sistema de endereços, e
+    dá três motivos: verificadores que poderão ser construídos
+    em hardware, um sistema de prova de conhecimento zero
+    ligado a um único desenho de árvore de estado, e formatos
+    estáveis de light clients para cadeias que se verificam
+    entre si. É uma proposta no X, não um EIP, e não há decisão
+    dos programadores nucleares. Para o BankProof, o ponto é
+    directo: um mundo SHA3-384 engorda cada caminho de Merkle
+    de uma prova de passivos em 50% — o tamanho da prova e o
+    custo de verificação de inclusão mudam com a escolha do
+    hash, e a decisão de 2027–2028 sobre o hash da árvore de
+    estado é a mesma decisão que fixa o custo das nossas provas
+    de inclusão. (f) **pq-orbit — seguimento (via OnChainBeat,
+    CryptoTimes e Block Matrix, 10–11 dez):** continua sem EIP
+    (o Forkcast não lista nenhum); o trabalho de finalização da
+    especificação e de construção das devnets já começou, com
+    uma implementação em Prysm em curso; a primeira devnet do
+    pq-orbit é apontada para dentro de uma a duas semanas e uma
+    testnet cerca de dois meses depois; a próxima chamada de
+    consenso está proposta para terça-feira, 22 dez. Buterin,
+    num post de seguimento, argumenta que amarrar o consenso
+    pós-quântico à leanVM convidaria a atalhos, porque verificar
+    a leanVM como deve ser poderia exigir uma segunda
+    verificação formal completa do seu verificador noutra
+    linguagem. As estimativas de 60–90% de segurança económica
+    e de 8,8M ETH contra 14,3M ETH de custo de reversão da
+    finalidade mantêm-se as da proposta original; nada foi
+    adoptado. (g) **Tan et al. (2026), arXiv 2611.04701v1:**
+    ver §13.3.7 — o primeiro estudo empírico do risco de
+    miscompilação nos zkVMs (48 de 88 bugs produzem output
+    errado no SP1; 46 no Jolt). Pesa na decisão em aberto
+    zkVM-vs-circuito à mão do Stage 2 (§13.6). (h) **Sem
+    versão nova de zkVM desde a verificação de 5 dez:** a linha
+    da Wavect continua a última (SP1 v6.10.0 de 23 out, RISC
+    Zero v3.1.0 de 10 nov, OpenVM v2.1.0 de 4 nov; Jolt ainda
+    em alpha na main branch); o B3Pay confirma a mesma linha
+    até 16 out. A EIP-8291 e a EIP-8425 não registam movimento
+    novo nesta ronda. Consequência para o BankProof: a ronda
+    99 é a ronda em que o campo deixa de ser só pressa e passa
+    a ter números de engenharia verificáveis em três frentes ao
+    mesmo tempo — a devnet conjunta com o seu âmbito fechado e
+    a sua checklist por fechar, a primeira implementação
+    independente da assinatura que o projecto recomenda, e um
+    estudo que quantifica o risco de confiar num zkVM. E é a
+    ronda que corrige um registo nosso: os 7 740 bytes não
+    eram uma invenção da imprensa — eram a versão do rascunho.
+    A lista de curvas sob reavaliação não muda; a BN254
+    continua a ser a curva marcada como insegura.
+    **Actualização da ronda 109 — a checklist anda, o
+    lançamento não se confirma, e um banco central entra no
+    desenho ZK.** (a) **hegota-devnet-0 (especificação relida
+    directamente, 11 dez 2026, 12:37 UTC):** o alvo continua
+    sexta-feira 11 dez, mas a página ainda não regista o
+    lançamento. O que mudou desde as 02:37 UTC: o EELS#4161
+    (EIP-7851 conforme a EIPs#12853) está **fundido** — dos
+    dois itens da checklist pré-lançamento da ronda 99 resta
+    um, o EELS#4167 (precificação dos bytes de frame da
+    EIP-8141 ao floor), ainda aberto, tal como o sys-asm#60;
+    o EELS#4084 (contratos de registo PQ da EIP-8483) também
+    está fundido (`7feee2ce`); e as imagens de clientes
+    publicadas passaram de uma (Lodestar) para **sete EL**
+    (geth, besu, nethermind, reth, erigon, ethrex,
+    nimbus-eth1) e **quatro CL** (lodestar, prysm, teku,
+    ethlambda; nimbus-eth2 continua a apontar para o trunk),
+    com builds agendados activados para todos os ramos. O
+    test release EELS e a suite Hive continuam pendentes. Ou
+    seja: a devnet está montada em imagens, mas às 12:37 UTC
+    não há registo primário de que tenha arrancado — o item
+    em aberto da ronda 99 fica aberto, com a checklist mais
+    curta. (b) **Notas da ACDC #193 publicadas (EIPsInsight,
+    11 dez 2026, 09:04, via ethereum-magicians.org — leitura
+    directa):** SFI para EIP-8015, EIP-8365 e EIP-8483, com a
+    EIP-8483 elevada a headliner da Hegotá; DFI para EIP-7805
+    (FOCIL), EIP-8334, EIP-8383 e EIP-8411; EIP-8148 continua
+    CFI pendente da decisão sobre validadores 0x01; o
+    **PQ-DC fica fora do caminho próximo** e a escolha passa
+    a ser PQ-Gasper (depende da leanVM) contra PQ Orbit (sem
+    dependência, conjunto de atestadores menor com rotação),
+    **os dois em paralelo** com devnets, especificações e
+    simulações a informar a decisão; assinaturas XMSS
+    reduzidas de 2,2 KiB para 1,8 KiB e, sem agregação
+    leanVM, o tamanho dos blocos implica um tecto de
+    ~4 mil–16 mil validadores no conjunto de atestadores;
+    Emil expressou confiança de que a especificação da leanVM
+    pode estar provadamente segura até 31 jan, com o prazo do
+    provador incerto; a próxima ACDC fica para 22 dez, 14:00
+    UTC, e o fork seguinte chama-se oficialmente Izar. As
+    notas chamam ao marco de 11 dez "Hegota DevNet 3,
+    targeting consensus-specs Beta 6" — nomenclatura
+    diferente da página da hegota-devnet-0; fica registada a
+    divergência sem a resolver. (c) **Repositório leanSPHINCS
+    (leitura directa, 12:37 UTC):** commit
+    e03316dff00781c6e11a9ddaba15d3f6b63a87d5 (era 28e21de),
+    116 commits (eram 112), 56 estrelas (eram 52), 8 forks
+    (eram 7), e um **directório `audit/` novo na raiz** — a
+    auditoria ganhou casa no repositório, mas nenhum auditor
+    é nomeado na página lida e o aviso "sob auditoria, não
+    usar em produção" mantém-se. Parâmetros e gas inalterados
+    (5 646 B; 36 B/32 B; 143 bits SUF-CMA; ≤ 82 952 gas). O
+    congelamento de parâmetros apontado a 11 dez continua
+    sem confirmação primária nesta ronda. (d) **Segundo
+    ecossistema a construir sobre a leanSPHINCS — e a parar
+    por causa da auditoria:** Ryun1/improve.blue, issue #76
+    (11 dez 2026, 11:27 UTC, leitura directa) propõe
+    `leansphincs-verify`, C portátil para um futuro builtin
+    Plutus `verifyLeanSphincsSignature` (Cardano), com
+    verificador diferencial contra leansphincs-rs e o Python
+    de referência e a especificação Lean como árbitro; mas a
+    decisão registada na própria issue (11 dez) é a opção A:
+    **só abrir quando a especificação estiver estável, depois
+    da auditoria** — construir já, manter em draft — porque
+    uma mudança de parâmetros invalidaria todos os registos
+    contra o commit preso (164608f). É a primeira decisão
+    pública de um terceiro a tratar a auditoria como porta,
+    e confirma pelo lado de fora o risco de deriva registado
+    na ronda 99. A issue cita ainda ≤ 82 988 gas (a figura
+    anterior à revisão da ronda 99) como escala — a figura
+    velha já circula. (e) **Banca d'Italia, Estudo n.º 98:**
+    ver §13.3.7. (f) **Sem movimento novo** localizado nesta
+    ronda na proposta SHA3-384 (continua post no X, sem EIP),
+    no pq-orbit enquanto EIP (a ACDC confirma-o em paralelo,
+    sem número), nem versões novas de zkVM desde a
+    verificação de 5 dez. Consequência para o BankProof: a
+    ronda 109 troca a pergunta "quando lança?" por uma
+    checklist mensurável — um item de spec, um test release
+    e uma suite — e acrescenta a primeira arquitectura ZK
+    interbancária assinada por autores de banco central,
+    com o aviso embutido de que a chave do supervisor é o
+    ponto fraco e de que a curva escolhida (BN254) é a que o
+    campo marcou insegura dias antes. A lista de curvas sob
+    reavaliação não muda; a BN254 continua a ser a curva
+    marcada como insegura.
+    **Actualização da ronda 119 — a checklist fecha, o
+    lançamento continua sem registo, e a auditoria ganha
+    âmbito escrito.** (a) **hegota-devnet-0 (especificação
+    relida directamente, 11 dez 2026, 22:37 UTC):** desde as
+    12:37 UTC fecharam os três itens que a ronda 109 listava
+    como pendentes do lado EL — o EELS#4167 (bytes de frame ao
+    floor) está **fundido**, o EELS#4175 (leanSPHINCS conforme
+    o repositório e remoção do verificador P256) está
+    **fundido**, e o **test release EELS foi publicado**
+    (`tests-hegota-devnet@v0.1.0`, 11 dez, `58942c65`,
+    substitui a v0.0.0). A EIP-8141 ficou **congelada** em
+    `2a8d5a46` (PR-12912 fundido a 11 dez): leanSPHINCS presa
+    ao commit e03316d do repositório (5 646 B, chave pública
+    36 B, 21 200 gas), verificador `0x81a2` P256 removido,
+    restando os verificadores de protocolo `0x81a1`
+    (secp256k1) e `0x81a3` (leanSPHINCS). As imagens CL
+    publicadas passaram a cinco (lodestar, nimbus-eth2,
+    ethlambda, teku, prysm; silver pronta, wiring da imagem
+    pendente) e a checklist regista **cinco CL a passar**
+    (lodestar, nimbus-eth2, ethlambda, teku, silver), com os
+    EL ainda a alinhar-se à v0.1.0. O que resta aberto:
+    sys-asm#60 (contratos de registo da EIP-8483, bytecode já
+    idêntico ao da EIP e ao do EELS#4084), a corrida Hive
+    v0.1.0 (suite fundida, corrida pendente), o número final
+    do opcode da EIP-7851 (`0xA7` provisório, ratificação na
+    ACDE #251 a 17 dez) e tooling menor (dora#968,
+    eth2-val-tools#2, checkpointz#265, generator#358). E,
+    decisivo: **a página continua a dizer "launch target:
+    Friday 2026-12-11" sem registar lançamento** — às 22:37
+    UTC do próprio dia-alvo não há registo primário de que a
+    devnet tenha arrancado. O item em aberto das rondas 99 e
+    109 fica aberto pela terceira leitura, agora com a
+    checklist quase toda verde: o que falta já não é código
+    de especificação, é o acto de lançar e a corrida de
+    testes. (b) **Âmbito da auditoria leanSPHINCS lido
+    (directório `audit/`, leitura directa, 22:37 UTC):** um
+    único ficheiro, `audit-scope.md`. O âmbito cobre a
+    especificação (`formal/Scheme/`), o modelo de segurança
+    (`formal/Model/`), os teoremas principais
+    (`formal/Statements/`), as provas (`formal/Proof/`, com
+    AxiomsCheck/StatementsCheck e testes de resposta
+    conhecida), o verificador EVM (`evm/src/LeanSphincs.sol`
+    e o gerador `evm/gen.py`) e a referência Python
+    (`evm/sphincs.py`, vectores que ligam a especificação
+    Lean ao verificador). Nove perguntas, entre elas: o jogo
+    Lean é uma instanciação correcta de SUF-CMA?; o modelo de
+    permutação aleatória é sólido e comum para esponjas?;
+    que evidência justifica instanciar com Keccak-f[1600]?; a
+    margem aguenta degradação da Keccak-f[1600]?; os
+    enunciados provam probabilidade de falsificação
+    ≤ q/2^143 dentro dos limites de assinatura (340 000 /
+    32 610 000, que a aplicação tem de impor)?; há hipóteses
+    não provadas ou axiomas não-padrão?; o verificador EVM é
+    fiel à especificação? E uma **exclusão expressa**: como
+    adversários multi-chave (multi-utilizador) e quânticos
+    afectam a segurança fica para módulos separados — ou
+    seja, a auditoria em curso não responde à pergunta
+    quântica, que é a razão de ser do esquema; responde se a
+    prova Lean diz o que afirma dizer. Nenhum auditor é
+    nomeado no ficheiro lido. (c) **Repositório leanSPHINCS
+    (leitura directa, 22:37 UTC):** commit
+    e9adf0ecee3dc882338184d07468be80b3353466 (era e03316d),
+    123 commits (eram 116), 61 estrelas (eram 56), 10 forks
+    (eram 8); parâmetros e gas inalterados (5 646 B; 36 B/32 B;
+    143 bits SUF-CMA; ≤ 82 952 gas); aviso "sob auditoria"
+    mantém-se. Nota de deriva: a EIP-8141 congelada prende a
+    leanSPHINCS ao commit e03316d, mas o repositório já vai
+    em e9adf0e — a especificação normativa continua a mexer-se
+    depois de presa pela EIP, exactamente o risco que a
+    decisão do improve.blue #76 (ronda 109) precificou. O
+    congelamento de parâmetros continua sem confirmação
+    primária: o que há é um pin na EIP, não um freeze
+    declarado. (d) **Sem movimento novo** localizado nesta
+    ronda na proposta SHA3-384 (continua sem EIP), no pq-orbit
+    enquanto EIP, nem versões novas de zkVM desde a
+    verificação de 5 dez; a tabela CSP está inalterada pela
+    sétima leitura seguida (§13.3.7). Consequência para o
+    BankProof: a ronda 119 separa três coisas que a pressa
+    mistura — especificação congelada por pin (EIP-8141),
+    parâmetros congelados por declaração (não confirmado) e
+    auditoria com âmbito escrito mas sem auditor nomeado e
+    sem a pergunta quântica. Para a Stage 2, a lição é a do
+    `audit-scope.md`: escrever as perguntas e as exclusões
+    antes de escolher o sistema, incluindo a pergunta que a
+    auditoria não vai responder.
+    **Actualização da ronda 129 — o alvo passa sem registo, e
+    os parâmetros voltam a abrir-se em menos de duas horas.**
+    (a) **hegota-devnet-0 (especificação relida directamente,
+    12 dez 2026, 07:37 UTC):** a página continua a dizer
+    "launch target: Friday 2026-12-11" e continua **sem
+    registo primário de lançamento** — agora já na manhã
+    seguinte ao dia-alvo, quarta leitura seguida (rondas 99,
+    109, 119 e 129) sem esse registo. A checklist está como
+    a ronda 119 a deixou: EIP-8141 congelada em `2a8d5a46`
+    (leanSPHINCS presa a e03316d), `tests-hegota-devnet@
+    v0.1.0` publicado, cinco CL a passar (lodestar,
+    nimbus-eth2, ethlambda, teku, silver) com os EL a
+    alinhar-se, e abertos sys-asm#60, a corrida Hive v0.1.0,
+    o opcode final da EIP-7851 (`0xA7` provisório, ACDE #251
+    a 17 dez) e tooling menor (generator#358, dora#968,
+    eth2-val-tools#2, checkpointz#265). O que a ronda 129
+    acrescenta não é progresso da checklist: é o calendário
+    a passar por ela. Um alvo que passa sem registo nem
+    nova data é, para quem lê de fora, indistinguível de
+    derrapagem — a lição para o BankProof mantém-se: o
+    artefacto que conta é o registo datado e verificável.
+    (b) **leanSPHINCS: proposta de hashes de 20 bytes (PR
+    #90, kevaundray, aberto 11 dez 2026, 21:01 UTC; leitura
+    directa do PR e da QuantumCrypto.dev, 11 dez).** Menos
+    de duas horas depois de o PR-12912 fundir (19:07 UTC) e
+    prender a EIP-8141 à versão de hashes de 18 bytes, o
+    PR #90 propõe `N = 20` bytes: FORS `k=17, a=10`,
+    WOTS+C `v=40, w=16, T=375`, mensagem de 40 B,
+    **159 bits** de segurança SUF-CMA de utilizador único
+    (eram 143), assinatura de **6 732 B** (+1 086 B, +19%;
+    eram 5 646 B), chave pública de 40 B (eram 36 B),
+    limites de vida útil de **89 600 / 6 930 000**
+    assinaturas (eram 340 000 / 32 610 000 — quedas de
+    ~74% e ~79%), verificador EVM ≤ 91 074 gas quente
+    (eram ≤ 82 952) com floor de calldata de 459 672 gas.
+    A revisão de TomWambsgans (11 dez) apanhou figuras de
+    18 bytes obsoletas no `audit-scope.md` e em comentários
+    das provas; foram corrigidas no PR, que **continua por
+    fundir**: a main lida às 07:37 UTC continua nos 18
+    bytes (5 646 B, 143 bits, ≤ 82 952 gas), commit
+    ed97c8c, 124 commits, 61 estrelas, 12 forks, aviso
+    "sob auditoria" mantém-se. Fundir o #90 dessincronizaria
+    outra vez a EIP-8141, sem PR de EIP correspondente
+    localizado. Ou seja: o "congelamento" da ronda 119 era
+    um pin, e a margem de segurança continua a ser
+    negociada em aberto — com o preço explícito em tamanho
+    de assinatura e em rotação de chaves. Para a Stage 2 do
+    BankProof, é o mesmo aviso da ronda 119 com números:
+    não benchmarkar como estável um sistema cujos parâmetros
+    ainda têm um PR aberto a mudá-los, e registar o custo
+    total da margem (bytes e limites de uso), não só os bits.
+    (c) **Sem movimento novo** localizado nesta ronda na
+    proposta SHA3-384 (continua sem EIP), no pq-orbit
+    enquanto EIP, nem versões novas de zkVM desde a
+    verificação de 5 dez; a tabela CSP está inalterada pela
+    oitava leitura seguida (§13.3.7) e o rastreador
+    ethproofs mexeu-se por ruído de janela (§13.3.6).
+    **Actualização da ronda 139 — discussão nova no PR #90,
+    incentivo novo a provas verificadas por máquina, e um
+    exemplo de produção não registado.** (a) **PR #90
+    (releitura directa, 12 dez 2026, 17:37 UTC): continua por
+    fundir** — a main lida hoje está no commit `a6d1db6`,
+    127 commits (eram `ed97c8c`, 124), 61 estrelas, 12 forks,
+    parâmetros inalterados nos 18 bytes (5 646 B, 143 bits,
+    ≤ 82 952 gas, aviso "sob auditoria"). A discussão
+    mexeu-se a 12 dez: kevaundray contrapropõe a tag de
+    contexto `leanSPHINCS:160-v1` à `leanSPHINCS:5+5+18`
+    sugerida por TomWambsgans a 11 dez, e asn-d6 publica os
+    limites de vida útil a bits reduzidos — a 144 bits,
+    842 300 (standard) / 88 970 000 (automated); a 128 bits,
+    3 343 000 / 454 300 000; a 100 bits, 18 860 000 /
+    3 114 000 000 — contra 89 600 / 6 930 000 a 159 bits,
+    com um branch de provas Lean 4 ligado. Ou seja, o preço
+    da margem continua a ser negociado em três moedas:
+    bytes de assinatura, limites de uso e agora a própria
+    tag de domínio. (b) **hegota-devnet-0 (especificação
+    relida directamente, 17:37 UTC):** continua "launch
+    target: Friday 2026-12-11", sem registo primário de
+    lançamento nem nova data — quinta leitura seguida sem
+    esse registo (rondas 99, 109, 119, 129, 139), checklist
+    inalterada (sys-asm#60 aberto, corrida Hive v0.1.0
+    pendente, opcode EIP-7851 provisório). Ausência repetida
+    não é facto novo; fica registada como estado. (c)
+    **GenLayer/ethpq (Mempool Brief, 11 dez 2026, leitura
+    directa):** a GenLayer Foundation comprometeu
+    1 000 000 GEN para investigação pós-quântica da Ethereum
+    via ethpq.org — provas verificadas por máquina,
+    assinaturas menores e prova/verificação mais baratas;
+    pagamentos proporcionais ao crédito, tecto de 10% por
+    conta, GEN ainda sem negociação (sem valor em dólares
+    hoje), registo ainda por abrir. O ethpq listava a
+    10 dez 1 179 resultados fundidos de 202 contribuidores
+    em seis tracks e declara não ter afiliação com a
+    Ethereum Foundation. Para o BankProof é o modelo de
+    incentivo oposto ao da auditoria fechada: crédito
+    público por artefacto verificável — com a ressalva de
+    que o prémio é um token por lançar. (d) **Bitso —
+    exemplo de produção não registado nas rondas anteriores
+    (página de ajuda modificada a 9 dez 2026, 19:49; leitura
+    directa hoje):** certificado mensal de "prova de
+    solvência" zk-SNARK via Proven, publicado em contrato
+    na Ethereum, cobrindo só BTC e ETH; o certificado inclui
+    a árvore de Merkle dos passivos (raiz, folha e código de
+    conta para o cliente conferir a inclusão) e a empresa
+    afirma que o estado "Solvent" significa prova auditada
+    e aceite por auditor externo — auditor não nomeado na
+    página lida. Regista-se a **descrição do mecanismo**,
+    não uma afirmação sobre a solvência de qualquer
+    instituição: cobertura parcial de activos, cadência
+    mensal e auditor por nomear são exactamente os limites
+    que o §13.5 já cataloga. (e) Sem movimento novo
+    localizado na proposta SHA3-384 (continua sem EIP), no
+    pq-orbit enquanto EIP, nem versões novas de zkVM desde
+    5 dez; tabela CSP inalterada pela nona leitura (§13.3.7).
+    **Actualização da ronda 149 — uma terceira arquitectura
+    de assinatura, e o calendário do consenso.** (a)
+    **E-SHRINCS (Ethereum Magicians, tópico 30740, 12 dez
+    2026; leitura directa do texto primário, 13 dez 03:37
+    UTC):** proposta de contas pós-quânticas para a camada
+    de execução que combina uma chave-raiz leanSPHINCS
+    imutável e sem estado com **uma** chave efémera WOTS+C
+    rotativa por cadeia (Keccak-256 em tudo), adaptando o
+    SHRINCS de Nick & Kudinov do modelo UTXO do Bitcoin ao
+    modelo de contas da Ethereum. Números do autor: payload
+    de autenticação de **606 B** (EOA nativa, L1, `w=16`) ou
+    352 B (L2, `w=256`), contra **7 812 B** da leanSPHINCS
+    pura da EIP-8504 e 65 B do ECDSA; 209–391 payloads por
+    blob EIP-4844 contra 16; transferência ETH a 55 624 gas
+    (preços de Amesterdão assumidos) contra 516 808 no modo
+    SPHINCS; estado por conta de um slot de 32 B mais um
+    trinco único de 34 B. A recuperação é incondicional por
+    uma transacção `MODE_SPHINCS` (queda, RBF, reorg, perda
+    de aparelho), e a segurança da chave de uso único assenta
+    em apagar duravelmente o segredo gasto **antes** de
+    difundir — o autor enumera as cinco condições que teriam
+    de coincidir para haver reutilização. Há patches de
+    prova de conceito para go-ethereum (~2 200 SLOC de
+    produção), Rabby Wallet e Viem; não é EIP, não foi
+    adoptada, e a camada de consenso fica expressamente fora
+    do âmbito. Para o BankProof, o interesse é o padrão de
+    desenho, não a assinatura em si: **caminho barato com
+    estado mínimo mais caminho caro sem estado como
+    recuperação** — o análogo, na prova de passivos, de uma
+    atestação frequente leve ancorada numa prova completa
+    rara, desde que a âncora não dependa do estado que pode
+    falhar. (b) **PQ-CL Breakout #9 (11 dez 2026; notas no
+    Ethereum Magicians, leitura directa):** pq-devnet-2 a
+    correr com 186 nós na especificação mais recente, Waggle
+    com problemas em nós lentos (proposta: anunciar só a 4–6
+    pares por ronda em vez de ~180); acordo para **congelar
+    a semântica da API do contrato de registo até
+    terça-feira**, com as duas opções (campos no contrato
+    vs. EIP-8148) documentadas antes da decisão; mais
+    recursos para o pq-orbit, com decisão apontada à ACDC de
+    **22 dez** e devnet antes disso; planeadas a PQDevNet5
+    (Gasper) e a PQDevNet6 (Orbit) para a semana seguinte,
+    mantendo ~65 000 validadores de teste. Ou seja, o
+    caminho de consenso pós-quântico continua a ser uma
+    escolha entre dois desenhos com data de decisão, não um
+    facto consumado — registar como calendário, não como
+    resultado. (c) **Sem mudança:** PR #90 da leanSPHINCS
+    continua por fundir (busca e resumo diário de 13 dez;
+    sem leitura primária nova do PR nesta ronda);
+    hegota-devnet-0 relida directamente às 03:37 UTC —
+    continua "launch target: Friday 2026-12-11", sem registo
+    primário de lançamento nem nova data, sexta leitura
+    seguida (rondas 99, 109, 119, 129, 139, 149), checklist
+    inalterada (sys-asm#60 aberto, corrida Hive v0.1.0
+    pendente); rastreador ethproofs relido ao vivo — 401 400
+    slots, 75,8% abaixo de 10 s, 310 580 provas, 304 393
+    elegíveis (98%), os mesmos 8 provadores avaliados e 3
+    elegíveis: ruído de janela, como nas rondas anteriores.
+    **Actualização da ronda 159 — o que uma prova diária
+    prova, e o que não prova; regras de rotação.** (a)
+    **Backpack/OtterSec, dissecado por fonte independente
+    nova:** Armani Ferrante afirmou no Bankless de 7 dez
+    2026 que qualquer pessoa pode provar independentemente
+    a solvência da Backpack a partir da sua prova ZK
+    diária (construída com a OtterSec); a Alphaday
+    (análise lida directamente a 13 dez 09:14 UTC, com as
+    seis fontes que cita) separa os dois lados do livro.
+    O lado criptográfico é o dos **passivos**: o código
+    aberto PoRv2 prova que os saldos dos utilizadores
+    somam um total e que nenhum saldo líquido é negativo,
+    e a própria OtterSec declara o limite — não pode
+    garantir que todos os utilizadores foram incluídos na
+    análise ZK, sendo para isso que serve a verificação de
+    inclusão de cada utilizador na árvore de Merkle. O
+    lado dos **activos** não é provado pela ZK: é a soma
+    que a própria empresa faz das carteiras listadas na
+    sua página de reservas, conferível nos exploradores.
+    Verificação primária nesta ronda: o servidor
+    verificador da OtterSec marca a prova de 13 dez 2026
+    00:20 UTC como válida (PoRv2 v1.4.4, verificada
+    01:11 UTC), sob o título "Proof of Liabilities", com
+    total de **US$ 384 228 928,87** — dos quais BP, o
+    token próprio, US$ 125 018 607,58 a US$ 0,60824; a
+    página de reservas do mesmo dia, segundo a Alphaday,
+    declara reservas de US$ 384 845 070,78 contra saldos
+    de clientes de US$ 383 933 527,29 (rácio 100,24%),
+    com o BP a **32,56%** das reservas declaradas e a
+    100,00% do BP devido a clientes. Os dois totais de
+    passivos (prova ZK vs. página) diferem em cerca de
+    US$ 295 mil sem explicação localizada nesta ronda —
+    registado como discrepância por esclarecer, não como
+    conclusão. A segunda camada invocada na entrevista
+    (comités de validadores de execução e custódia, esta
+    em MPC) é fechada — reguladores e parceiros de
+    segurança, não o público — e a rede aberta de
+    validadores continua listada como trabalho futuro na
+    página da empresa. Para o BankProof, é a ilustração
+    de produção mais nítida até agora da regra do §13.5:
+    **prova de passivos ≠ prova de solvência**; quem lê o
+    selo "verificado" sem separar os lados lê mais do que
+    a criptografia afirma, e a composição das reservas
+    (um terço em token próprio) é um facto de risco que
+    nenhum rácio, sozinho, mostra. Nenhuma afirmação aqui
+    sobre a solvência da instituição — apenas o que cada
+    artefacto prova e o que fica por provar. (b)
+    **ERC-8553, actualização de 12 dez 2026** (alextitonis,
+    Ethereum Magicians, tópico 30693, post 19; leitura
+    directa): após revisão contra o rascunho ERC-8373
+    (resolução terminal), duas regras entram no rascunho
+    (commit f0061f7) — se a resolução no ponto de âncora
+    não estiver `in_force` (incluindo inverificável), o
+    verificador **ignora** o anúncio e não pode conferir
+    a assinatura companheira contra um vínculo anterior
+    (sem recurso ao antecessor); e "não anunciado"
+    descreve só a evidência — ausência ou inverificabilidade
+    do anúncio não é permissão para continuar a assinar,
+    a segurança do assinante assenta no seu próprio
+    registo (nunca assinar duas vezes). O autor nota o
+    contraste com o E-SHRINCS da ronda 149: ambos encadeiam
+    chaves WOTS+C, mas a recuperação difere — raiz
+    leanSPHINCS sem estado (E-SHRINCS) contra recuperação
+    de conta iniciada pela carteira, diferida e cancelável
+    pela cadeia antiga (ERC-8553). Para o BankProof, as
+    duas regras transcrevem-se directamente para rotação
+    de chaves de atestação: vínculo revogado ou
+    inverificável nunca faz recuar para a chave anterior,
+    e silêncio do registo nunca autoriza continuar a
+    atestar. (c) **Sem mudança:** hegota-devnet-0 relida
+    directamente às 09:14 UTC — continua "launch target:
+    Friday 2026-12-11", sem registo primário de lançamento
+    nem nova data, sétima leitura seguida (rondas 99, 109,
+    119, 129, 139, 149, 159); checklist inalterada
+    (sys-asm#60 aberto, corrida Hive v0.1.0 pendente).
+    Rastreador ethproofs não relido nesta ronda.
+    **Actualização da ronda 169 — engenharia antes de
+    slogans.** (a) **Fonte independente nova:** Pigfox,
+    "Proof of solvency needs better engineering, not better
+    slogans" (12 dez 2026; leitura directa 13 dez 14:14
+    UTC). Tese: a prova de solvência é um controlo
+    estreito; falha antes da criptografia se a fronteira
+    contabilística estiver errada. Exige declaração precisa
+    de âmbito de activos (controlados vs. onerados,
+    emprestados, em ponte, dados em garantia), âmbito de
+    passivos (saldos, levantamentos pendentes, linhas
+    internas, défices de margem, recebíveis de afiliadas,
+    obrigações fora da cadeia ligadas a fundos de
+    clientes), momento de medição (altura de bloco,
+    instante, fonte de preços) e fronteira de entidade
+    (entidades jurídicas e carteiras dentro da prova).
+    Formato útil: balanço por categorias — activos L1
+    nativos sob controlo directo, stablecoins sob controlo
+    directo, custódia qualificada, garantia noutro lugar,
+    recebíveis de afiliadas; passivos de clientes,
+    levantamentos pendentes, défices de margem, crédito
+    institucional, contas operacionais — com provas por
+    categoria, para um total único não esconder classes de
+    risco distintas. Folha de passivos proposta:
+    `H(domain || user_id_commitment || asset_id ||
+    balance_minor_units || salt)`, com separação de domínio
+    entre activos/versões, unidades menores contra deriva
+    de arredondamento, identificador comprometido e regras
+    determinísticas publicadas para reprodução da raiz;
+    rupturas típicas: excluir contas dormentes/restritas,
+    construir a árvore de réplicas atrasadas face ao livro
+    de levantamentos, reutilizar sais, saldos negativos
+    sem tratamento claro. Verificação do utilizador com
+    entradas brutas, não só um visto verde na aplicação.
+    ZK melhora privacidade e compressão da verificação,
+    não corrige contabilidade fraca: prova privada sobre
+    passivos incompletos continua incompleta. Controlo de
+    activos ≠ conhecimento de endereços: mensagens
+    assinadas ligadas a instante e identificador de
+    declaração, separação hot/cold/custódia de terceiros,
+    sinais de janela (entradas antes e saídas depois da
+    atestação, stablecoins emprestadas perto da janela,
+    reutilização de endereços entre entidades). Gestão de
+    chaves e levantamentos como controlos de primeira
+    classe, com métricas publicáveis (% em cold storage,
+    maior exposição a um assinante, tempos de
+    levantamento, ajustes manuais por semana, atraso de
+    reconciliação). Garantia contínua em vez de foto:
+    raízes frequentes versionadas com histórico arquivado,
+    séries de 90 dias de composição e cobertura por
+    activo, alertas de movimentos e mudanças de endereços,
+    documentação pública de passivos excluídos.
+    Para o BankProof, é a lista de verificação de
+    engenharia que traduz o §13.5 para requisitos
+    testáveis: categorias antes de totais, fronteira
+    declarada, folha com domínio e unidades menores,
+    entradas brutas para o cliente, série histórica —
+    sem nenhuma afirmação sobre a solvência de qualquer
+    instituição nomeada. (b) **Sem mudança:**
+    hegota-devnet-0 relida directamente às 14:14 UTC —
+    continua "launch target: Friday 2026-12-11", sem
+    registo primário de lançamento nem nova data, oitava
+    leitura seguida (rondas 99, 109, 119, 129, 139, 149,
+    159, 169); checklist inalterada (sys-asm#60 aberto,
+    corrida Hive v0.1.0 pendente). ERC-8553/E-SHRINCS sem
+    actividade nova nas buscas (última actividade 12 dez
+    em ambos os tópicos).
+
+    **Actualização da ronda 179 — a mesma prova, dois
+    veredictos; e zkTLS autentica origem, não completude.**
+    (a) **Avaliadores divergem sobre a prova diária**
+    (fontes novas nos docs, leitura directa 13 dez 2026
+    19:15 UTC). YieldScope, "Backpack Exchange Review
+    2026" (dados da plataforma 13 dez 2026, auto-sync):
+    nota C, 3 de 5 critérios — aprova regulação, prova de
+    reservas e levantamento flexível; reprova fundo de
+    seguro e histórico. Regista prova diária zk-SNARK
+    desde ago/2025 (PoRv2, spot/margem/PnL, código aberto)
+    e descreve-a como "independentemente verificada" pela
+    OtterSec — formulação mais forte do que a fonte
+    primária sustenta (ronda 159: sistema desenvolvido em
+    parceria com a empresa; o verificador prova soma e
+    não-negatividade dos passivos, sem garantir inclusão
+    de todos; activos são soma da própria empresa).
+    TraderIndicators, "Is Backpack Exchange Safe?"
+    (revisto em 12 dez 2026 quanto a licenças, propriedade,
+    renomeações, fechos e incidentes; última verificação
+    completa de taxas e outros números em 21 ago 2026):
+    nota B, 75/100 — e, no campo prova de reservas,
+    "No standard proof of reserves publication". As duas
+    páginas não podem estar ambas certas na mesma
+    definição: ou "padrão" exige um formato que a prova
+    diária não cumpre (a página não define o termo), ou o
+    campo está desactualizado face à própria revisão de
+    12 dez. Para o BankProof, é o problema da ronda 169
+    visto do lado do leitor: sem enunciado preciso do que
+    a prova afirma (lados, âmbito, cadência, verificador,
+    independência), dois avaliadores razoáveis classificam
+    o mesmo artefacto de formas opostas — e um selo sem
+    enunciado não é verificável. (b) **O que está atrás da
+    prova: backstop não divulgado** (YieldScope, ibid.,
+    citando Tekedia e CoinLedger — fontes citadas não
+    lidas directamente nesta ronda, valores por verificar
+    na fonte primária): fundo de seguro interno de
+    tamanho não divulgado e não auditado; em 10 out 2025,
+    num flash crash com US$ 181,6 mi de liquidações
+    segundo a fonte, depósitos novos de utilizadores
+    teriam sido aplicados automaticamente a cobrir saldos
+    negativos de outros (socialização de perdas), com a
+    empresa a declarar-se solvente a 100,89% de reservas
+    na altura. Registado como alegação de fonte secundária,
+    sem afirmação sobre a solvência da instituição. A
+    lição de desenho é independente do caso: uma prova de
+    passivos de clientes não diz nada sobre a regra de
+    alocação de perdas quando saldos ficam negativos, nem
+    sobre o tamanho do colchão que absorve o défice —
+    no BankProof, a regra de socialização (quem paga,
+    em que ordem, com que tecto) e o fundo que a sustenta
+    têm de ser parte do objecto de prova publicado, não
+    uma nota de rodapé descoberta num incidente.
+    (c) **ZKSL: zkTLS + zkVM para PME brasileiras**
+    (Oliveira, nov/2025, Zenodo, versão 1.0; leitura
+    directa das secções 1–3). Construção: extracção
+    autenticada de dados off-chain via zkTLS (prova de
+    que a resposta HTTPS veio do servidor certificado,
+    sem cooperação do servidor), cálculo de score dentro
+    de zkVM, atestação como token soulbound ERC-5192 com
+    expiração; aplicação alegada a PME brasileiras com
+    dados da Receita Federal/gov.br, e alegação de
+    redução de colateral de 150% para 50% com incumprimento
+    abaixo de 5% — números do autor, autopublicados, sem
+    revisão por pares localizada e não verificados nesta
+    ronda. O próprio modelo de ameaças concede os limites
+    que importam aqui: autoridades de certificação são
+    confiadas; um fornecedor de dados comprometido pode
+    servir respostas maliciosas (não pode forjar a
+    assinatura da CA, mas pode mentir no conteúdo); e
+    nada na construção impede divulgação selectiva — o
+    utilizador escolhe a sessão, a conta e o momento que
+    prova. Ou seja: zkTLS prova **origem e integridade
+    de transporte**, não completude nem verdade do dado
+    de origem — o mesmo buraco de completude da prova de
+    passivos (docs/07), agora na ingestão. Para o
+    BankProof, zkTLS é candidato para trazer dados de
+    sistemas legados para dentro do circuito sem API do
+    banco, mas só com as três amarras que a ZKSL não
+    fecha: compromisso prévio com o conjunto completo de
+    contas/fontes, frescura e anti-repetição da sessão, e
+    responsabilidade identificável de quem serve o dado.
+    (d) **Sem mudança:** hegota-devnet-0 relida
+    directamente às 19:15 UTC — continua "launch target:
+    Friday 2026-12-11", sem registo primário de lançamento
+    nem nova data, nona leitura seguida (rondas 99, 109,
+    119, 129, 139, 149, 159, 169, 179); checklist
+    inalterada (sys-asm#60 aberto, corrida Hive v0.1.0
+    pendente).
+
+    **Actualização da ronda 189 — a fonte primária corrige
+    o rótulo; zkTLS convence só a testemunha; a regulação
+    não nomeia ZK.** (a) **Tekedia lida directamente**
+    (14 out 2025; item em aberto da ronda 179 fechado):
+    confirma US$ 181,6 mi de liquidações (US$ 71,8 mi em
+    perpétuos SOL), depósitos novos aplicados a "equidade
+    não liquidada" e activos da plataforma de US$ 425 mi
+    contra US$ 421 mi de utilizadores (100,89% declarados
+    na altura) — mas o mecanismo descrito é a liquidação
+    da **própria** equidade negativa do utilizador
+    liquidado (fundo de seguro cobre primeiro; depósito
+    antes da liquidação final é alocado ao défice;
+    enquadramento non-recourse do CEO), não a cobertura
+    dos saldos negativos de outros com depósitos de
+    terceiros, como o rótulo "socialização de perdas" da
+    ronda 179 sugeria. Cascata de liquidação registada:
+    livro de ordens 99,82%, market makers 0,18%,
+    auto-deleveraging 0% no episódio. (b) **Fonte que
+    contesta o rótulo** (Phemex News, 21 out 2025,
+    conteúdo de terceiros com disclaimer próprio):
+    investigação da empresa concluída a afirmar que não
+    houve perdas socializadas nem clawbacks, com plano de
+    compensação (contas spot-futures abaixo de 5x e
+    empréstimos BTC auto-liquidados compensados por
+    inteiro; acima de 5x, parcial; 50% das taxas de
+    liquidação devolvidas). Divergência de data por
+    resolver (10 out na Tekedia/YieldScope, 11 out na
+    Phemex — plausivelmente fuso, não verificado). Sem
+    afirmação sobre a solvência da instituição. Lição
+    reforçada: o objecto de prova tem de publicar a regra
+    de alocação de perdas com vocabulário definido —
+    "socialização", "equidade não liquidada" e
+    "compensação" descrevem três desenhos diferentes, e
+    sem definições o leitor não distingue qual vigora.
+    (c) **zkTLS é verificador designado** (TLSNotary,
+    17 jun 2026, leitura directa; fonte nova nos docs):
+    cliente e servidor partilham a chave simétrica, logo
+    uma sessão só do provador é forjável como uma captura
+    de ecrã; é preciso uma testemunha **durante** a
+    sessão, e a prova convence só quem participou —
+    quem está fora não exclui conluio testemunha–provador.
+    O artefacto portátil é uma **atestação assinada** pelo
+    notário (verificador delegado, cego ao conteúdo via
+    MPC); o ZK garante divulgação selectiva fiel ao
+    compromisso, não que a sessão foi genuinamente
+    testemunhada. Mitigações nomeadas: correr o próprio
+    verificador (não portátil), um notário reputado,
+    M-de-N notários independentes, notários com stake
+    slashável. Para o BankProof, isto fecha a quarta
+    amarra da ronda 179: usar zkTLS na ingestão sem
+    nomear quem testemunha (e quantos, com que
+    responsabilidade) troca o buraco de completude por um
+    buraco de testemunha — a confiança não desaparece,
+    muda de sítio, e tem de ser declarada no enunciado.
+    (d) **Regulação de stablecoins sem ZK nomeado**
+    (OCC Bulletin 2026-50, 21 out 2026, leitura directa;
+    guia Orochi, dez/2026, fornecedor): regra final que
+    implementa o GENIUS Act (promulgado 18 jul 2025),
+    eficaz 18 jan 2027, novo 12 CFR 15 com activos de
+    reserva, resgate, gestão de risco, auditorias/
+    relatórios/supervisão, custódia e backstop de capital
+    e operacional; BSA/AML/OFAC ficam para rulemaking
+    separado. Segundo o guia, o regime exige reservas
+    ≥1:1, composição mensal pública, exame por firma de
+    contabilidade registada e certificação CEO/CFO —
+    nenhum dos regimes (GENIUS/MiCA) nomeia tecnologia de
+    prova. A tabela do guia ordena as camadas: atestação
+    do contabilista (verificação legal dos livros),
+    árvore de Merkle de passivos, feed de oráculo e prova
+    ZK de reservas (regra sobre dados comprometidos, a
+    cada actualização) — com o limite honesto de que a ZK
+    não prova que um saldo bancário comprometido
+    corresponde aos registos do banco. Para o BankProof:
+    o desenho vendável ao supervisor é prova contínua
+    **entre** atestações periódicas, com a atestação a
+    ancorar a verdade dos dados de origem — não a
+    substituição da auditoria pela matemática.
+    (e) **Sem mudança:** hegota-devnet-0 relida
+    directamente — continua "launch target: Friday
+    2026-12-11", sem registo primário de lançamento nem
+    nova data, décima leitura seguida (rondas 99–189);
+    checklist inalterada (sys-asm#60 aberto, corrida Hive
+    v0.1.0 pendente).
+
+## 13.6 Stage 2 — zero-knowledge privacy (v0.3 target; council decision 2026-12-09)
+
+Stage 1 (shipped in v0.2) is k-anonymity by groups of 16 with a per-snapshot
+permutation (see docs/04): it bounds, but does not eliminate, the
+neighbour-balance leak of an inclusion proof. Stage 2 removes the leak with
+zero-knowledge proofs and is the v0.3 target. The system is NOT fixed: the
+candidates are Pedersen commitments + Bulletproofs, or a STARK. The choice is
+made only after a benchmark on the verifier hardware (proving time,
+verification time, proof size at the 12,400-account demo scale and at
+production scale); the benchmark decides, not a preference stated in advance.
+A system built on BN254 pairings is excluded by the Ethereum Foundation's
+06/12/2026 insecurity notice for that curve (see §13.5, point 14). Until
+Stage 2 ships, every claim about the privacy of an inclusion proof must name
+Stage 1 and its limit.
 
 ## Bibliografia — adições, ronda de pesquisa 11 (7 dez 2026)
 
@@ -1490,9 +3110,12 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
 36. Zhou, Y., Cai, D., Chen, Y., Zhang, L. & Kan, H. (2026).
     "Pethoa: Dynamic Proofs of Assets for Hidden Address Sets
     on Account-Based Blockchains". IACR ePrint 2026/2982,
-    anunciado a 23 nov 2026. Citado via o resumo do ePrint e a
-    notícia do IACR; artigo completo não lido directamente
-    nesta ronda.
+    anunciado a 23 nov 2026; recebido a 22 nov 2026, aprovado
+    a 23 nov 2026; CC BY. Resumo lido directamente na página
+    do ePrint a 10 dez 2026 (ronda 79, via navegador); o PDF
+    continua bloqueado pelo Cloudflare Turnstile. Autores e
+    afiliações confirmados: Zhou, Cai, Chen e Kan (Fudan),
+    Zhang (HKUST).
 37. Zcash Improvement Proposals (2026). ZIP 257, "Deployment
     of the Orchard Temporary Vulnerability Mitigation and NU6.2
     Network Upgrade", estado Final, criado 9 jun 2026
@@ -1539,7 +3162,7 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     taxonomia de rya-sge.github.io (jun 2026) e o HexaLabs
     (14 abr 2026) — fontes secundárias, não lidas directamente
     nesta ronda. Ver também LayerZero Research (2026),
-    verificação formal em Lean da expansão de bytecode do
+    verificação formal (prova verificada por máquina) da expansão de bytecode do
     Jolt (60 de 67 instruções), citada via CryptoBriefing
     (fonte secundária).
 
@@ -1617,7 +3240,7 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     `0xe71e6620`); recibos anteriores não verificam com a
     3.1.0. Lidas via o espelho newreleases.io do lançamento no
     GitHub (espelho secundário de um texto primário).
-53. OpenVM v2.1.0 (2026). Verificador STARK certificado em Lean
+53. OpenVM v2.1.0 (2026). Verificador STARK com prova verificada por máquina
     (Swirl); cinco avisos corrigidos, dois de severidade Alta
     (5 nov 2026). Citado via o arquivo ZK Tech do B3Pay Blog
     (fonte secundária).
@@ -1679,3 +3302,1270 @@ futura. Ver `docs/09 §9.4` para o enquadramento de Basileia e
     Brisbane, Austrália, 2026); continua só a v1 (submetida a
     6 jun 2026). Verificado via a página do arXiv (resultado
     de pesquisa).
+
+## Bibliografia — adições, ronda de pesquisa 79 (10 dez 2026)
+
+62. Ethereum Foundation (2026). leanSPHINCS — repositório
+    `ethereum/lean-sphincs` (criado a 7 dez 2026; leitura
+    directa do README a 10 dez 2026, 06:38 UTC): esquema de
+    assinaturas sem estado baseado em hashes, derivado do
+    SLH-DSA, WOTS+C e Keccak-256; especificação normativa em
+    Lean 4 com prova de segurança; FORS k=16, a=10, hipertree
+    h=18+5+5, WOTS+C v=36, w=16, T=340; 143 bits SUF-CMA no
+    modelo da permutação aleatória; assinatura de 5 646 bytes;
+    chave pública de 36 bytes, semente secreta de 32 bytes;
+    mensagem de 36 bytes; execução em EVM ≤ 82 109 gas;
+    piso de calldata de 390 040 gas (após Glamsterdam);
+    limites de 340 000 / 32 610 000 assinaturas. Aviso do
+    repositório: sob auditoria, pode mudar por razões de
+    segurança, não usar em produção.
+63. Crypto Briefing (2026). "Ethereum Foundation publishes
+    leanSPHINCS post-quantum signature spec", 9 dez 2026,
+    21:56 UTC — leitura directa. Regista a publicação e a
+    formalização em Lean 4, mas inverte os números: escreve
+    assinaturas de ~7 740 bytes, ~27% menores do que a versão
+    da EIP-8141, quando 5 646 é que é ~27% menor do que
+    7 740 (número primário no repositório, confirmado pela
+    CryptoNews e pelo resumo da ACDT #106). Citado com a
+    correcção.
+64. CryptoNews (2026). "Ethereum Foundation Publishes
+    Post-Quantum Signing Spec", 10 dez 2026, 05:22 UTC:
+    repositório com especificação em Lean 4, código Python
+    para criar assinaturas e verificação em EVM; assinatura de
+    5 646 bytes, ~27% menos do que os 7 740 bytes da versão
+    que a EIP ainda referencia; auditorias a começar a 10 dez
+    (Trent Van Epps). Citado via resultado de pesquisa.
+65. All Core Devs — Testing (ACDT) #106, 7 dez 2026
+    (ethereum-magicians.org): congelamento suave das duas
+    especificações até ao fim do dia; XMSS de camada única;
+    144 bits de segurança; assinatura de ~5,7 KB; retirada
+    da FOCIL (EthLabs, 3 dez) e da EIP 7709; EIPs essenciais
+    8298, 8151 e 8163; lançamento em março com mainnet em
+    abril em discussão. Citado via resultado de pesquisa.
+66. Aviatrix Threat Research (2026). "Anthropic Blocks
+    AI-Assisted Cryptanalysis Amid ECC Weakness Fears",
+    9 dez 2026 — leitura directa: a Anthropic actualizou as
+    políticas de uso para bloquear a criptanálise assistida
+    por IA no Claude Opus 5.5, Fable 5.2 e Mythos 5.2,
+    proibindo o desenvolvimento de novos ataques contra
+    algoritmos criptográficos largamente usados e os seus
+    fundamentos matemáticos; o Chrome deixa de confiar em
+    chaves de AC em ECDSA P-256 a partir de março de 2027.
+67. FireCompass (2026). Kulkarni, S., "Crypto Weaknesses &
+    Post-Quantum Migration: Inventory First", 9 dez 2026 —
+    leitura directa: as seis afirmações da declaração conjunta
+    de 5 dez; aviso da NSA PP-26-4956; declaração do NIST de
+    3 dez (confiança nas normas pós-quânticas; calendário de
+    descontinuação revisto e mais agressivo); Chrome sem
+    confiança em chaves de AC ECDSA P-256 a partir de 15 mar
+    2027 (cadeias, não folhas; ~27,5% dos novos certificados
+    TLS de novembro assinados por AC com chaves P-256;
+    BleepingComputer encontrou chaves de AC P-256 nas cadeias
+    da Google, Cloudflare, OpenAI, API da Anthropic e FBI);
+    datas CNSA 2.0 (1 jan 2027 novas aquisições; 31 dez 2030
+    retirada); destino ML-KEM-1024 / ML-DSA-87; CIRG de 21
+    criptógrafos incluindo Dan Boneh e Matthew Green
+    (resultados partilhados a 16 nov; avaliação inicial a
+    30 nov); Schneier (3 dez, fonte única) sobre a P-256;
+    director executivo da Cloudflare sobre o RSA (via The
+    Next Web); Anthropic em abril de 2026 (bugs de
+    implementação em TLS/AES-GCM/SSH) e julho de 2026
+    (ataques melhorados, incluindo ao candidato HAWK).
+68. EthProofs (2026). Rastreador de prova em tempo real —
+    leitura ao vivo, 10 dez 2026, 06:37 UTC
+    (ethproofs.org): fase 2 de 5; 8 provadores avaliados, 3
+    elegíveis (os mesmos três); 401 496 blocos, 75,7% abaixo
+    de 10 s (meta ≥70%); total de provas 310 226, elegíveis
+    303 966 (98%); elegibilidade semanal inalterada; custos
+    dos líderes inalterados (US$ 0,0023 / 0,0037 / 0,0017).
+69. EthProofs (2026). Benchmarks do lado do cliente —
+    releitura ao vivo, 10 dez 2026, 06:38 UTC
+    (ethproofs.org/csp-benchmarks): resultados de 2 nov 2026
+    inalterados; os mesmos 15 sistemas; colunas de auditoria
+    e manutenção confirmadas; ProveKit com campo BN254.
+70. Wavect GmbH (2026). "Zero-Knowledge Proofs in 2026:
+    Production-Ready?" — verificação de versões de 5 dez 2026
+    relida via pesquisa a 10 dez 2026, continua a ser a
+    última: SP1 v6.10.0 (23 out 2026), RISC Zero v3.1.0
+    (10 nov), OpenVM v2.1.0 (4 nov), Jolt v0.3.0-alpha
+    (1 out 2025), Noir 1.0.0. Nenhuma versão nova entre 5 e
+    10 dez 2026.
+71. Cryptonomist (2026). "Elliptic Curve Cryptography Weakness
+    Discovery by Anthropic, OpenAI", 8 dez 2026: o Chrome
+    deixa de confiar em chaves de AC P-256 a 15 mar 2027; a
+    EF avisou a 6 dez que a BN254 deve ser tratada como
+    insegura, incluindo contra atacantes clássicos; RSA-2048
+    não quebrado. Citado via resultado de pesquisa.
+72. The Block (2026). "Anthropic, OpenAI discover 'serious'
+    weakness in elliptic-curve cryptography: NYT", 8 dez 2026:
+    a Anthropic identificou a fraqueza em outubro, a OpenAI
+    reproduziu-a em novembro; gravidade por determinar; sem
+    confirmação oficial das curvas. Citado via resultado de
+    pesquisa. Unchained (2026), 8 dez 2026, e Decrypt (2026),
+    8 dez 2026, convergem no mesmo relato do NYT.
+
+## Bibliografia — adições, ronda de pesquisa 89 (10 dez 2026)
+
+73. Ethlabs (2026). Francesco, Barnabé & Caspar, "The fastest
+    path to pqai consensus: pq-orbit", ethereum-magicians.org,
+    10 dez 2026, 13:54 UTC — leitura via pesquisa: a leanXMSS
+    tem assinaturas de ~2,2 KB contra 96 bytes da BLS (~23×) e
+    não agrega nativamente; 8 000–16 000 atestantes por época
+    (exemplo: 7 168 maiores + 1 024 sorteados); tecto de bloco
+    de 1 024 assinaturas (~2,2 MB); saldo efectivo máximo
+    proposto de 2 048 para 8 192 ETH; cenário de baixa
+    consolidação com ~60% da participação no núcleo e
+    ~8,8 milhões de ETH para reverter a finalidade (contra
+    ~14,3 milhões hoje); degrau temporário até à leanVM;
+    alternativa pq-gasper atrasa ~1 trimestre.
+74. OnChainBeat (2026). "Ethereum devs cut four EIPs from
+    Hegotá to clear way", 10 dez 2026, 16:01 UTC — ACDC #193
+    (10 dez, 14:00 UTC): EIP-7805 (FOCIL), EIP-8334, EIP-8383
+    e EIP-8411 "declined" (Forkcast, 15:05 UTC); EIP-8365 e
+    EIP-8483 "scheduled"; EIP-8015 continua agendada; EIP-8148
+    em consideração; citação de Vitalik Buterin sobre a remoção
+    dos EIPs não críticos para o consenso PQAI. Citado via
+    resultado de pesquisa; convergente com CryptoTimes (10 dez
+    2026) e Crypto Briefing (10 dez 2026, 15:49 UTC).
+75. Fellowship of Ethereum Magicians (2026). "PQ-EL Breakout
+    #1, December 8, 2026" — leitura directa: Bogota DevNet 3
+    saltada; hegota-devnet-0 conjunta EL+CL para o fim da
+    semana; EIP-7851 (SETSELFDELEGATE) escolhida sobre a
+    EIP-8298 (SETCODEFROM); congelamento SLH-DSA a 11 dez;
+    procura de auditores para a leanSPHINCS a partir de 9 dez,
+    conclusão apontada a 11 dez; EIP-8288 reserva o leanSTARK.
+76. Ethereum Foundation (2026). Repositório `ethereum/lean-sphincs`
+    — leitura directa, 10 dez 2026, 16:39 UTC: commit actual
+    1758c48e152ca22317b8e680242301505db44a19; 111 commits; 48
+    estrelas; 6 forks; execução em EVM revista para ≤ 82 988
+    gas (chamada quente; +2 500 a frio); restantes parâmetros
+    inalterados (assinatura 5 646 B; 143 bits SUF-CMA).
+77. Ethereum Research Daily (2026). "December 10, 2026:
+    leanSPHINCS parameters chosen, EIP-8141 claim rework",
+    blog.mushroom.cv — via pesquisa: PR #12826 fundido a 9 dez
+    2026, 11:48 (EIP-8141 passa a especificar a leanSPHINCS
+    pelo crate leanVM); #12867 fundido e revertido; LEANSPHINCS_
+    VERIFIER com ~14 k gas por frame de prova (KBryan, medição
+    própria); EIP-8291 (9 dez, Cyimon), privacy pool
+    pós-quântica (Cairo/Stwo, leanPCS, ML-KEM-768 +
+    ChaCha20-Poly1305, autenticação externa leanSPHINCS).
+78. OneBitBay (2026). "Why Ethereum wallets can adopt
+    quantum-resistant signatures before validators do", 10 dez
+    2026 — leitura directa: meta da EF para o fim de 2027
+    cobre ECDSA das contas, BLS dos validadores e KZG dos
+    blobs; verificador leanSPHINCS em 1–2 meses; ~733 000
+    validadores activos a 9 dez; pq-devnet-1 (27 nov, 10 000
+    validadores/20 nós) e pq-devnet-2 (8 dez, 65 536/182 nós);
+    8 510 validadores com ~270 000 ETH sem endereço de
+    levantamento EL; ~0,1% da oferta de ETH em contas
+    abandonadas com chaves expostas; EIP-8425 (recuperação por
+    prova ZK da seed phrase); EIP-8530 (3 dez, leanXMSS).
+79. Ruiter, S. A. (2026). "Proving the Assets Behind a Token:
+    Daily NAV Pushes on Ethereum, and a Zero-Knowledge Reserve
+    Proof over Custodian-Signed Statements", 4 nov 2026 —
+    citado via a página do autor: prova de reservas em ZK
+    sobre declarações assinadas pelo custodiante; circuito para
+    8 declarações (EdDSA, Poseidon, Groth16); feeds Chainlink
+    de NAV/reserva com actualizações de ~24 h.
+80. Eati, H. P. (2026). "A Comparative Study of Proof of Reserve
+    Schemes with Post-Quantum Security Analysis", dissertação
+    de mestrado, Youngstown State University, 2026 (OhioLINK
+    ETD) — citado pelo resumo e metadados: quinze esquemas de
+    prova de reserva; três problemas abertos (exclusão, setup
+    de confiança, quântico); conclusão do autor de que só o
+    Plonky2/3 cumpre os requisitos pós-quânticos e de setup;
+    texto completo com divulgação adiada até 1 maio 2027.
+81. EthProofs (2026). Rastreador de prova em tempo real — leitura
+    ao vivo, 10 dez 2026, 16:38 UTC (ethproofs.org): fase 2 de
+    5; 8 provadores avaliados, 3 elegíveis (os mesmos três);
+    401 488 blocos, 75,7% abaixo de 10 s (meta ≥70%); total de
+    provas 310 231, elegíveis 303 987 (98%); elegibilidade
+    semanal e custos dos líderes inalterados.
+82. EthProofs (2026). Benchmarks do lado do cliente — releitura
+    ao vivo, 10 dez 2026, 16:38 UTC (ethproofs.org/csp-
+    benchmarks): resultados de 2 nov 2026 inalterados; os
+    mesmos 15 sistemas; colunas de auditoria e manutenção
+    confirmadas; ProveKit com campo BN254. Quarta leitura
+    seguida sem mudança.
+83. Thaler, J. (2026). Declarações de 1 dez 2026 sobre o Jolt
+    baseado em hashes (via TokenTrace e WEEX): versão com hashes
+    perto de concluída, provas esperadas de várias centenas de
+    KB; versão Grid Jolt de conhecimento zero com conhecimento
+    zero estatístico. Citado via resultado de pesquisa.
+84. PANews (2026). "Ethereum Foundation Releases leanSPHINCS
+    Post-Quantum Signature Specification", 10 dez 2026 — repete
+    o erro invertido: chaves públicas de 32 bytes e assinaturas
+    de ~7 740 bytes, "cerca de 27% menores" do que a versão da
+    EIP-8141. Citado via resultado de pesquisa, como exemplo da
+    propagação do erro corrigido na ronda 79.
+85. AInvest (2026). "The Warning Named No Broken Algorithm. The
+    Market Priced It Anyway.", 9 dez 2026 — verificação de
+    factos: nenhuma declaração oficial nomeia algoritmos; a
+    inferência de Valsorda a partir da linha de inventário da
+    NSA é contestada (Nadim Kobeissi); RSA-2048 não
+    comprometido (via Financial Times). Citado via resultado de
+    pesquisa.
+86. steamdb.com (2026). "Ethereum devs weigh 'urgent mode':
+    testnet to mainnet in 21 days, not 40, if ECDSA breaks",
+    10 dez 2026 — PR de Barnabas Busa (9 dez 2026), aberto, não
+    fundido: modo urgente de 21 dias para ameaças publicamente
+    conhecidas que só uma actualização de protocolo resolve
+    (ex.: ECDSA praticamente quebrável); próxima chamada de
+    consenso proposta para 22 dez. Citado via resultado de
+    pesquisa.
+
+## Bibliografia — adições, ronda de pesquisa 99 (11 dez 2026)
+
+87. EthPandaOps (2026). "hegota-devnet-0 spec",
+    notes.ethereum.org/@ethpandaops/hegota-devnet-0 — leitura
+    directa, 11 dez 2026, 02:37 UTC: alvo de lançamento
+    sexta-feira 11 dez 2026; âmbito Heze (EIP-8483, EIP-8015,
+    EIP-8365) + Bogota (EIP-8141, EIP-7851, EIP-8151); EIP-8483
+    em leanXMSS de árvore única de 144 bits
+    (bindings-v0.23.0-beta.3; chave pública 36 B, assinatura
+    1 894 B); consensus-specs v1.7.0-beta.6 etiquetada a
+    10 dez; ratificação do âmbito EL na ACDE #251 (17 dez);
+    EIP-8141 com assinaturas de 7 740 bytes no rascunho,
+    pendente da actualização para 5 646 bytes; checklist
+    pré-lançamento com dois itens por fechar (EELS#4161,
+    EELS#4167); só a imagem Lodestar disponível.
+88. Ethereum Foundation (2026). Repositório `ethereum/lean-sphincs`
+    — leitura directa, 11 dez 2026, 02:37 UTC (github.com/
+    ethereum/lean-sphincs): commit actual
+    28e21de4740a7028094fc8ceb29faa6fbd8fcdd3 (era
+    1758c48e152ca22317b8e680242301505db44a19), 112 commits
+    (eram 111), 52 estrelas (eram 48), 7 forks (eram 6);
+    execução em EVM ≤ 82 952 gas (era ≤ 82 988; chamada
+    quente, +2 500 a frio, 812 chamadas Keccak-256); restantes
+    parâmetros inalterados (assinatura 5 646 B; chaves 36 B
+    pública / 32 B semente secreta; 143 bits SUF-CMA); aviso
+    "sob auditoria" mantém-se.
+89. Symbolic Software (2026). "Releasing leansphincs: Ethereum's
+    leanSPHINCS in Rust", 10 dez 2026 (symbolic.software) —
+    leitura directa: `leansphincs` 0.1.0, implementação pura em
+    Rust, `no_std`, MIT/Apache-2.0, sem `unsafe`, igual à
+    especificação Lean 4 byte a byte; segue o Spec.lean no
+    commit 164608f; assinatura em ~5,8 ms num só núcleo;
+    verificação com exactamente 829 permutações Keccak-f[1600];
+    5 646 bytes contra 7 856 da SLH-DSA-128s (−28%); explicação
+    de porque os hashes de 18 bytes (144 bits) dão 143 bits de
+    segurança (resistência a colisão de alvo, não a colisão
+    simples).
+90. Buterin, V. (2026). Proposta de SHA3-384 para as duas camadas
+    da Ethereum, 2027–2028 — post no X, 10 dez 2026, citado via
+    crypto.news ("Vitalik Buterin proposes Ethereum's last
+    major cryptographic overhaul for 2027–2028"), BeInCrypto e
+    ETH Updates (leitura via pesquisa): passar execução
+    (Keccak-256) e consenso (SHA-256) para SHA3-384, mesma
+    permutação Keccak-f[1600], saída de 384 bits; resistência a
+    colisões clássicas de 128 para 192 bits; ramos de Merkle de
+    32 para 48 bytes (40 bytes como mínimo); rever ainda o
+    hashing das chaves de armazenamento, a EVM e os endereços;
+    proposta, sem EIP e sem decisão dos programadores.
+91. OnChainBeat (2026). "Ethereum cuts four Hegotá EIPs for
+    post-quantum consensus", 10 dez 2026 — leitura via pesquisa:
+    pq-orbit continua sem EIP no Forkcast; especificação e
+    implementação em Prysm em curso; primeira devnet do
+    pq-orbit dentro de uma a duas semanas, testnet cerca de
+    dois meses depois; próxima chamada de consenso proposta
+    para 22 dez; Buterin: amarrar o consenso pós-quântico à
+    leanVM convidaria a atalhos, porque verificar a leanVM
+    poderia exigir uma segunda verificação formal completa do
+    seu verificador noutra linguagem.
+92. Tan, H. X. et al. (2026). "Proving the Wrong Program:
+    Miscompilations as a Threat to zkVM Guarantees", arXiv
+    2611.04701v1, submetido a 3 nov 2026 — citado via o resumo
+    do arXiv: primeiro estudo empírico do risco de
+    miscompilação para as garantias dos zkVMs; 88
+    miscompilações conhecidas do rustc/LLVM; 48 de 88 produzem
+    output errado no SP1 e 46 no Jolt, incluindo os mesmos
+    15 bugs do rustc nos dois.
+93. EthProofs (2026). Rastreador de prova em tempo real — leitura
+    ao vivo, 11 dez 2026, 02:37 UTC (ethproofs.org): fase 2 de
+    5; 8 provadores avaliados, 3 elegíveis (os mesmos três);
+    401 392 blocos, 75,7% abaixo de 10 s (meta ≥70%); total de
+    provas 310 161, elegíveis 303 871 (98%); elegibilidade
+    semanal e custos dos líderes inalterados.
+94. EthProofs (2026). Benchmarks do lado do cliente — releitura
+    ao vivo, 11 dez 2026, 02:38 UTC (ethproofs.org/csp-
+    benchmarks): resultados de 2 nov 2026 inalterados; os
+    mesmos 15 sistemas; colunas de auditoria e manutenção
+    confirmadas; ProveKit com campo BN254. Quinta leitura
+    seguida sem mudança.
+95. CryptoNews (2026). "Ethereum Foundation Publishes
+    Post-Quantum Signing Spec", 10 dez 2026 — leitura via
+    pesquisa: "a nova especificação Lean 4 pede 5 646 bytes por
+    assinatura, cerca de 27% menos do que os 7 740 bytes da
+    versão a que a EIP ainda faz referência"; confirma a
+    distinção entre a especificação nova e a versão do rascunho
+    da EIP-8141; auditorias a começar a 10 dez (Trent Van
+    Epps).
+
+## Bibliografia — adições, ronda de pesquisa 109 (11 dez 2026)
+
+96. Banca d'Italia (2026). "Trasferimenti interbancari
+    riservati con prove a conoscenza zero (Zero-Knowledge
+    Proofs) e divulgazione selettiva", série *Mercati,
+    infrastrutture, sistemi di pagamento* n.º 98, 9 dez 2026
+    (bancaditalia.it — anúncio lido directamente, 11 dez
+    2026, 12:37 UTC; texto em inglês). Autores (via
+    Spaziocrypto): Gabriele Marcelli, Vitangelo Lasorella e
+    Pietro Tiberi. Modelo de confidencialidade regulada para
+    transferências interbancárias em registos permissioned:
+    originador identificável, destinatário e montante
+    escondidos, validade verificável do registo, divulgação
+    controlada ao supervisor com vínculo criptográfico.
+    Opiniões dos autores; sem sistema adoptado nem piloto.
+97. Tiberi, P., Marcelli, G. & Lasorella, V. (2026). "Relaxed
+    Sender Anonymity for CBDC Interbank Settlement: A
+    Zero-Knowledge Approach on Permissioned EVM", arXiv
+    2608.28529 (submetido a 28 ago 2026; v2 a 4 set 2026) —
+    resumo lido directamente: Hyperledger Besu/QBFT, Groth16
+    sobre BN254, Poseidon em árvore de Merkle incremental,
+    ECIES multi-destinatário, NoteRegistry append-only;
+    cinco nós; liquidação 8–16 s, verificação ~1 ms
+    (~220 mil gas), prova 4–12 s em ARM; confidencialidade
+    do destinatário só ao nível do protocolo (eventos
+    indexados pelo dono no protótipo).
+98. Spaziocrypto (2026). "Banca d'Italia Zero-Knowledge
+    Proof: Private Interbank Payments", 10 dez 2026
+    (en.spaziocrypto.com) — leitura directa: 37 pp., autores
+    e directorias, avanço sobre o Estudo n.º 93 (set 2026),
+    limites (Groth16 com setup de confiança; chave do
+    supervisor decifra o registo inteiro; recomendações de
+    limiar/rotação/revogação fora do âmbito).
+99. EthPandaOps (2026). "hegota-devnet-0 spec" — releitura
+    directa, 11 dez 2026, 12:37 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0): alvo
+    11 dez sem lançamento registado; EELS#4161 e EELS#4084
+    fundidos; abertos sys-asm#60 e EELS#4167; test release
+    EELS e Hive pendentes; imagens publicadas de sete
+    clientes EL e quatro CL.
+100. EIPsInsight (2026). Notas da All Core Devs — Consensus
+    #193 (10 dez 2026), publicadas a 11 dez 2026, 09:04
+    (ethereum-magicians.org) — leitura directa: SFI
+    EIP-8015/8365/8483 (8483 headliner), DFI
+    EIP-7805/8334/8383/8411, PQ-DC fora do caminho próximo,
+    PQ-Gasper vs PQ Orbit em paralelo, XMSS 2,2 → 1,8 KiB,
+    tecto de ~4 mil–16 mil atestadores sem agregação,
+    leanVM provadamente segura até 31 jan (confiança de
+    Emil), próxima ACDC a 22 dez, fork seguinte Izar.
+101. Ethereum Foundation (2026). Repositório
+    `ethereum/lean-sphincs` — leitura directa, 11 dez 2026,
+    12:37 UTC: commit e03316dff00781c6e11a9ddaba15d3f6b63a87d5,
+    116 commits, 56 estrelas, 8 forks, directório `audit/`
+    novo na raiz; parâmetros e gas (≤ 82 952) inalterados;
+    aviso "sob auditoria" mantém-se.
+102. Ryun1 (2026). "Challenge proposal: leansphincs-verify —
+    portable C for a Plutus leanSPHINCS verify builtin",
+    Ryun1/improve.blue issue #76, 11 dez 2026, 11:27 UTC —
+    leitura directa: desafio C/Plutus (Cardano) com
+    verificador diferencial; decisão A registada a 11 dez —
+    só abrir depois da auditoria, com a especificação
+    estável; cita ≤ 82 988 gas (figura anterior à revisão).
+103. EthProofs (2026). Rastreador de prova em tempo real e
+    benchmarks do lado do cliente — leituras ao vivo, 11 dez
+    2026, 12:37 UTC (ethproofs.org; ethproofs.org/csp-
+    benchmarks): 401 464 blocos, 75,7% abaixo de 10 s (meta
+    ≥70%), 310 295 provas, 303 976 elegíveis (98%); tabela
+    CSP de 2 nov 2026 inalterada, sexta leitura seguida.
+
+## Bibliografia — adições, ronda de pesquisa 119 (11 dez 2026)
+
+104. EthPandaOps (2026). "hegota-devnet-0 spec" — releitura
+    directa, 11 dez 2026, 22:37 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0): alvo
+    11 dez sem lançamento registado; EIP-8141 congelada em
+    `2a8d5a46` (PR-12912 fundido a 11 dez, leanSPHINCS presa
+    a e03316d, 5 646 B/36 B/21 200 gas, verificador P256
+    `0x81a2` removido); EELS#4167 e EELS#4175 fundidos;
+    `tests-hegota-devnet@v0.1.0` publicado a 11 dez
+    (`58942c65`); cinco CL a passar (lodestar, nimbus-eth2,
+    ethlambda, teku, silver), EL a alinhar-se à v0.1.0;
+    abertos sys-asm#60, corrida Hive v0.1.0, opcode EIP-7851
+    provisório (ACDE #251, 17 dez).
+105. Ethereum Foundation (2026). Repositório
+    `ethereum/lean-sphincs` e `audit/audit-scope.md` —
+    leitura directa, 11 dez 2026, 22:37 UTC: commit
+    e9adf0ecee3dc882338184d07468be80b3353466, 123 commits,
+    61 estrelas, 10 forks; parâmetros e gas (≤ 82 952)
+    inalterados; âmbito da auditoria num único ficheiro —
+    especificação, modelo, teoremas, provas, verificador
+    EVM e referência Python; nove perguntas (SUF-CMA, modelo
+    de permutação aleatória, instanciação Keccak-f[1600],
+    margem, q/2^143, axiomas, fidelidade do verificador);
+    exclusão expressa de adversários multi-chave e
+    quânticos (módulos separados); nenhum auditor nomeado.
+106. EthProofs (2026). Rastreador de prova em tempo real e
+    benchmarks do lado do cliente — leituras ao vivo, 11 dez
+    2026, 22:37 UTC (ethproofs.org; ethproofs.org/csp-
+    benchmarks): 401 424 blocos, 75,7% abaixo de 10 s (meta
+    ≥70%), 310 299 provas, 303 970 elegíveis (98%); tabela
+    CSP inalterada, sétima leitura seguida.
+
+## Bibliografia — adições, ronda de pesquisa 129 (12 dez 2026)
+
+107. EthPandaOps (2026). "hegota-devnet-0 spec" — releitura
+    directa, 12 dez 2026, 07:37 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0): alvo
+    sexta-feira 11 dez 2026 já passado e ainda sem registo
+    primário de lançamento; checklist como na ronda 119 —
+    EIP-8141 congelada em `2a8d5a46` (leanSPHINCS presa a
+    e03316d, 5 646 B/36 B/21 200 gas), `tests-hegota-devnet@
+    v0.1.0` publicado, cinco CL a passar, EL a alinhar-se;
+    abertos sys-asm#60, corrida Hive v0.1.0, opcode EIP-7851
+    provisório (ACDE #251, 17 dez) e tooling menor.
+108. kevaundray (2026). "Move leanSPHINCS to 20-byte hashes
+    with FORS 17×10", ethereum/lean-sphincs PR #90, aberto
+    11 dez 2026, 21:01 UTC — leitura directa: `N=20` bytes,
+    FORS `k=17, a=10`, WOTS+C `v=40, w=16, T=375`, mensagem
+    40 B, 159-bit SUF-CMA (utilizador único), assinatura
+    6 732 B, chave pública 40 B, limites 89 600 /
+    6 930 000, EVM ≤ 91 074 gas quente, floor de calldata
+    459 672 gas; revisão de TomWambsgans (11 dez) com
+    figuras obsoletas de 18 bytes no `audit-scope.md` e em
+    comentários, corrigidas no PR; PR por fundir.
+109. QuantumCrypto.dev (2026). "Ethereum syncs its
+    post-quantum signature spec, then a wider hash proposal
+    diverges two hours later", 11 dez 2026 — leitura directa:
+    PR-12912 fundido às 19:07 UTC (18 bytes, 5 646 B,
+    21 200 gas de verificador de protocolo); PR #90 aberto
+    às 21:01 UTC; fundi-lo dessincronizaria a EIP-8141, sem
+    PR de EIP correspondente a 11 dez; custos da margem
+    (+19% de assinatura, limites −74%/−79%).
+110. Ethereum Foundation (2026). Repositório
+    `ethereum/lean-sphincs` — leitura directa, 12 dez 2026,
+    07:37 UTC: commit ed97c8c44878621a2963a12f8cd9d51c61546e8e,
+    124 commits, 61 estrelas, 12 forks; main continua nos
+    18 bytes (5 646 B, 36 B/32 B, 143 bits, limites
+    340 000 / 32 610 000, ≤ 82 952 gas); aviso "sob
+    auditoria" mantém-se — o PR #90 não está fundido.
+111. EthProofs (2026). Rastreador de prova em tempo real e
+    benchmarks do lado do cliente — leituras ao vivo, 12 dez
+    2026, 07:37 UTC (ethproofs.org; ethproofs.org/csp-
+    benchmarks): 401 432 blocos, 75,8% abaixo de 10 s (meta
+    ≥70%), 310 356 provas, 304 086 elegíveis (98%); tabela
+    CSP inalterada, oitava leitura seguida.
+
+## Bibliografia — adições, ronda de pesquisa 139 (12 dez 2026)
+
+112. kevaundray, TomWambsgans & asn-d6 (2026). Discussão no
+    ethereum/lean-sphincs PR #90, 11–12 dez 2026 — leitura
+    directa, 12 dez 2026, 17:37 UTC: PR por fundir;
+    contraproposta de tag `leanSPHINCS:160-v1` (kevaundray,
+    12 dez); limites de vida útil a 159/144/128/100 bits
+    (asn-d6, 12 dez: standard 89 600 / 842 300 / 3 343 000 /
+    18 860 000; automated 6 930 000 / 88 970 000 /
+    454 300 000 / 3 114 000 000).
+113. Ethereum Foundation (2026). Repositório
+    `ethereum/lean-sphincs` — leitura directa, 12 dez 2026,
+    17:37 UTC: commit a6d1db60a25539857124079b45ddc0c08d9fca65,
+    127 commits, 61 estrelas, 12 forks; main continua nos
+    18 bytes (5 646 B, 36 B/32 B, 143 bits, limites
+    340 000 / 32 610 000, ≤ 82 952 gas); aviso "sob
+    auditoria" mantém-se.
+114. Whitfield, T. (2026). "GenLayer Pledges 1M GEN to
+    Ethereum Quantum Research", Mempool Brief, 11 dez 2026
+    (mempoolbrief.com) — leitura directa: compromisso de
+    1 000 000 GEN via ethpq.org (provas verificadas por
+    máquina, assinaturas menores, prova/verificação mais
+    baratas), tecto de 10% por conta, GEN sem negociação,
+    registo por abrir; ethpq com 1 179 resultados fundidos
+    de 202 contribuidores a 10 dez 2026, sem afiliação com
+    a Ethereum Foundation.
+115. Bitso (2026). "How to read Bitso's proof of solvency
+    certificate", centro de ajuda, modificado a 9 dez 2026,
+    19:49 (support.bitso.com) — leitura directa, 12 dez
+    2026: certificado zk mensal via Proven publicado na
+    Ethereum, só BTC/ETH, árvore de Merkle de passivos
+    descarregável para conferência de inclusão; auditor
+    externo afirmado mas não nomeado na página. Citado como
+    descrição do mecanismo, não como prova de solvência.
+116. EthPandaOps (2026). "hegota-devnet-0 spec" — releitura
+    directa, 12 dez 2026, 17:37 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0): alvo
+    11 dez 2026 ainda sem registo primário de lançamento
+    (quinta leitura seguida); checklist inalterada.
+117. EthProofs (2026). Rastreador de prova em tempo real e
+    benchmarks do lado do cliente — leituras ao vivo, 12 dez
+    2026, 17:37 UTC (ethproofs.org; ethproofs.org/csp-
+    benchmarks): 401 448 blocos, 75,8% abaixo de 10 s (meta
+    ≥70%), 310 610 provas, 304 388 elegíveis (98%); tabela
+    CSP inalterada, nona leitura seguida.
+
+## Bibliografia — adições, ronda de pesquisa 149 (13 dez 2026)
+
+118. Poon, J. (2026). "E-SHRINCS: Ephemeral-Key
+    Post-Quantum Accounts for Ethereum", Ethereum
+    Magicians, tópico 30740, 12 dez 2026
+    (ethereum-magicians.org) — leitura directa do texto
+    primário, 13 dez 2026, 03:37 UTC: chave-raiz
+    leanSPHINCS sem estado + chave efémera WOTS+C
+    rotativa por cadeia; payload 606 B (L1) / 352 B (L2)
+    contra 7 812 B da leanSPHINCS pura (EIP-8504) e 65 B
+    do ECDSA; 209–391 payloads por blob contra 16;
+    recuperação incondicional por `MODE_SPHINCS`; patches
+    de prova de conceito (go-ethereum ~2 200 SLOC, Rabby,
+    Viem). Proposta, não EIP nem adopção; autoria e data
+    conforme o resumo diário Ethereum Research Daily de
+    13 dez 2026.
+119. Ethereum Magicians (2026). "PQ-CL Breakout #9,
+    December 11, 2026", notas da chamada
+    (ethereum-magicians.org/t/pq-cl-breakout-9-december-
+    11-2026/30694) — leitura directa, 13 dez 2026:
+    pq-devnet-2 com 186 nós; Waggle lento em nós fracos
+    (anunciar a 4–6 pares); congelamento da API do
+    contrato de registo até terça-feira; pq-orbit com
+    mais recursos e decisão apontada à ACDC de 22 dez;
+    PQDevNet5 (Gasper) e PQDevNet6 (Orbit) planeadas.
+120. EthPandaOps (2026). "hegota-devnet-0 spec" —
+    releitura directa, 13 dez 2026, 03:37 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0):
+    alvo 11 dez 2026 ainda sem registo primário de
+    lançamento (sexta leitura seguida); checklist
+    inalterada. EthProofs (2026), rastreador ao vivo,
+    mesma hora (ethproofs.org): 401 400 slots, 75,8%
+    abaixo de 10 s, 310 580 provas, 304 393 elegíveis
+    (98%); 8 provadores avaliados, 3 elegíveis.
+
+## Bibliografia — adições, ronda de pesquisa 159 (13 dez 2026)
+
+121. Alphaday (2026). "Armani Ferrante: anyone can check
+    Backpack's solvency from its daily proof"
+    (alphaday.com/research/podcasts/what-backpacks-proof-
+    of-reserves-claims-actually-verify) — leitura directa,
+    13 dez 2026, 09:14 UTC: disseca a entrevista ao
+    Bankless de 7 dez 2026; a ZK prova soma e
+    não-negatividade dos passivos sem garantir inclusão
+    de todos; activos são soma da própria empresa das
+    carteiras listadas; BP a 32,56% das reservas
+    declaradas; validadores fechados, rede aberta como
+    trabalho futuro. OtterSec (2025), "PoRv2: a fast,
+    transparent ZK-based proof of reserves" (osec.io,
+    27 ago 2025) — leitura directa da mesma data: os dois
+    enunciados provados e o limite de inclusão declarado.
+    Servidor verificador OtterSec (2026), prova
+    1797121200000 (backpack-por.osec.io) — leitura
+    directa: válida, 13 dez 2026 00:20 UTC, PoRv2 v1.4.4,
+    total de passivos US$ 384 228 928,87.
+122. alextitonis (2026). "ERC-8553: Chained Winternitz
+    One-Time Keys", post 19, Ethereum Magicians tópico
+    30693, 12 dez 2026 — leitura directa, 13 dez 2026:
+    regras sem-recurso-ao-antecessor e
+    não-anunciado-não-é-permissão (commit f0061f7);
+    contraste de recuperação com o E-SHRINCS.
+123. EthPandaOps (2026). "hegota-devnet-0 spec" —
+    releitura directa, 13 dez 2026, 09:14 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0):
+    alvo 11 dez 2026 ainda sem registo primário de
+    lançamento (sétima leitura seguida); checklist
+    inalterada.
+
+## Bibliografia — adições, ronda de pesquisa 169 (13 dez 2026)
+
+124. Pigfox (2026). "Proof of solvency needs better
+    engineering, not better slogans", 12 dez 2026
+    (pigfox.com) — leitura directa, 13 dez 2026, 14:14
+    UTC: prova de solvência como controlo estreito;
+    modelo contabilístico e fronteira de entidade antes
+    da criptografia; balanço por categorias com provas
+    por categoria; folha `H(domain || user_id_commitment
+    || asset_id || balance_minor_units || salt)`;
+    controlo de activos distinto de conhecimento de
+    endereços; gestão de chaves/levantamentos e métricas;
+    garantia contínua com séries históricas. ZK não
+    corrige contabilidade fraca.
+125. EthPandaOps (2026). "hegota-devnet-0 spec" —
+    releitura directa, 13 dez 2026, 14:14 UTC
+    (notes.ethereum.org/@ethpandaops/hegota-devnet-0):
+    alvo 11 dez 2026 ainda sem registo primário de
+    lançamento (oitava leitura seguida); checklist
+    inalterada.
+
+## Bibliografia — adições, ronda de pesquisa 179 (13 dez 2026)
+
+126. YieldScope (2026). "Backpack Exchange Review 2026:
+    Is It Legit? Rates & Safety Grade C"
+    (yieldscope.io/en/platform/backpack) — leitura
+    directa, 13 dez 2026, 19:15 UTC: nota C (3 de 5);
+    prova diária zk-SNARK desde ago/2025 aprovada como
+    critério, descrita como independentemente verificada
+    (formulação mais forte que a fonte primária da ronda
+    159); fundo de seguro interno de tamanho não
+    divulgado e não auditado; socialização de perdas em
+    10 out 2025 e US$ 181,6 mi de liquidações segundo a
+    fonte, citando Tekedia/CoinLedger (não lidos
+    directamente; valores por verificar na fonte primária).
+127. TraderIndicators (2026). "Is Backpack Exchange Safe?
+    Licence, Reserves and Fees (2027)"
+    (traderindicators.net/crypto/exchanges/backpack-exchange)
+    — leitura directa, 13 dez 2026, 19:15 UTC; revisto em
+    12 dez 2026 (licenças, propriedade, renomeações,
+    fechos, incidentes), última verificação completa em
+    21 ago 2026: nota B, 75/100, e campo de prova de
+    reservas "No standard proof of reserves publication"
+    — divergência com a fonte 126 não resolvida; "padrão"
+    não definido na página.
+128. Oliveira, F. N. (2025). "Zero-Knowledge Solvency
+    Layer: A Cryptographic Framework for Privacy-Preserving
+    Financial Attestation in Decentralized Lending
+    Markets", versão 1.0, nov/2025, Zenodo (registo
+    17750484) — leitura directa das secções 1–3, 13 dez
+    2026: zkTLS + zkVM + token soulbound ERC-5192 para
+    crédito a PME brasileiras; redução de colateral
+    150% → 50% alegada pelo autor, autopublicado, sem
+    revisão por pares localizada, números não verificados;
+    pressupostos declarados (CA confiadas, fornecedor
+    pode servir conteúdo malicioso) e divulgação selectiva
+    não impedida. EthPandaOps (2026), "hegota-devnet-0
+    spec" — releitura directa, 13 dez 2026, 19:15 UTC:
+    alvo 11 dez 2026 ainda sem registo primário de
+    lançamento (nona leitura seguida); checklist inalterada.
+
+## Bibliografia — adições, ronda de pesquisa 189 (13 dez 2026)
+
+129. Tekedia (2025). "A Look Into Recent Incident on
+    Backpack Exchange: Automatic Liquidation and Deposit
+    Settlement", 14 out 2025 (tekedia.com) — leitura
+    directa, 13 dez 2026: US$ 181,6 mi de liquidações
+    (US$ 71,8 mi em perpétuos SOL); depósitos aplicados à
+    própria equidade não liquidada, fundo de seguro
+    primeiro, enquadramento non-recourse; cascata
+    99,82%/0,18%/0%; US$ 425 mi contra US$ 421 mi
+    (100,89% declarados). Fecha o item em aberto da
+    ronda 179 e corrige o rótulo "socialização".
+130. Phemex News (2025). "Backpack Announces Compensation
+    After Flash Crash Review", 21 out 2025 (phemex.com;
+    conteúdo de terceiros, disclaimer próprio) — leitura
+    directa, 13 dez 2026: investigação da empresa nega
+    perdas socializadas/clawbacks; compensação integral
+    abaixo de 5x e empréstimos BTC auto-liquidados,
+    parcial acima de 5x, 50% das taxas devolvidas.
+    Data do episódio como 11 out (contra 10 out nas
+    fontes 126/129; divergência por resolver).
+131. TLSNotary (2026). "Zero-knowledge ≠ trustless: what
+    'publicly verifiable' means for zkTLS", 17 jun 2026
+    (tlsnotary.org) — leitura directa, 13 dez 2026:
+    zkTLS como protocolo de verificador designado; a
+    prova convence só a testemunha na sessão; portabilidade
+    via atestação assinada de notário delegado (cego via
+    MPC); ZK garante divulgação fiel, não a genuinidade
+    da sessão; mitigações M-de-N e stake slashável.
+132. Office of the Comptroller of the Currency (2026).
+    "GENIUS Act Regulations: Final Rule", OCC Bulletin
+    2026-50, 21 out 2026 (occ.gov) — leitura directa,
+    13 dez 2026: regra final eficaz 18 jan 2027, novo
+    12 CFR 15 (reservas, resgate, risco, auditorias/
+    relatórios, custódia, backstop de capital); GENIUS
+    Act promulgado 18 jul 2025. Orochi (2026), "How to
+    Prove Stablecoin Reserves Without Revealing
+    Balances" (orochi.network, guia de fornecedor) —
+    leitura directa: quatro camadas comparadas, limite
+    honesto da prova ZK sobre dados comprometidos,
+    nenhum regime nomeia tecnologia ZK. EthPandaOps
+    (2026), "hegota-devnet-0 spec" — releitura directa,
+    13 dez 2026: alvo 11 dez 2026 ainda sem registo
+    primário de lançamento (décima leitura seguida);
+    checklist inalterada.
+
+## Actualização — ronda de pesquisa 199 (14 dez 2026)
+
+Vigésima volta, #10 (zero-knowledge proofs for
+liabilities), actualizando a ronda 189. Leituras directas
+tentadas nesta ronda falharam por timeout da ferramenta
+(sem status HTTP da fonte); o que segue vem de excertos
+de busca verificados em 14/12/2026 e não é apresentado
+como leitura integral.
+
+1. **DIA ZK em early access** (DIA, diadata.org/zktls-oracle,
+   página de fornecedor, excerto de busca 14/12/2026):
+   camada zkTLS sobre a stack de oráculos da DIA para
+   provar reservas/saldos/NAV onchain ligados à fonte sem
+   expor o livro, com divulgação selectiva (provar
+   reservas > oferta sem revelar valores). A página afirma
+   que a MiCA já exige prova contínua de reservas na UE e
+   que o GENIUS Act entra em vigor em jan/2027 — afirmações
+   do fornecedor, por verificar em fonte primária; a
+   segunda é imprecisa face à ronda 189 (regra final OCC
+   eficaz 18/01/2027). Leitura do projecto: é mais um
+   fornecedor a vender exactamente a arquitectura
+   zkTLS+divulgação selectiva que o §13 desenha, mas
+   "early access" sem especificação pública auditável não
+   fecha nenhum pressuposto do BankProof — a testemunha/
+   notário continua a ser o ponto de confiança (ronda 189,
+   TLSNotary).
+2. **Relógio pós-quântico mexeu**: pq-devnet-3 confirmado
+   live em 13/12/2026 (Ethereum Research Daily, arquivo de
+   dezembro, excerto) e hegota-devnet-0 planeado para
+   lançar segunda-feira 14/12/2026 (Ethlabs, "Ethlabs Week
+   25", 13/12/2026, excerto; Cointelegraph, excerto,
+   confirma "launch on Monday"). Na ronda 189 o alvo
+   11/12 seguia sem registo primário de lançamento na
+   décima leitura — o alvo deslizou, não foi cumprido na
+   data; lançamento efectivo por confirmar em fonte
+   primária. Para o BankProof: qualquer compromisso
+   Merkle/ZK ancorado hoje deve declarar o seu horizonte
+   criptográfico (BLS/ECDSA vs. hash-based), porque a
+   migração PQ da camada de ancoragem está datada em
+   trimestres, não em anos.
+3. **Guia de implementação Antier (2026)** (antier.com,
+   excerto): caso Zondacrypto — hot wallet BTC caiu 99,7%
+   (55,7 → 0,086 BTC) em mai/2026 enquanto a atestação
+   periódica de reservas permanecia tecnicamente válida;
+   Backpack citado com divulgação diária e checks internos
+   de solvência a cada dez minutos. Valores do guia, não
+   verificados em fonte primária nesta ronda. Reforça a
+   tese central do doc 13/04: snapshot periódico e
+   solvência contínua são alegações diferentes, e o
+   intervalo entre provas é onde a perda vive.
+
+## Bibliografia — adições, ronda de pesquisa 199 (14 dez 2026)
+
+133. DIA (2026). "DIA ZK: Verifiable Offchain Data, Proven
+    Onchain" (diadata.org/zktls-oracle) — excerto de busca,
+    14 dez 2026 (leitura directa falhou por timeout da
+    ferramenta): zkTLS + divulgação selectiva para
+    reservas/NAV, early access; alegações regulatórias do
+    fornecedor por verificar.
+134. Ethlabs (2026). "Ethereum can go pqai in Q1 2027.
+    Ethlabs Week 25", 13 dez 2026 (ethlabs.org) — excerto
+    de busca, 14 dez 2026: hegota-devnet-0 planeado para
+    segunda-feira 14/12/2026; Hegotá alvo mar/abr 2027.
+    Ethereum Research Daily (2026), arquivo de dezembro
+    (ethereum-research-bot.pages.dev) — excerto: entrada de
+    13/12/2026 regista pq-devnet-3 confirmado live.
+135. Antier (2026). "Proof-Of-Reserves Implementation For
+    Crypto Exchanges: 2026 Guide" (antier.com) — excerto
+    de busca, 14 dez 2026: caso Zondacrypto (hot wallet
+    −99,7% com atestação válida) e Backpack (divulgação
+    diária, checks de 10 em 10 minutos); valores por
+    verificar em fonte primária.
+
+## Actualização — ronda de pesquisa 209 (14 dez 2026)
+
+Vigésima primeira volta, #10 (zero-knowledge proofs for
+liabilities), actualizando a ronda 199 e fechando a
+vigésima primeira passagem. Leituras directas nesta ronda:
+página primária do roadmap PQ (pq.ethereum.org/plan),
+especificação hegota-devnet-0 (EthPandaOps) e análise
+independente da Primus (w3match, verificada a 04/11/2026,
+actualizada 03/12/2026), todas a 14/12/2026.
+
+1. **Correcção à ronda 199: pq-devnet-3 não consta como
+   live na fonte primária** (Ethereum Foundation Protocol,
+   "Ethereum post-quantum roadmap to H1 2027",
+   pq.ethereum.org/plan, leitura directa 14/12/2026): a
+   tabela de devnets lista pq-devnet-1 live desde
+   27/11/2026, pq-devnet-2 live desde 08/12/2026,
+   pq-devnet-3 "Upcoming / Not yet" (árvore XMSS de camada
+   única, vida útil de 2^32 assinaturas) e hegota-devnet-0
+   também "Upcoming / Not yet" na manhã de segunda-feira
+   14/12/2026 — o dia em que a ronda 199 registava o
+   lançamento planeado. Isto contesta o excerto da ronda
+   199 que dava pq-devnet-3 como "confirmado live em
+   13/12/2026": excerto secundário não prevalece sobre a
+   tabela primária; o estado correcto nos docs passa a ser
+   "por lançar, segundo a fonte primária lida a
+   14/12/2026", e o lançamento efectivo de ambos continua
+   por confirmar. A mesma página data o relógio: Glamsterdam
+   (sem trabalho PQ) apontado para mainnet a 26/01/2027,
+   Hegotá no 1.º trimestre de 2027, Izar no 1.º semestre de
+   2027, âmbito final do Hegotá a decidir a 17/12/2026, e a
+   escolha PQ Gasper vs. PQ Orbit dependente de o leanVM
+   estar pronto a tempo. Para o BankProof: a lição da
+   ronda 199 mantém-se (declarar o horizonte criptográfico
+   de qualquer compromisso ancorado), mas o calendário deve
+   ser citado da tabela primária, não de excertos — e um
+   devnet "planeado para segunda-feira" ainda não é um
+   facto de lançamento na segunda-feira de manhã.
+2. **Primus entra nos docs: zkTLS + TEE + zkVM com PoR ao
+   vivo, e os limites declarados** (w3match, "Is Primus
+   worth watching? Potential, risks and five things to
+   track", publicado 10/11/2026, actualizado 03/12/2026,
+   leitura directa 14/12/2026; autor declara participação
+   em campanha Kaito da Primus — conflito declarado, ler
+   criticamente): Proof of Reserves ao vivo, com o
+   dashboard Unitas a mostrar cerca de US$ 55,4 milhões de
+   reservas e rácio de cobertura de 1,05 a 03/11/2026;
+   camada zkTLS ao vivo na BNB Chain desde 23/06/2026;
+   Confidential Finance desde 25/08/2026. Limites registados
+   pela própria análise: o número de manchete de US$ 72
+   milhões excede o que o dashboard ao vivo mostrava; os
+   benchmarks de velocidade contra TLSNotary/Reclaim são da
+   própria Primus; o atestador continua a ser um ponto de
+   confiança e a rede de atestadores é permissionada; os
+   TEE dependem de fornecedores de hardware; e o PoR
+   depende de dados fornecidos pelo projecto — a Primus
+   declara não auditar nem certificar esses dados.
+   Leitura do projecto: é o mesmo padrão da ronda 189
+   (TLSNotary) e da ronda 199 (DIA) com uma terceira
+   arquitectura comercial — zkTLS autentica a origem, TEE
+   processa, zkVM prova o cálculo — e o mesmo resíduo de
+   confiança em dois sítios: quem atesta a sessão e quem
+   fornece os dados de entrada. Nenhuma das três camadas
+   prova completude do passivo; provam proveniência e
+   cálculo sobre o que foi entregue. Para um banco, isso
+   significa que zkTLS/TEE/zkVM pode transportar a prova,
+   mas a completude continua a exigir o compromisso
+   Merkle-sum sobre o livro inteiro e uma obrigação de
+   cadência — a arquitectura não substitui nenhum dos dois.
+3. **Sem mudança registada (não é facto novo):**
+   especificação hegota-devnet-0 relida directamente a
+   14/12/2026 — alvo continua "Friday 2026-12-11", sem
+   registo primário de lançamento, sys-asm#60 ainda aberto,
+   suite Hive pendente de corrida v0.1.0. Regista-se só
+   para fechar a verificação do dia do lançamento planeado.
+
+## Bibliografia — adições, ronda de pesquisa 209 (14 dez 2026)
+
+136. Ethereum Foundation Protocol (2026). "Ethereum
+     post-quantum roadmap to H1 2027" (pq.ethereum.org/plan;
+     fontes declaradas: strawmap.org rev. 27/11/2026 e
+     PQAI #2, 08/12/2026) — leitura directa, 14 dez 2026:
+     pq-devnet-1 live 27/11/2026, pq-devnet-2 live
+     08/12/2026, pq-devnet-3 e hegota-devnet-0 "Upcoming /
+     Not yet"; Glamsterdam mainnet apontado a 26/01/2027
+     sem trabalho PQ; Hegotá 1.º trim. 2027; Izar 1.º sem.
+     2027; âmbito final do Hegotá a 17/12/2026. Contesta o
+     excerto da ronda 199 sobre pq-devnet-3 live.
+137. w3match (2026). "Is Primus worth watching? Potential,
+     risks and five things to track", publicado 10/11/2026,
+     actualizado 03/12/2026, verificado 04/11/2026
+     (w3match.com) — leitura directa, 14 dez 2026; conflito
+     declarado (campanha Kaito): PoR ao vivo (Unitas
+     ~US$ 55,4 mi, rácio 1,05 a 03/11/2026), zkTLS na BNB
+     Chain desde 23/06/2026, atestador permissionado como
+     ponto de confiança, Primus não audita/certifica os
+     dados fornecidos pelo projecto, manchete de US$ 72 mi
+     acima do dashboard. EthPandaOps (2026),
+     "hegota-devnet-0 spec" — releitura directa, 14 dez
+     2026: alvo 11/12/2026 sem registo de lançamento;
+     sys-asm#60 aberto.
+
+## Actualização — ronda de pesquisa 219 (14 dez 2026)
+
+Vigésima segunda volta, #10 (zero-knowledge proofs for
+liabilities), actualizando a ronda 209 e fechando a
+vigésima segunda passagem. Leituras directas nesta ronda:
+ETH Updates e CoinNess sobre o lançamento do
+hegota-devnet-0, e a página primária do DIA ZK
+(diadata.org/zktls-oracle — leitura directa que na ronda
+199 falhara por timeout), todas a 14/12/2026.
+
+1. **hegota-devnet-0 lançado a 14/12/2026 — fecha o item
+   aberto da ronda 209** (ETH Updates, 14 dez 2026,
+   leitura directa; CoinNess, 14 dez 2026, leitura
+   directa — duas fontes secundárias independentes
+   convergentes, ambas citando o anúncio do
+   desenvolvedor core Terence no X): o devnet está live,
+   a produzir blocos e a finalizar; lançamento registado
+   pelo explorador Dora às 19:20 de Pequim de
+   14/12/2026 (08:20 America/Sao_Paulo — depois da ronda
+   209, que às ~07:14 ainda o dava como "Upcoming / Not
+   yet" na tabela primária). É a primeira rede de
+   desenvolvimento Hegotá a testar características
+   pós-quânticas nas duas camadas (execução e consenso):
+   transacções com leanSPHINCS, migração de contas
+   externas (EOA) para fora do ECDSA, e registo de
+   chaves pós-quânticas por validadores e construtores
+   de blocos. Mainnet Hegotá continua alvo do 1.º
+   trimestre de 2027, sem calendário detalhado fechado
+   (CoinNess) — lançamento de devnet não é activação em
+   mainnet. A tabela primária pq.ethereum.org/plan não
+   foi relida nesta ronda; o estado de pq-devnet-3
+   continua por confirmar na fonte primária. Para o
+   BankProof: o relógio pós-quântico avançou um passo
+   verificável (assinatura hash-based em transacções de
+   devnet conjunto EL+CL), o que reforça declarar o
+   horizonte criptográfico de qualquer compromisso
+   ancorado — sem transformar alvo de 2027 em facto.
+2. **DIA ZK lido directamente: a fronteira de confiança
+   está declarada pelo próprio fornecedor** (DIA,
+   "DIA ZK: Verifiable Offchain Data, Proven Onchain",
+   diadata.org/zktls-oracle, leitura directa
+   14/12/2026 — fecha, quanto ao conteúdo da página, o
+   item aberto das rondas 199/209, que só tinham excerto
+   de busca): arquitectura em camadas — APIs HTTPS
+   autenticadas de custodiantes/administradores, camada
+   zkTLS (provas geradas durante a sessão TLS, ligando
+   cada resposta à fonte), contratos "pod" para
+   verificação independente, agregador onchain e feed
+   de entrega; garantias declaradas: autenticidade da
+   fonte, integridade do dado, ligação à sessão
+   (anti-replay/substituição) e divulgação selectiva
+   (provar reservas > oferta sem revelar o valor).
+   Estado: early access; entrega declarada em 65+
+   chains sobre a camada oracle da própria DIA. O ponto
+   decisivo, nas palavras da página: uma prova liga um
+   valor à sua fonte, não torna a fonte honesta — se a
+   fonte reportar um valor que não detém, a prova
+   transporta fielmente um número errado; para reservas
+   totalmente offchain, a confiança na fonte permanece.
+   É a mesma fronteira registada para Primus (ronda 209)
+   e TLSNotary (ronda 189), agora declarada pelo
+   fornecedor: zkTLS prova proveniência e integridade,
+   não completude do passivo nem verdade do valor na
+   origem. As alegações regulatórias da página (MiCA já
+   exigiria prova contínua de reservas na UE; GENIUS
+   Act em vigor em jan/2027) continuam alegações do
+   fornecedor, por verificar em fonte primária — não
+   são adoptadas como facto.
+
+## Bibliografia — adições, ronda de pesquisa 219 (14 dez 2026)
+
+138. ETH Updates (2026). "Ethereum's Hegotá devnet
+     launches quantum-resistance tests across both
+     protocol layers", 14 dez 2026 (ethupdates.com) —
+     leitura directa, 14 dez 2026: Terence anunciou no X
+     hegota-devnet-0 live; leanSPHINCS, migração EOA
+     para fora do ECDSA, registo de chaves PQ; Dora
+     registou lançamento às 19:20 de Pequim de
+     14/12/2026, blocos a produzir e finalizar; mainnet
+     Hegotá esperada no 1.º trim. 2027. CoinNess (2026),
+     "Ethereum starts devnet for 'quantum-resistant'
+     Hegota upgrade", 14 dez 2026 (coinness.com) —
+     leitura directa, 14 dez 2026: confirma live,
+     finalização normal, calendário mainnet por fechar.
+139. DIA (2026). "DIA ZK: Verifiable Offchain Data,
+     Proven Onchain" (diadata.org/zktls-oracle) —
+     leitura directa, 14 dez 2026 (na ronda 199 só havia
+     excerto; leitura falhara por timeout): zkTLS +
+     divulgação selectiva, pods/agregador/feed, early
+     access, 65+ chains declaradas; fronteira declarada
+     pelo fornecedor — prova liga valor à fonte, não
+     torna a fonte honesta; alegações MiCA/GENIUS por
+     verificar em fonte primária.
+
+## Actualização — ronda de pesquisa 229 (14 dez 2026)
+
+1. **Tabela primária pq.ethereum.org/plan relida
+   directamente 14/12/2026 — fecha o item aberto das
+   rondas 209/219 sobre pq-devnet-3**: pq-devnet-2
+   aposentado 8/12/2026 (65.536 validadores, gossipsub
+   como base de relay de provas de agregação);
+   pq-devnet-3 lançado 10/12/2026, já aposentado,
+   testou Woof na mesma configuração; pq-devnet-4
+   **live desde 12/12/2026**, acrescenta announce/pull
+   ao Woof, mesmos 65.536 validadores. pq-devnet-5 e
+   pq-devnet-6 "Upcoming / Not yet" (meta: semana de
+   14/12, nomes não finais). **Discrepância registada**:
+   a mesma tabela primária ainda lista hegota-devnet-0
+   como "Upcoming / Unconfirmed", embora fontes
+   secundárias independentes (ronda 219; intokened e
+   launchkudos, 14/12/2026, com contagem própria de
+   blocos e génese 11:20 UTC) o dêem live — a tabela
+   primária está atrasada face à devnet, não o
+   contrário; não adoptar "Upcoming" como estado real.
+   Âmbito final da Hegotá continua marcado para
+   17/12/2026; mainnet Q1 2027 é meta, sem data
+   confirmada. Para o BankProof: a cadência PQ
+   (devnet nova a cada ~2 dias) confirma que âncoras
+   de prova de passivo devem ser agnósticas quanto ao
+   esquema de assinatura e versionadas, não acopladas
+   a ECDSA/BLS.
+2. **Nova fonte independente (Güvenç, 29 nov 2026),
+   lida directamente, ausente dos docs**: "What a ZK
+   Proof Actually Buys a Bank" (virjilakrum.com) —
+   formula a garantia ZK como "verificação executada
+   de um lado de uma fronteira de confiança e acreditada
+   do outro, sem os inputs atravessarem", e lista o que
+   não cobre: verdade dos inputs, obrigação de guarda
+   de registos (witness retido e produzível sob devido
+   processo) e correcção do circuito. Secção de
+   solvência reproduz exactamente o desenho do
+   BankProof (compromissos por saldo, Merkle sum tree,
+   b_i ≥ 0, L = Σb_i, A ≥ L; linhagem Provisions;
+   white paper Deutsche Bank/Nethermind 2025 citado) e
+   os mesmos limites já registados: L é a soma dos
+   saldos **na árvore**; completude só se clientes
+   verificarem inclusão; passivos fora do sistema são
+   invisíveis; é um instantâneo. Acrescenta dois pontos
+   úteis: (i) soundness é sobre a relação R — regra
+   errada codificada é certificada fielmente; zero
+   knowledge é sobre a prova π, não sobre o statement
+   x, timing ou identidade do prover (a maioria das
+   falhas de privacidade vem de x e metadados);
+   (ii) bug de soundness é silencioso (provas forjadas
+   verificam como honestas; exemplo Solana ZK ElGamal
+   2025 citado pelo autor, não verificado aqui em fonte
+   primária) — circuito/verificador são código crítico
+   novo, exigem auditoria independente e kill switch.
+   Teste de adopção em 4 condições (fronteira que os
+   dados não podem cruzar; regra nítida e estável;
+   inputs já autenticados por parte confiável;
+   verificação barata/repetida/automática) — se o
+   verificador é um supervisor único com direito legal
+   aos dados, enviar os dados. Corrobora, por via
+   independente, a fronteira já registada para
+   Primus/TLSNotary/DIA: ZK prova proveniência,
+   integridade e relação, não completude nem verdade
+   na origem.
+
+## Bibliografia — adições, ronda de pesquisa 229 (14 dez 2026)
+
+140. Ethereum Foundation (2026). "Ethereum post-quantum
+     roadmap to H1 2027" (pq.ethereum.org/plan) —
+     leitura directa, 14 dez 2026: tabela de devnets
+     pq-devnet-2 aposentado 8/12, pq-devnet-3
+     10/12 aposentado, pq-devnet-4 live 12/12/2026
+     (65.536 validadores, Woof announce/pull),
+     pq-devnet-5/6 upcoming, hegota-devnet-0 ainda
+     "Upcoming / Unconfirmed" na tabela (atrasada face
+     às fontes secundárias da ronda 219); âmbito final
+     Hegotá 17/12/2026.
+141. Güvenç, Baturalp (2026). "What a ZK Proof Actually
+     Buys a Bank", 29 nov 2026
+     (virjilakrum.com/writing/what-a-zk-proof-buys-a-bank)
+     — leitura directa, 14 dez 2026: garantia ZK como
+     verificação através de fronteira de confiança;
+     não cobre verdade dos inputs, guarda de registos
+     nem correcção do circuito; solvência via Merkle
+     sum tree com b_i ≥ 0 e limites de completude/
+     instantâneo; soundness sobre R, ZK sobre π;
+     bug de soundness silencioso; teste de adopção em
+     4 condições.
+
+## Actualização — ronda de pesquisa 239 (14 dez 2026)
+
+1. **Migração pós-quântica ao nível do contrato, já na
+   mainnet (fonte primária do fabricante, publicada
+   11/12/2026; ausente dos docs até aqui):** a
+   10/12/2026 foi executada uma transferência de 1 USDC
+   na mainnet Ethereum a partir de um cofre (vault) em
+   contrato inteligente que só liberta fundos com duas
+   assinaturas — ECDSA clássica (chip seguro da
+   carteira de hardware) e leanSPHINCS pós-quântica
+   (gerada no telemóvel a partir de material secreto do
+   cartão, apagada após assinar). Assinatura PQ de
+   5.646 bytes (~87× os 65 bytes ECDSA), ~12× o gas de
+   uma transferência simples, custo ~US$ 0,07 aos preços
+   do dia, sem qualquer alteração ao protocolo. A
+   alegação de "primeira transação resistente a
+   quânticos no Ethereum" é do fabricante (comunicado
+   de 11/12, repercutido por imprensa do sector com o
+   bloco 26.602.404 citado); não verificada aqui de
+   forma independente. Relevância para o BankProof:
+   prova de conceito medida de que a protecção
+   pós-quântica de âncoras/assinaturas pode ser
+   acrescentada hoje ao nível da aplicação (dupla
+   assinatura em contrato), sem esperar pelo Hegotá —
+   mas só protege activos sob esse contrato, não
+   endereços em geral, e desloca a assinatura PQ para
+   o ambiente do telemóvel (risco residual assumido
+   pelo desenho, coberto segundo o fabricante pela
+   assinatura clássica no chip).
+2. **Confirmação independente nomeada da
+   hegota-devnet-0 com números novos (14/12/2026):**
+   desenvolvedor core (Terence Tsao) confirmou o
+   lançamento a 14/12; captura do explorador de blocos
+   partilhada por ele mostrava 4.200 validadores
+   activos e 134.400 ETH em stake no ambiente de
+   teste, com produção de blocos e finalização de
+   épocas em curso. Corrobora, por fonte independente
+   adicional, o estado "live" já registado nas rondas
+   219/229 (génesis 11:20 UTC) e contrasta com a
+   tabela primária pq.ethereum.org/plan, que na
+   leitura da ronda 229 ainda listava a devnet como
+   "Upcoming / Unconfirmed". Sem data de activação na
+   mainnet; âmbito final continua marcado para
+   17/12/2026.
+
+## Bibliografia — adições, ronda de pesquisa 239 (14 dez 2026)
+
+142. Tangem (2026). "Quantum-Resistant Transactions in
+     Tangem Wallet", blog oficial, publicado 11 dez
+     2026 (tangem.com/en/blog/post/
+     quantum-resistant-transactions/) — leitura
+     directa, 14 dez 2026: transferência de 1 USDC na
+     mainnet a 10 dez 2026, cofre com dupla assinatura
+     ECDSA + leanSPHINCS (5.646 bytes), ~12× gas,
+     ~US$ 0,07, sem alteração ao protocolo; chave PQ
+     reconstruída no telemóvel a partir do cartão e
+     apagada após assinar; alegação de primazia é do
+     fabricante.
+143. Coinaconda (2026). "Ethereum's Hegotá devnet tests
+     post-quantum transactions and validator key
+     registration", 14 dez 2026 (coinaconda.com/
+     2026/12/14/ethereums-hegota-devnet-tests-post-
+     quantum-transactions-and-validator-key-
+     registration/) — leitura directa, 14 dez 2026:
+     confirmação do lançamento da hegota-devnet-0 por
+     Terence Tsao, 4.200 validadores activos, 134.400
+     ETH de teste em stake, blocos a finalizar; sem
+     data de mainnet.
+
+## Actualização — ronda de pesquisa 249 (15 dez 2026)
+
+1. **Tabela primária pq.ethereum.org/plan relida
+   directamente 15/12/2026 — fecha o atraso registado
+   nas rondas 229/239**: hegota-devnet-0 passa de
+   "Upcoming / Unconfirmed" para **Live, lançado
+   14/12/2026** (leanSPHINCS sem agregação em Frame
+   transactions EIP-8141, migração de contas
+   EIP-7851/EIP-8151, registo de chaves EIP-8483;
+   ambos os contratos de registo deployados na génese
+   com os parâmetros anteriores). Novidades da mesma
+   tabela: pq-devnet-1 aposentado (lançado 27/11/2026,
+   leanXMSS em vez de BLS com agregação leanVM nos
+   oito clientes de consenso; ethPandaOps arquivou-o
+   a 14/12) e pq-devnet-4 agora também aposentado
+   (arquivado a 14/12); pq-devnet-5 (PQ Gasper sobre
+   Heze, leanXMSS de camada única) e pq-devnet-6
+   (nome proposto para devnet PQ Orbit; a 14/12 a
+   ethPandaOps ofereceu lançar orb-devnet da génese
+   nessa semana, outros preferiram testes locais;
+   teste de transição Hegotá→Izar visado para início
+   de janeiro) continuam "Upcoming", lançamento não
+   confirmado a 14/12. Daisugi live desde o relançamento
+   de 18/11/2026, com demo de 28/10 de uma prova
+   cobrindo 20 assinaturas (EIP-8288). Âmbito final da
+   Hegotá continua marcado para 17/12/2026.
+2. **Parâmetros ainda a mexer depois da génese**
+   (Crypto Bulletin, 15/12/2026, lido directamente;
+   fontes citadas pela peça não relidas aqui):
+   época 46 finalizada pelas 16:30 UTC de 14/12,
+   4.208 validadores a 99,81% de participação em sete
+   clientes de consenso e sete de execução; cerca de
+   uma hora após a génese foi merged uma actualização
+   lean-sphincs que sobe a assinatura de 5.646 para
+   6.772 bytes, deixando a devnet uma revisão atrás
+   do código; o tracker da Hegotá lista a EIP-7851
+   como recusada para inclusão na mainnet, com a
+   ACDE #251 marcada para 17/12. Para o BankProof:
+   qualquer âncora que fixe tamanho de assinatura ou
+   versão de esquema sem campo de revisão fica
+   obsoleta em horas — versionar esquema+parâmetros
+   no próprio objecto de prova, como já registado.
+3. **Custo de verificação quantificado, agregação
+   ainda não** (Mempool Brief, Daniel Okafor,
+   recebido 15/12/2026, lido directamente; número
+   atribuído à Decrypt, primário não lido):
+   verificar uma assinatura hash-based afinada para
+   o Ethereum custaria ~150.000 gas contra ~3.000
+   hoje (~50× só nessa operação, não 50× por
+   transacção); leanPCS (agregar muitas assinaturas
+   numa prova) é apresentado como resposta, sem
+   poupança quantificada nem benchmarks de devnet
+   publicados; o congelamento de parâmetros
+   leanSPHINCS/leanXMSS, devido "nos próximos dias",
+   continuava por confirmar e condiciona a integração
+   em carteiras/apps. Relevância: orçamentar a
+   verificação de âncoras PQ como linha de custo
+   própria e não assumir agregação até haver medição.
+
+## Bibliografia — adições, ronda de pesquisa 249 (15 dez 2026)
+
+144. Ethereum Foundation (2026). "Ethereum
+     post-quantum roadmap to H1 2027"
+     (pq.ethereum.org/plan) — leitura directa,
+     15 dez 2026: hegota-devnet-0 Live desde
+     14/12/2026; pq-devnet-1 e pq-devnet-4
+     aposentados/arquivados a 14/12; pq-devnet-5/6
+     upcoming, lançamento não confirmado a 14/12;
+     Daisugi live (relançamento 18/11/2026);
+     âmbito final Hegotá 17/12/2026.
+145. Crypto Bulletin Team (2026). "Ethereum's
+     Quantum-Proof Devnet Is Live — No, Mainnet
+     Isn't Safe Yet", 15 dez 2026
+     (cryptobulletin.info) — leitura directa,
+     15 dez 2026: época 46 finalizada 16:30 UTC
+     14/12, 4.208 validadores a 99,81%, sete+sete
+     clientes; actualização lean-sphincs merged
+     ~1 h após a génese sobe a assinatura para
+     6.772 bytes; EIP-7851 recusada para mainnet
+     no tracker, ACDE #251 a 17/12.
+146. Okafor, Daniel (2026). "150,000 Gas: Ethereum's
+     Hegotá Devnet Goes Live for Post-Quantum
+     Tests", Mempool Brief, recebido 15 dez 2026
+     (mempoolbrief.com) — leitura directa,
+     15 dez 2026: verificação hash-based ~150.000
+     gas vs ~3.000 hoje (número atribuído à
+     Decrypt, primário não lido); leanPCS sem
+     poupança quantificada; congelamento de
+     parâmetros leanSPHINCS/leanXMSS por confirmar.
+
+## Actualização — ronda de pesquisa 259 (15 dez 2026)
+
+1. **Relatório Valmors Group, 15/12/2026 (via ME
+   News/BlockBeats, flash KuCoin publicado
+   2026-12-15T09:21:42Z, lido directamente; relatório
+   primário não lido)**: PoR não equivale a solvência;
+   o valor analítico depende de completude da
+   divulgação, fiabilidade do método de verificação e
+   exactidão da informação de passivos. Validade
+   matemática da evidência criptográfica não garante
+   integridade/exactidão da informação financeira
+   subjacente. PoR deve ser complementado por prova
+   de passivos considerando estrutura da dívida,
+   colateralização de activos, prazos de vencimento
+   dos passivos e disponibilidade de reservas
+   líquidas; relatório PoR não é auditoria completa
+   de demonstrações financeiras; concentração em
+   activos ilíquidos ou token próprio agrava
+   vulnerabilidade em volatilidade/levantamentos.
+   Expectativa do autor: padronização de metodologia
+   PoR, divulgação de passivos e verificação
+   independente em 2027, com integração
+   provas-criptográficas/contabilidade tradicional.
+   Para o BankProof: corrobora por fonte nova e
+   datada a tese central (passivos + liquidez +
+   vencimentos, não só reservas) e acrescenta campos
+   candidatos ao objecto de prova:
+   `debt_structure`, `asset_collateralisation`,
+   `liability_maturity_profile`,
+   `liquid_reserve_availability`,
+   `illiquid_or_own_token_concentration`.
+2. **hegota-devnet-0, números actualizados
+   (CryptoNews, Mira Burton, 14/12/2026 15:33 UTC,
+   actualizado 15/12 04:31 UTC, lido directamente)**:
+   época 159 finalizada e 4.211 validadores activos
+   no explorador público pelas ~04:30 UTC de 15/12
+   (contra época 46 / 4.208 validadores às 16:30 UTC
+   de 14/12 na ronda 249 — rede continua a produzir
+   e finalizar). Detalhe novo dos parâmetros: a
+   actualização leanSPHINCS de 14/12 (hashes de
+   20 bytes, nível de segurança de 160 bits) sobe
+   também a chave pública de 36 para 40 bytes, a par
+   da assinatura 5.646 → 6.772 bytes já registada; a
+   devnet continua nos parâmetros antigos. Esclarece
+   ainda: registo de chaves leanXMSS (EIP-8483) é só
+   registo antecipado — votos dos validadores nesta
+   devnet continuam em BLS, consenso ainda não é
+   pós-quântico. Meta de lançamento da especificação
+   era 11/12/2026 (chegou a 14/12, sem razão indicada
+   nas fontes); Glamsterdam devido na Hoodi a
+   15/12/2026, mainnet visada 26/01/2027; ACDE #251
+   a 17/12/2026. Relevância: versionar também
+   tamanho de chave pública e estado do esquema de
+   voto (`consensus_signature_scheme: BLS` vs
+   registado), não assumir PQ de consenso a partir
+   de registo de chaves.
+
+## Bibliografia — adições, ronda de pesquisa 259 (15 dez 2026)
+
+147. Valmors Group (2026). Relatório de análise sobre
+     proof-of-reserves, 15 dez 2026, via ME
+     News/BlockBeats, flash KuCoin publicado
+     2026-12-15T09:21:42Z
+     (kucoin.com/news/flash/valmors-group-proof-of-
+     reserves-not-equivalent-to-solvency-financial-
+     transparency-standards-need-unification) —
+     leitura directa, 15 dez 2026; relatório primário
+     não lido: PoR ≠ solvência; validade matemática
+     não garante exactidão dos dados; PoL com
+     estrutura da dívida, colateralização,
+     vencimentos e reservas líquidas; concentração
+     ilíquida/token próprio; padronização esperada
+     em 2027.
+148. Burton, Mira (2026). "Ethereum Hegotá devnet
+     tests quantum-resistant keys", CryptoNews,
+     14 dez 2026 15:33 UTC, actualizado 15 dez 2026
+     04:31 UTC
+     (cryptonews.mobile/news/ethereum-hegota-devnet-
+     quantum-resistant-keys) — leitura directa,
+     15 dez 2026: época 159 finalizada, 4.211
+     validadores activos ~04:30 UTC 15/12; chave
+     pública leanSPHINCS 36 → 40 bytes na
+     actualização de 14/12; votos ainda em BLS
+     (registo EIP-8483 é preparatório); meta era
+     11/12; Glamsterdam na Hoodi 15/12/2026.

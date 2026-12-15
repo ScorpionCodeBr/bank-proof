@@ -1,0 +1,3085 @@
+{
+  "rfc8032_test1": {
+    "secret_key": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+    "public_key": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+    "message_hex": "",
+    "signature": "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e065224901555fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b"
+  },
+  "log": {
+    "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "public_key": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8",
+    "inputs": [
+      {
+        "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+        "timestamp": 1700000000,
+        "verdict": "PASS"
+      },
+      {
+        "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+        "timestamp": 1700003600,
+        "verdict": "PASS"
+      },
+      {
+        "snapshot_hash": "d2e26db12ab3587b9a51f2cfb7a30f7a5b137fb6e1b5002145ed1b82e0552365",
+        "timestamp": 1700007200,
+        "verdict": "FAIL"
+      },
+      {
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "timestamp": 1700010800,
+        "verdict": "PASS"
+      },
+      {
+        "snapshot_hash": "3af4a8e0bcc3e35ce1bb93b4d7a80a69bb8c0a5acdd747d80c3b73494a31f686",
+        "timestamp": 1700014400,
+        "verdict": "INCOMPLETE"
+      },
+      {
+        "snapshot_hash": "46c1d42ed440ccb71df984d98e56a1709dceaa41d6c5742bfe3209bec21660dc",
+        "timestamp": 1700018000,
+        "verdict": "PASS"
+      },
+      {
+        "snapshot_hash": "eb99dd2e490c011e71bb88f3c59d2b76dd8f774959b519be1940aa884a9f29dd",
+        "timestamp": 1700021600,
+        "verdict": "BUFFER_BREACH"
+      },
+      {
+        "snapshot_hash": "f3045fd25da5b5179aec89ffd7c0a7962ff6b0376706e9704e228cd2e18caf9f",
+        "timestamp": 1700025200,
+        "verdict": "PASS"
+      },
+      {
+        "snapshot_hash": "e08675fba59cde7b2a77eadf27ace376ea879f51c3b57a3db42a90dd626605a5",
+        "timestamp": 1700028800,
+        "verdict": "PASS"
+      }
+    ],
+    "sth_timestamps": [
+      1700000000,
+      1700100000,
+      1700100001,
+      1700100002,
+      1700100003,
+      1700100004,
+      1700100005,
+      1700100006,
+      1700100007,
+      1700100008
+    ],
+    "entries": [
+      {
+        "index": 0,
+        "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+        "timestamp": 1700000000,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "verdict": "PASS",
+        "entry_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689"
+      },
+      {
+        "index": 1,
+        "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+        "timestamp": 1700003600,
+        "prev_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "verdict": "PASS",
+        "entry_hash": "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985"
+      },
+      {
+        "index": 2,
+        "snapshot_hash": "d2e26db12ab3587b9a51f2cfb7a30f7a5b137fb6e1b5002145ed1b82e0552365",
+        "timestamp": 1700007200,
+        "prev_hash": "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+        "verdict": "FAIL",
+        "entry_hash": "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf"
+      },
+      {
+        "index": 3,
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "timestamp": 1700010800,
+        "prev_hash": "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+        "verdict": "PASS",
+        "entry_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df"
+      },
+      {
+        "index": 4,
+        "snapshot_hash": "3af4a8e0bcc3e35ce1bb93b4d7a80a69bb8c0a5acdd747d80c3b73494a31f686",
+        "timestamp": 1700014400,
+        "prev_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "verdict": "INCOMPLETE",
+        "entry_hash": "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c"
+      },
+      {
+        "index": 5,
+        "snapshot_hash": "46c1d42ed440ccb71df984d98e56a1709dceaa41d6c5742bfe3209bec21660dc",
+        "timestamp": 1700018000,
+        "prev_hash": "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+        "verdict": "PASS",
+        "entry_hash": "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41"
+      },
+      {
+        "index": 6,
+        "snapshot_hash": "eb99dd2e490c011e71bb88f3c59d2b76dd8f774959b519be1940aa884a9f29dd",
+        "timestamp": 1700021600,
+        "prev_hash": "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+        "verdict": "BUFFER_BREACH",
+        "entry_hash": "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d"
+      },
+      {
+        "index": 7,
+        "snapshot_hash": "f3045fd25da5b5179aec89ffd7c0a7962ff6b0376706e9704e228cd2e18caf9f",
+        "timestamp": 1700025200,
+        "prev_hash": "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+        "verdict": "PASS",
+        "entry_hash": "960e83999b4ffd337d3cae5ed631ab0e7966b6cc8e2b238b5a3ef4c7afee5dbc"
+      },
+      {
+        "index": 8,
+        "snapshot_hash": "e08675fba59cde7b2a77eadf27ace376ea879f51c3b57a3db42a90dd626605a5",
+        "timestamp": 1700028800,
+        "prev_hash": "960e83999b4ffd337d3cae5ed631ab0e7966b6cc8e2b238b5a3ef4c7afee5dbc",
+        "verdict": "PASS",
+        "entry_hash": "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+      }
+    ],
+    "sths": [
+      {
+        "tree_size": 0,
+        "timestamp": 1700000000,
+        "root_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "signature": "4e394673576882fed1f190f5d3e9f76745c7aaf307e7757cb38eed58d61542c9b482cb83b7cd7a5dc31e8ba8ee358fddda4248ecc90c495fec725b2094930102"
+      },
+      {
+        "tree_size": 1,
+        "timestamp": 1700100000,
+        "root_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "signature": "d686ec3987b3f295eb37c8df080eded1f2f5b1d070736d58640b462822b5e4ac1d90e9e0d2a9bff31ae64dae1aaa67c0e4951b21d971e0027a5efb6f897f0f01"
+      },
+      {
+        "tree_size": 2,
+        "timestamp": 1700100001,
+        "root_hash": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "signature": "0ab6796adc20b65a32db0ea268fcccb18aa99209822f36e820203ad7bb29d731f5ea0ecce02703ec121bcc809d18bed873b0393d5f1094a004d7fb73d4b5eb07"
+      },
+      {
+        "tree_size": 3,
+        "timestamp": 1700100002,
+        "root_hash": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "signature": "2d188a5da3e73180e01333eba2772140fafab9fd58158d80c8676a60399cb97e08d01cc19b0ca7eb9b21e37f5d3bc6aa0182404a1a852a584bee9905f42e320c"
+      },
+      {
+        "tree_size": 4,
+        "timestamp": 1700100003,
+        "root_hash": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "signature": "7b3d43e7816838d3c5ab3984dcabe3b99173e4cffd8bc3b4bcc8675717280d61f606af7d6f7e9889c46df5f9ef4f36e574756339a999b0d0d9a5e915477a1a0a"
+      },
+      {
+        "tree_size": 5,
+        "timestamp": 1700100004,
+        "root_hash": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "signature": "61890d70c8040659a6ec292775d59d90d2dc1cf4597e218cee87aa99dc951bbcb3750a3f420705936d156d46cc598a16ee671cc7ea9ea8de89c00382c6468e0b"
+      },
+      {
+        "tree_size": 6,
+        "timestamp": 1700100005,
+        "root_hash": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "signature": "2b49e7ad7f70ee0c851d7b659c4eae80ed04fe991d5e15328f59ce56d44be815757e61bf782f807c6c8fcfb974fbf3e574bd07d3241d22f15833409befc8e90c"
+      },
+      {
+        "tree_size": 7,
+        "timestamp": 1700100006,
+        "root_hash": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "signature": "6d80ea668a98608fab1f40712d3c505cee9b508e27542e48bb3de0f1da0ddfde3ab2b8293043fac40af798d8a453f9dbab0817ae9f68d21238da727b30dd1707"
+      },
+      {
+        "tree_size": 8,
+        "timestamp": 1700100007,
+        "root_hash": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "signature": "9904c4aad260e50395ecc56dfca52c0beb71e0a657c822f9c855e2be50ea4d9e3834dbe63448329be4d2a3c0b024dc15ae963b004d3ded3e2b6b8e041d805c03"
+      },
+      {
+        "tree_size": 9,
+        "timestamp": 1700100008,
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "signature": "e148b9fd4e10451134308f243dd111e1f36531bdcef5f955cc53b3ecfb026a8372d4f0989e3d7dd36e17edf956647e36bf8bec12e71543fd4f7110bded324d04"
+      }
+    ],
+    "inclusion": [
+      {
+        "tree_size": 1,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [],
+        "root_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "expected": true
+      },
+      {
+        "tree_size": 2,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ]
+        ],
+        "root_hash": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "expected": true
+      },
+      {
+        "tree_size": 2,
+        "index": 1,
+        "leaf_hash": "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+        "proof": [
+          [
+            "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+            true
+          ]
+        ],
+        "root_hash": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "expected": true
+      },
+      {
+        "tree_size": 3,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            false
+          ]
+        ],
+        "root_hash": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "tree_size": 3,
+        "index": 1,
+        "leaf_hash": "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+        "proof": [
+          [
+            "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+            true
+          ],
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            false
+          ]
+        ],
+        "root_hash": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "tree_size": 3,
+        "index": 2,
+        "leaf_hash": "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+        "proof": [
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ]
+        ],
+        "root_hash": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "tree_size": 4,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ]
+        ],
+        "root_hash": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "tree_size": 4,
+        "index": 2,
+        "leaf_hash": "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+        "proof": [
+          [
+            "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+            false
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ]
+        ],
+        "root_hash": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "tree_size": 4,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ]
+        ],
+        "root_hash": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "tree_size": 5,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ],
+          [
+            "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+            false
+          ]
+        ],
+        "root_hash": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "tree_size": 5,
+        "index": 2,
+        "leaf_hash": "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+        "proof": [
+          [
+            "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+            false
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+            false
+          ]
+        ],
+        "root_hash": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "tree_size": 5,
+        "index": 4,
+        "leaf_hash": "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+        "proof": [
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ]
+        ],
+        "root_hash": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "tree_size": 6,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ],
+          [
+            "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+            false
+          ]
+        ],
+        "root_hash": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "tree_size": 6,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+            false
+          ]
+        ],
+        "root_hash": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "tree_size": 6,
+        "index": 5,
+        "leaf_hash": "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+        "proof": [
+          [
+            "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+            true
+          ],
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ]
+        ],
+        "root_hash": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "tree_size": 7,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ],
+          [
+            "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750",
+            false
+          ]
+        ],
+        "root_hash": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "tree_size": 7,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750",
+            false
+          ]
+        ],
+        "root_hash": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "tree_size": 7,
+        "index": 6,
+        "leaf_hash": "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+        "proof": [
+          [
+            "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+            true
+          ],
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ]
+        ],
+        "root_hash": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "tree_size": 8,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ]
+        ],
+        "root_hash": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "tree_size": 8,
+        "index": 4,
+        "leaf_hash": "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+        "proof": [
+          [
+            "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+            false
+          ],
+          [
+            "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+            false
+          ],
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ]
+        ],
+        "root_hash": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "tree_size": 8,
+        "index": 7,
+        "leaf_hash": "960e83999b4ffd337d3cae5ed631ab0e7966b6cc8e2b238b5a3ef4c7afee5dbc",
+        "proof": [
+          [
+            "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+            true
+          ],
+          [
+            "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+            true
+          ],
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ]
+        ],
+        "root_hash": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "tree_size": 9,
+        "index": 0,
+        "leaf_hash": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "proof": [
+          [
+            "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+            false
+          ],
+          [
+            "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+            false
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "tree_size": 9,
+        "index": 4,
+        "leaf_hash": "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+        "proof": [
+          [
+            "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+            false
+          ],
+          [
+            "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+            false
+          ],
+          [
+            "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+            true
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "tree_size": 9,
+        "index": 8,
+        "leaf_hash": "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+        "proof": [
+          [
+            "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+            true
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      }
+    ],
+    "inclusion_negatives": [
+      {
+        "name": "wrong_index",
+        "tree_size": 9,
+        "index": 4,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "flipped_sides",
+        "tree_size": 9,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            false
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            false
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            true
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            true
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "truncated",
+        "tree_size": 9,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "extended",
+        "tree_size": 9,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ],
+          [
+            "1111111111111111111111111111111111111111111111111111111111111111",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "tampered_sibling",
+        "tree_size": 9,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "0000000000000000000000000000000000000000000000000000000000000000",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "malformed_sibling",
+        "tree_size": 9,
+        "index": 3,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "index_out_of_range",
+        "tree_size": 9,
+        "index": 9,
+        "leaf_hash": "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+        "proof": [
+          [
+            "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+            true
+          ],
+          [
+            "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+            true
+          ],
+          [
+            "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+            false
+          ],
+          [
+            "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+            false
+          ]
+        ],
+        "root_hash": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      }
+    ],
+    "consistency": [
+      {
+        "first_size": 1,
+        "second_size": 1,
+        "proof": [],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 2,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 3,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 4,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 5,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 6,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 7,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 8,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 1,
+        "second_size": 9,
+        "proof": [
+          "3c5ce68fba82c606ea7e79fb239e9a3dbcc1ac4c58333da47b48fa6d38bb9985",
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "9681fafd18850fb5a9ff1628e621483d31e6609ca015f7f4938265083fe14689",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 2,
+        "proof": [],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 3,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 4,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 5,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 6,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 7,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 8,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 2,
+        "second_size": 9,
+        "proof": [
+          "359712416cc7a570a3b40788f7a57b87d4a39e4bc22b52f4ecb0feb9551242c1",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 3,
+        "proof": [],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 4,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 5,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 6,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 7,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+          "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 8,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 3,
+        "second_size": 9,
+        "proof": [
+          "14fe88e8832644c24ec86b4915d6d1dfe2389c94fedcca76db09a3725887e5cf",
+          "3affc6468bb2bdd26d3f8abb04bdf4575af77e05094c46c2d8b72c200d2c72df",
+          "fca7b8174f54fcdd48fc03d15d3e8f36edb1e55cf4edca4010e7fe8585e66679",
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "adf4809d8023cf4d8b7b808b4c41cdecdc23643c25dee9eb4d522030aece09d3",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 4,
+        "proof": [],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 5,
+        "proof": [
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 6,
+        "proof": [
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 7,
+        "proof": [
+          "2d6e7c8c9473dca003ae75a356cc7883719f4fd187134fff7cb0071426b6f750"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 8,
+        "proof": [
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 4,
+        "second_size": 9,
+        "proof": [
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 5,
+        "second_size": 5,
+        "proof": [],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "expected": true
+      },
+      {
+        "first_size": 5,
+        "second_size": 6,
+        "proof": [
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+          "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 5,
+        "second_size": 7,
+        "proof": [
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+          "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+          "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 5,
+        "second_size": 8,
+        "proof": [
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+          "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+          "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 5,
+        "second_size": 9,
+        "proof": [
+          "b4f4e6e320c7463d6a3494f185f2f64969a27117d6d59bd552c8350b7c35166c",
+          "3b425f352cf04accaeb176b2e5bb0472f573f9a4fdcae6c81354b6fdbf8cff41",
+          "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 6,
+        "second_size": 6,
+        "proof": [],
+        "first_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": true
+      },
+      {
+        "first_size": 6,
+        "second_size": 7,
+        "proof": [
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+          "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 6,
+        "second_size": 8,
+        "proof": [
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+          "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 6,
+        "second_size": 9,
+        "proof": [
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+          "333a18b146dc22356a620203568aaa3051de07c324fb54e8b5da03989ddfdf4f",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 7,
+        "second_size": 7,
+        "proof": [],
+        "first_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "second_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "expected": true
+      },
+      {
+        "first_size": 7,
+        "second_size": 8,
+        "proof": [
+          "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+          "960e83999b4ffd337d3cae5ed631ab0e7966b6cc8e2b238b5a3ef4c7afee5dbc",
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1"
+        ],
+        "first_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 7,
+        "second_size": 9,
+        "proof": [
+          "156fddfa5fdd0e086261eaa1a79cd8f59f3d12a10d30fe007d33e9ab28d13f3d",
+          "960e83999b4ffd337d3cae5ed631ab0e7966b6cc8e2b238b5a3ef4c7afee5dbc",
+          "1ec71c278f3ccb4614334f8d511cac981415348efdecb89c2073e6c7c1ee8312",
+          "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "3b88a30d47bb1e93241d15d6d2f44e73d32390661f115afb5841ac0f6a4c97da",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 8,
+        "second_size": 8,
+        "proof": [],
+        "first_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "second_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "expected": true
+      },
+      {
+        "first_size": 8,
+        "second_size": 9,
+        "proof": [
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "5765a47d3998241cca99fdc57f510b2aa14ebf9ae7ecfbf7954ef7fd886a737c",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      },
+      {
+        "first_size": 9,
+        "second_size": 9,
+        "proof": [],
+        "first_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": true
+      }
+    ],
+    "consistency_negatives": [
+      {
+        "name": "tampered_node",
+        "first_size": 4,
+        "second_size": 9,
+        "proof": [
+          "0000000000000000000000000000000000000000000000000000000000000000",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "fork_second_root",
+        "first_size": 4,
+        "second_size": 9,
+        "proof": [
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "8d0c7ac992af2f4913b47d425af0fe08dca35d157cbf27e40c203589b983d1fd",
+        "expected": false
+      },
+      {
+        "name": "extra_node",
+        "first_size": 4,
+        "second_size": 9,
+        "proof": [
+          "87278c0c10b5a5f0a7c18d85654fce5ae1170bb7271292591c907c1916965c78",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc",
+          "2222222222222222222222222222222222222222222222222222222222222222"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "malformed_node",
+        "first_size": 4,
+        "second_size": 9,
+        "proof": [
+          "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+          "450d77063538f1e4594611f8e15cd1e8a5fd415ed74a21440da5c1f5bc2c29dc"
+        ],
+        "first_root": "34145022551fbd7d26b3929ecf9982049bd19ce29f60fb6803cc279ec82f41e1",
+        "second_root": "6df4ca908e41ddbf3d4bbba4738a73f4ee2e5e763b9162364a09f26390948503",
+        "expected": false
+      },
+      {
+        "name": "equal_sizes_different_roots",
+        "first_size": 5,
+        "second_size": 5,
+        "proof": [],
+        "first_root": "4da518dd7c86f04b72fc713679bf11bba2e9abfef7273a6ede63dbce28513f8b",
+        "second_root": "e82a52e2205d3507483df190bcf05537675d99763948bb498893a29f91e48cd4",
+        "expected": false
+      }
+    ]
+  },
+  "roles": [
+    {
+      "name": "single_bank",
+      "institution": "bank-a",
+      "roles": [
+        "bank"
+      ],
+      "expected": {
+        "result": {
+          "institution": "bank-a",
+          "roles": [
+            "bank"
+          ],
+          "conflict_declared": false
+        }
+      }
+    },
+    {
+      "name": "two_roles_conflict_declared",
+      "institution": "op-a",
+      "roles": [
+        "log_operator",
+        "archivist"
+      ],
+      "expected": {
+        "result": {
+          "institution": "op-a",
+          "roles": [
+            "archivist",
+            "log_operator"
+          ],
+          "conflict_declared": true
+        }
+      }
+    },
+    {
+      "name": "bank_and_archivist",
+      "institution": "bank-a",
+      "roles": [
+        "bank",
+        "archivist"
+      ],
+      "expected": {
+        "error": "ValueError",
+        "message": "bank != archivist, always"
+      }
+    },
+    {
+      "name": "three_roles",
+      "institution": "x",
+      "roles": [
+        "bank",
+        "auditor",
+        "supervisor"
+      ],
+      "expected": {
+        "error": "ValueError",
+        "message": "one institution holds at most two roles"
+      }
+    },
+    {
+      "name": "duplicate_role",
+      "institution": "x",
+      "roles": [
+        "auditor",
+        "auditor"
+      ],
+      "expected": {
+        "error": "ValueError",
+        "message": "duplicate role"
+      }
+    },
+    {
+      "name": "unknown_role",
+      "institution": "x",
+      "roles": [
+        "bank",
+        "archvist"
+      ],
+      "expected": {
+        "error": "ValueError",
+        "message": "unknown role: archvist"
+      }
+    },
+    {
+      "name": "empty_institution",
+      "institution": "",
+      "roles": [
+        "bank"
+      ],
+      "expected": {
+        "error": "ValueError",
+        "message": "institution must be a non-empty string"
+      }
+    }
+  ],
+  "keys": {
+    "public_key": "abababababababababababababababababababababababababababababababab",
+    "base_ts": 1700000000,
+    "steps": [
+      {
+        "name": "publish_not_2of2",
+        "expected": {
+          "error": "ValueError",
+          "message": "key publication is 2-of-2 (bank + auditor)"
+        }
+      },
+      {
+        "name": "publish_ok",
+        "expected": {
+          "result": {
+            "key_id": "key-1",
+            "public_key": "abababababababababababababababababababababababababababababababab",
+            "published_by": [
+              "auditor",
+              "bank"
+            ],
+            "published_at": 1700000000,
+            "rotation_due_at": 1707776000,
+            "status": "ACTIVE",
+            "revoked_by": null,
+            "revoked_at": null,
+            "revocation_reason": null
+          }
+        }
+      },
+      {
+        "name": "check_before_publication",
+        "expected": {
+          "result": [
+            "NOT_YET_PUBLISHED",
+            "key_id key-1 not published until 1700000000"
+          ]
+        }
+      },
+      {
+        "name": "check_active",
+        "expected": {
+          "result": [
+            "ACTIVE",
+            "key_id key-1 active"
+          ]
+        }
+      },
+      {
+        "name": "check_rotation_overdue",
+        "expected": {
+          "result": [
+            "ROTATION_OVERDUE",
+            "key_id key-1 past 90-day rotation due date"
+          ]
+        }
+      },
+      {
+        "name": "check_unknown",
+        "expected": {
+          "result": [
+            "UNKNOWN",
+            "key_id nope never published"
+          ]
+        }
+      },
+      {
+        "name": "republish_active_id",
+        "expected": {
+          "error": "ValueError",
+          "message": "key_id already published: key-1"
+        }
+      },
+      {
+        "name": "revoke_by_supervisor",
+        "expected": {
+          "error": "ValueError",
+          "message": "revocation is 1-of-2 (bank or auditor)"
+        }
+      },
+      {
+        "name": "revoke_ok",
+        "expected": {
+          "result": {
+            "key_id": "key-1",
+            "public_key": "abababababababababababababababababababababababababababababababab",
+            "published_by": [
+              "auditor",
+              "bank"
+            ],
+            "published_at": 1700000000,
+            "rotation_due_at": 1707776000,
+            "status": "REVOKED",
+            "revoked_by": "auditor",
+            "revoked_at": 1700000100,
+            "revocation_reason": "compromise suspected"
+          }
+        }
+      },
+      {
+        "name": "check_revoked",
+        "expected": {
+          "result": [
+            "REVOKED",
+            "key_id key-1 revoked at 1700000100: compromise suspected"
+          ]
+        }
+      },
+      {
+        "name": "republish_revoked_id_resurrection",
+        "expected": {
+          "error": "ValueError",
+          "message": "key_id already published: key-1"
+        }
+      },
+      {
+        "name": "revoke_again_idempotent",
+        "expected": {
+          "result": {
+            "key_id": "key-1",
+            "public_key": "abababababababababababababababababababababababababababababababab",
+            "published_by": [
+              "auditor",
+              "bank"
+            ],
+            "published_at": 1700000000,
+            "rotation_due_at": 1707776000,
+            "status": "REVOKED",
+            "revoked_by": "auditor",
+            "revoked_at": 1700000100,
+            "revocation_reason": "compromise suspected"
+          }
+        }
+      },
+      {
+        "name": "revoke_unknown",
+        "expected": {
+          "error": "KeyError",
+          "message": "unknown key_id: nope"
+        }
+      },
+      {
+        "name": "publish_bad_public_key",
+        "expected": {
+          "error": "ValueError",
+          "message": "public_key must be 64 hex characters"
+        }
+      }
+    ]
+  },
+  "snapshot_key_status": {
+    "at": 1700003600,
+    "cases": [
+      {
+        "name": "ok",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003540
+        },
+        "expected": [
+          "OK",
+          "key_id key-1 active"
+        ]
+      },
+      {
+        "name": "ok_at_4h_boundary",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1699989200
+        },
+        "expected": [
+          "OK",
+          "key_id key-1 active"
+        ]
+      },
+      {
+        "name": "no_key_id",
+        "snapshot": {
+          "key_revocation_checked_at": 1700003600
+        },
+        "expected": [
+          "INCOMPLETE",
+          "snapshot carries no key_id"
+        ]
+      },
+      {
+        "name": "missing_checked_at",
+        "snapshot": {
+          "key_id": "key-1"
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_revocation_checked_at missing"
+        ]
+      },
+      {
+        "name": "stale_checked_at",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1699989199
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_revocation_checked_at stale (> 4h before snapshot time)"
+        ]
+      },
+      {
+        "name": "future_checked_at",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003601
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_revocation_checked_at is in the future"
+        ]
+      },
+      {
+        "name": "boolean_checked_at",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": true
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_revocation_checked_at must be an integer timestamp"
+        ]
+      },
+      {
+        "name": "string_checked_at",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": "recently"
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_revocation_checked_at must be an integer timestamp"
+        ]
+      },
+      {
+        "name": "revoked_key",
+        "snapshot": {
+          "key_id": "key-revoked",
+          "key_revocation_checked_at": 1700003600
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_id key-revoked revoked at 1700000050: compromise"
+        ]
+      },
+      {
+        "name": "unknown_key",
+        "snapshot": {
+          "key_id": "nope",
+          "key_revocation_checked_at": 1700003600
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_id nope never published"
+        ]
+      },
+      {
+        "name": "rotation_overdue",
+        "snapshot": {
+          "key_id": "key-old",
+          "key_revocation_checked_at": 1700003600
+        },
+        "expected": [
+          "INCOMPLETE",
+          "key_id key-old past 90-day rotation due date"
+        ]
+      }
+    ]
+  },
+  "history": {
+    "now": 1700043200,
+    "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+    "cases": [
+      {
+        "name": "independent_ledger",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700039600,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "VERIFIED",
+          "observed by independent mirror ledger-1 (public_ledger) at 1700039600 (signature not checked: no mirror key registry supplied)"
+        ],
+        "expected_verdict": null
+      },
+      {
+        "name": "independent_archivist",
+        "receipts": [
+          {
+            "mirror_id": "arch-1",
+            "mirror_kind": "independent_archivist",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "VERIFIED",
+          "observed by independent mirror arch-1 (independent_archivist) at 1700043140 (signature not checked: no mirror key registry supplied)"
+        ],
+        "expected_verdict": null
+      },
+      {
+        "name": "supervisor_only",
+        "receipts": [
+          {
+            "mirror_id": "bcb-mirror",
+            "mirror_kind": "supervisor",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "not_independent_of_fund",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": false
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "not_independent_of_supervisor",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": false,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "outside_24h_window",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1699956799,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "at_window_boundary",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1699956800,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "VERIFIED",
+          "observed by independent mirror ledger-1 (public_ledger) at 1699956800 (signature not checked: no mirror key registry supplied)"
+        ],
+        "expected_verdict": null
+      },
+      {
+        "name": "future_receipt",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043201,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "wrong_hash",
+        "receipts": [
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "no_receipts",
+        "receipts": [],
+        "expected_status": [
+          "UNVERIFIED",
+          "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+        ],
+        "expected_verdict": "INCOMPLETE"
+      },
+      {
+        "name": "supervisor_plus_independent",
+        "receipts": [
+          {
+            "mirror_id": "bcb-mirror",
+            "mirror_kind": "supervisor",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043140,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          },
+          {
+            "mirror_id": "ledger-1",
+            "mirror_kind": "public_ledger",
+            "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+            "observed_at": 1700043080,
+            "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "independent_of_supervisor": true,
+            "independent_of_fund_governor": true
+          }
+        ],
+        "expected_status": [
+          "VERIFIED",
+          "observed by independent mirror ledger-1 (public_ledger) at 1700043080 (signature not checked: no mirror key registry supplied)"
+        ],
+        "expected_verdict": null
+      }
+    ],
+    "error_cases": [
+      {
+        "name": "unknown_mirror_kind",
+        "receipt": {
+          "mirror_id": "m",
+          "mirror_kind": "Supervisor",
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "observed_at": 1700043200,
+          "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true
+        },
+        "expected": {
+          "error": "ValueError",
+          "message": "unknown mirror_kind: Supervisor"
+        }
+      },
+      {
+        "name": "empty_signature",
+        "receipt": {
+          "mirror_id": "m",
+          "mirror_kind": "public_ledger",
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "observed_at": 1700043200,
+          "signature_hex": "",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true
+        },
+        "expected": {
+          "error": "ValueError",
+          "message": "signature_hex must be a non-empty string"
+        }
+      },
+      {
+        "name": "bad_snapshot_hash",
+        "receipt": {
+          "mirror_id": "m",
+          "mirror_kind": "public_ledger",
+          "snapshot_hash": "zz",
+          "observed_at": 1700043200,
+          "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true
+        },
+        "expected": {
+          "error": "ValueError",
+          "message": "snapshot_hash must be 64 hex characters"
+        }
+      }
+    ],
+    "registry": {
+      "registrations": [
+        {
+          "mirror_id": "ledger-1",
+          "mirror_kind": "public_ledger",
+          "public_key": "29acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd7",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true,
+          "registered_at": 1700000000
+        },
+        {
+          "mirror_id": "bcb-mirror",
+          "mirror_kind": "supervisor",
+          "public_key": "29acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd7",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true,
+          "registered_at": 1700000000
+        },
+        {
+          "mirror_id": "arch-1",
+          "mirror_kind": "independent_archivist",
+          "public_key": "29acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd7",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": false,
+          "registered_at": 1700000000
+        },
+        {
+          "mirror_id": "ledger-revoked",
+          "mirror_kind": "public_ledger",
+          "public_key": "29acbae141bccaf0b22e1a94d34d0bc7361e526d0bfe12c89794bc9322966dd7",
+          "independent_of_supervisor": true,
+          "independent_of_fund_governor": true,
+          "registered_at": 1700000000
+        }
+      ],
+      "revocations": [
+        {
+          "mirror_id": "ledger-revoked",
+          "reason": "compromise",
+          "revoked_at": 1700043200
+        }
+      ],
+      "cases": [
+        {
+          "name": "verified_independent",
+          "receipts": [
+            {
+              "mirror_id": "ledger-1",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "03f7f680a9711e67c01ecb9b383b6c13cdc8853f37e3b84966bc7ccf6a2c01ce807f017d13c187a91554dc31b25c6e1dc2168dadb0440ec0cd2c21e52b53a901",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              true,
+              "receipt signature verified for mirror ledger-1 (public_ledger)"
+            ]
+          ],
+          "expected_status": [
+            "VERIFIED",
+            "observed by independent mirror ledger-1 (public_ledger) at 1700043140; receipt signature verified against the mirror key registry"
+          ],
+          "expected_verdict": null
+        },
+        {
+          "name": "forged_placeholder",
+          "receipts": [
+            {
+              "mirror_id": "ledger-1",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "Ed25519 signature does not verify for mirror ledger-1"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "wrong_key",
+          "receipts": [
+            {
+              "mirror_id": "ledger-1",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "e75f3ccf0b1b4cd25b4898c12ae8c83fed2d066e1854355db2f11ad47e07157c3e0e29dd578fbce82e85cc7bd225751c61702c1b1639a0f87ed0582ecaf54705",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "Ed25519 signature does not verify for mirror ledger-1"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "unknown_mirror",
+          "receipts": [
+            {
+              "mirror_id": "ghost",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "323dc01a214f296dbee5573b60623835a592abcadc4e921a14bc38b0aac78bbca988c7cfc8782134f425d24a864b0678828bdc6508202c044d1e10c12e45cc0c",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "mirror_id ghost never registered"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "kind_upgrade",
+          "receipts": [
+            {
+              "mirror_id": "bcb-mirror",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "895e49eecafb07a7e88257ca1963cf718e048e14a327e6b17f5d0eca4fab7c44349b6ad41957686a379141d24301fdbeb4470bce88220c9dc953ad3a54585806",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "receipt kind public_ledger does not match registered kind supervisor for bcb-mirror"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "independence_upgrade",
+          "receipts": [
+            {
+              "mirror_id": "arch-1",
+              "mirror_kind": "independent_archivist",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "c490ca4a6366da75685d19ed2c97fcdc2d739b2f15085b54276e476e618e1d68e6f3e4f90e93bf0711077355f9420d8c28e757d4c3861c06b6814bfd06ea8308",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "receipt independence claims do not match the registry declaration for arch-1"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "supervisor_verified_not_independent",
+          "receipts": [
+            {
+              "mirror_id": "bcb-mirror",
+              "mirror_kind": "supervisor",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "cb41dff77cda8bfc25977756e24ac81fe9604c641a7945334e7110101ebf52f4581bb625c1f1d78832dc5dba0a6d0d6594701d63b6ce581d51a95ef429480304",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              true,
+              "receipt signature verified for mirror bcb-mirror (supervisor)"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "revoked_mirror",
+          "receipts": [
+            {
+              "mirror_id": "ledger-revoked",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "09cdb4c1d7c4e82fff90eab6ba311c32b1ca929fb2924d08bb0e96dd8a8dd15855fe3c590b4d67a33b693d02c314d456ff55609f7ba6c0e1a67aa51b9ccabe07",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "mirror_id ledger-revoked revoked at 1700043200: compromise"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "before_registration",
+          "receipts": [
+            {
+              "mirror_id": "ledger-1",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1699999999,
+              "signature_hex": "bec2dccd19fca5ef3bb6db78093877ef5216d744dd66cad3015c158f447150e84082038638f43cfc006545dba5c1d665f73d82fd63a8336c9bb3cc2d8188cd08",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "mirror_id ledger-1 not registered until 1700000000"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        },
+        {
+          "name": "bad_hex_signature",
+          "receipts": [
+            {
+              "mirror_id": "ledger-1",
+              "mirror_kind": "public_ledger",
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "observed_at": 1700043140,
+              "signature_hex": "zz",
+              "independent_of_supervisor": true,
+              "independent_of_fund_governor": true
+            }
+          ],
+          "expected_verify": [
+            [
+              false,
+              "signature_hex is not valid hex"
+            ]
+          ],
+          "expected_status": [
+            "UNVERIFIED",
+            "no independent mirror observed this snapshot hash within 24h (a supervisor mirror alone does not count)"
+          ],
+          "expected_verdict": "INCOMPLETE"
+        }
+      ],
+      "error_cases": [
+        {
+          "name": "reregister",
+          "expected": {
+            "error": "ValueError",
+            "message": "mirror_id already registered: ledger-1"
+          }
+        },
+        {
+          "name": "revoke_unknown",
+          "expected": {
+            "error": "KeyError",
+            "message": "unknown mirror_id: ghost"
+          }
+        },
+        {
+          "name": "register_bad_kind",
+          "expected": {
+            "error": "ValueError",
+            "message": "unknown mirror_kind: Supervisor"
+          }
+        },
+        {
+          "name": "register_bad_key",
+          "expected": {
+            "error": "ValueError",
+            "message": "public_key must be 64 hex characters"
+          }
+        }
+      ]
+    }
+  },
+  "lint": {
+    "at": 1700003600,
+    "cases": [
+      {
+        "name": "clean",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank"
+        },
+        "expected_findings": []
+      },
+      {
+        "name": "missing_snapshot_hash",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank"
+        },
+        "expected_findings": [
+          {
+            "rule": "required-field",
+            "field": "snapshot_hash",
+            "value": null,
+            "detail": "snapshot_hash must be 64 hex characters"
+          }
+        ]
+      },
+      {
+        "name": "bad_snapshot_hash",
+        "snapshot": {
+          "snapshot_hash": "not-a-hash",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank"
+        },
+        "expected_findings": [
+          {
+            "rule": "required-field",
+            "field": "snapshot_hash",
+            "value": "not-a-hash",
+            "detail": "snapshot_hash must be 64 hex characters"
+          }
+        ]
+      },
+      {
+        "name": "supersedes_without_reason",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank",
+          "supersedes": "7bd5168b67c2e8c2ea065b5178f27e5d8960eb8f80aacc3e216690aa6e42847a"
+        },
+        "expected_findings": [
+          {
+            "rule": "supersession",
+            "field": "correction_reason",
+            "value": null,
+            "detail": "a superseding snapshot must state correction_reason"
+          }
+        ]
+      },
+      {
+        "name": "reason_without_supersedes",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank",
+          "correction_reason": "typo"
+        },
+        "expected_findings": [
+          {
+            "rule": "supersession",
+            "field": "supersedes",
+            "value": null,
+            "detail": "correction_reason without supersedes"
+          }
+        ]
+      },
+      {
+        "name": "supersedes_bad_format",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank",
+          "supersedes": "xyz",
+          "correction_reason": "typo"
+        },
+        "expected_findings": [
+          {
+            "rule": "supersession",
+            "field": "supersedes",
+            "value": "xyz",
+            "detail": "supersedes must be 64 hex characters"
+          }
+        ]
+      },
+      {
+        "name": "bare_snapshot",
+        "snapshot": {
+          "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613"
+        },
+        "expected_findings": [
+          {
+            "rule": "key-transparency",
+            "field": "key_id",
+            "value": null,
+            "detail": "snapshot carries no key_id"
+          },
+          {
+            "rule": "required-field",
+            "field": "liabilities_merkle_root",
+            "value": null,
+            "detail": "missing required field liabilities_merkle_root"
+          },
+          {
+            "rule": "required-field",
+            "field": "liabilities_total_committed",
+            "value": null,
+            "detail": "missing required field liabilities_total_committed"
+          },
+          {
+            "rule": "required-field",
+            "field": "timestamp",
+            "value": null,
+            "detail": "missing required field timestamp"
+          },
+          {
+            "rule": "required-field",
+            "field": "bank",
+            "value": null,
+            "detail": "missing required field bank"
+          }
+        ]
+      }
+    ]
+  },
+  "archivist": {
+    "seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "base_ts": 1700000000,
+    "steps": [
+      {
+        "name": "accept_pass",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003600,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003600,
+          "bank": "synthetic-bank"
+        },
+        "timestamp": 1700003600,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": true,
+            "entry": {
+              "index": 0,
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "timestamp": 1700003600,
+              "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+              "verdict": "PASS",
+              "entry_hash": "0f75544ecb6d38f8615f669bde7ad73a8ed4a783d2c273f7d143fd8eb5322b42"
+            },
+            "verdict": "PASS"
+          }
+        }
+      },
+      {
+        "name": "accept_fail_verdict_published",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003660,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003660,
+          "bank": "synthetic-bank",
+          "force_fail": true
+        },
+        "timestamp": 1700003660,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": true,
+            "entry": {
+              "index": 1,
+              "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+              "timestamp": 1700003660,
+              "prev_hash": "0f75544ecb6d38f8615f669bde7ad73a8ed4a783d2c273f7d143fd8eb5322b42",
+              "verdict": "FAIL",
+              "entry_hash": "d802a0eba8592950124c39de66b446b483e4203746eabafcb5398550ef921765"
+            },
+            "verdict": "FAIL"
+          }
+        }
+      },
+      {
+        "name": "duplicate_refused",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003720,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003720,
+          "bank": "synthetic-bank"
+        },
+        "timestamp": 1700003720,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": false,
+            "refusal": {
+              "event": "lint_refusal",
+              "archivist": "archivist-a",
+              "timestamp": 1700003720,
+              "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "findings": [
+                {
+                  "rule": "duplicate-snapshot",
+                  "field": "snapshot_hash",
+                  "value": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+                  "detail": "snapshot_hash already in log; correction is by supersession with a new snapshot"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "duplicate_uppercase_refused",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "844F2EE44245D78E0ED94C0A4ADD8E4D8E74B8F05420B02536D99195F3A3710B",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003780,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003780,
+          "bank": "synthetic-bank"
+        },
+        "timestamp": 1700003780,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": false,
+            "refusal": {
+              "event": "lint_refusal",
+              "archivist": "archivist-a",
+              "timestamp": 1700003780,
+              "snapshot_hash": "844F2EE44245D78E0ED94C0A4ADD8E4D8E74B8F05420B02536D99195F3A3710B",
+              "findings": [
+                {
+                  "rule": "duplicate-snapshot",
+                  "field": "snapshot_hash",
+                  "value": "844F2EE44245D78E0ED94C0A4ADD8E4D8E74B8F05420B02536D99195F3A3710B",
+                  "detail": "snapshot_hash already in log; correction is by supersession with a new snapshot"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "missing_hash_refused_not_crash",
+        "kind": "accept",
+        "snapshot": {
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003840,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003840,
+          "bank": "synthetic-bank"
+        },
+        "timestamp": 1700003840,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": false,
+            "refusal": {
+              "event": "lint_refusal",
+              "archivist": "archivist-a",
+              "timestamp": 1700003840,
+              "snapshot_hash": null,
+              "findings": [
+                {
+                  "rule": "required-field",
+                  "field": "snapshot_hash",
+                  "value": null,
+                  "detail": "snapshot_hash must be 64 hex characters"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "supersede_ok",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003900,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003900,
+          "bank": "synthetic-bank",
+          "supersedes": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "correction_reason": "wrong total"
+        },
+        "timestamp": 1700003900,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": true,
+            "entry": {
+              "index": 2,
+              "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+              "timestamp": 1700003900,
+              "prev_hash": "d802a0eba8592950124c39de66b446b483e4203746eabafcb5398550ef921765",
+              "verdict": "PASS",
+              "entry_hash": "09226613e5dd7a4ad1f27271c16b76e036d6bf182ecdb8b8df68f8b8616415c8"
+            },
+            "verdict": "PASS"
+          }
+        }
+      },
+      {
+        "name": "supersede_already_superseded_refused",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "3af4a8e0bcc3e35ce1bb93b4d7a80a69bb8c0a5acdd747d80c3b73494a31f686",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700003960,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700003960,
+          "bank": "synthetic-bank",
+          "supersedes": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "correction_reason": "again"
+        },
+        "timestamp": 1700003960,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": false,
+            "refusal": {
+              "event": "lint_refusal",
+              "archivist": "archivist-a",
+              "timestamp": 1700003960,
+              "snapshot_hash": "3af4a8e0bcc3e35ce1bb93b4d7a80a69bb8c0a5acdd747d80c3b73494a31f686",
+              "findings": [
+                {
+                  "rule": "supersession",
+                  "field": "supersedes",
+                  "value": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+                  "detail": "superseded snapshot already superseded; supersede the current entry instead"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "supersede_unknown_refused",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "46c1d42ed440ccb71df984d98e56a1709dceaa41d6c5742bfe3209bec21660dc",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700004020,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700004020,
+          "bank": "synthetic-bank",
+          "supersedes": "2ce9bdcbf7122aeade35457503662c963f0dd2288e1a335dc36104b60c7f77ee",
+          "correction_reason": "ghost"
+        },
+        "timestamp": 1700004020,
+        "with_verify": true,
+        "expected": {
+          "result": {
+            "accepted": false,
+            "refusal": {
+              "event": "lint_refusal",
+              "archivist": "archivist-a",
+              "timestamp": 1700004020,
+              "snapshot_hash": "46c1d42ed440ccb71df984d98e56a1709dceaa41d6c5742bfe3209bec21660dc",
+              "findings": [
+                {
+                  "rule": "supersession",
+                  "field": "supersedes",
+                  "value": "2ce9bdcbf7122aeade35457503662c963f0dd2288e1a335dc36104b60c7f77ee",
+                  "detail": "superseded snapshot is not in the log"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "name": "accept_no_verifier_incomplete",
+        "kind": "accept",
+        "snapshot": {
+          "snapshot_hash": "eb99dd2e490c011e71bb88f3c59d2b76dd8f774959b519be1940aa884a9f29dd",
+          "key_id": "key-1",
+          "key_revocation_checked_at": 1700004080,
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000,
+          "timestamp": 1700004080,
+          "bank": "synthetic-bank"
+        },
+        "timestamp": 1700004080,
+        "with_verify": false,
+        "expected": {
+          "result": {
+            "accepted": true,
+            "entry": {
+              "index": 3,
+              "snapshot_hash": "eb99dd2e490c011e71bb88f3c59d2b76dd8f774959b519be1940aa884a9f29dd",
+              "timestamp": 1700004080,
+              "prev_hash": "09226613e5dd7a4ad1f27271c16b76e036d6bf182ecdb8b8df68f8b8616415c8",
+              "verdict": "INCOMPLETE",
+              "entry_hash": "01fd73e1e461fb48107f0cbb4870f47e0636d15b6d74c30508fa9b9978df1987"
+            },
+            "verdict": "INCOMPLETE"
+          }
+        }
+      },
+      {
+        "name": "inclusion_ok",
+        "kind": "inclusion",
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "proof_object": {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000
+        },
+        "stub_ok": true,
+        "expected": {
+          "result": {
+            "included": true,
+            "log_index": 2,
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+            "root_hex": "1212121212121212121212121212121212121212121212121212121212121212",
+            "total": 920000000
+          }
+        }
+      },
+      {
+        "name": "inclusion_stub_false",
+        "kind": "inclusion",
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "proof_object": {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000
+        },
+        "stub_ok": false,
+        "expected": {
+          "result": {
+            "included": false,
+            "log_index": 2,
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+            "root_hex": "1212121212121212121212121212121212121212121212121212121212121212",
+            "total": 920000000
+          }
+        }
+      },
+      {
+        "name": "inclusion_not_in_log",
+        "kind": "inclusion",
+        "snapshot_hash": "bf6609dfe593bf213451092b1b3ba9eb244f1a4503e8c6943747f1940703698d",
+        "proof_object": {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000
+        },
+        "stub_ok": true,
+        "expected": {
+          "result": {
+            "included": false,
+            "reason": "snapshot not in log",
+            "snapshot_hash": "bf6609dfe593bf213451092b1b3ba9eb244f1a4503e8c6943747f1940703698d"
+          }
+        }
+      },
+      {
+        "name": "inclusion_object_mismatch",
+        "kind": "inclusion",
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "proof_object": {
+          "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+          "liabilities_merkle_root": "1212121212121212121212121212121212121212121212121212121212121212",
+          "liabilities_total_committed": 920000000
+        },
+        "stub_ok": true,
+        "expected": {
+          "result": {
+            "included": false,
+            "reason": "proof object does not match the logged snapshot",
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036"
+          }
+        }
+      },
+      {
+        "name": "inclusion_object_malformed",
+        "kind": "inclusion",
+        "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+        "proof_object": {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036"
+        },
+        "stub_ok": true,
+        "expected": {
+          "result": {
+            "included": false,
+            "reason": "proof object missing liabilities root/total",
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036"
+          }
+        }
+      },
+      {
+        "name": "register_dispute",
+        "kind": "dispute",
+        "expected": {
+          "result": {
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+            "type": "inclusion",
+            "judge": "archivist (named per deployment)",
+            "claimant_ref": "claimant-7",
+            "status": "Open",
+            "opened_at": 1700004200,
+            "resolved_at": null,
+            "outcome": null
+          }
+        }
+      },
+      {
+        "name": "register_unknown_type",
+        "kind": "dispute",
+        "expected": {
+          "error": "ValueError",
+          "message": "unknown dispute type: vibes"
+        }
+      },
+      {
+        "name": "resolve_dispute",
+        "kind": "dispute",
+        "expected": {
+          "result": {
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+            "type": "inclusion",
+            "judge": "archivist (named per deployment)",
+            "claimant_ref": "claimant-7",
+            "status": "Upheld",
+            "opened_at": 1700004200,
+            "resolved_at": 1700004320,
+            "outcome": "Upheld"
+          }
+        }
+      },
+      {
+        "name": "resolve_again_refused",
+        "kind": "dispute",
+        "expected": {
+          "error": "ValueError",
+          "message": "dispute already resolved"
+        }
+      },
+      {
+        "name": "record_access",
+        "kind": "access",
+        "expected": {
+          "result": {
+            "who": "guarantee_fund",
+            "what": "creditor_list_commitment",
+            "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+            "timestamp": 1700004440
+          }
+        }
+      }
+    ],
+    "final": {
+      "entries": [
+        {
+          "index": 0,
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "timestamp": 1700003600,
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "verdict": "PASS",
+          "entry_hash": "0f75544ecb6d38f8615f669bde7ad73a8ed4a783d2c273f7d143fd8eb5322b42"
+        },
+        {
+          "index": 1,
+          "snapshot_hash": "ef4271db22b4b570eeaa2e41fe490999d9680bdf6b50c161ba8fa7aea2016613",
+          "timestamp": 1700003660,
+          "prev_hash": "0f75544ecb6d38f8615f669bde7ad73a8ed4a783d2c273f7d143fd8eb5322b42",
+          "verdict": "FAIL",
+          "entry_hash": "d802a0eba8592950124c39de66b446b483e4203746eabafcb5398550ef921765"
+        },
+        {
+          "index": 2,
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "timestamp": 1700003900,
+          "prev_hash": "d802a0eba8592950124c39de66b446b483e4203746eabafcb5398550ef921765",
+          "verdict": "PASS",
+          "entry_hash": "09226613e5dd7a4ad1f27271c16b76e036d6bf182ecdb8b8df68f8b8616415c8"
+        },
+        {
+          "index": 3,
+          "snapshot_hash": "eb99dd2e490c011e71bb88f3c59d2b76dd8f774959b519be1940aa884a9f29dd",
+          "timestamp": 1700004080,
+          "prev_hash": "09226613e5dd7a4ad1f27271c16b76e036d6bf182ecdb8b8df68f8b8616415c8",
+          "verdict": "INCOMPLETE",
+          "entry_hash": "01fd73e1e461fb48107f0cbb4870f47e0636d15b6d74c30508fa9b9978df1987"
+        }
+      ],
+      "refusals": [
+        {
+          "event": "lint_refusal",
+          "archivist": "archivist-a",
+          "timestamp": 1700003720,
+          "snapshot_hash": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+          "findings": [
+            {
+              "rule": "duplicate-snapshot",
+              "field": "snapshot_hash",
+              "value": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "detail": "snapshot_hash already in log; correction is by supersession with a new snapshot"
+            }
+          ]
+        },
+        {
+          "event": "lint_refusal",
+          "archivist": "archivist-a",
+          "timestamp": 1700003780,
+          "snapshot_hash": "844F2EE44245D78E0ED94C0A4ADD8E4D8E74B8F05420B02536D99195F3A3710B",
+          "findings": [
+            {
+              "rule": "duplicate-snapshot",
+              "field": "snapshot_hash",
+              "value": "844F2EE44245D78E0ED94C0A4ADD8E4D8E74B8F05420B02536D99195F3A3710B",
+              "detail": "snapshot_hash already in log; correction is by supersession with a new snapshot"
+            }
+          ]
+        },
+        {
+          "event": "lint_refusal",
+          "archivist": "archivist-a",
+          "timestamp": 1700003840,
+          "snapshot_hash": null,
+          "findings": [
+            {
+              "rule": "required-field",
+              "field": "snapshot_hash",
+              "value": null,
+              "detail": "snapshot_hash must be 64 hex characters"
+            }
+          ]
+        },
+        {
+          "event": "lint_refusal",
+          "archivist": "archivist-a",
+          "timestamp": 1700003960,
+          "snapshot_hash": "3af4a8e0bcc3e35ce1bb93b4d7a80a69bb8c0a5acdd747d80c3b73494a31f686",
+          "findings": [
+            {
+              "rule": "supersession",
+              "field": "supersedes",
+              "value": "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b",
+              "detail": "superseded snapshot already superseded; supersede the current entry instead"
+            }
+          ]
+        },
+        {
+          "event": "lint_refusal",
+          "archivist": "archivist-a",
+          "timestamp": 1700004020,
+          "snapshot_hash": "46c1d42ed440ccb71df984d98e56a1709dceaa41d6c5742bfe3209bec21660dc",
+          "findings": [
+            {
+              "rule": "supersession",
+              "field": "supersedes",
+              "value": "2ce9bdcbf7122aeade35457503662c963f0dd2288e1a335dc36104b60c7f77ee",
+              "detail": "superseded snapshot is not in the log"
+            }
+          ]
+        }
+      ],
+      "superseded": {
+        "844f2ee44245d78e0ed94c0a4add8e4d8e74b8f05420b02536d99195f3a3710b": {
+          "superseded_by": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "correction_reason": "wrong total",
+          "timestamp": 1700003900
+        }
+      },
+      "disputes": [
+        {
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "type": "inclusion",
+          "judge": "archivist (named per deployment)",
+          "claimant_ref": "claimant-7",
+          "status": "Upheld",
+          "opened_at": 1700004200,
+          "resolved_at": 1700004320,
+          "outcome": "Upheld"
+        }
+      ],
+      "access_register": [
+        {
+          "who": "guarantee_fund",
+          "what": "creditor_list_commitment",
+          "snapshot_hash": "a362276322185071efc0a5d7957833de1c71f6af79fe1799f9590ec521da2036",
+          "timestamp": 1700004440
+        }
+      ]
+    }
+  }
+}

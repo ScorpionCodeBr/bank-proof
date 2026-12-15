@@ -60,11 +60,14 @@ commitment, not a name. What becomes public is the aggregate, the
 proof that the aggregate is complete, and the proof that the aggregate
 satisfies the rules.
 
-## 4. The Lean parallel — proof, not prose
+## 4. The formal parallel — proof, not prose
 
-Lean is a proof assistant: mathematicians write a theorem, and Lean
-checks every step mechanically. A proof that Lean accepts cannot
-have a hidden gap — if a step is wrong, the check fails.
+A proof assistant checks every step of a theorem mechanically: a
+proof it accepts cannot have a hidden gap — if a step is wrong, the
+check fails. (BankProof tried Lean as that checker and removed it
+on 2026-12-10 — see `CHALLENGE.md` — because it proved nothing
+and could not certify the implementation. The checker is now the
+hardened Python verifier.)
 
 Bank accounting today is the opposite: rules are written in prose
 (Basel texts, accounting standards, national regulations), applied
@@ -91,7 +94,7 @@ them in the open, with numbers attached.
   a reassurance.
 - **Shareholders** get a credible signal of sustainability, instead
   of a quarterly surprise.
-- **Supervisors** get continuous, standardised data, instead of
+- **Supervisors** get daily, standardised data, instead of
   bespoke reports — and a public tripwire when a bank stops proving.
 - **Honest banks** get a way to distinguish themselves from
   dishonest ones, cheaply.
@@ -122,3 +125,39 @@ computer re-checks the proof in seconds — the way she can already
 check a Bitcoin balance. Bank failure would still be possible.
 *Surprise* bank failure, caused by numbers that never added up,
 would be much harder.
+
+## 8. One proof object, four audiences
+
+The same daily proof object serves four audiences. The market —
+depositors, shareholders, journalists — reads it as a check it can run
+itself. A central bank reads it as a publicly verifiable series of the
+deposit base on which reserve requirements are levied, and as a public
+tripwire when a bank stops proving. A deposit guarantee fund reads it
+as a verifiable total of covered deposits and an early warning of a
+call on the fund. Insurers and reinsurers of banks read it as a
+verifiable solvency history for underwriting. None of the four
+receives individual account data, and none receives a real-time
+position: the claim is a daily verified proof, not a live feed.
+
+One object, four derived views. The proof object itself never changes
+by audience: signed snapshot, balance-sheet totals, Basel ratios,
+Merkle-sum commitment to liabilities, hash chain, observation receipt
+and anchor. What changes is what each audience extracts from it, how
+often it consumes it, and what decision it takes with it.
+
+| Audience | Receives | Does not receive |
+|---|---|---|
+| Market | Full proof object + verdict per invariant, daily | Individual balances; credit-book detail; real-time positions; a judgement on whether the bank *will* fail |
+| Central bank | The same public object + a verifiable aggregate series of monetary aggregates (M1–M4 components per bank) | Confidential supervisory data (those continue on existing channels); any power to set the reserve-requirement rate from the proof — the proof verifies the *base* on which the requirement is levied, not the *rate* |
+| Deposit guarantee fund | Verifiable totals of covered deposits per institution + tripwire alert (MISSING/FAIL) + inclusion proofs per creditor in resolution | Identities and balances of depositors in bulk; proof of the fund's own solvency; a ready creditor list (that is the liquidator's) |
+| Insurers / reinsurers | Proof object + verifiable historical series per bank and per system | Credit-book detail; a failure forecast; individual data; a rating — BankProof is an underwriting input, not a substitute for underwriting |
+
+Cadence is daily for all four audiences, never real time. The fund's
+alert is immediate only because it is the *absence* of an expected
+proof, not a real-time proof. Insurers and reinsurers are prospective
+adopters, not validated requirements: no insurer was consulted in the
+preparation of this design. The honest limit applies four times: PASS
+does not mean "the bank will not fail"; a verifiable base does not mean
+the policy rate is right; a verified total does not mean the fund is
+capitalised to pay it; a verifiable series does not mean the risk is
+priced. See `paper/paper.md` §8 and `docs/15-adoption-path.md`.
