@@ -534,4 +534,97 @@ check("archivist wires key log into verify; no verifier is INCOMPLETE",
   assert.equal(log.entries[1].verdict, "INCOMPLETE");
 });
 
+
+// 9) Emulated pilot publications verified by the JS stranger
+// (round 275): the bundle Python exported is re-verified end to
+// end here — signature under the published key, root/total from
+// the leaf list, hash chain, and the reconciliation arithmetic.
+// The reconciliation block is inside the canonical hash, so
+// hiding the break must break verification, not just the report.
+const pilot = readJson("impl-js/pilot-crosscheck.json");
+const pilotKeyLog = () => {
+  const kl = new KeyTransparencyLog();
+  const e = pilot.key_log_entry;
+  kl.publishKey(e.key_id, e.public_key, e.published_by, e.published_at);
+  return kl;
+};
+check("pilot bundle: every day PASSes JS stranger verification", () => {
+  assert.equal(pilot.format, "bankproof-pilot-bundle-v1");
+  assert.equal(pilot.emulated, true);
+  assert.equal(pilot.publications.length, 11); // 12 days, 1 gap
+  const kl = pilotKeyLog();
+  for (const pub of pilot.publications) {
+    const v = verifySnapshot(pub.object,
+      { leaves: pub.leaves, keyLog: kl });
+    assert.equal(v.verdict, "PASS",
+      `${pub.object.snapshot_id}: ${v.failures.join("; ")}`);
+    assert.equal(canonicalSnapshotHash(pub.object), pub.snapshot_hash);
+  }
+});
+check("pilot bundle: hash chain links across the gap day", () => {
+  const pubs = pilot.publications;
+  assert.equal(pubs[0].object.previous_snapshot_hash, "00".repeat(32));
+  for (let i = 1; i < pubs.length; i++)
+    assert.equal(pubs[i].object.previous_snapshot_hash,
+                 pubs[i - 1].snapshot_hash);
+  const gaps = pubs.filter(
+    (p) => p.object.reconciliation.publication_gap_days > 0);
+  assert.equal(gaps.length, 1);
+  assert.equal(gaps[0].object.reconciliation.publication_gap_days, 1);
+});
+check("pilot bundle: reconciliation arithmetic holds daily", () => {
+  let prevDeposits = null;
+  for (const { object: o } of pilot.publications) {
+    const r = o.reconciliation;
+    assert.equal(r.emulated, true);
+    assert.equal(r.unreconciled,
+      r.spi_net_settlement - r.demand_deposits_delta
+        + r.suspense_resolved);
+    assert.equal(r.m1_share_bps,
+      Math.floor(r.demand_deposits_total * 10000
+                 / r.system_m1_emulated));
+    assert.ok(r.demand_deposits_total <= r.system_m1_emulated);
+    if (prevDeposits !== null)
+      assert.equal(r.demand_deposits_total - prevDeposits,
+                   r.demand_deposits_delta);
+    prevDeposits = r.demand_deposits_total;
+    assert.equal(o.assets_total,
+                 o.liabilities_total + o.equity_total);
+  }
+  const breaks = pilot.publications.filter(
+    (p) => p.object.reconciliation.unreconciled !== 0);
+  assert.equal(breaks.length, 1);
+  assert.equal(breaks[0].object.reconciliation.unreconciled, 1234567);
+  assert.equal(
+    breaks[0].leaves["liab:suspense-unallocated-spi-credits"], 1234567);
+});
+check("pilot bundle: hiding the break breaks JS verification", () => {
+  const kl = pilotKeyLog();
+  const pub = pilot.publications.find(
+    (p) => p.object.reconciliation.unreconciled !== 0);
+  for (const mutate of [
+    (o) => { o.reconciliation.unreconciled = 0; },
+    (o) => { o.reconciliation.suspense_balance = 0; },
+    (o) => { o.reconciliation.m1_share_bps = 0; },
+    (o) => { o.reconciliation.publication_gap_days = 99; },
+    (o) => { delete o.reconciliation; },
+  ]) {
+    const forged = structuredClone(pub.object);
+    mutate(forged);
+    assert.notEqual(canonicalSnapshotHash(forged), pub.snapshot_hash);
+    const v = verifySnapshot(forged, { leaves: pub.leaves, keyLog: kl });
+    assert.equal(v.verdict, "FAILED", v.failures.join("; "));
+  }
+});
+check("canonical hash: nested key order does not matter, floats throw", () => {
+  const pub = pilot.publications[0];
+  const shuffled = structuredClone(pub.object);
+  shuffled.reconciliation = Object.fromEntries(
+    Object.entries(shuffled.reconciliation).reverse());
+  assert.equal(canonicalSnapshotHash(shuffled), pub.snapshot_hash);
+  const bad = structuredClone(pub.object);
+  bad.reconciliation.unreconciled = 0.5;
+  assert.throws(() => canonicalSnapshotHash(bad), TypeError);
+});
+
 console.log(`\n${passed} checks passed — JS and Python agree.`);

@@ -185,8 +185,8 @@ class EmulatedPilot:
             "archivist_receipt": None,
             "anchor": {"method": "emulated-ledger (simulation)",
                        "anchored_at": ts},
-            # Reconciliation block (pilot publication; the report binds
-            # it to the snapshot via canonical_snapshot_hash below).
+            # Reconciliation block: committed in the canonical snapshot
+            # hash (round 275), so the signature/chain cover it.
             "reconciliation": {
                 "demand_deposits_total": deposits,
                 "demand_deposits_delta": deposits_delta,
@@ -275,6 +275,50 @@ def run_pilot(days: int = 30, *, seed: int = 20261215, n_accounts: int = 2_000,
         "final_m1_share_bps": rows[-1]["m1_share_bps"] if rows else None,
         "rows": rows,
     }
+
+
+def export_bundle(report: dict, pilot: EmulatedPilot) -> dict:
+    """JSON-serialisable bundle an independent verifier consumes.
+
+    This is the v0.3 "stranger" artefact (round 275): the published
+    key-log entry plus every day's proof object, leaf list and
+    snapshot hash — everything needed to re-verify the whole chain
+    without trusting the publisher's report. The JS second
+    implementation verifies exactly this bundle
+    (impl-js/pilot-crosscheck.json). Synthetic/emulated only.
+    """
+    entry = pilot.key_log.keys[KEY_ID]
+    return {
+        "format": "bankproof-pilot-bundle-v1",
+        "emulated": True,
+        "key_log_entry": {
+            "key_id": entry["key_id"],
+            "public_key": entry["public_key"],
+            "published_by": list(entry["published_by"]),
+            "published_at": entry["published_at"],
+        },
+        "publications": [
+            {"snapshot_hash": r["snapshot_hash"], "object": r["object"],
+             "leaves": r["leaves"]}
+            for r in report["rows"]
+        ],
+    }
+
+
+def run_and_export(days: int = 12, *, seed: int = 20261215,
+                   n_accounts: int = 120, break_day: int = 5,
+                   resolve_day: int = 7, gap_day: int = 10) -> dict:
+    """Small deterministic pilot + bundle, for cross-check vectors."""
+    pilot = EmulatedPilot(seed=seed, n_accounts=n_accounts)
+    rows = []
+    for i in range(1, days + 1):
+        if i == gap_day:
+            continue
+        rows.append(pilot.publish_day(
+            pilot.start + timedelta(days=i - 1),
+            unreconciled_credit=1_234_567 if i == break_day else 0,
+            resolve_suspense=(i == resolve_day)))
+    return export_bundle({"rows": rows}, pilot)
 
 
 def main() -> None:

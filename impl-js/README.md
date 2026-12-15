@@ -97,7 +97,7 @@ The test checks, against the Python implementation:
   snapshot accepted with no verifier records INCOMPLETE, never
   PASS) — outputs, verdicts and error names agree.
 
-Verified 2026-12-15: 159/159 checks pass, and the JS tree over the
+Verified 2026-12-15: 164/164 checks pass, and the JS tree over the
 12,400-account synthetic demo balances reproduces the Python demo
 root `7c65ce54…` and total 920,000,000 exactly.
 

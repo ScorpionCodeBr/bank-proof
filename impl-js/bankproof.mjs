@@ -309,6 +309,9 @@ export const CANONICAL_HASH_FIELDS = [
   "liabilities_leaf_count", "previous_snapshot_hash", "snapshot_id",
   "encoding_version", "hash_function", "tree_depth", "key_id",
   "snapshot_salt", "k_anonymity", "privacy_floor_met",
+  // Round 275: pilot reconciliation block is committed (optional;
+  // objects without it hash exactly as before).
+  "reconciliation",
 ];
 
 /**
@@ -320,16 +323,33 @@ export const CANONICAL_HASH_FIELDS = [
  * non-integer or unsafe number throws instead of silently producing
  * a different hash than the Python implementation.
  */
+// Canonical JSON for a committed value: object keys sorted
+// recursively (Python json.dumps(sort_keys=True)), arrays in order,
+// strings/booleans/null as JSON, numbers only as safe integers —
+// anything else throws rather than hashing differently than Python.
+function canonicalJson(v, path) {
+  if (typeof v === "number") {
+    if (!Number.isSafeInteger(v))
+      throw new TypeError(
+        `canonical hash field ${path}: non-integer/unsafe number ${v} ` +
+        "has no agreed cross-implementation encoding");
+    return JSON.stringify(v);
+  }
+  if (v === null || typeof v === "string" || typeof v === "boolean")
+    return JSON.stringify(v);
+  if (Array.isArray(v))
+    return `[${v.map((x, i) => canonicalJson(x, `${path}[${i}]`)).join(",")}]`;
+  if (v !== null && typeof v === "object")
+    return `{${Object.keys(v).sort().map((k) =>
+      `${JSON.stringify(k)}:${canonicalJson(v[k], `${path}.${k}`)}`).join(",")}}`;
+  throw new TypeError(`canonical hash field ${path}: unsupported type`);
+}
+
 export function canonicalSnapshotHash(proofObject) {
   const parts = [];
   for (const key of [...CANONICAL_HASH_FIELDS].sort()) {
     if (!(key in proofObject)) continue;
-    const v = proofObject[key];
-    if (typeof v === "number" && !Number.isSafeInteger(v))
-      throw new TypeError(
-        `canonical hash field ${key}: non-integer/unsafe number ${v} ` +
-        "has no agreed cross-implementation encoding");
-    parts.push(`${JSON.stringify(key)}:${JSON.stringify(v)}`);
+    parts.push(`${JSON.stringify(key)}:${canonicalJson(proofObject[key], key)}`);
   }
   return sha256(Buffer.from(`{${parts.join(",")}}`, "utf8")).toString("hex");
 }

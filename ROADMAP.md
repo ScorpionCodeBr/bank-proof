@@ -40,7 +40,7 @@
   refusals; round 271: the archivist hands its key log to the
   injected verifier in both implementations, so the bank
   signature is Ed25519-checked at acceptance, and an unverified
-  snapshot records INCOMPLETE, never PASS); 159/159 cross-checks
+  snapshot records INCOMPLETE, never PASS); 164/164 cross-checks
   vs Python, incl. the
   12,400-account demo root, 28 verify_snapshot cases (incl.
   round-268 key-log Ed25519 bank-signature verification wired
@@ -65,7 +65,7 @@
   `docs/17-reproducible-builds.md`. CI wired 2026-12-15
   (round 273): `scripts/ci_check.py` is the single check entry
   point — secret scan, schema validation, Python tests (161),
-  JS cross-check (159), dashboard test (17), reproducible
+  JS cross-check (164), dashboard test (17), reproducible
   double build — run by `.github/workflows/ci.yml` on Python
   3.10/3.12 with Node 24 and the exact pins; the workflow file
   is ready locally, its hosted push blocked by the token's
@@ -109,8 +109,12 @@
   accounts, reconciles demand-deposit delta against emulated SPI net
   settlement and M1 share, publishes breaks (suspense leaf) and gaps
   instead of absorbing them, and verifies every day as a stranger
-  would; see `docs/19-emulated-pilot.md`. Real institution/SPI/M1
-  feeds remain deployment limits, not gates.
+  would; see `docs/19-emulated-pilot.md`. Round 275: the
+  reconciliation block joined `CANONICAL_HASH_FIELDS` in both
+  implementations and the JS second implementation re-verifies
+  the exported pilot bundle end to end (independent-verifier
+  rehearsal; hiding the break FAILs in both). Real
+  institution/SPI/M1 feeds remain deployment limits, not gates.
 - Publish what broke: mapping problems, data gaps, attestation
   delays, cyber incidents and how they were handled.
 - Depositor inclusion-proof flow tested with real (volunteer)

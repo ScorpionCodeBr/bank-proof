@@ -81,3 +81,50 @@ def test_tampered_publication_fails_stranger_verification():
     verdict = verify_snapshot(forged, leaves=row["leaves"],
                               key_log=pilot.key_log)
     assert verdict["verdict"] == "FAILED"
+
+
+def test_tampered_reconciliation_breaks_signature_and_chain():
+    # Round 275: reconciliation is inside CANONICAL_HASH_FIELDS, so
+    # hiding the break after publication must FAIL stranger
+    # verification (signature + archivist receipt), in Python too.
+    rep = _report()
+    row = next(r for r in rep["rows"] if r["unreconciled"] != 0)
+    key_log = EmulatedPilot(n_accounts=1).key_log
+    for mutate in (
+            lambda o: o["reconciliation"].update(unreconciled=0),
+            lambda o: o["reconciliation"].update(suspense_balance=0),
+            lambda o: o["reconciliation"].update(m1_share_bps=0),
+            lambda o: o.pop("reconciliation")):
+        forged = copy.deepcopy(row["object"])
+        mutate(forged)
+        assert canonical_snapshot_hash(forged) != row["snapshot_hash"]
+        verdict = verify_snapshot(forged, leaves=row["leaves"],
+                                  key_log=key_log)
+        assert verdict["verdict"] == "FAILED", verdict["failures"]
+
+
+def test_export_bundle_is_json_and_schema_valid():
+    import importlib.util
+    import json
+    from pathlib import Path
+
+    from bankproof.pilot import run_and_export
+    bundle = run_and_export()
+    assert bundle["format"] == "bankproof-pilot-bundle-v1"
+    assert len(bundle["publications"]) == 11
+    json.dumps(bundle)  # serialisable as exported
+    spec_dir = Path(__file__).resolve().parent.parent / "spec"
+    spec = importlib.util.spec_from_file_location(
+        "spec_validate_pilot", spec_dir / "validate.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    schema = json.loads((spec_dir / "proof-object.schema.json").read_text())
+    for pub in bundle["publications"]:
+        assert mod.validate(pub["object"], schema) == []
+        assert pub["snapshot_hash"] == canonical_snapshot_hash(pub["object"])
+    bad = copy.deepcopy(bundle["publications"][0]["object"])
+    bad["reconciliation"]["unreconciled"] = 0.5
+    assert mod.validate(bad, schema) != []
+    bad2 = copy.deepcopy(bundle["publications"][0]["object"])
+    del bad2["reconciliation"]["emulated"]
+    assert mod.validate(bad2, schema) != []

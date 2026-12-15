@@ -128,6 +128,11 @@ CANONICAL_HASH_FIELDS = (
     "snapshot_salt",
     "k_anonymity",
     "privacy_floor_met",
+    # Round 275: the pilot reconciliation block is committed too —
+    # altering unreconciled/suspense/M1 share after publication must
+    # break the signature and the chain, not just the report.
+    # Optional: objects without it hash exactly as before.
+    "reconciliation",
 )
 
 
@@ -138,6 +143,8 @@ def canonical_snapshot_hash(proof_object: dict) -> str:
     object always hashes to the same value in any implementation.
     Fields NOT covered (verdict, notes, coverage, receipt, anchor,
     signature) are metadata about the snapshot, not the snapshot.
+    Nested committed objects (reconciliation) serialise with sorted
+    keys recursively (json sort_keys), integers only by schema.
     """
     canonical = {k: proof_object[k] for k in CANONICAL_HASH_FIELDS
                  if k in proof_object}
