@@ -182,7 +182,20 @@
   gaps, suspense and disputes behind invented weights) (docs/21).
   Real institutions publishing in the format is a deployment
   limit, not a gate.
-- Multilingual docs (PT-BR, ES, FR at minimum).
+- Multilingual docs (PT-BR, ES, FR at minimum) — **done
+  2026-12-15 (round 282)**: `README.pt-BR.md` refreshed to the
+  current English substance (it had gone stale), `README.es.md`
+  and `README.fr.md` created with the same substance — honest-limit
+  paragraph, not-a-bank / not-a-guarantee statements, current
+  status with emulated forms labelled emulated, licences — and
+  `docs/23-multilingual-docs.md` fixing scope, an EN/PT-BR/ES/FR
+  glossary and parity rules (honest limits in every language;
+  numbers match across READMEs or are omitted; English canonical
+  and wins on conflict), enforced mechanically by
+  `tests/test_multilingual_docs.py`. Honest limit: the technical
+  documents in `docs/` remain English-canonical; full translation
+  beyond the READMEs and glossary is ongoing, community-paced work,
+  not a finished state.
 - Formal engagement with the Basel Committee / national
   supervisors (including the BCB) on continuous Pillar 3
   disclosure.

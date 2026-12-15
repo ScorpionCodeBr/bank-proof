@@ -36,10 +36,14 @@ BankProof is an open, public project to build software that:
 
 This repository is the starting point: the vision, the formal model,
 the Basel mapping, the threat model, and a small working prototype.
-It is not a bank, not a regulator, and not a promise that any bank
-is solvent. It is a tool to make that claim checkable.
+It is not a bank, not a regulator, not a guarantee, and not a
+promise that any bank is solvent. It is a tool to make that claim
+checkable.
 
-🇧🇷 Versão em português: [README.pt-BR.md](README.pt-BR.md)
+Languages: [English](README.md) · [Português (Brasil)](README.pt-BR.md) ·
+[Español](README.es.md) · [Français](README.fr.md) — the technical
+documentation in `docs/` is in English, the canonical text; see
+[docs/23-multilingual-docs.md](docs/23-multilingual-docs.md).
 
 ## The central idea, in one paragraph
 
@@ -210,7 +214,7 @@ Inclusion proof for account acct-00000: 16 group leaf hashes + 10 main-proof ste
 
 The inclusion proof has two parts: the group's 16 leaf hashes plus the group
 sum, and a 10-step main-tree path with direction bits, over 775 groups of
-16 accounts. Test suite: 78 tests passing (`python -m pytest tests/ -q`).
+16 accounts. Test suite: 219 tests passing (`python -m pytest tests/ -q`).
 
 No real bank data is included. All examples are synthetic.
 
@@ -235,6 +239,7 @@ No real bank data is included. All examples are synthetic.
 | `docs/15-adoption-path.md` | Adoption path: who mandates, who pays, what happens on refusal — per audience |
 | `docs/16-enforcement-proposal.md` | Enforcement consequences (design proposals, not current rules) |
 | `docs/17-reproducible-builds.md` | Reproducible builds and pinned dependencies: zero runtime deps, exact pins, artifact normalisation, honest limits |
+| `docs/23-multilingual-docs.md` | Multilingual docs: scope (READMEs in EN/PT-BR/ES/FR, technical docs English-canonical), glossary, parity rules |
 | `docs/research/` | Hourly research rounds — one topic per round, with sources checked |
 | `CALL.md` / `CHAMADO.md` | The call for contributors — accountants, auditors, mathematicians, bank engineers |
 | `CHALLENGE.md` | The retired Lean challenge: why Lean was removed, and what replaces it |

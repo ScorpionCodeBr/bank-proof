@@ -1,8 +1,13 @@
-# BankProof — Prova de Valor Bancário
+# BankProof
 
-**Prova diária, pública e mecanicamente verificável da consistência dos números reportados de um banco, com compromisso criptográfico para os passivos.**
+**Consistência diária, pública e mecanicamente verificável dos números reportados de um banco, com compromisso criptográfico para os passivos.**
 
-> O BankProof prova apenas que os números que um banco escolheu reportar satisfazem as regras que ele escolheu declarar, num instante declarado: dos dez invariantes, só o Invariante 8 — o compromisso de Merkle-sum — vincula um relator adverso, e só sobre a lista de passivos que ele entregou; os Invariantes 1–7 reverificam a aritmética do próprio relator; o lado dos ativos é atestação por signatários nomeados, não prova; e um banco que minta na entrada, omita contas que ninguém verifica, ou reescreva um histórico que ninguém arquivou ainda pode publicar um PASS.
+> O BankProof prova apenas que os números que um banco escolheu reportar satisfazem as regras que ele escolheu declarar, num instante declarado: dos dez invariantes, só o Invariante 8 — o compromisso de soma de Merkle — vincula um relator adverso, e só sobre a lista de passivos que ele entregou; os Invariantes 1–7 reverificam a aritmética do próprio relator; o lado dos ativos é atestação por signatários nomeados, não é prova; e um banco que minta na entrada, omita contas que ninguém verifica, ou reescreva um histórico que ninguém arquivou ainda pode publicar um PASS.
+
+Bancos afirmam solvência num PDF, meses depois, a portas fechadas.
+O BankProof transforma essa afirmação numa prova que qualquer pessoa
+pode rodar de novo — em público, diariamente, a partir dos mesmos
+números reportados.
 
 > A reserva fracionária é lícita em todos os países do mundo.
 > Mesmo assim, bancos já quebraram — e cometeram fraudes contábeis —
@@ -16,52 +21,137 @@
 > faz a mesma pergunta para os bancos: **um banco pode provar,
 > diariamente e em público, que seus números fecham?**
 
-O projeto é aberto e público. Ele quer construir um software que:
+O BankProof é um projeto aberto e público para construir um software que:
 
-1. **Formalize** os invariantes contábeis de um banco
-   como afirmações verificáveis por máquina, não como prosa.
+1. **Formalize** os invariantes contábeis de um banco como afirmações
+   verificáveis por máquina, não como prosa.
 2. **Verifique** diariamente os requisitos de capital, liquidez e
    alavancagem de Basileia III / IV, a partir dos mesmos dados, em público.
-3. **Publique** valores agregados, com preservação de privacidade, diariamente —
-   para acionistas, depositantes e órgãos de fiscalização —
-   sem publicar os dados de nenhum depositante individual.
-4. **Permita que qualquer pessoa rode a prova de novo** — auditores,
-   contadores, matemáticos, reguladores, jornalistas, depositantes.
+3. **Publique** valores agregados, com preservação de privacidade,
+   diariamente — para acionistas, depositantes e supervisores — sem
+   publicar os dados de nenhum depositante individual.
+4. **Permita que você rode a prova de novo** — auditores, contadores,
+   matemáticos, reguladores, jornalistas, depositantes.
 
-Este repositório é o ponto de partida: a visão, o modelo formal, o mapa
-de Basileia, o modelo de ameaças e um pequeno protótipo funcional.
-Não é um banco, não é um regulador e não é uma promessa de que algum
-banco seja solvente. É uma ferramenta para tornar essa afirmação verificável.
+Este repositório é o ponto de partida: a visão, o modelo formal, o
+mapa de Basileia, o modelo de ameaças e um protótipo funcional.
+Não é um banco, não é um regulador, não é uma garantia e não é uma
+promessa de que algum banco seja solvente. É uma ferramenta para
+tornar essa afirmação verificável.
 
-Versão em inglês: [README.md](README.md). O conteúdo técnico completo
-está em inglês nos arquivos de `docs/` — traduções são bem-vindas
-(veja [CONTRIBUTING.md](CONTRIBUTING.md)).
+Idiomas: [English](README.md) · [Português (Brasil)](README.pt-BR.md) ·
+[Español](README.es.md) · [Français](README.fr.md)
+
+A documentação técnica completa está em inglês nos arquivos de
+`docs/` — o inglês é o texto canônico e prevalece em caso de conflito.
+Traduções são bem-vindas (veja [CONTRIBUTING.md](CONTRIBUTING.md) e
+[docs/23-multilingual-docs.md](docs/23-multilingual-docs.md)).
+
+## A ideia central, num parágrafo
+
+O balanço de um banco deve satisfazer sempre
+`Ativos = Passivos + Patrimônio`. Capital não é uma impressão — é uma
+razão: o capital principal (CET1) sobre os ativos ponderados pelo
+risco, com pisos definidos por Basileia. Liquidez também não é uma
+impressão: a razão de cobertura de liquidez (LCR) e a razão de
+financiamento estável líquido (NSFR) são aritmética. Se essas
+afirmações forem escritas como invariantes formais, alimentadas com
+dados atestados e com marca de tempo, e publicadas com compromissos
+criptográficos (árvores de soma de Merkle para os passivos,
+atestações assinadas para os ativos), a solvência deixa de ser uma
+afirmação e vira uma prova que qualquer pessoa pode verificar — e a
+falha em provar fica visível imediatamente, não no próximo relatório
+trimestral.
 
 ## Quem lê a prova — um objeto, quatro públicos
 
-O mesmo objeto de prova diário serve a quatro públicos — o mercado
-(depositantes, acionistas, jornalistas), o banco central (autoridade
-monetária e supervisor), o fundo garantidor e as seguradoras e
-resseguradoras de bancos — cada um lendo dele o que a sua decisão
-precisa, e nenhum recebendo dados individuais de contas nem uma
-posição em tempo real. O banco central recebe a base verificável sobre
-a qual incide o compulsório, não a alíquota; o fundo garantidor recebe
-o total verificável de depósitos cobertos e um alerta quando um banco
-deixa de provar; as seguradoras são adotantes prospectivos, não
-requisitos validados. Detalhes em [paper §8](paper/paper.md) e
+O mesmo objeto de prova diário serve a quatro públicos, cada um lendo
+dele o que a sua decisão precisa, e nenhum recebendo dados
+individuais de contas nem uma posição em tempo real — a afirmação é
+uma prova diária verificada, não um fluxo ao vivo:
+
+| Público | Recebe | Não recebe |
+|---|---|---|
+| Mercado (depositantes, acionistas, jornalistas, público) | Objeto de prova completo + veredito por invariante, diariamente | Saldos individuais; um juízo sobre se o banco *vai* quebrar |
+| Banco central (autoridade monetária + supervisor) | O mesmo objeto público + uma série agregada verificável da base de depósitos sobre a qual incide o compulsório; um alarme público quando um banco deixa de provar | Dados confidenciais de supervisão; qualquer poder de fixar a alíquota do compulsório a partir da prova (a prova verifica a *base*, não a *alíquota*) |
+| Fundo garantidor de depósitos | Totais verificáveis de depósitos cobertos por instituição + alerta (AUSENTE/FALHA) + provas de inclusão por credor na resolução | Identidades e saldos de depositantes em massa; prova da solvência do próprio fundo; uma lista pronta de credores (isso é do liquidante) |
+| Seguradoras / resseguradoras de bancos | Objeto de prova + série histórica verificável por banco e por sistema, para subscrição de risco | Detalhe da carteira de crédito; uma previsão de quebra; uma classificação — o BankProof é um insumo de subscrição, não um substituto dela |
+
+Seguradoras e resseguradoras são adotantes prospectivos, não
+requisitos validados: nenhuma seguradora foi consultada na
+preparação deste desenho. Veja
 [docs/15-adoption-path.md](docs/15-adoption-path.md).
 
-## Estado do verificador (v0.2)
+## O que o BankProof é — e o que não é
 
-Protótipo sintético (nenhum dado real de banco): 70 testes passando;
-raiz do demo `7c65ce54cbe494780420611cc3eb6ec94d0f57c6785abc213456699abc52d062`;
-12.400 contas em 775 grupos de 16; CET1 12,40% contra mínimo efetivo de
-7,00%; CET1 pré-piso 12,92%. Rode com `python -m bankproof.demo` e
-`python -m pytest tests/ -q`.
+| É | Não é |
+|---|---|
+| Uma especificação pública + implementação de referência | Um banco, uma CBDC ou uma moeda nova |
+| Um sistema de prova para números *reportados* | Uma garantia de que os números reportados são verdadeiros |
+| Agregação com preservação de privacidade (nenhum depositante individual publicado) | Um vazamento de dados de clientes |
+| Compatível com a reserva fracionária | Uma proposta de abolir a reserva fracionária |
+| Uma ferramenta para auditores, supervisores e o público | Um substituto para auditores ou supervisores |
+
+O limite honesto importa: o software pode provar que ativos,
+passivos e ponderações de risco *reportados* satisfazem as regras.
+Ele não pode provar que um banco não mentiu na porta de entrada dos
+dados. É por isso que o desenho combina verificação formal com
+atestação independente, amostragem, reconciliação contra sistemas de
+pagamento e responsabilidade legal por atestação falsa. Veja
+[docs/07-threat-model-and-limits.md](docs/07-threat-model-and-limits.md).
+
+## Estado atual
+
+- **v0.2** — verificador Python endurecido dos invariantes 1–10
+  (aritmética exata com `Decimal`, vetores dourados, testes de
+  propriedade) e uma segunda implementação em JavaScript sem
+  dependências (`impl-js/`), que reverifica os mesmos objetos de
+  prova com os mesmos hashes e vereditos. O porte para Rust ou Go
+  continua aberto.
+- **v0.3** — piloto **emulado**: publicação diária assinada e
+  encadeada sobre contas sintéticas, reconciliação contra liquidação
+  emulada e participação emulada nos agregados monetários, auditor
+  emulado e fluxo emulado de prova de inclusão do depositante
+  (docs/19). Instituição real, dados reais e depositantes reais são
+  limites de implantação, não travas do desenho.
+- **v1.0 (em curso)** — formato do objeto de prova v1 congelado
+  (`spec/FORMAT-V1.md`); relatório ao supervisor em forma emulada
+  (docs/20); painel de comparação entre bancos em forma emulada,
+  sem ranking (docs/21); proxy diário verificável de M1 em forma
+  emulada, com cobertura explícita (docs/22); documentação
+  multilíngue (este arquivo e os irmãos ES/FR, docs/23). A aceitação
+  por instituições reais e por um supervisor real é limite de
+  implantação, não algo que este repositório possa provar.
+
+Nada aqui é software de produção e nada aqui deve ser usado para
+julgar um banco real. Todos os exemplos são sintéticos; nenhum dado
+real de banco ou de cliente está incluído. O roteiro completo está
+em [ROADMAP.md](ROADMAP.md).
+
+## Como rodar e verificar
+
+Menos de 5 minutos, sem contas, sem dados reais de banco — tudo é
+sintético. Você precisa de Python 3.10+.
+
+```bash
+git clone https://github.com/ScorpionCodeBr/bank-proof.git
+cd bank-proof
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[test]"
+python -m pytest tests/ -q
+python -m bankproof.demo
+```
+
+Suíte de testes: 219 testes passando (`python -m pytest tests/ -q`).
+O demo sintético calcula razões de capital, alavancagem, LCR e NSFR,
+monta a árvore de soma de Merkle sobre os passivos e emite uma prova
+de inclusão para uma conta pseudonimizada — provando o total sem
+revelar as outras.
 
 ## Licença — a mais aberta possível
 
-Licença MIT — veja [LICENSE](LICENSE). Use, copie, modifique, venda,
-construa um negócio em cima. A única condição é manter o aviso da
-licença. A documentação é liberada em CC0 (domínio público), para que
-a especificação em si nunca possa ser trancada.
+Licença MIT para o código — veja [LICENSE](LICENSE). Use, copie,
+modifique, venda, construa um negócio em cima. A única condição é
+manter o aviso da licença. A documentação neste repositório é
+liberada em CC0 (domínio público), salvo indicação contrária num
+arquivo, para que a especificação em si nunca possa ser trancada.
