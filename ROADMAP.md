@@ -104,6 +104,13 @@
   reconciled daily against SPI settlement and against the
   bank's share of M1. Publish the reconciliation, including
   what did *not* reconcile.
+  Emulated loop done 2026-12-15 (round 274): `src/bankproof/pilot.py`
+  publishes a signed, chained proof object per day on synthetic
+  accounts, reconciles demand-deposit delta against emulated SPI net
+  settlement and M1 share, publishes breaks (suspense leaf) and gaps
+  instead of absorbing them, and verifies every day as a stranger
+  would; see `docs/19-emulated-pilot.md`. Real institution/SPI/M1
+  feeds remain deployment limits, not gates.
 - Publish what broke: mapping problems, data gaps, attestation
   delays, cyber incidents and how they were handled.
 - Depositor inclusion-proof flow tested with real (volunteer)
