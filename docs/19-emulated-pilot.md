@@ -70,6 +70,23 @@ the same loop), not a redesign.
    break, gap, resolution and dispute with amounts, or an explicit
    "nothing broke"; silence is never the report. Run
    `python -m bankproof.auditor` for the demonstrated report.
+9. **Depositor inclusion-proof flow, emulated volunteers** (round
+   277, `src/bankproof/depositor.py`). The bank issues a private
+   per-depositor receipt (`bankproof-depositor-receipt-v1`: own
+   balance, snapshot id/hash, Merkle-sum root, committed total, leaf
+   count, salt, JSON inclusion proof — nothing about other
+   depositors); the depositor verifies standalone against the
+   published root/total, bound to the bundle day and to the auditor
+   attestation (day must not be DISPUTED), against their own
+   expected balance. Wrong balance or missing account files a
+   dispute (`bankproof-depositor-dispute-v1`, public record carries
+   only a hashed account reference); adjudication against the
+   published bundle upholds discrepancy / account-not-in-tree /
+   snapshot-not-published, or rejects when the leaf matches the
+   claim — a bank cannot silently drop an account, absence is the
+   finding. Run `python -m bankproof.depositor` (25/25 emulated
+   volunteers verified; dispute demos). Real app, real volunteers
+   and person↔account identity binding are deployment limits.
 
 Non-deposit liabilities (time deposits, wholesale funding) ride in
 the same tree as named aggregate leaves, so

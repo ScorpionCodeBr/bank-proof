@@ -124,7 +124,13 @@
   gaps, resolutions, disputes, amounts — or explicit "nothing
   broke"); organisational independence remains a deployment limit.
 - Depositor inclusion-proof flow tested with real (volunteer)
-  depositors in the pilot bank's app.
+  depositors in the pilot bank's app. Emulated form done
+  2026-12-15 (round 277): `src/bankproof/depositor.py` — private
+  receipt, standalone verification bound to bundle + auditor
+  attestation, hashed-reference dispute + adjudication (wrong
+  balance / missing account / unpublished snapshot upheld, matching
+  leaf rejected); real app/volunteers/identity binding are
+  deployment limits under "só nós e código".
 
 ## v1.0 — A standard others can adopt
 
