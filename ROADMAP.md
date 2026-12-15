@@ -75,6 +75,14 @@
   HSM-based signing design, multi-signature publication,
   key-rotation schedule, revocation list, third-party register
   (DORA-style), incident-response runbook. No pilot without this.
+  Gate design + secret scanner done 2026-12-15 (round 272):
+  `docs/18-cybersecurity-gate.md` maps each gate item to
+  implemented-in-repo / designed-here-deployment-side / honest
+  limit, with the dependency-free `scripts/secret_scan.py`
+  (15 tests) as the no-secrets tripwire and the repository's own
+  third-party register; HSM hardware, quorum staffing, the
+  ≤ 4h revocation duty and the deployment register remain the
+  pilot operator's, and CI wiring is its own milestone.
 - **Research:** proof-of-reserves practice 2023–2026 (Kraken,
   Binance zk-SNARK, OKX zk-STARK); zero-knowledge liabilities.
 
