@@ -156,6 +156,21 @@
   system publishes a daily, verifiable M1 proxy — proven
   demand deposits per bank, summed — alongside the BCB's
   monthly M1–M4, so the market can see stock and flow together.
+  **Emulated form done 2026-12-15 (round 281)**:
+  `src/bankproof/m1proxy.py` sums each publishing institution's
+  proven demand deposits (supervisor row BP-4, one definition)
+  per aligned date with explicit coverage — partial-coverage
+  dates labelled PARTIAL with included/missing named, never a
+  system total, never interpolated or carried forward; flow
+  vs the previous aligned date only where the coverage set is
+  identical, otherwise NOT_COMPARABLE; optional supplied
+  monthly reference (synthetic in fixtures, labelled) with a
+  coverage ratio only where supplied; exceptions carried
+  through per institution/date (docs/22). It is a
+  participating-system proxy, not BCB M1 (paper money and
+  non-participants are outside it); real institutions
+  publishing daily and a real BCB reference feed are
+  deployment limits, not gates.
 - Cross-bank comparison dashboard (same rules, same format) —
   **emulated form done 2026-12-15 (round 280)**:
   `src/bankproof/crossbank.py` aligns ≥2 emulated institutions by

@@ -57,6 +57,7 @@ fails.
 | `bankproof-depositor-dispute-v1` | depositor dispute `format` value | `src/bankproof/depositor.py` |
 | `bankproof-supervisor-report-v1` | supervisor report `format` value (derived view, commits nothing new) | `src/bankproof/supervisor.py` |
 | `bankproof-cross-bank-comparison-v1` | cross-bank comparison `format` value (derived view, commits nothing new) | `src/bankproof/crossbank.py` |
+| `bankproof-m1-proxy-v1` | daily M1 proxy `format` value (derived view, commits nothing new) | `src/bankproof/m1proxy.py` |
 
 ## Versioning rules
 
