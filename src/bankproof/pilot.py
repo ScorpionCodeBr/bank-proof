@@ -70,18 +70,41 @@ class EmulatedPilot:
 
     def __init__(self, *, seed: int = 20261215, n_accounts: int = 2_000,
                  start: date = date(2026, 12, 1),
-                 system_m1: int = 40_000_000_000_00):
+                 system_m1: int = 40_000_000_000_00,
+                 bank_name: str = BANK_NAME, key_id: str = KEY_ID,
+                 secret: bytes = _PILOT_SECRET,
+                 snapshot_id_prefix: str = "pilot",
+                 equity: int = 60_000_000_00,
+                 cet1: int = 50_000_000_00, tier1: int = 54_000_000_00,
+                 total_capital: int = 58_000_000_00,
+                 rwa: int = 400_000_000_00,
+                 reserves: int = 150_000_000_00,
+                 other_liabilities: dict | None = None,
+                 net_cash_outflows_30d: int = 100_000_000_00,
+                 required_stable_funding: int = 250_000_000_00):
+        # Identity/balance-sheet parameters default to the single
+        # pilot institution, byte-identically; the cross-bank form
+        # (round 280) instantiates several emulated institutions
+        # with distinct names, keys and sizes through them.
+        self.bank_name = bank_name
+        self.key_id = key_id
+        self.secret = secret
+        self.snapshot_id_prefix = snapshot_id_prefix
+        self.cet1, self.tier1 = cet1, tier1
+        self.total_capital, self.rwa = total_capital, rwa
+        self.net_cash_outflows_30d = net_cash_outflows_30d
+        self.required_stable_funding = required_stable_funding
         self.rng = random.Random(seed)
         self.start = start
         # Demand-deposit accounts (Pix-settled liabilities to prove).
         self.accounts: dict[str, int] = {}
         for i in range(n_accounts):
             self.accounts[f"acct-{i:05d}"] = self.rng.randint(0, 500_000_00)
-        self.other = dict(OTHER_LIABILITIES)
+        self.other = dict(other_liabilities or OTHER_LIABILITIES)
         self.suspense = 0
-        self.equity = 60_000_000_00
+        self.equity = equity
         # Assets: SPI reserve account (moves with settlement) + loans.
-        self.reserves = 150_000_000_00
+        self.reserves = reserves
         deposits = sum(self.accounts.values())
         liabilities = deposits + sum(self.other.values())
         self.loans = liabilities + self.equity - self.reserves
@@ -93,7 +116,7 @@ class EmulatedPilot:
         published_at = int(datetime(start.year, start.month, start.day,
                                     tzinfo=timezone.utc).timestamp()) - 86400
         self.key_log.publish_key(
-            KEY_ID, ed25519_publickey(_PILOT_SECRET).hex(),
+            self.key_id, ed25519_publickey(self.secret).hex(),
             ["bank", "auditor"], published_at)
         self.publications: list[dict] = []
 
@@ -155,26 +178,27 @@ class EmulatedPilot:
         epoch = int(datetime(day.year, day.month, day.day, 23, 0,
                              tzinfo=timezone(timedelta(hours=-3))).timestamp())
         obj = {
-            "bank": BANK_NAME,
-            "snapshot_id": f"pilot-{day.isoformat()}",
+            "bank": self.bank_name,
+            "snapshot_id": f"{self.snapshot_id_prefix}-{day.isoformat()}",
             "timestamp": ts,
             "currency": "BRL",
             "assets_total": assets,
             "liabilities_total": liabilities,
             "equity_total": self.equity,
-            "cet1": 50_000_000_00, "tier1": 54_000_000_00,
-            "total_capital": 58_000_000_00, "rwa": 400_000_000_00,
+            "cet1": self.cet1, "tier1": self.tier1,
+            "total_capital": self.total_capital, "rwa": self.rwa,
             "total_exposure": assets,
-            "hqla": self.reserves, "net_cash_outflows_30d": 100_000_000_00,
+            "hqla": self.reserves,
+            "net_cash_outflows_30d": self.net_cash_outflows_30d,
             "available_stable_funding": liabilities,
-            "required_stable_funding": 250_000_000_00,
+            "required_stable_funding": self.required_stable_funding,
             "liabilities_merkle_root": tree.root_hex,
             "liabilities_total_committed": tree.total,
             "liabilities_leaf_count": len(leaves),
             "tree_depth": tree.tree_depth,
             "hash_function": "SHA-256",
             "encoding_version": 1,
-            "key_id": KEY_ID,
+            "key_id": self.key_id,
             "key_revocation_checked_at": epoch - 60,
             "snapshot_salt": salt.hex(),
             "k_anonymity": tree.k_anonymity,
@@ -217,7 +241,7 @@ class EmulatedPilot:
             "snapshot_hash": canonical_snapshot_hash(obj),
             "observed_at": ts,
         }
-        obj["bank_signature"] = sign_snapshot(obj, _PILOT_SECRET)
+        obj["bank_signature"] = sign_snapshot(obj, self.secret)
         verdict = verify_snapshot(obj, leaves=leaves, key_log=self.key_log)
         row = {
             "date": day.isoformat(),
@@ -287,7 +311,7 @@ def export_bundle(report: dict, pilot: EmulatedPilot) -> dict:
     implementation verifies exactly this bundle
     (impl-js/pilot-crosscheck.json). Synthetic/emulated only.
     """
-    entry = pilot.key_log.keys[KEY_ID]
+    entry = pilot.key_log.keys[pilot.key_id]
     return {
         "format": "bankproof-pilot-bundle-v1",
         "emulated": True,
@@ -307,9 +331,15 @@ def export_bundle(report: dict, pilot: EmulatedPilot) -> dict:
 
 def run_and_export(days: int = 12, *, seed: int = 20261215,
                    n_accounts: int = 120, break_day: int = 5,
-                   resolve_day: int = 7, gap_day: int = 10) -> dict:
-    """Small deterministic pilot + bundle, for cross-check vectors."""
-    pilot = EmulatedPilot(seed=seed, n_accounts=n_accounts)
+                   resolve_day: int = 7, gap_day: int = 10,
+                   **pilot_kwargs) -> dict:
+    """Small deterministic pilot + bundle, for cross-check vectors.
+
+    ``pilot_kwargs`` forwards EmulatedPilot identity/balance-sheet
+    parameters (round 280 cross-bank fixture); defaults reproduce
+    the single pilot institution byte-identically.
+    """
+    pilot = EmulatedPilot(seed=seed, n_accounts=n_accounts, **pilot_kwargs)
     rows = []
     for i in range(1, days + 1):
         if i == gap_day:

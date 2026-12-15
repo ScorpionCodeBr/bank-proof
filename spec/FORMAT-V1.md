@@ -56,6 +56,7 @@ fails.
 | `bankproof-depositor-receipt-v1` | depositor receipt `format` value | `src/bankproof/depositor.py` |
 | `bankproof-depositor-dispute-v1` | depositor dispute `format` value | `src/bankproof/depositor.py` |
 | `bankproof-supervisor-report-v1` | supervisor report `format` value (derived view, commits nothing new) | `src/bankproof/supervisor.py` |
+| `bankproof-cross-bank-comparison-v1` | cross-bank comparison `format` value (derived view, commits nothing new) | `src/bankproof/crossbank.py` |
 
 ## Versioning rules
 

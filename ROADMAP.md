@@ -156,7 +156,17 @@
   system publishes a daily, verifiable M1 proxy — proven
   demand deposits per bank, summed — alongside the BCB's
   monthly M1–M4, so the market can see stock and flow together.
-- Cross-bank comparison dashboard (same rules, same format).
+- Cross-bank comparison dashboard (same rules, same format) —
+  **emulated form done 2026-12-15 (round 280)**:
+  `src/bankproof/crossbank.py` aligns ≥2 emulated institutions by
+  publication date over the supervisor report's KM1-style rows
+  (reused, one definition), missing dates as explicit cells never
+  interpolated, exceptions carried through per institution, and —
+  deliberately — no ranking and no composite score (ratios compare
+  only against their stated minima; a composite would hide breaks,
+  gaps, suspense and disputes behind invented weights) (docs/21).
+  Real institutions publishing in the format is a deployment
+  limit, not a gate.
 - Multilingual docs (PT-BR, ES, FR at minimum).
 - Formal engagement with the Basel Committee / national
   supervisors (including the BCB) on continuous Pillar 3
