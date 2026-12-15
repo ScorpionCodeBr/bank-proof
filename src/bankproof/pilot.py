@@ -167,7 +167,7 @@ class EmulatedPilot:
             "total_exposure": assets,
             "hqla": self.reserves, "net_cash_outflows_30d": 100_000_000_00,
             "available_stable_funding": liabilities,
-            "required_stable_funding": 500_000_000_00,
+            "required_stable_funding": 250_000_000_00,
             "liabilities_merkle_root": tree.root_hex,
             "liabilities_total_committed": tree.total,
             "liabilities_leaf_count": len(leaves),

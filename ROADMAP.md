@@ -142,9 +142,16 @@
   unchanged), enforced mechanically by
   `tests/test_format_freeze.py` (schema = verifier fields +
   registered optionals; JS canonical field list = Python's;
-  identifier registry = code, both directions). Still open in this
-  bullet: the supervisor-facing report — same proof, regulator's
-  view (Pillar 3, continuous).
+  identifier registry = code, both directions).
+- Supervisor-facing report — same proof, regulator's view
+  (Pillar 3, continuous) — **emulated form done 2026-12-15
+  (round 279)**: `src/bankproof/supervisor.py` renders a KM1-style
+  table (T-4..T publications, not quarter-ends), recomputed
+  linkages, ratio-vs-minimum flags and an explicit exceptions
+  list from the exported bundle + auditor attestation; CC1/CC2,
+  OV1, LIQ detail and Pillar 2 are listed NOT PUBLISHED, never
+  invented (docs/20). A real supervisor accepting the form is a
+  deployment limit, not a gate.
 - **Real-time money aggregates:** a participating banking
   system publishes a daily, verifiable M1 proxy — proven
   demand deposits per bank, summed — alongside the BCB's
