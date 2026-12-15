@@ -134,9 +134,17 @@
 
 ## v1.0 — A standard others can adopt
 
-- Stable proof-object format (v1), versioned, with a
-  supervisor-facing report: same proof, regulator's view
-  (Pillar 3, continuous).
+- Stable proof-object format (v1), versioned — **frozen
+  2026-12-15 (round 278)**: `spec/FORMAT-V1.md` registers every v1
+  identifier and the versioning rules (committed-byte change = new
+  version; no silent extension; unknown version never passes;
+  optional committed blocks only if absent-object hashes are
+  unchanged), enforced mechanically by
+  `tests/test_format_freeze.py` (schema = verifier fields +
+  registered optionals; JS canonical field list = Python's;
+  identifier registry = code, both directions). Still open in this
+  bullet: the supervisor-facing report — same proof, regulator's
+  view (Pillar 3, continuous).
 - **Real-time money aggregates:** a participating banking
   system publishes a daily, verifiable M1 proxy — proven
   demand deposits per bank, summed — alongside the BCB's

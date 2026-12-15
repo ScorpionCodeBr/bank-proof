@@ -11,6 +11,9 @@
   carries more than the balance sheet).
 - `proof-object.example.json` — published synthetic example; must
   validate against both schemas.
+- `FORMAT-V1.md` — the v1 freeze registry (round 278): every
+  format identifier, the committed/optional field sets, and the
+  versioning rules. Enforced by `tests/test_format_freeze.py`.
 - `validate.py` — dependency-free validator (Python ≥ 3.10 stdlib
   only) for the JSON Schema subset these schemas use. It rejects
   schema keywords outside that subset instead of ignoring them, and
