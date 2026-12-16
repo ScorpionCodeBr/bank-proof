@@ -3079,6 +3079,63 @@ FSB finds missing in most jurisdictions.
     cover the institution's own reserves and the integrity
     of its payment rails, not only the client ledger.
 
+13. **Oversight itself is now the contested variable**
+    (round 294, 16 December 2026). On 15 December 2026
+    the Senate Banking Committee held its "Oversight of
+    Prudential Regulators" hearing with the heads of the
+    Fed supervision, OCC, NCUA and FDIC; Ranking Member
+    Warren's opening statement, published in full by the
+    Committee (banking.senate.gov, read directly),
+    accused the four regulators of having "slashed bank
+    examination staff, weakened supervision and
+    enforcement, rolled back rules that help prevent big
+    bank failures", tied that claim to United Fidelity
+    (7th failure of 2026, largest in over two years,
+    projected DIF cost nearly US$ 2bn — the FDIC estimate
+    remains US$ 1.83bn), and promised the next Congress
+    would compel compliance with information requests.
+    These are a legislator's allegations, recorded as
+    such, not findings. Two practitioner readings the
+    same day converge on the operational point without
+    the politics: R&T Deposit Solutions (15 December
+    2026, read directly) reconstructs United Fidelity as
+    concentration meeting funding pressure — multifamily
+    ~90% of the loan book (via Banking Dive), CD-heavy
+    funding costing more than loans yielded, negative
+    net interest income for three years, ~US$ 2.16bn
+    (~71% of the portfolio, KBRA) on nonaccrual at
+    quarter-end, OCC consent order since October 2023
+    and critically-undercapitalized classification in
+    September 2026 — and prescribes testing credit and
+    funding shocks *together*; Ncontracts' December 2026
+    regulatory update (read directly) says regulators
+    "have not given a complete explanation of what
+    ultimately caused it" and that early-warning
+    indicators deserve the same scrutiny as the risks:
+    who sees a trigger, who must act, how quickly. The
+    design reading: readings 9–11 assumed a supervisor
+    who may be slow, understaffed or silent; the hearing
+    adds a supervisor whose *mandate* is politically
+    contested in both directions. A proof object whose
+    cadence, trigger thresholds and escalation are fixed
+    in the object itself — published whether or not any
+    regulator chooses to speak, checkable by any
+    depositor — is the part of the system that does not
+    change when oversight politics does. The ABC Bank
+    receivership adds the mirror image from the
+    resolution side (BusinessPress, 15 December 2026,
+    read directly): KDIC's moratorium freezes deposit
+    and creditor claims and caps interest at the Central
+    Bank Rate (8.75%, held 9 December) until normal
+    operations resume, with insured payout only on
+    liquidation and no timetable announced — the
+    depositor's claim keeps existing but its *terms*
+    (access, interest) are rewritten by the receiver.
+    A snapshot should therefore commit not only to the
+    balance but to the claim's terms as of the snapshot
+    date, so a later moratorium is measurable against
+    what was promised, not against memory.
+
 ## Bibliography — note on the split (9 December 2026)
 
 This bibliography keeps the entries cited by the normative text above. Entries cited only by the research-round passes (§9.5.10–§9.5.35, §9.8.6–§9.8.31) moved to `docs/09-research-log.md`, keeping their **original numbers** — so the numbering below has gaps, and each gap is an entry that lives in the log. Entries cited by both documents (78, 83, 128, 170) stay here; the log refers to them by these numbers. No entry was duplicated and none was dropped: together the two files hold entries 1–479 exactly once.
