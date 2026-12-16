@@ -143,12 +143,19 @@ git clone https://github.com/ScorpionCodeBr/bank-proof.git
 cd bank-proof
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
-python -m pytest tests/ -q
 python -m bankproof.demo
 python -m bankproof verify spec/proof-object.example.json
+python -m pytest tests/ -q
 ```
 
-Suite de pruebas: 257 pruebas superadas (`python -m pytest tests/ -q`).
+La demo es el primer resultado (segundos). El comando `verify` sobre
+el ejemplo incluido debe imprimir **INCOMPLETE** y salir con código
+1: no es un fallo de instalación; el ejemplo no lleva firma del
+banco, recibo de archivista ni ancla, y su raíz no puede
+recalcularse sin la lista de hojas, así que un verificador honesto
+no puede llamarlo PASS. La suite completa tarda unos minutos.
+
+Suite de pruebas: 264 pruebas superadas (`python -m pytest tests/ -q`).
 La demo sintética calcula razones de capital, apalancamiento, LCR y
 NSFR, construye el árbol de suma de Merkle sobre los pasivos y emite
 una prueba de inclusión para una cuenta seudonimizada — probando el

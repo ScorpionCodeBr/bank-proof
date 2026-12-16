@@ -94,6 +94,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -167,6 +168,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -231,6 +233,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -336,6 +339,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -400,6 +404,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -505,6 +510,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "fail",
+        "balance_sheet_identity": "fail",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -610,6 +616,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -715,6 +722,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -820,6 +828,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -919,6 +928,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1024,6 +1034,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "fail",
@@ -1129,6 +1140,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "incomplete",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1234,6 +1246,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "incomplete",
         "privacy_floor": "pass",
@@ -1534,6 +1547,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1652,6 +1666,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1770,6 +1785,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1876,6 +1892,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -1994,6 +2011,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2112,6 +2130,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2230,6 +2249,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "fail",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2348,6 +2368,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2469,6 +2490,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2587,6 +2609,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2705,6 +2728,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2822,6 +2846,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",
@@ -2940,6 +2965,7 @@
       "expected_check_statuses": {
         "schema": "pass",
         "totals": "pass",
+        "balance_sheet_identity": "pass",
         "hash_function": "pass",
         "encoding_version": "pass",
         "privacy_floor": "pass",

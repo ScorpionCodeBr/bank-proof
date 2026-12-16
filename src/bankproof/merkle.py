@@ -236,8 +236,10 @@ class MerkleSumTree:
             raise ValueError("snapshot_salt must be exactly 32 bytes")
         if min_group < 2:
             raise ValueError("min_group must be at least 2")
-        if any(v < 0 or v >= U64_MAX for v in balances.values()):
-            raise ValueError("liability balance must fit in u64 and be non-negative")
+        if any(not isinstance(v, int) or isinstance(v, bool)
+               or v < 0 or v >= U64_MAX for v in balances.values()):
+            raise ValueError("liability balance must be an integer "
+                             "fitting in u64 and be non-negative")
         self.snapshot_salt = snapshot_salt
         self.min_group = min_group
         self._ids: dict[str, bytes] = {

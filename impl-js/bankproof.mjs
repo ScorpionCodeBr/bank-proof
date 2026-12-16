@@ -439,14 +439,18 @@ export function verifySnapshot(proofObject,
                      "liabilities_leaf_count"])
       if (!isInt(obj[f]) || obj[f] < 0) mistyped.push(f);
     if (!isHex(obj.previous_snapshot_hash, 64)) mistyped.push("previous_snapshot_hash");
-    if (typeof obj.timestamp !== "string" || !obj.timestamp) mistyped.push("timestamp");
+    if (typeof obj.timestamp !== "string"
+        || !/(Z|[+-]\d{2}:?\d{2})$/.test(obj.timestamp)
+        || !Number.isFinite(Date.parse(obj.timestamp)))
+      mistyped.push("timestamp");
     if (typeof obj.key_id !== "string" || !obj.key_id) mistyped.push("key_id");
     if (!isHex(obj.snapshot_salt, 64)) mistyped.push("snapshot_salt");
     if (!isInt(obj.k_anonymity) || obj.k_anonymity < 0) mistyped.push("k_anonymity");
     if (typeof obj.privacy_floor_met !== "boolean") mistyped.push("privacy_floor_met");
     const cov = obj.coverage;
     if (!isPlainObject(cov) || !isInt(cov.coverage_count)
-        || !isInt(cov.coverage_value)) mistyped.push("coverage");
+        || cov.coverage_count < 0 || !isInt(cov.coverage_value)
+        || cov.coverage_value < 0) mistyped.push("coverage");
   }
   if (missing.length)
     record("schema", "incomplete", `missing required fields: ${missing.join(", ")}`);
@@ -462,6 +466,23 @@ export function verifySnapshot(proofObject,
       record("totals", "pass", "liabilities_total_committed == liabilities_total");
     else
       record("totals", "fail", "liabilities_total_committed != liabilities_total");
+  }
+
+  // (ii-bis) Balance-sheet identity (Invariant 1): A = L + E,
+  // mirrored from verify.py.
+  if (schemaOk) {
+    const assets = obj.assets_total, equity = obj.equity_total;
+    if (!isInt(assets) || assets < 0 || !isInt(equity))
+      record("balance_sheet_identity", "incomplete",
+             "assets_total/equity_total missing or malformed: " +
+             "the A = L + E identity cannot be checked");
+    else if (assets !== obj.liabilities_total + equity)
+      record("balance_sheet_identity", "fail",
+             "assets_total != liabilities_total + equity_total " +
+             `(${assets} != ${obj.liabilities_total} + ${equity})`);
+    else
+      record("balance_sheet_identity", "pass",
+             "assets_total == liabilities_total + equity_total");
   }
 
   if (schemaOk) {

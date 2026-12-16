@@ -172,10 +172,17 @@ git clone https://github.com/ScorpionCodeBr/bank-proof.git
 cd bank-proof
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
-python -m pytest tests/ -q
 python -m bankproof.demo
 python -m bankproof verify spec/proof-object.example.json
+python -m pytest tests/ -q
 ```
+
+The demo is the first result (seconds). The `verify` command on the
+bundled example is expected to print **INCOMPLETE** and exit with
+code 1 — that is not an installation failure: the example carries
+no bank signature, archivist receipt or anchor, and its root cannot
+be recomputed without the leaf list, so an honest verifier must not
+call it PASS. The full test suite takes a few minutes.
 
 Python 3.10+ required.
 
@@ -215,7 +222,7 @@ Inclusion proof for account acct-00000: 16 group leaf hashes + 10 main-proof ste
 
 The inclusion proof has two parts: the group's 16 leaf hashes plus the group
 sum, and a 10-step main-tree path with direction bits, over 775 groups of
-16 accounts. Test suite: 257 tests passing (`python -m pytest tests/ -q`).
+16 accounts. Test suite: 264 tests passing (`python -m pytest tests/ -q`).
 
 No real bank data is included. All examples are synthetic.
 

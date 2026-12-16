@@ -45,7 +45,7 @@ def _complete_proof_object(tree, balances, salt=DEFAULT_SNAPSHOT_SALT):
         "snapshot_id": "test-snapshot-1",
         "timestamp": "2026-12-06T23:00:00-03:00",
         "currency": "USD",
-        "assets_total": 1000000000,
+        "assets_total": tree.total + 80000000,
         "liabilities_total": tree.total,
         "equity_total": 80000000,
         "cet1": 62000000,

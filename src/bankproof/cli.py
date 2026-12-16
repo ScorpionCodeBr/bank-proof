@@ -79,10 +79,21 @@ def _verify_bundle(bundle: dict) -> dict:
             f"{summary['DISPUTED']} day(s) DISPUTED by the auditor "
             "re-verification")
     verdict = "FAILED" if failures else "PASS"
+    # The top-level "emulated" flag is unsigned: flipping it must not
+    # turn a synthetic bundle into an apparently real one. The signed
+    # per-day objects carry the label (reconciliation.emulated is in
+    # the canonical hash), so derive it from them; the unsigned flag
+    # can only add the warning, never remove it.
+    signed_emulated = any(
+        isinstance(pub, dict)
+        and isinstance(pub.get("object"), dict)
+        and isinstance(pub["object"].get("reconciliation"), dict)
+        and pub["object"]["reconciliation"].get("emulated") is True
+        for pub in publications)
     return {
         "kind": "bundle",
         "verdict": verdict,
-        "emulated": bool(bundle.get("emulated")),
+        "emulated": bool(bundle.get("emulated")) or signed_emulated,
         "days": [{"date": d["date"], "status": d["status"],
                   "findings": d["findings"]}
                  for d in attestation["days"]],
@@ -93,14 +104,31 @@ def _verify_bundle(bundle: dict) -> dict:
             "bundle audit re-verifies signatures, roots, totals, "
             "chain and reconciliation arithmetic from the bundle "
             "alone; it cannot see accounts the publisher omitted",
+            "the bank key is taken from the bundle itself "
+            "(key_log_entry): PASS proves internal consistency "
+            "under that self-asserted key, not that the key "
+            "belongs to a real bank; identity needs an external "
+            "key-transparency log",
         ],
     }
+
+
+def _safe(text) -> str:
+    """One-line, length-capped rendering of untrusted file content.
+
+    A crafted snapshot_id containing newlines or ANSI escapes could
+    otherwise forge a second "PASS" verdict line in a terminal or
+    log, and a megabyte-long id would flood the output.
+    """
+    cleaned = "".join(
+        ch if ch.isprintable() else "?" for ch in str(text))
+    return cleaned[:80] + ("..." if len(cleaned) > 80 else "")
 
 
 def _render(report: dict) -> str:
     lines = [f"BankProof verify — {report['kind']}: {report['verdict']}"]
     if report["kind"] == "proof-object":
-        lines.append(f"snapshot_id: {report.get('snapshot_id')}")
+        lines.append(f"snapshot_id: {_safe(report.get('snapshot_id'))}")
         for name, check in report["checks"].items():
             lines.append(
                 f"  [{check['status']:<11}] {name}: {check['detail']}")
@@ -155,8 +183,20 @@ def main(argv=None) -> int:
         print(f"error: {args.file} is not valid JSON: {exc}",
               file=sys.stderr)
         return 2
+    except UnicodeDecodeError:
+        print(f"error: {args.file} is not UTF-8 text "
+              "(a proof object is a JSON text file)", file=sys.stderr)
+        return 2
+    except RecursionError:
+        print(f"error: {args.file} is nested too deeply to be a "
+              "proof object", file=sys.stderr)
+        return 2
     try:
         report = verify_payload(payload)
+    except RecursionError:
+        print(f"error: {args.file} is nested too deeply to be a "
+              "proof object", file=sys.stderr)
+        return 2
     except ValueError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

@@ -203,6 +203,12 @@ def _evaluation_time(obj: dict, at):
                   "explicitly")
 
 
+def _is_int(v) -> bool:
+    # bool is an int subclass in Python; JSON true is not an amount.
+    # The JS mirror already rejects booleans via Number.isSafeInteger.
+    return isinstance(v, int) and not isinstance(v, bool)
+
+
 def _is_hex(s, length: int) -> bool:
     return (isinstance(s, str) and len(s) == length
             and all(c in "0123456789abcdefABCDEF" for c in s))
@@ -382,34 +388,42 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
     if not missing:
         if not isinstance(obj["snapshot_id"], str) or not obj["snapshot_id"]:
             mistyped.append("snapshot_id")
-        if not isinstance(obj["encoding_version"], int):
+        if not _is_int(obj["encoding_version"]):
             mistyped.append("encoding_version")
         if not isinstance(obj["hash_function"], str):
             mistyped.append("hash_function")
-        if not isinstance(obj["tree_depth"], int) or obj["tree_depth"] < 0:
+        if not _is_int(obj["tree_depth"]) or obj["tree_depth"] < 0:
             mistyped.append("tree_depth")
         if not _is_hex(obj["liabilities_merkle_root"], 64):
             mistyped.append("liabilities_merkle_root")
         for f in ("liabilities_total_committed", "liabilities_total",
                   "liabilities_leaf_count"):
-            if not isinstance(obj[f], int) or obj[f] < 0:
+            if not _is_int(obj[f]) or obj[f] < 0:
                 mistyped.append(f)
         if not _is_hex(obj["previous_snapshot_hash"], 64):
             mistyped.append("previous_snapshot_hash")
-        if not isinstance(obj["timestamp"], str) or not obj["timestamp"]:
+        ts = obj["timestamp"]
+        try:
+            parsed_ts = datetime.fromisoformat(
+                ts.replace("Z", "+00:00")) if isinstance(ts, str) else None
+        except ValueError:
+            parsed_ts = None
+        if parsed_ts is None or parsed_ts.tzinfo is None:
             mistyped.append("timestamp")
         if not isinstance(obj["key_id"], str) or not obj["key_id"]:
             mistyped.append("key_id")
         if not _is_hex(obj["snapshot_salt"], 64):
             mistyped.append("snapshot_salt")
-        if not isinstance(obj["k_anonymity"], int) or obj["k_anonymity"] < 0:
+        if not _is_int(obj["k_anonymity"]) or obj["k_anonymity"] < 0:
             mistyped.append("k_anonymity")
         if not isinstance(obj["privacy_floor_met"], bool):
             mistyped.append("privacy_floor_met")
         cov = obj["coverage"]
         if (not isinstance(cov, dict)
-                or not isinstance(cov.get("coverage_count"), int)
-                or not isinstance(cov.get("coverage_value"), int)):
+                or not _is_int(cov.get("coverage_count"))
+                or cov.get("coverage_count", -1) < 0
+                or not _is_int(cov.get("coverage_value"))
+                or cov.get("coverage_value", -1) < 0):
             mistyped.append("coverage")
     if missing:
         record("schema", "incomplete",
@@ -430,6 +444,23 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
         else:
             record("totals", "fail",
                    "liabilities_total_committed != liabilities_total")
+
+    # (ii-bis) Balance-sheet identity (Invariant 1): A = L + E.
+    # Without it an object whose own numbers do not add up could
+    # still PASS on the strength of the liabilities tree alone.
+    if schema_ok:
+        assets, equity = obj.get("assets_total"), obj.get("equity_total")
+        if not _is_int(assets) or assets < 0 or not _is_int(equity):
+            record("balance_sheet_identity", "incomplete",
+                   "assets_total/equity_total missing or malformed: "
+                   "the A = L + E identity cannot be checked")
+        elif assets != obj["liabilities_total"] + equity:
+            record("balance_sheet_identity", "fail",
+                   "assets_total != liabilities_total + equity_total "
+                   f"({assets} != {obj['liabilities_total']} + {equity})")
+        else:
+            record("balance_sheet_identity", "pass",
+                   "assets_total == liabilities_total + equity_total")
 
     # Hash function and encoding version must be ones this verifier knows.
     if schema_ok:
