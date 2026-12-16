@@ -15302,3 +15302,117 @@ Coinbax desatualizado. Esta ronda pode ser proposta
 para upload nomeando estes fatos, a partir de clone
 limpo sincronizado com origin/main e respeitando as
 exclusões permanentes.
+
+## 10.90 Vigésima oitava volta SGS (dez/2026): agregados mensais imóveis em out/2026; o fato novo é a troca da plataforma que os publica — nova versão do SGS em 15/12/2026, SOAP descontinuado em 15/01/2027, API OData como caminho automatizado — e o fechamento primário das lacunas da §10.87 (nota EPAE e texto da IN BCB 793/2026)
+
+Ronda 296, 16/12/2026. Recolha primária direta na API
+do BCB em 16/12/2026: M1 (27791) out/2026
+650.687.929, M2 (27810) 7.910.949.081, M4 (27815)
+16.173.898.265, base restrita (1788) 438.019.276
+(todos R$ mil, saldo de fim de período), K (7534)
+1,47 em set e out/2026, M1 com ajuste sazonal (27841)
+ainda em set/2026 (650.724.890) — nenhum valor de
+nov/2026, nenhuma revisão: re-verificação, não fato
+novo. A leitura de M3 (27813) falhou com HTTP 403
+nesta ronda e fica registada como lacuna de leitura,
+não como ausência de dado.
+
+1. **A plataforma de publicação muda debaixo das
+   séries.** Comunicado BCB nº 46.468, de 09/12/2026
+   (relatado diretamente por FAS Advogados, boletim
+   de dezembro atualizado em 14/12/2026; nota primária
+   do BCB de 09/12/2026 localizada, mas a extração de
+   texto da página primária voltou vazia nesta
+   leitura — lacuna registada): nova versão do
+   Sistema Gerenciador de Séries Temporais (SGS)
+   disponível a partir de 15/12/2026, no mesmo
+   endereço, mantendo integralmente as séries; o
+   serviço web SOAP é descontinuado e permanece
+   acessível só até 15/01/2027; integrações
+   automatizadas devem migrar para a API no padrão
+   OData da nova plataforma. Ou seja: os agregados
+   M1–M4/K continuam os mesmos, mas o canal
+   máquina-legível que um verificador externo usaria
+   para recolhê-los tem data de desligamento
+   declarada e substituto nomeado, com um mês de
+   transição. Lição BankProof: uma prova pública que
+   cita séries externas precisa registar
+   `retrieval_channel`, `channel_version` e
+   `channel_sunset_date` — quando o canal morre, a
+   citação antiga só continua verificável se o
+   substituto for nomeado antes do desligamento,
+   exatamente o desenho que o BCB fez aqui
+   (anúncio 09/12, plataforma nova 15/12, SOAP até
+   15/01/2027). Sem isso, "verifique você mesmo"
+   apodrece em link morto.
+2. **Lacunas primárias da §10.87 fechadas.** (a) A
+   nota primária do BCB sobre a EPAE (11/12/2026)
+   agora extraiu texto e confirma, na fonte, o que a
+   §10.87 só tinha via reprodução: a partir da
+   divulgação das 9h30 de 15/12/2026 a EPAE contempla
+   Pix e TED, com aviso expresso de que a
+   participação relativa dos setores pode mudar;
+   continua não localizado se a história será
+   recalculada ou se haverá quebra declarada — fonte
+   nova lida diretamente (Fintechs, 15/12/2026)
+   regista o mesmo ponto em aberto e o risco de
+   comparabilidade entre séries com e sem TED.
+   (b) O texto da IN BCB nº 793, de 14/12/2026
+   (DOU 15/12/2026), foi lido diretamente em
+   reprodução integral: art. 1º atualiza o leiaute
+   do Documento 6209 para V2.0.8; art. 2º manda o
+   anexo descrever as inovações em comparação com a
+   última versão; art. 3º fixa adequação em
+   01/04/2027 (1º tri/2027) e retificação desde o
+   1º tri/2023 até 30/07/2027; art. 4º, vigência em
+   04/01/2027. O art. 2º é o detalhe de desenho que
+   faltava: a norma obriga um diff declarado contra
+   a versão anterior do leiaute — o equivalente
+   regulatório de um changelog assinado, e o modelo
+   para `layout_version` + `diff_against_previous`
+   numa prova pública versionada.
+
+### Referências desta seção
+
+- Banco Central do Brasil (2026), "BC moderniza
+  Sistema de Séries Temporais e disponibiliza nova
+  plataforma a partir de 15 de dezembro", nota de
+  09/12/2026 (Comunicado nº 46.468) — primário
+  localizado, extração de texto vazia nesta leitura:
+  https://www.bcb.gov.br/detalhenoticia/21351/nota
+- FAS Advogados (2026), "Mercado Financeiro:
+  principais notícias do mês de Dezembro", atualizado
+  em 14/12/2026, lido diretamente em 16/12/2026 —
+  https://fasadv.com.br/pt/bra/publication/mercado-financeiro-principais-noticias-do-mes-de-dezembro
+- Banco Central do Brasil (2026), "BC amplia
+  estatísticas de pagamentos e passa a incluir
+  operações via TED", nota de 11/12/2026, lida
+  diretamente (primário) em 16/12/2026 —
+  https://www.bcb.gov.br/detalhenoticia/21356/nota
+- Fintechs (2026), "Pix e TED: BC soma as duas em
+  estatística por setor econômico", 15/12/2026, lido
+  diretamente em 16/12/2026 —
+  https://fintechs.com.br/pix-ted-banco-central-soma-estatisticas-pagamentos-atividade-economica/
+- Instrução Normativa BCB nº 793, de 14/12/2026
+  (DOU 15/12/2026), texto lido diretamente em
+  reprodução integral em 16/12/2026 —
+  http://noticonfisc.blogspot.com/2026/12/federal-banco-central-do-brasil_01159140451.html
+- BCB SGS séries 27791, 27810, 27815, 1788, 7534,
+  27841 via API, lidas diretamente em 16/12/2026
+  (out/2026; 27841 em set/2026; 27813 HTTP 403) —
+  https://api.bcb.gov.br/dados/serie/bcdata.sgs.27791/dados/ultimos/3?formato=json
+- Log da ronda: `docs/research/2026-12-16-round-296.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Publicação datada nova
+nos docs: Comunicado BCB nº 46.468 (09/12/2026) —
+nova plataforma do SGS em 15/12/2026, SOAP até
+15/01/2027, API OData; (e) fechamento de itens
+abertos da §10.87 com evidência nova: nota primária
+da EPAE lida na fonte e texto integral da IN BCB
+793/2026 (incl. o diff obrigatório do art. 2º). Não
+é fato novo: M1–M4/base/K de out/2026 idênticos,
+sem nov/2026. Esta ronda pode ser proposta para
+upload nomeando estes fatos, a partir de clone limpo
+sincronizado com origin/main e respeitando as
+exclusões permanentes.
