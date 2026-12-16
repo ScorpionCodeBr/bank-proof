@@ -16239,3 +16239,152 @@ pode ser proposta para upload nomeando estes
 fatos, a partir de clone limpo sincronizado com
 origin/main e respeitando as exclusões
 permanentes.
+
+## 10.97 Trigésima volta MED/SPI (dez/2026): quarta versão viva da série do MED (`969c51e7…`, 10/12 coletas) ao lado da terceira (`83157d70…`, 2/12) — 145 campos em 26 meses separam as duas; série diária ainda termina em 15/12 e disponibilidade/interrupções imóveis
+
+Coleta direta em 16/12/2026 (~14h45–14h55 -03) dos
+payloads do BCB/Olinda, comparada com a §10.94
+(ronda 307, 16/12/2026 ~09h50 -03) e com o protocolo
+de amostragem da §10.67/§10.73.
+
+### 1. Quarta versão viva do MED (fato novo)
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+em ~45 segundos alternaram entre dois hashes de
+62.574 bytes e 58 meses (jan/2022–out/2026, sem
+nov/2026): **10 devolveram um hash ainda não
+registrado nos docs,
+`969c51e7ebdd55e505916495e709d8608199c64bb11d14f552e9a29078ca4cdf`**,
+e **2 a terceira versão da §10.73,
+`83157d70516f…91b6625`**. Na amostragem de
+14/12/2026 (§10.73) a distribuição era inversa em
+espírito: `83157d70…` dominava 8/12 contra a versão
+revista `4469b47f…` (4/12), que nesta janela não
+apareceu — o que, como registrado antes, prova só
+que ela não foi servida nesta janela, não que
+desapareceu.
+
+A versão nova é sistematicamente **menor** que a
+terceira: 145 campos diferem, espalhados por 26
+meses (nov/2022 a out/2026), quase todos reduções
+pequenas de contagens e valores. Exemplos:
+out/2026 tem 4.072.588 contestados / 350.127
+aceitas / 3.722.461 rejeitadas / valor aceito
+R$ 775.538.047,04 na versão nova, contra
+4.072.634 / 350.133 / 3.722.501 /
+R$ 775.630.551,49 na terceira — ou seja, os
+números que a §10.94 registrou às 09h50 eram os
+desta quarta versão, então ainda sem hash
+identificado; set/2026: 3.746.627 / 274.793 contra
+3.746.702 / 274.797. Na soma jan–out/2026:
+31.664.589 contestados e 2.876.289 aceitas
+(R$ 6.488.153.497,79 aceitos) na versão nova,
+contra 31.664.778 / 2.876.323
+(R$ 6.488.275.431,43) na terceira — diferença de
+189 contestados, 34 aceitas e R$ 121.933,64, sem
+nota de revisão localizada. Percentual de
+devolução de out/2026 imóvel nas duas: 11,38%.
+
+Para o BankProof, o ponto aperta: em ~2 dias o
+mesmo endpoint serviu pelo menos quatro versões
+vivas da mesma série histórica (§10.67, §10.70,
+§10.73 e esta), e a versão dominante troca entre
+amostragens. "O número oficial do MED" sem hash e
+instante de coleta não é um valor citável — é uma
+amostra de uma distribuição de versões, e duas
+citações honestas no mesmo dia podem divergir em
+145 campos. Um objeto de prova que cite série
+pública precisa ancorar payload, hash e instante,
+ou a divergência é indistinguível de erro de quem
+citou (§10.94).
+
+### 2. SPI: sem dia novo, disponibilidade imóvel
+
+- `PixLiquidadosAtual` (2.234 dias, SHA-256
+  `1d4ef1b2…` nesta coleta) ainda termina em
+  **15/12/2026: 270.514.339 transações,
+  R$ 170,58 bi, média R$ 630,59** — idêntico à
+  §10.94; 14/12 segue revisado em 253.138.192,
+  média R$ 712,79. O dia 16/12 ainda não entrou
+  (esperado na coleta de 17/12). A alegação de
+  falha do SPI na manhã de 14/12 continua apoiada
+  numa única fonte staging, sem corroboração
+  localizada — **não verificada**.
+- `PixDisponibilidadeSPI` imóvel: nov/2026 =
+  **100,00000%** (mínimo normativo 99,9),
+  out/2026 99,99176%, set/2026 99,99100%.
+- `PixInterrupcaoSPI` imóvel: 1 registo TOTAL "-",
+  janela de três meses vazia. A divulgação de
+  janeiro (janela out–dez/2026) segue a
+  verificação decisiva sobre 14/12.
+- Fonte nova nos docs (status.cielo.com.br, lida
+  diretamente): intermitência pontual na geração
+  de QR Pix de um participante em 16/12/2026,
+  investigando às 09h57 -03 e normalizado às
+  11h40 -03, afetando "Transacional (Pix)". É
+  incidente de participante, não do SPI — e é
+  exatamente a distinção que a disponibilidade do
+  SPI, média de três meses, não faz: o usuário vê
+  "Pix fora do ar" onde o índice oficial lê
+  100,00000%. Um objeto de prova de disponibilidade
+  precisa declarar a camada (participante vs
+  infraestrutura central) ou o número certo
+  responde à pergunta errada.
+- Fonte nova nos docs (lucaskaram.com.br, atualizado
+  15/12/2026, lida diretamente): a camada de
+  rejeição por tempo — o Manual de Tempos do Pix
+  manda rejeitar o Pix comum não concluído em 40
+  segundos; quem rejeita por estouro de tempo no
+  sistema central é o SPI (Regulamento do SPI,
+  Res. BCB 195/2022, arts. 37 e 42), e o MED por
+  falha não se aplica ao débito sem acerto contábil
+  (Manual Operacional do DICT, item 17.1) — quem
+  corrige é o próprio banco do pagador. Complementa
+  a taxonomia da §10.91: rejeição, devolução,
+  análise e bloqueio cautelar são estados distintos
+  com responsáveis distintos, e um comprovante de
+  rejeição não prova pagamento.
+
+Fontes desta ronda:
+
+- BCB/Olinda, coleta direta 16/12/2026:
+  `Pix_DadosAbertos/EstatisticasFraudesPix
+  (Database='')` (12 coletas; 10× hash
+  `969c51e7…cdf`, 2× `83157d70…b6625`; diff de
+  145 campos em 26 meses; out/2026 4.072.588 vs
+  4.072.634 contestados), `SPI/PixLiquidadosAtual`
+  (último dia 15/12/2026, 270.514.339 transações),
+  `SPI/PixDisponibilidadeSPI` (nov/2026 =
+  100,00000%), `SPI/PixInterrupcaoSPI` (1 registo
+  TOTAL "-").
+- status.cielo.com.br, incidente de 16/12/2026
+  (09h57–11h40 -03) — lido diretamente.
+- lucaskaram.com.br, "Pix rejeitado" (atualizado
+  15/12/2026) — lido diretamente; cita Regulamento
+  do SPI (Res. BCB 195/2022, arts. 37 e 42), Manual
+  de Tempos do Pix e Manual Operacional do DICT
+  item 17.1 (textos primários não relidos nesta
+  ronda — limite registrado).
+- Buscas de 16/12/2026 por MED/SPI em dez/2026:
+  fontes secundárias repetem jan–out/2026 e o
+  quadro MED 2.0 / IN BCB 766 já registados; fonte
+  staging de 14/12 segue única.
+- Log da ronda: `docs/research/2026-12-16-round-317.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (b) Valores alterados
+versus a coleta anterior — quarta versão viva da
+série do MED (hash `969c51e7…cdf`, 10/12 coletas,
+145 campos em 26 meses abaixo da terceira versão
+`83157d70…b6625`; jan–out/2026 31.664.589 vs
+31.664.778 contestados), identificando a versão
+que a §10.94 leu sem hash; (a) incidente datado
+novo de participante (QR Pix, 16/12/2026
+09h57–11h40 -03) e fonte nova de 15/12/2026 sobre
+rejeição por tempo (arts. 37/42 do Regulamento do
+SPI, DICT 17.1). Não é fato novo: série diária sem
+16/12, disponibilidade e interrupções imóveis, MED
+sem nov/2026, números secundários repetidos. Esta
+ronda pode ser proposta para upload nomeando estes
+fatos, a partir de clone limpo sincronizado com
+origin/main e respeitando as exclusões permanentes.
