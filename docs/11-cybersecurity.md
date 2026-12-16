@@ -856,6 +856,7 @@ cronológica):
 | abr/2026 | Credifit Sociedade de Crédito Direto | 46 |
 | 2026 | Pefisa S.A. (braço financeiro das Lojas Pernambucanas) | 28.203 |
 | nov/2026 | Secretaria do Tesouro Nacional * | ~4.000 |
+| ago/2026 (comunicado 16/12/2026) | Ministério Público do Estado do Paraná | 530 |
 
 - O caso do **CNJ (julho de 2025)** domina a série: dados
   cadastrais vinculados a **46.893.242 chaves de 11.003.398
@@ -4113,6 +4114,85 @@ oficial do valor; guias MED de 14–15/12/2026
 repetem as regras já registadas (80 dias, MED 2.0
 desde fev/2026) sem desenvolvimento novo.
 
+### 11.6.31 16 de dezembro de 2026: a vigésima nona volta — o sexto incidente DICT de 2026 nasce fora do sistema financeiro, e a comunicação é voluntária
+
+Fontes lidas diretamente em 16/12/2026: UOL
+Economia (16/12/2026) e IT Forum (16/12/2026
+11h15), ambos sobre o comunicado do Banco Central
+do mesmo dia; DUPIN Noticias (16/12/2026, nota
+assistida por IA segundo a própria página — usada
+só para os campos e o período que atribui ao BCB,
+registados como atribuídos). A página primária do
+BCB não foi lida diretamente nesta ronda — limite
+registado. Nenhuma afirmação sobre solvência de
+instituição nomeada.
+
+- **O facto.** O BCB comunicou em 16/12/2026 um
+  incidente de segurança com acesso indevido a
+  dados cadastrais de chaves Pix a partir de um
+  sistema operado pelo Ministério Público do
+  Estado do Paraná: 530 chaves, período de 3 a 26
+  de agosto de 2026 (número e período conforme a
+  cobertura do comunicado). Campos expostos,
+  segundo a cobertura: CPF, nome do titular,
+  chave Pix e seu tipo, situação cadastral, datas
+  de criação/posse/última modificação, eventual
+  reivindicação, código ISPB, agência, conta e
+  data de abertura. O BCB afirma que não foram
+  expostos senhas, saldos, movimentações nem
+  outros dados sob sigilo bancário, e que os dados
+  não permitem movimentar recursos nem aceder a
+  contas — afirmação do BCB, registada como tal.
+- **A contagem muda.** É o sexto incidente DICT
+  com período em 2026 na tabela de §11.6.3
+  (Pefisa 28.203, Agibank 5.211 pelo registo,
+  Polícia Civil do Maranhão 828, MP de Goiás 93,
+  Credifit 46, agora MP do Paraná 530): o total
+  de 2026 passa de 34.381 para **34.911 chaves** e
+  o acumulado desde o lançamento de 47.928.706
+  para **47.929.236** — aritmética nossa sobre as
+  cifras do registo do BCB (round 87) mais as 530
+  comunicadas; o registo atualizado do BCB não foi
+  relido nesta ronda. Três dos seis incidentes de
+  2026 nasceram em órgãos públicos com acesso ao
+  cadastro (MP-GO, PC-MA, MP-PR), não em
+  instituições financeiras — o padrão do CNJ
+  (julho/2025) repete-se em escala pequena: quem
+  consulta o diretório é superfície de ataque, não
+  só quem detém a conta.
+- **A comunicação desvia do procedimento.** Em
+  §11.6.3, a IN Bacen 412/2023 manda o participante
+  detentor da conta avisar o titular pelo app. Aqui,
+  segundo UOL e IT Forum, o BCB e as instituições
+  **não** contactarão os afetados por nenhum canal
+  (SMS, e-mail, telefone, mensageiros); a consulta
+  será exclusivamente no site do MPPR, e o BCB diz
+  ter comunicado por transparência, sem obrigação
+  legal, dado o baixo impacto potencial. Para o
+  BankProof (leitura): um registo público de
+  incidentes cuja entrada é voluntária e cuja
+  notificação muda de canal conforme o impacto
+  declarado pelo próprio operador reproduz, em
+  miniatura, o problema que a prova pública existe
+  para eliminar — o sinal depende da discricionariedade
+  de quem falhou. O desenho correto é o inverso:
+  publicação agregada por construção (contagem,
+  período, campos, canal de consulta) com prazo
+  fixo, sem depender de juízo de impacto. Regista-se
+  também o intervalo: incidente de agosto,
+  comunicado em dezembro — cerca de três meses e
+  meio entre o fim do acesso e o sinal público,
+  durante os quais o cadastro exposto já podia
+  alimentar engenharia social (§11.6.3).
+
+**Verificado sem mudança (não é facto novo):**
+Operação Speculum e Serviço Especializado sem
+desenvolvimento novo nas fontes desta ronda além
+do já registado em §11.6.29–§11.6.30; caso Caixa
+R$ 140 milhões/~90% segue sem confirmação oficial
+do valor.
+
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -4525,6 +4605,19 @@ desde fev/2026) sem desenvolvimento novo.
   News 15/12): collaborating with PF, information
   under secrecy — recorded as dated self-declaration,
   not verification.
+  **Update (round 313, §11.6.31):** BCB communicated
+  16/12/2026 a sixth 2026 DICT incident — 530 Pix
+  keys via a Paraná public-prosecutor system,
+  3–26 Aug 2026; 2026 total 34,911 keys, cumulative
+  47,929,236 (our arithmetic; BCB register not
+  re-read). Three of six 2026 incidents originated
+  in public bodies with directory access, not
+  financial institutions. Notification deviates
+  from IN 412/2023: no contact by BCB/institutions,
+  lookup only on the prosecutor site, communication
+  stated as voluntary transparency — incident
+  signalling by operator discretion is the failure
+  mode a proof system must not reproduce.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot
