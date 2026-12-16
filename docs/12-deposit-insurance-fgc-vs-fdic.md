@@ -1419,6 +1419,70 @@ separaria a pergunta do depositante — "quanto devo, a
 quem, com que cobertura" — da pergunta societária que a
 reunião sigilosa tenta responder.
 
+### 12.4.16 Atualização (round 311, 16 dez 2026) — o tamanho atribuído ao buraco e o dividendo de 2025
+
+Fonte nova, datada de 16 dez 2026 (Isso é Brasil,
+publicado 16 dez 2026, 05:42 -03, lido directamente;
+a própria fonte atribui a apuração original a outro
+blog e a fontes do governo não identificadas — registo
+do relato, sem confirmação primária nesta ronda e sem
+juízo deste projeto sobre a solvência de instituição
+alguma):
+
+1. **Déficit atribuído de até R$ 30 bilhões.** Segundo
+   fontes do governo ouvidas pela apuração original, o
+   déficit da instituição em negociação (§12.4.15) pode
+   alcançar R$ 30 bilhões, o que dificultaria a
+   transferência à União; técnicos da Caixa teriam
+   analisado os números nos dias anteriores. O número
+   é atribuído e não verificado em fonte primária —
+   não há balanço publicado há mais de um ano, segundo
+   a mesma fonte, pelo que não existe denominador
+   público contra o qual conferir a estimativa.
+2. **Empréstimo do FGC continua entre as alternativas.**
+   Uma das alternativas avaliadas na reunião de 15 dez
+   (GDF, Fazenda, BC, presidência da Caixa e FGC) é a
+   concessão de empréstimo pelo FGC, com dúvida aberta
+   sobre garantia federal à operação. A fonte regista
+   ainda que o presidente anterior do fundo, afastado
+   dias antes, era contrário à ajuda — facto de
+   governança já registado em rondas anteriores; novo
+   aqui é a ligação explícita dessa posição a esta
+   negociação.
+3. **Distribuição de 2025.** Dados obtidos pela Câmara
+   Legislativa do DF e analisados por áreas técnicas da
+   Caixa, segundo a fonte: em 2025 a instituição
+   distribuiu quase 63% do lucro líquido aos acionistas,
+   contra média histórica de 39,51% nos anos anteriores,
+   usando também pagamentos intermediários de juros
+   sobre capital próprio. Registo atribuído, sem leitura
+   primária dos dados da CLDF nesta ronda.
+
+Re-verificação sem fato novo: buscas de 16 dez 2026
+seguem sem localizar sanção do PL 2.551/2026 (fontes de
+9–11 dez tratam a sanção como pendente e o 2.º turno da
+PELO 23/2026 como previsto para 21 dez); os números do
+FDIC (fundo US$ 163,5 mil milhões, rácio 1,50% em
+30 set 2026) e a proposta de corte de prémios são os
+já registados no round 301, sem valor novo.
+
+**Leitura para o BankProof (não é fato):** o contraste
+desta ronda é entre dois tipos de número. O dividendo
+de 2025 é um fluxo passado, em princípio conferível
+contra atas e demonstrações; o déficit de até
+R$ 30 bilhões é um stock presente estimado por fontes
+anónimas, sem balanço público que o confirme ou refute.
+Um compromisso contínuo de passivos e capital atacaria
+exactamente o segundo tipo: não impediria distribuir
+63% do lucro, mas tornaria o efeito dessa distribuição
+sobre a almofada visível no momento da decisão, em vez
+de estimável apenas por vazamento um ano depois. O
+seguro de depósitos, outra vez, aparece como credor
+potencial negociando antes do decreto — o fundo que
+pagaria o teto de R$ 250 mil é chamado a emprestar
+antes de qualquer lista de credores existir.
+
+
 ## 12.5 Velocidade de pagamento: do decreto ao dinheiro
 
 ### 12.5.1 FDIC — o fim de semana como unidade de resolução
@@ -4262,3 +4326,29 @@ banco.
   (170–152), sem assentimento real; números do FGC
   inalterados nas fontes consultadas (censo e balancete
   base ago/2026) — re-verificação, não fato novo.
+
+## Bibliografia — adições, round 311 (16 dez 2026)
+
+- Isso é Brasil. "Déficit do BRB pode chegar a R$ 30
+  bilhões e dificulta transferência à União", 16 dez
+  2026, 05:42 -03 (issoebrasil.com.br/2026/12/
+  deficit-do-brb-pode-chegar-r-30-bilhoes.html, lido
+  directamente em 16 dez 2026): déficit que pode
+  alcançar R$ 30 bilhões segundo fontes do governo
+  ouvidas pela apuração original (blog não identificado
+  no texto lido); reunião de 15 dez ampliada para BC,
+  presidência da Caixa e FGC; empréstimo do FGC entre
+  as alternativas, com dúvida sobre garantia federal;
+  presidente anterior do FGC, afastado dias antes, era
+  contrário à ajuda; distribuição de quase 63% do lucro
+  líquido em 2025 contra média histórica de 39,51%,
+  segundo dados obtidos pela CLDF e analisados por
+  áreas técnicas da Caixa, com JCP intermediário;
+  operação de R$ 6,6 bilhões de maio–outubro de 2026
+  não avançou. Números atribuídos, sem confirmação
+  primária nesta ronda; nenhum juízo de solvência.
+- Buscas de re-verificação (16 dez 2026): nenhuma sanção
+  do PL 2.551/2026 localizada; FDIC sem valor novo além
+  do registado no round 301 (fundo e rácio de
+  30 set 2026, proposta de corte de prémios em análise)
+  — re-verificação, não fato novo.
