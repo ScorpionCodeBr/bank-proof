@@ -16388,3 +16388,145 @@ sem nov/2026, números secundários repetidos. Esta
 ronda pode ser proposta para upload nomeando estes
 fatos, a partir de clone limpo sincronizado com
 origin/main e respeitando as exclusões permanentes.
+
+## 10.98 Trigésima volta Drex/tokenização (dez/2026): a rede de tokenização da Anbima é admitida no Programa Piloto DLT da CVM (15/12/2026) com os números da primeira fase — 7.954 transações simuladas, 654 conferências sem divergência, 106 recusas automáticas — e o supervisor ganha acesso à rede; relatório da fase 2 do Drex continua não localizado
+
+**Estado em 16/12/2026 ~15h13 -03.** Buscas pt
+(Drex relatório fase 2; CVM GTT 16/12/2026;
+tokenização Brasil 16/12/2026) não localizaram
+relatório da fase 2 do Drex nem anúncio novo do
+BCB depois da §10.95, e ainda não localizaram
+resultado publicado do 3º Encontro do GTT da CVM
+de hoje (9h–13h) — a ausência fica registada como
+verificação com hora, não como prova de que nada
+foi publicado. O fato novo da volta é datado de
+ontem e vem de fonte primária lida diretamente.
+
+### Fonte primária nova: admissão da rede da Anbima
+
+Anbima (15/12/2026), comunicado lido diretamente
+em 16/12/2026. Material ausente dos docs:
+
+1. **Admissão e acesso do supervisor.** A rede do
+   Projeto-Piloto de Tokenização gerida pela
+   Anbima, com mais de 50 instituições, foi
+   admitida no Programa Piloto DLT da CVM; a
+   autarquia passa a ter acesso à rede para
+   acompanhar as movimentações dos participantes.
+   Os testes continuam na MainNet (ambiente
+   definitivo da rede) com simulações de emissão,
+   negociação e liquidação de debêntures e fundos.
+   Para o BankProof: é um modelo de supervisão por
+   acesso direto ao registo (`supervisor_access_state`
+   = nó/observador do supervisor dentro da rede),
+   distinto de prova pública verificável por
+   qualquer um sem acesso — os dois modelos
+   respondem a perguntas diferentes, e uma prova
+   deve declarar qual deles a sustenta.
+2. **Números da primeira fase (abr–out/2026,
+   TestNet).** Mais de 50 instituições em 20
+   grupos, roteiro comum de dez passos: 7.954
+   transações simuladas, 95 debêntures, 55 fundos
+   aprovados, 170 usuários ativos; 654 conferências
+   de saldos e posições sem divergências; 106
+   operações recusadas automaticamente por não
+   atenderem às regras definidas; liquidação
+   simultânea de ativos e pagamentos validada, sem
+   transações concluídas pela metade. Resultados
+   preliminares, só simulações com dados e recursos
+   fictícios, sem movimentação de ativos ou valores
+   reais — o comunicado diz isto expressamente.
+   Para o BankProof: contagens de conferência e de
+   recusa são evidência de imposição de regra
+   (`reconciliation_checks`, `rule_rejections`),
+   mas valem dentro do perímetro simulado
+   (`simulation_state` = TestNet/MainNet simulada,
+   dados fictícios); transportar o número sem o
+   estado de simulação seria a mesma falha de
+   perímetro da §10.95.
+3. **O gargalo declarado não é a tecnologia.** A
+   leitura da própria Anbima: a tecnologia funcionou
+   nas condições testadas; o principal desafio é
+   coordenação entre instituições — padronização e
+   qualidade dos dados, integração entre sistemas,
+   definição de responsabilidades. Nas debêntures,
+   foi preciso transformar informações das escrituras
+   de emissão em dados estruturados processáveis
+   pela rede; e a confiabilidade de informações
+   externas (taxas e índices) foi reforçada como
+   ponto crítico. Para o BankProof: a prova herda a
+   qualidade da estruturação do documento-fonte
+   (`structured_source_state`: quem estruturou a
+   escritura, com que conferência) e a dos oráculos
+   de taxa/índice — o registo consistente de um dado
+   mal estruturado continua consistente e errado.
+4. **Calendário.** Conclusões oficiais no relatório
+   final, previsto para o 1º trimestre de 2027;
+   em paralelo, o Grupo de Trabalho de Tokenização
+   analisa resultados e questões regulatórias para
+   propostas de adequação da regulamentação. Nada
+   disto é autorização generalizada de negociação
+   (limite já registado na §10.95).
+
+### Fonte secundária nova, atribuída
+
+Página atualizada em 16/12/2026 (brasilbitcoin.com.br,
+lida diretamente) regista, sem leitura primária nesta
+ronda: em 15/12/2026, infraestrutura europeia para
+notas comerciais tokenizadas (mercado de cerca de
+€ 300 bi, primeiras emissões previstas para esta
+semana) e liberação, pela equipa da SEC, de fundo
+com cotas tradicionais e tokenizadas no mesmo fundo.
+Registado como alegação datada de fonte secundária,
+não como facto verificado; nenhum número dela entra
+em cálculo dos docs. O mesmo texto confirma o estado
+já registado do Drex (plataforma de testes desligada
+em 2025, sem oferta pública de títulos tokenizados).
+
+Limites: comunicado de parte interessada (a gestora
+da rede) sobre os próprios testes, sem auditoria
+independente lida nesta ronda; números preliminares
+e simulados; resultado do encontro do GTT de hoje e
+relatório da fase 2 do Drex não localizados nas
+buscas desta hora. Nenhuma alegação sobre solvência
+de instituição nomeada foi feita ou registada.
+
+### Referências desta seção
+
+- Anbima (15/12/2026), "Rede de Tokenização da
+  Anbima é admitida no Programa Piloto DLT da CVM",
+  lido diretamente em 16/12/2026 —
+  https://www.anbima.com.br/pt_br/imprensa/rede-de-tokenizacao-da-anbima-e-admitida-no-programa-piloto-dlt-da-cvm.htm
+- Let's Money (16/12/2026), "Rede da Anbima entra no
+  piloto de tokenização da CVM", lido diretamente —
+  https://www.letsmoney.com.br/noticias/anbima-tokenizacao-piloto-dlt-cvm/
+  (confirma os mesmos números a partir do comunicado;
+  admissões de outras redes já registadas nos docs).
+- brasilbitcoin.com.br, "Tokenização de ativos: o que
+  é, como funciona e o caso do Drex", atualizado em
+  16/12/2026, lido diretamente —
+  https://brasilbitcoin.com.br/blog/tokenizacao-de-ativos/
+  (itens internacionais de 15/12/2026 sem leitura
+  primária nesta ronda).
+- Buscas de 16/12/2026 por Drex/tokenização e CVM
+  GTT: sem relatório da fase 2, sem anúncio novo do
+  BCB e sem resultado do encontro de hoje localizados.
+- Log da ronda: `docs/research/2026-12-16-round-318.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Evento datado novo:
+admissão da rede da Anbima no Programa Piloto DLT da
+CVM em 15/12/2026, com acesso do supervisor à rede e
+continuidade das simulações na MainNet; (c) fonte
+primária nova nos docs (comunicado da Anbima,
+15/12/2026) com os números da primeira fase
+(7.954 transações simuladas, 654 conferências sem
+divergência, 106 recusas automáticas, liquidação
+simultânea sem transações pela metade) e o gargalo
+declarado de coordenação/dados estruturados. Não é
+fato novo: ausência de relatório da fase 2 do Drex,
+encontro do GTT já registado e estado do Drex
+repetido. Esta ronda pode ser proposta para upload
+nomeando estes fatos, a partir de clone limpo
+sincronizado com origin/main e respeitando as
+exclusões permanentes.

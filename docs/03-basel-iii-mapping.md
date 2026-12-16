@@ -2390,6 +2390,77 @@ BCB prudential act on this topic located since round 299
 (Res. BCB 613/2026 on SPB infrastructures, already
 recorded as adjacent).
 
+**Pipeline 2026–2027 — update of 16 December 2026
+(round 319, 30th queue-#4 pass).** New independent
+source read directly, contesting the framing of the
+25 November 2026 household-indebtedness package
+(Res. CMN 5.349/5.350; Res. BCB 608/610; CP 132/133,
+all recorded above): Recifes.net (varejo.news),
+"O endividamento das famílias na agenda prudencial
+do Banco Central", published 9 December 2026 and
+updated 16 December 2026 15:41 -03, read directly.
+Its claims, recorded as analysis, not as BCB text:
+(i) the package has a macroprudential diagnosis but
+predominantly microprudential/conduct instruments —
+CFI computation, institution-set high/excessive-risk
+thresholds and the exposure limit as a proportion of
+Patrimônio de Referência protect each creditor's own
+balance sheet, and nothing guarantees the sum of
+institutional risk appetites matches what the system
+can carry; (ii) the CP 133 Pillar 3 disclosure of
+credit distribution by CFI bands bets on Basel
+market discipline, whose reach the piece argues is
+limited — FGC coverage reduces retail depositors'
+incentive to monitor portfolios, and shareholders,
+unsecured creditors and rating agencies react to each
+institution separately; (iii) alongside CP 132 the
+BCB opened a call for input (tomada de subsídios) on
+a regulatory CFI cap — a borrower-based measure of
+the kind the IMF and World Bank recommended to
+Brazil in the FSAP published in July 2026 — which
+would bind the borrower against the system as a
+whole, unlike per-institution thresholds; the BCB
+has not decided to adopt it; (iv) a fixed cap would
+tighten exactly in a downturn (income falls, rates
+rise), so IMF work on international experience
+recommends temporary flexibilisation of DSTI limits,
+and CP 132 already excludes cost/CFI-reducing
+renegotiations, portabilities and substitutions from
+the excessive-risk restriction; (v) quantitative
+restrictions tend to displace credit outside the
+regulated perimeter — the package answers portfolio
+sales (assignor keeps reporting to the SCR and
+retains part of the risk) but direct origination by
+unregulated lenders remains unanswered; (vi) the
+conservative income-estimation rule (lower of mean,
+median of 12 months' account credits, and documented
+declared income) tends to overstate CFI for informal
+and self-employed borrowers, who would be first
+excluded under a cap — the first question of the
+call for input concerns exactly this measurement
+difficulty. BankProof reading: disclosure whose
+audience has no incentive or no system-wide view is
+the exact gap a public, machine-checkable proof
+layer addresses — the CFI-band table becomes
+comparable only if every institution's numerator
+(SCR-based) and denominator (income estimate, with
+method and validation state) are committed as
+provenance, and a borrower-based cap is a
+system-level invariant no single institution's
+Pillar 3 report can prove; it needs the aggregate,
+which is what a proof over committed stocks
+supplies. NOT new: machine-readable Pillar 3 final
+standard still unpublished in search 16 December
+2026 (newest remains the 1 October 2026 approval,
+"around year-end"); BCBS cryptoasset review update
+still Q1 2027 per the 3 December 2026 release; CP
+132/133 deadline 24 February 2027 unchanged; no new
+BCB prudential act on this topic located since round
+309 (Res. BCB 622–630 of 15 December 2026 concern
+authorisation, payment institutions, consortia and
+virtual-asset providers — Res. BCB 629 recorded in
+the proof-of-reserves rounds).
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
