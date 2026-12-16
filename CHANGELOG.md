@@ -1,0 +1,87 @@
+# Changelog
+
+All notable changes to BankProof are recorded here. The format is
+based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
+versions follow the roadmap milestones in `ROADMAP.md`. A version
+number here versions the specification and reference implementation
+in this repository — it is not a claim that any bank, supervisor or
+auditor has adopted BankProof, and nothing here is production
+software for judging a real bank.
+
+## [1.0.0] — 2026-12-15
+
+The v1.0 denominator ("só nós e código": everything closable in
+code, documentation and labelled emulation; external actors are
+post-v1.0 limits, never gates) is closed: v0.1 20/20, v0.2 30/30,
+v0.3 25/25, v1.0 25/25.
+
+### Added
+
+- Frozen proof-object format v1 (`spec/FORMAT-V1.md`, round 278)
+  with mechanical drift tests.
+- Supervisor-facing continuous Pillar 3 report form, emulated
+  (`src/bankproof/supervisor.py`, `docs/20`, round 279); CC1/CC2,
+  OV1, LIQ detail and Pillar 2 listed NOT PUBLISHED, never invented.
+- Cross-bank comparison form and dashboard rendering, emulated, no
+  ranking or composite score (`docs/21`, rounds 280/286).
+- Daily verifiable M1 proxy form with explicit coverage honesty —
+  PARTIAL is never a system total, and it is not BCB M1
+  (`docs/22`, round 281).
+- Multilingual READMEs (EN, PT-BR, ES, FR) with glossary and parity
+  tests (`docs/23`, round 282); technical docs remain
+  English-canonical.
+- Formal-engagement package for Basel/BCB continuous Pillar 3
+  disclosure, prepared and **not sent** (`docs/24`, round 283).
+- Third and fourth implementations of the canonical encoding core
+  (C11 round 284, Go round 285), cross-checked against Python and
+  JavaScript in `scripts/ci_check.py`.
+- Adopter verifier CLI: `python -m bankproof verify <file.json>`
+  re-verifies a proof object or pilot bundle from the file alone
+  (exit 0 PASS, 1 FAILED/INCOMPLETE, 2 usage/input error).
+- Conformance kit (`docs/25`, `spec/conformance-vectors.json`):
+  pinned artefacts and mechanical rules for claiming format v1
+  conformance.
+
+### Honest limits at 1.0.0 (post-v1.0, not gates)
+
+- No real bank publishes BankProof proofs; the pilot, auditor,
+  depositor flow, supervisor report, cross-bank comparison and M1
+  proxy are emulated forms over synthetic data.
+- The formal-engagement package has not been sent; any reply,
+  acceptance or silence from the Basel Committee, the BCB or any
+  supervisor is outside this repository's control.
+- Paper submission (arXiv) still needs real-person acts — an
+  endorser and CLA/author decisions under the anonymous authorship
+  (ScorpionCodeBr / The BankProof Contributors); none is invented.
+- CC1/CC2/OV1/LIQ detail cannot be published until a future format
+  version carries their inputs; format v1 is frozen.
+- Full translation of `docs/` beyond the READMEs and glossary is
+  ongoing, community-paced work.
+
+## [0.3.0] — 2026-12-15
+
+Emulated pilot: daily signed publication, SPI/M1 reconciliation
+loop with published breaks and suspense (round 274), JS stranger
+verification of the exported bundle (275), emulated auditor
+co-sign/dispute and publish-what-broke report (276), depositor
+inclusion-proof flow and dispute adjudication (277). Real
+institutions, real depositors and a real auditor remain deployment
+limits.
+
+## [0.2.0] — 2026-12-15
+
+Checkable by strangers: hardened Python verifier with exact
+`Decimal` arithmetic, golden vectors and property tests; JavaScript
+second implementation cross-checked byte-for-byte (rounds 261–271);
+machine-readable schemas with dependency-free validator (264);
+static demo dashboard (262); reproducible builds and pinned
+dependencies (270); cybersecurity gate design and secret scanner
+(272); CI check entry point (273). Lean was removed on 2026-12-10 —
+see `CHALLENGE.md`.
+
+## [0.1.0] — 2026-12-06
+
+Specification and prototype: vision, formal model, Basel III
+mapping, threat model, proof-of-liabilities/assets design, Python
+reference implementation on synthetic data, MIT licence (code) and
+CC0 (docs).

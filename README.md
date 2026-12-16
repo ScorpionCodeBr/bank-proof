@@ -122,7 +122,7 @@ has no SHA-256, so the Lean file could never recompute the same
 Merkle root as the implementation, and no prover can prove that a
 bank's reported inputs are honest — the central risk. What Lean
 could check is already checked, in milliseconds, by the hardened
-Python verifier (78 tests, golden vectors). Closing the 9 `sorry`
+Python verifier (golden vectors, property tests). Closing the 9 `sorry`
 was estimated at 1–6 person-weeks, plus permanent toolchain and CI
 maintenance, for assurance the verifier already provides. Lean was
 therefore both unnecessary — the checkable work is done better
@@ -163,7 +163,7 @@ the inputs will always stay outside any kernel. Lean is therefore
 kept as inspiration and as a future design, not as the present
 method.
 
-## Quick start (prototype, v0.2)
+## Quick start
 
 Under 5 minutes, no accounts, no real bank data — everything is synthetic.
 
@@ -174,6 +174,7 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
 python -m pytest tests/ -q
 python -m bankproof.demo
+python -m bankproof verify spec/proof-object.example.json
 ```
 
 Python 3.10+ required.
@@ -214,7 +215,7 @@ Inclusion proof for account acct-00000: 16 group leaf hashes + 10 main-proof ste
 
 The inclusion proof has two parts: the group's 16 leaf hashes plus the group
 sum, and a 10-step main-tree path with direction bits, over 775 groups of
-16 accounts. Test suite: 242 tests passing (`python -m pytest tests/ -q`).
+16 accounts. Test suite: 257 tests passing (`python -m pytest tests/ -q`).
 
 No real bank data is included. All examples are synthetic.
 
@@ -239,6 +240,16 @@ No real bank data is included. All examples are synthetic.
 | `docs/15-adoption-path.md` | Adoption path: who mandates, who pays, what happens on refusal — per audience |
 | `docs/16-enforcement-proposal.md` | Enforcement consequences (design proposals, not current rules) |
 | `docs/17-reproducible-builds.md` | Reproducible builds and pinned dependencies: zero runtime deps, exact pins, artifact normalisation, honest limits |
+| `docs/18-cybersecurity-gate.md` | Cybersecurity gate: implemented vs designed vs honest limit, secret scanner |
+| `docs/19-emulated-pilot.md` | Emulated pilot, auditor and depositor flow (synthetic; deployment limits labelled) |
+| `docs/20-supervisor-report.md` | Supervisor continuous Pillar 3 report form (KM1-style, NOT PUBLISHED rows) |
+| `docs/21-cross-bank-comparison.md` | Cross-bank comparison form — aligned dates, explicit gaps, no ranking |
+| `docs/22-m1-proxy.md` | Daily verifiable M1 proxy form — coverage honesty, not BCB M1 |
+| `docs/24-formal-engagement.md` | Formal-engagement package for Basel/BCB — prepared, not sent |
+| `docs/25-conformance.md` | Conformance kit: pinned artefacts and rules for claiming format v1 |
+| `CHANGELOG.md` | Release history and honest limits per version |
+| `impl-js/` `impl-go/` `impl-c/` | Independent implementations cross-checked against Python |
+| `dashboard/` | Static self-contained dashboard over emulated fixtures |
 | `docs/23-multilingual-docs.md` | Multilingual docs: scope (READMEs in EN/PT-BR/ES/FR, technical docs English-canonical), glossary, parity rules |
 | `docs/research/` | Hourly research rounds — one topic per round, with sources checked |
 | `CALL.md` / `CHAMADO.md` | The call for contributors — accountants, auditors, mathematicians, bank engineers |
@@ -246,7 +257,7 @@ No real bank data is included. All examples are synthetic.
 | `paper/` | arXiv manuscript draft (Markdown + LaTeX) + submission guide |
 | `submissions/` | Retired draft packages for Formal Conjectures and Formal Papers (they depended on a Lean formalisation that no longer exists) |
 | `spec/` | Machine-readable schemas and API sketch |
-| `src/bankproof/` | Reference implementation (Python, v0.2) |
+| `src/bankproof/` | Reference implementation (Python) + adopter verifier CLI (`python -m bankproof verify`) |
 | `examples/` | A synthetic bank, end to end |
 
 ## Who this is for
@@ -292,11 +303,15 @@ yet.
 
 ## Status
 
-**v0.2 — specification + prototype.** Nothing here is production
-software, and nothing here should be used to judge a real bank yet.
-The paper has not yet been submitted to arXiv (see
+**v1.0.0 — specification + reference implementation, denominator
+closed 2026-12-15** (see [CHANGELOG.md](CHANGELOG.md) and
+[ROADMAP.md](ROADMAP.md)): frozen format v1, emulated pilot /
+auditor / depositor / supervisor / cross-bank / M1-proxy forms,
+multilingual READMEs, engagement package prepared and not sent,
+conformance kit. Nothing here is production software, no real bank
+publishes proofs yet, and nothing here should be used to judge a
+real bank. The paper has not yet been submitted to arXiv (see
 [`paper/SUBMISSION.md`](paper/SUBMISSION.md) for the 17-item checklist).
-The roadmap is in [ROADMAP.md](ROADMAP.md).
 
 ## Origin
 

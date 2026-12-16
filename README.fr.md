@@ -111,8 +111,8 @@ et à la responsabilité juridique en cas d'attestation fausse. Voir
   (arithmétique exacte avec `Decimal`, vecteurs dorés, tests de
   propriété) et une seconde implémentation en JavaScript sans
   dépendances (`impl-js/`), qui revérifie les mêmes objets de preuve
-  avec les mêmes hachages et verdicts. Le portage vers Rust ou Go
-  reste ouvert.
+  avec les mêmes hachages et verdicts. Les portages Go et C du noyau d'encodage
+  canonique concordent avec Python et JavaScript.
 - **v0.3** — pilote **émulé** : publication quotidienne signée et
   chaînée sur des comptes synthétiques, réconciliation contre un
   règlement émulé et une part émulée des agrégats monétaires,
@@ -120,13 +120,15 @@ et à la responsabilité juridique en cas d'attestation fausse. Voir
   (docs/19). Une institution réelle, des données réelles et des
   déposants réels sont des limites de déploiement, non des blocages
   de la conception.
-- **v1.0 (en cours)** — format de l'objet de preuve v1 gelé
+- **v1.0 (clos le 2026-12-15 ; voir CHANGELOG.md)** — format de l'objet de preuve v1 gelé
   (`spec/FORMAT-V1.md`) ; rapport au superviseur sous forme émulée
   (docs/20) ; tableau de comparaison entre banques sous forme
   émulée, sans classement (docs/21) ; proxy quotidien vérifiable de
   M1 sous forme émulée, avec couverture explicite (docs/22) ;
   documentation multilingue (ce fichier et ses frères PT-BR/ES,
-  docs/23). L'acceptation par des institutions réelles et par un
+  docs/23) ; dossier d'engagement formel préparé et non envoyé
+  (docs/24) ; CLI de vérification pour les tiers et kit de
+  conformité (docs/25). L'acceptation par des institutions réelles et par un
   superviseur réel est une limite de déploiement, non quelque chose
   que ce dépôt puisse prouver.
 
@@ -147,9 +149,10 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
 python -m pytest tests/ -q
 python -m bankproof.demo
+python -m bankproof verify spec/proof-object.example.json
 ```
 
-Suite de tests : 242 tests réussis (`python -m pytest tests/ -q`).
+Suite de tests : 257 tests réussis (`python -m pytest tests/ -q`).
 La démo synthétique calcule les ratios de capital, de levier, le LCR
 et le NSFR, construit l'arbre de somme de Merkle sur les passifs et
 émet une preuve d'inclusion pour un compte pseudonymisé — prouvant le

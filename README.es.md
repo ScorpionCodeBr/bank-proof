@@ -109,21 +109,23 @@ sistemas de pago y responsabilidad legal por atestación falsa. Vea
   (aritmética exacta con `Decimal`, vectores dorados, pruebas de
   propiedad) y una segunda implementación en JavaScript sin
   dependencias (`impl-js/`), que reverifica los mismos objetos de
-  prueba con los mismos hashes y veredictos. El porte a Rust o Go
-  sigue abierto.
+  prueba con los mismos hashes y veredictos. Los portes Go y C del núcleo de codificación
+  canónica coinciden con Python y JavaScript.
 - **v0.3** — piloto **emulado**: publicación diaria firmada y
   encadenada sobre cuentas sintéticas, reconciliación contra
   liquidación emulada y participación emulada en los agregados
   monetarios, auditor emulado y flujo emulado de prueba de inclusión
   del depositante (docs/19). Una institución real, datos reales y
   depositantes reales son límites de despliegue, no trabas del diseño.
-- **v1.0 (en curso)** — formato del objeto de prueba v1 congelado
+- **v1.0 (cerrado el 2026-12-15; ver CHANGELOG.md)** — formato del objeto de prueba v1 congelado
   (`spec/FORMAT-V1.md`); informe al supervisor en forma emulada
   (docs/20); panel de comparación entre bancos en forma emulada, sin
   clasificación (docs/21); proxy diario verificable de M1 en forma
   emulada, con cobertura explícita (docs/22); documentación
-  multilingüe (este archivo y sus hermanos PT-BR/FR, docs/23). La
-  aceptación por instituciones reales y por un supervisor real es un
+  multilingüe (este archivo y sus hermanos PT-BR/FR, docs/23);
+  paquete de compromiso formal preparado y no enviado (docs/24);
+  CLI de verificación para extraños y kit de conformidad
+  (docs/25). La aceptación por instituciones reales y por un supervisor real es un
   límite de despliegue, no algo que este repositorio pueda probar.
 
 Nada aquí es software de producción y nada aquí debe usarse para
@@ -143,9 +145,10 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
 python -m pytest tests/ -q
 python -m bankproof.demo
+python -m bankproof verify spec/proof-object.example.json
 ```
 
-Suite de pruebas: 242 pruebas superadas (`python -m pytest tests/ -q`).
+Suite de pruebas: 257 pruebas superadas (`python -m pytest tests/ -q`).
 La demo sintética calcula razones de capital, apalancamiento, LCR y
 NSFR, construye el árbol de suma de Merkle sobre los pasivos y emite
 una prueba de inclusión para una cuenta seudonimizada — probando el

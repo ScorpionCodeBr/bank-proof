@@ -106,20 +106,22 @@ pagamento e responsabilidade legal por atestação falsa. Veja
   (aritmética exata com `Decimal`, vetores dourados, testes de
   propriedade) e uma segunda implementação em JavaScript sem
   dependências (`impl-js/`), que reverifica os mesmos objetos de
-  prova com os mesmos hashes e vereditos. O porte para Rust ou Go
-  continua aberto.
+  prova com os mesmos hashes e vereditos. Portes Go e C do núcleo de codificação
+  canônica conferem com Python e JavaScript.
 - **v0.3** — piloto **emulado**: publicação diária assinada e
   encadeada sobre contas sintéticas, reconciliação contra liquidação
   emulada e participação emulada nos agregados monetários, auditor
   emulado e fluxo emulado de prova de inclusão do depositante
   (docs/19). Instituição real, dados reais e depositantes reais são
   limites de implantação, não travas do desenho.
-- **v1.0 (em curso)** — formato do objeto de prova v1 congelado
+- **v1.0 (fechado em 2026-12-15; ver CHANGELOG.md)** — formato do objeto de prova v1 congelado
   (`spec/FORMAT-V1.md`); relatório ao supervisor em forma emulada
   (docs/20); painel de comparação entre bancos em forma emulada,
   sem ranking (docs/21); proxy diário verificável de M1 em forma
   emulada, com cobertura explícita (docs/22); documentação
-  multilíngue (este arquivo e os irmãos ES/FR, docs/23). A aceitação
+  multilíngue (este arquivo e os irmãos ES/FR, docs/23); pacote de
+  engajamento formal preparado e não enviado (docs/24); CLI de
+  verificação para estranhos e kit de conformidade (docs/25). A aceitação
   por instituições reais e por um supervisor real é limite de
   implantação, não algo que este repositório possa provar.
 
@@ -140,9 +142,10 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
 python -m pytest tests/ -q
 python -m bankproof.demo
+python -m bankproof verify spec/proof-object.example.json
 ```
 
-Suíte de testes: 242 testes passando (`python -m pytest tests/ -q`).
+Suíte de testes: 257 testes passando (`python -m pytest tests/ -q`).
 O demo sintético calcula razões de capital, alavancagem, LCR e NSFR,
 monta a árvore de soma de Merkle sobre os passivos e emite uma prova
 de inclusão para uma conta pseudonimizada — provando o total sem

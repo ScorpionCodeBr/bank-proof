@@ -243,6 +243,28 @@
   endorser/signatory/affiliation is invented for the anonymous
   authorship.
 
+- Adopter surface and conformance — **done 2026-12-15**: a stranger
+  re-verifies a proof object or exported bundle from the file alone
+  (`python -m bankproof verify <file.json>`, exit 0 PASS /
+  1 FAILED-or-INCOMPLETE / 2 usage-or-input error, honest limit
+  printed with every verdict), and `docs/25-conformance.md` +
+  `spec/conformance-vectors.json` pin the conformance artefacts
+  byte-for-byte with mechanical rules for claiming format v1
+  conformance. Release discipline: `CHANGELOG.md` and version
+  1.0.0 in `pyproject.toml` / `bankproof.__version__`, kept in
+  agreement by `tests/test_release.py`.
+
+**v1.0 denominator closed 2026-12-15** under the "só nós e código"
+rule: v0.1 20/20, v0.2 30/30, v0.3 25/25, v1.0 25/25. Everything
+above exists in code, documentation or labelled emulation. The
+post-v1.0 limits are recorded, not hidden: no real bank publishes
+proofs yet; the engagement package is prepared, not sent, and any
+supervisor reply is outside this repository's control; arXiv
+submission still needs real-person acts (endorser, CLA/author
+decisions under the anonymous authorship); CC1/CC2/OV1/LIQ detail
+awaits a future format version carrying their inputs; full `docs/`
+translation beyond the READMEs and glossary is ongoing.
+
 ## Beyond v1.0
 
 - Anchoring snapshot hashes in a public ledger (optional,

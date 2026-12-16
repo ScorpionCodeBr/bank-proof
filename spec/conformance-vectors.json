@@ -1,0 +1,43 @@
+{
+  "artefacts": [
+    {
+      "path": "spec/FORMAT-V1.md",
+      "role": "frozen v1 identifier registry and versioning rules",
+      "sha256": "8e248d7f44cb98d78f49c1c850cd5b853a9cfbb52c20dcd202ea1e7a98a9ffcd"
+    },
+    {
+      "path": "spec/proof-object.schema.json",
+      "role": "strict proof-object schema (encoding v1)",
+      "sha256": "1d421c51183220e1d2d791abe342f858d65c25cb52b12625dd885d4f4cd725d2"
+    },
+    {
+      "path": "spec/balance-sheet.schema.json",
+      "role": "balance-sheet subset schema",
+      "sha256": "c7aab1cd62f4ded50eac6991bdecfbe4b94cf08581adf625ebba598367dbafe8"
+    },
+    {
+      "canonical_snapshot_hash": "427ad74f73cd4c582b8c030050dac81ec3d9babbc69c45d41f975c0038e088b3",
+      "expected_verdict": "INCOMPLETE",
+      "path": "spec/proof-object.example.json",
+      "role": "published synthetic example; verifies INCOMPLETE (no signature, receipt, anchor or leaf list) and must never verify PASS as shipped",
+      "sha256": "2653f4d046cc0a45b7c063a5cfec74d0658822736a9cc141d54edbdacf171b12"
+    },
+    {
+      "path": "tests/vectors/merkle-vectors.json",
+      "role": "golden Merkle-sum vectors (empty tree, roots, inclusion)",
+      "sha256": "af18837727d74d55a03661d412c6a6376f710f420caebdc8bd8c554adb138f32"
+    }
+  ],
+  "conformance_rules": [
+    "An implementation claiming BankProof format v1 conformance must reproduce every golden vector and the example canonical_snapshot_hash exactly.",
+    "Unknown encoding_version or hash_function must never verify PASS.",
+    "A missing required check (signature, receipt, anchor, root recomputation) yields INCOMPLETE, never PASS.",
+    "Any positively failing check yields FAILED; failures are named, not summarised away.",
+    "The publisher verdict field is untrusted metadata and must be recomputed, never echoed.",
+    "Conformance says nothing about honest inputs or real solvency; see docs/07-threat-model-and-limits.md."
+  ],
+  "encoding_version": 1,
+  "format": "bankproof-conformance-v1",
+  "hash_function": "SHA-256",
+  "note": "Hashes pin the conformance artefacts byte-for-byte. If a file changes, its hash here must change in the same commit, and the change is a format event under spec/FORMAT-V1.md versioning rules, never a silent edit. See docs/25-conformance.md."
+}
