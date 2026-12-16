@@ -15416,3 +15416,161 @@ sem nov/2026. Esta ronda pode ser proposta para
 upload nomeando estes fatos, a partir de clone limpo
 sincronizado com origin/main e respeitando as
 exclusões permanentes.
+
+## 10.91 Vigésima oitava volta MED/SPI (dez/2026): série diária ainda termina em 14/12 e disponibilidade/interrupções imóveis; fonte nova nos docs (Paggo, consultado 15/12/2026) traz a taxonomia de rejeição do Pix — três barreiras (arts. 38, 35, 39/39-A), bloqueio cautelar do art. 39-B estendido a pessoa jurídica pela Res. BCB 506/2025 e notificação de infração do art. 78-F até para transação rejeitada
+
+Coleta direta em 16/12/2026 (~04h45 -03) dos payloads
+do BCB/Olinda, comparada com a §10.88 (ronda 287,
+15/12/2026 ~23h20 -03).
+
+### 1. Primário imóvel — e uma lacuna de leitura
+
+- `PixLiquidadosAtual` (10 dias mais recentes lidos):
+  o dia mais recente continua **14/12/2026,
+  253.104.957 transações, R$ 180,43 bi, ticket médio
+  R$ 712,86** — valores idênticos aos da §10.88; o
+  dia 15/12 ainda não entrou na série nesta leitura.
+  Os dias 05–13/12 relidos conferem com os valores
+  já registados (ex.: 07/12, 292.350.878; 12/12,
+  265.983.356; 13/12, 199.137.550). Sem revisão e
+  sem dia novo: nenhum número novo na série diária.
+- `PixDisponibilidadeSPI` imóvel: 70 meses,
+  nov/2026 = **100,00000%** (mínimo normativo 99,9).
+- `PixInterrupcaoSPI` imóvel: 1 registo TOTAL "-",
+  janela de três meses vazia, como esperado antes da
+  divulgação de janeiro (janela out–dez/2026), que
+  segue sendo a verificação decisiva sobre 14/12.
+- **Lacuna registada:** `EstatisticasFraudesPix
+  (Database='')` (serviço `Pix_DadosAbertos`)
+  devolveu HTTP 403 nesta leitura (duas tentativas,
+  com e sem `$top`); o MED não foi relido na fonte
+  primária nesta ronda. Nov/2026 segue esperado
+  ~28/12/2026 (30 dias após o fim do mês, §10.88).
+  As fontes secundárias relidas repetem jan–out/2026
+  (31,67 mi contestados; 90,92% rejeitados;
+  R$ 855,1 mi devolvidos de R$ 6,49 bi aceitos,
+  13,18%); nenhum valor novo.
+- A fonte staging única da alegada confirmação do
+  BCB sobre a manhã de 14/12 continua única e sem
+  corroboração localizada; a alegação segue **não
+  verificada** quanto à confirmação oficial.
+
+### 2. Fonte nova: onde um Pix pode ser recusado
+
+Paggo (2026), "Pagamento rejeitado pelo PSP do
+recebedor: o que fazer", lido diretamente em
+16/12/2026 (texto consolidado do Regulamento do Pix
+consultado pela fonte em 15/12/2026). Nada disto
+constava dos docs (busca por 506/2025, 78-F, 39-A e
+39-B sem ocorrências). Leitura secundária: o texto
+do regulamento não foi relido na fonte primária
+nesta ronda, e os artigos abaixo são os citados
+pela fonte.
+
+- **Três barreiras, três responsáveis:** PSP do
+  pagador (art. 38 — autenticação, fundada suspeita
+  de fraude, tempo de autorização); SPI do BCB
+  (art. 35 — tempos máximos do Manual de Tempos do
+  Pix, aplicados pelo Regulamento do SPI); PSP do
+  recebedor (arts. 39 e 39-A — suspeita de fraude,
+  identificação do recebedor, divergência com a
+  cobrança). Mesma instituição dos dois lados:
+  liquidação nos sistemas do participante (art. 34).
+  A mensagem de erro nomeia a barreira — é um
+  diagnóstico de componente, não só um sintoma.
+- **Art. 39/39-A, cinco hipóteses de rejeição no
+  destino:** fundada suspeita de fraude (I),
+  problema de identificação do recebedor (II),
+  saque/troco sem agente habilitado (III), Pix
+  Automático fora dos parâmetros (IV) e Pix
+  Cobrança divergente (39-A, facultativa). O motivo
+  exato fica registado no PSP do recebedor.
+- **Rejeitado ≠ bloqueado ≠ devolvido:** rejeição
+  (arts. 38/39/39-A) nunca liquida; bloqueio
+  cautelar (art. 39-B) credita e retém até 72 horas
+  para avaliação; devolução (art. 40 e MED) só
+  alcança valor já disponível na conta do recebedor
+  — não existe "Pix rejeitado a devolver".
+- **Res. BCB nº 506/2025** revogou o § 7º do
+  art. 39-B: o bloqueio cautelar deixou de ser
+  exclusividade de conta de pessoa natural e hoje
+  alcança recebimento de empresa por até 72 horas,
+  com novos critérios de avaliação de fraude
+  (segundo a fonte; texto da resolução não relido
+  na fonte primária nesta ronda).
+- **Art. 78-F:** notificação de infração pode ser
+  aberta até para transação rejeitada, e a
+  quantidade de notificações ligadas ao recebedor
+  entra na avaliação de suspeita de fraude dos Pix
+  seguintes (art. 39-B) — rejeição alimenta o
+  escore futuro mesmo sem liquidação. Rejeição por
+  suspeita não prova fraude do recebedor.
+- Peso do canal empresa (BCB via Agência Gov,
+  16/11/2026, citado pela fonte): pagamentos de
+  pessoas para empresas = 45% das transações em
+  out/2026; entre empresas = 52% do valor (período
+  do segundo dado não informado na notícia).
+
+### 3. Lição para o BankProof
+
+A taxonomia das três barreiras é o mapa de
+atribuição que faltava ao lado da lição da §10.88:
+"foi o SPI ou foram os canais?" tem, no desenho do
+Pix, uma resposta por componente — cada barreira
+rejeita por hipóteses próprias e a mensagem nomeia
+a barreira. O que falta é a mesma atribuição em
+forma pública e verificável: um objeto de prova
+por instituição deveria declarar, por janela, não
+só solvência, mas também contagens de rejeição por
+barreira e hipótese (sem dado de cliente), bloqueio
+cautelar aberto/fechado e devolução — os três
+estados que o extrato confunde. E o art. 78-F mostra
+o risco simétrico: sinal de risco gerado por
+transação que nunca liquidou, sem prova pública do
+denominador — exatamente o tipo de alegação que um
+registo verificável com denominador declarado
+disciplina.
+
+Fontes desta ronda:
+
+- BCB/Olinda, coleta direta 16/12/2026:
+  `SPI/PixLiquidadosAtual` (10 dias mais recentes;
+  último dia 14/12/2026: 253.104.957 transações,
+  R$ 180,43 bi, média R$ 712,86),
+  `SPI/PixDisponibilidadeSPI` (70 meses,
+  nov/2026 = 100,00000%), `SPI/PixInterrupcaoSPI`
+  (1 registo TOTAL "-").
+  `Pix_DadosAbertos/EstatisticasFraudesPix
+  (Database='')`: HTTP 403 nesta leitura — lacuna
+  registada, MED não relido na fonte primária.
+- Paggo (2026), "Pagamento rejeitado pelo PSP do
+  recebedor: o que fazer", lido diretamente em
+  16/12/2026 — https://www.paggo.com.br/blog/pagamento-rejeitado-psp
+  (fontes citadas pela página: Resolução BCB
+  nº 1/2020 e Regulamento do Pix, arts. 34/35/38/
+  39/39-A/39-B/40/78-F; Resolução BCB nº 506/2025;
+  Agência Gov, 16/11/2026 — nenhum destes textos
+  relido na fonte primária nesta ronda).
+- Buscas de 16/12/2026 por MED/SPI em dez/2026:
+  fontes secundárias repetem jan–out/2026 já
+  registados; fonte staging de 14/12 segue única e
+  sem corroboração da alegada confirmação oficial.
+- Log da ronda: `docs/research/2026-12-16-round-297.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fonte independente
+nova nos docs (Paggo, 2026, regulamento consultado
+em 15/12/2026) com material ausente: taxonomia de
+rejeição em três barreiras (arts. 34/35/38/39/39-A),
+bloqueio cautelar do art. 39-B estendido a pessoa
+jurídica pela Res. BCB 506/2025, notificação de
+infração do art. 78-F para transação rejeitada e a
+distinção rejeitado/bloqueado/devolvido (art. 40).
+Não é fato novo: série diária ainda em 14/12 com
+valores idênticos, disponibilidade e interrupções
+imóveis, números MED jan–out/2026 repetidos; leitura
+primária do MED falhou (HTTP 403) e fica registada
+como lacuna. Esta ronda pode ser proposta para
+upload nomeando estes fatos, a partir de clone limpo
+sincronizado com origin/main e respeitando as
+exclusões permanentes.
