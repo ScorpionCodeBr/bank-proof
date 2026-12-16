@@ -32,7 +32,10 @@ BUNDLE_FORMAT = "bankproof-pilot-bundle-v1"
 HONEST_LIMIT = (
     "PASS means the reported numbers satisfy the stated rules and "
     "the committed liabilities match the supplied list; it does not "
-    "prove honest inputs, a complete account list, or real solvency."
+    "prove honest inputs, a complete account list, or real solvency. "
+    "Basel ratio minima (CET1/LCR/NSFR/leverage) are not checked by "
+    "this command; they depend on jurisdiction and buffers and are "
+    "computed by the ratios module / demo, not by verify."
 )
 
 
