@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.35, §9.8.6–§9.8.31), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.36, §9.8.6–§9.8.31), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -32,6 +32,7 @@
 | §9.5.33 | round 244 | 15 December 2026 | Twenty-fifth pass — 15 of 21 publish, 4 name an auditor, and a monitor that withholds the ratio |
 | §9.5.34 | round 254 | 15 December 2026 | Twenty-sixth pass — a comment letter asks for the denominator, a trust page consolidates, and supply is a definition |
 | §9.5.35 | round 290 | 16 December 2026 | Twenty-seventh pass — the buffer reprices between snapshots, a 51-exchange census, and the supervisor sees weekly what the public sees monthly |
+| §9.5.36 | round 300 | 16 December 2026 | Twenty-eighth pass — two ratios in one report, agreed procedures with no assurance, and no addresses to match the coins that moved |
 | §9.8.6 | round 19 | 7 December 2026 | Second pass — new neighbours, and the challenge's first day |
 | §9.8.7 | round 28 | 8 December 2026 | Third pass — the toolchain check, and the neighbours' second month |
 | §9.8.8 | round 36 | 8 December 2026 | Fourth pass — the vacuity re-read, and the neighbours' third month |
@@ -63,7 +64,7 @@ The per-round audit trail (what each round checked, live, and with what result) 
 
 > **Note on Lean (10 December 2026).** Lean was BankProof's formal layer when these passes were written. On 10 December 2026 Lean was removed from the project: it proved nothing — the challenge file still had 9 `sorry` placeholders across 7 theorems, with only the trivial `snapshot_decidable` proved — and it could not certify the implementation, which has no SHA-256 model in Lean, so the Lean file could never recompute the same Merkle root as the Python implementation. The dated entries below are left as written as a historical record. The current verification method is the hardened Python verifier (`src/bankproof/verify.py`, with `ratios.py`, `merkle.py` and `transparency.py`, plus golden regression vectors and the pytest suite).
 
-## Passes §9.5.10–§9.5.35 — proof of reserves
+## Passes §9.5.10–§9.5.36 — proof of reserves
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -3586,6 +3587,96 @@ liabilities side) was not read this round and is
 recorded as unverified, not as fact.
 
 
+### 9.5.36 Twenty-eighth pass — December 2026: two ratios in one report, agreed procedures with no assurance, and no addresses to match the coins that moved
+
+Research round 300 (16 December 2026, ~06:13
+America/Sao_Paulo) revisited proof of reserves.
+OKX still shows the 49th report (31 October 2026
+snapshot) and Circle/Tether still show the
+October/September examinations in search; what is
+new is a dated report published after round 290
+and a taxonomy page updated the same morning.
+
+**Two ratios, one headline.** Upbit published a
+reserve report on 16 December 2026 (notice posted
+17:08 Korea time, 08:08 UTC), measured at midnight
+Korea time on 1 December, covering 25 digital
+assets (OnchainBeat, 16 December 2026 08:54 UTC,
+read directly; the Korean-language report itself
+not read). For bitcoin, customer wallets held
+180,649 BTC against users' recorded balances of
+180,554 BTC — 100.05%, a 95 BTC margin. The
+headline figure, 103.69%, is a different ratio:
+everything the company held, including coins it
+owns itself, against what it owes users, priced
+at the exchange's own won trading prices on the
+base date. The overall ratio was unchanged from
+1 November (also 103.69%) while customer-wallet
+BTC rose 5,015 and user balances 5,008; the
+1 October report covered 819 assets at 103.16%,
+so the scope also shrank between reports. No
+solvency claim is made here about any named
+entity; every figure is the cited source's.
+BankProof transfer: a ratio whose numerator mixes
+customer-segregated assets with the firm's own
+coins, priced by the firm itself, is not the same
+claim as the per-asset customer ratio printed
+beside it. The proof face must separate
+`customer_assets_ratio` from `total_holdings_ratio`,
+name whose coins are in each numerator
+(`numerator_scope`), whose prices valued them
+(`valuation_price_source`), and how many asset
+classes are in scope (`assets_in_scope`) — or the
+larger number will be read as the stronger one.
+
+**Agreed procedures, no assurance, no addresses.**
+The work was done by BDO Sunghyun between
+30 November and 14 December 2026: comparing coin
+counts presented by the exchange with blockchain
+data, randomly sampled wallet test-sends and
+message signing, and rebuilding user balances from
+31 October plus November trades, deposits and
+withdrawals; every check matched, per the report
+as reported. The engagement was agreed-upon
+procedures, not an audit or a review, and the firm
+expresses no assurance on the digital assets. The
+report lists no wallet addresses, so its totals
+cannot be matched to the exchange's 10 December
+move of 186,000 BTC into 11 new cold-wallet
+addresses traced on-chain by the same source —
+the snapshot predates the move and gives the
+reader no handle to follow the coins across it.
+Publication follows a DAXA (Korean exchanges'
+joint body) wallet-management guideline, with
+such checks run since 28 June 2018. BankProof
+transfer: "checked by an outside firm" spans
+engagements that conclude and engagements that
+expressly do not; and a proof without addresses
+or a committed address set cannot be chained to
+the next snapshot. Carry `engagement_type` and
+`assurance_level` (including "none") on the face,
+plus a committed `address_set_hash` so movement
+between snapshots is matchable without exposing
+more than the proof already claims.
+
+**The phrase itself is not a standard.**
+ReserveWatch, "Attestation vs audit vs proof of
+reserves" (updated 16 December 2026, read
+directly), records the taxonomy plainly: "proof of
+reserves" is not a defined term in ISA, ISAE,
+ISRS or AICPA AT-C standards; in practice it means
+a dated independent report (examination, review or
+agreed-upon procedures), a live issuer/provider
+feed, or a cryptographic inclusion scheme — three
+different artefacts under one label. Its registry
+carries an explicit engagement-type field and
+prints "Not stated on file" rather than guessing
+when empty. BankProof transfer: never let the
+label do the work of the fields; an empty
+engagement field must render as unknown, not be
+silently upgraded by the words "proof of
+reserves" in the title.
+
 ## Passes §9.8.6–§9.8.28 — formal foundations
 
 ### 9.8.6 Second pass — December 2026: new neighbours, and the challenge's first day
@@ -6949,7 +7040,7 @@ bank — per the rules.
 
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–479 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–481 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10242,3 +10333,32 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     v4.37.0, PrimeCert likewise incompatible, other
     rows still targeting v4.37.0-rc2. Closes the
     stable-pairing question left open at entry 472.
+
+## Bibliography — additions, research round 300 (16 Dec 2026)
+
+480. OnchainBeat (2026). "Upbit proof of reserves
+    shows 180,649 BTC held for users"
+    (onchainbeat.com/news/2026/12/upbit-proof-of-
+    reserves-shows-180-649-btc-held-for-users/),
+    published 16 December 2026 08:54 UTC, read
+    directly: report published 16 December,
+    measured 1 December 2026, 25 assets; BTC
+    180,649 in customer wallets vs 180,554 user
+    balances (100.05%); overall 103.69% including
+    the company's own coins at its own won prices,
+    unchanged from 1 November; BDO Sunghyun
+    agreed-upon procedures 30 November–14 December,
+    no assurance expressed, no wallet addresses
+    listed; 10 December move of 186,000 BTC to 11
+    new cold addresses unmatchable to the report.
+    Korean-language report not read.
+481. ReserveWatch (2026). "Attestation vs audit vs
+    proof of reserves" (thereservewatch.com/learn/
+    attestation-vs-audit-vs-proof-of-reserves),
+    updated 16 December 2026, read directly:
+    "proof of reserves" is not a defined term in
+    ISA/ISAE/ISRS/AICPA AT-C; in practice a dated
+    report, a live feed, or an inclusion scheme;
+    registry carries an explicit engagement-type
+    field and prints "Not stated on file" rather
+    than guessing.
