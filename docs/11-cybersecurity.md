@@ -3963,6 +3963,101 @@ saques externos continuam previstos para 17/12
 (busca de 15/12, sem desenvolvimento novo);
 Group-IB relatório completo continua não lido.
 
+### 11.6.29 16 de dezembro de 2026: a vigésima sétima volta — o token gerado por dentro, a extensão que o "suporte" manda instalar e a operação espelho
+
+Três fontes novas, lidas diretamente em 16/12/2026:
+nota oficial da Polícia Federal sobre a Operação
+Speculum (gov.br, publicada 15/12/2026 07h36,
+atualizada 09h06), reprodução da nota da PF sobre a
+Operação Serviço Especializado (Rádio Manchete Rio,
+15/12/2026 08:30, texto da PF; nota primária no
+gov.br não localizada nesta ronda) e Socket Threat
+Research Team, "19 Malicious Firefox Add-ons Steal
+Banking Credentials From Banco do Brasil Corporate
+Customers" (socket.dev, dezembro de 2026; cobertura
+The Hacker News 15/12). Nenhuma afirmação sobre
+solvência de instituição nomeada; casos registados
+como investigação/divulgação, não condenação.
+
+- **Serviço Especializado (PF, 15/12): o token
+  nasce dentro.** Grupo investigado por aliciar
+  empregados e terceirizados (gerentes e TI) para
+  instalar programas maliciosos nos servidores do
+  banco que geravam tokens de segurança não
+  autorizados, usados em saques fraudulentos: ao
+  menos 3.168 tokens em menos de um mês e consultas
+  a dados de 25.839 CPFs, segundo o material
+  analisado pela PF; investigação desde setembro
+  de 2023, quando um gerente foi preso em flagrante
+  executando o programa. Um mandado de prisão
+  preventiva, três de busca e três cautelares.
+  Para o BankProof: o token de autenticação é ele
+  próprio um objeto que precisa de prova de origem
+  — quem/quê gerou cada token, sob qual autorização,
+  com contagem pública agregada. Um sistema de
+  prova de solvência cuja chave de assinatura possa
+  ser gerada por dentro, sem registo verificável,
+  reproduz exatamente esta falha: o artefacto
+  válido deixa de distinguir operador legítimo de
+  insider aliciado. Geração de credencial sem
+  trilha = ausência de evidência por construção
+  (§11.6.28), agora no plano da identidade.
+- **Socket (dez/2026): a loja oficial como vetor,
+  o OTP dentro do navegador.** 19 add-ons maliciosos
+  do Firefox na loja oficial da Mozilla (AMO),
+  publicados de 19 contas descartáveis em 89 versões
+  públicas entre 11/02 e 07/12/2026, todos ainda
+  ativos à data da escrita; um vigésimo, com o mesmo
+  código/C2, foi bloqueado pela Mozilla em 28/08.
+  Disfarçados de ferramentas de "diagnóstico" que o
+  falso suporte manda instalar, evoluíram em nove
+  meses de sniffer de login para trojan
+  man-in-the-browser controlado remotamente:
+  diálogo falso idêntico ao do banco (agência, conta,
+  senha de 8 dígitos), keylogging em todos os sites,
+  roubo de cookies (incl. HttpOnly) e storage,
+  overlays em ecrã inteiro para colher códigos de
+  uso único, 53 domínios C2 rotativos, tráfego
+  AES-256-GCM desde 19/10 e comando de
+  autodesinstalação desde 05/11. Dez IDs usam o
+  domínio do próprio banco; 66 de 68 builds
+  Manifest V2 declaram não recolher dados. Para o
+  BankProof: (i) código de uso único não prova nada
+  se o canal que o recebe está comprometido — a
+  assinatura do objeto de prova tem de ser
+  verificável fora do navegador do operador;
+  (ii) declaração de "não recolhe dados" é
+  auto-declaração não verificada, o mesmo defeito
+  que a prova de passivos existe para eliminar —
+  metadado declarado nunca substitui verificação;
+  (iii) a proteção Quarantined Domains da Mozilla
+  (desde jul/2023, seis hosts bancários brasileiros)
+  era contornada instruindo a vítima a desligá-la:
+  controlo que o utilizador pode desligar sob
+  pressão social é controlo condicional, e o painel
+  deve registá-lo como tal.
+- **Speculum (PF, 15/12): a estrutura paralela.**
+  Operação contra organização de fraudes bancárias
+  eletrónicas e lavagem, nascida da Operação
+  Decrypted (2025): base operacional com estações
+  de trabalho dedicadas, contas de terceiros,
+  empresas de fachada e criptoativos; um investigado
+  movimentou mais de R$ 7,2 milhões em 2023–2024;
+  dados do Projeto Tentáculos (partilha banco→PF
+  por acordos de cooperação). Para o BankProof: a
+  partilha de dados antifraude banco→autoridade já
+  existe como canal cooperativo opaco; uma prova
+  pública verificável é o complemento que não exige
+  confiar nem no banco nem no canal — os dois
+  mecanismos respondem a perguntas diferentes
+  (quem fraudou vs. os números fecham).
+
+**Verificado sem mudança (não é facto novo):** caso
+Caixa R$ 140 milhões/~90% segue sem confirmação
+oficial do valor nas fontes desta ronda; agenda de
+segurança do Pix 2027 (Fórum Pix 26/11) sem
+desenvolvimento novo localizado.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -4348,6 +4443,23 @@ Group-IB relatório completo continua não lido.
   throughout: report and official confirmation are
   different states. No new official fact; PF and
   Mercado Bitcoin unchanged.
+  **Update (round 293, §11.6.29):** PF Operação
+  Serviço Especializado (15/12/2026, PF note via
+  Manchete Rio read directly): insiders recruited to
+  install malware on bank servers generating
+  unauthorised security tokens — at least 3,168 tokens
+  in under a month, 25,839 CPFs queried; investigation
+  since Sep 2023. Socket (Dec 2026, read directly):
+  19 malicious Firefox add-ons on Mozilla official
+  store targeting corporate banking customers, 89
+  versions 11 Feb-7 Dec 2026, all live at writing,
+  remote-controlled man-in-the-browser trojan
+  harvesting credentials, cookies and one-time codes;
+  ten IDs use the bank own domain. PF Operação
+  Speculum (15/12/2026, gov.br read directly):
+  parallel electronic bank-fraud structure found via
+  Operação Decrypted, over R$ 7.2m moved by one
+  suspect in 2023-2024, Projeto Tentáculos data used.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot
