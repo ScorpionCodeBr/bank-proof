@@ -200,8 +200,16 @@
   deliberately — no ranking and no composite score (ratios compare
   only against their stated minima; a composite would hide breaks,
   gaps, suspense and disputes behind invented weights) (docs/21).
-  Real institutions publishing in the format is a deployment
-  limit, not a gate.
+  Dashboard rendering done 2026-12-15 (round 286): the static
+  `dashboard/index.html` now also renders the cross-bank
+  comparison (aligned-by-date coverage with explicit missing
+  cells, latest rows side by side, per-institution exceptions,
+  no ranking/composite score stated on the page) and the daily
+  M1 proxy (FULL/PARTIAL coverage, partial never a system total,
+  NOT_COMPARABLE flow, not BCB M1) over the emulated fixtures,
+  embedded verbatim in the page DATA — still one self-contained
+  page, no external requests. Real institutions publishing in
+  the format is a deployment limit, not a gate.
 - Multilingual docs (PT-BR, ES, FR at minimum) — **done
   2026-12-15 (round 282)**: `README.pt-BR.md` refreshed to the
   current English substance (it had gone stale), `README.es.md`
