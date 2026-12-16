@@ -15103,3 +15103,202 @@ novo: MED, disponibilidade e interrupções idênticos
 à §10.85; números secundários jan–out/2026
 repetidos. Alegação de confirmação oficial segue
 não verificada e registada como tal.
+
+## 10.89 Vigésima sétima volta Drex/tokenização (dez/2026): nenhum relatório da fase 2 localizado depois da data estimada de 15/12; fontes novas nos docs — QiTech (atualizado 15/12/2026) com o escalonamento completo das duplicatas escriturais e Dias & Bretones (2026), artigo académico que confirma de forma independente a prova de reservas da Res. BCB 520 e separa transferência do token de transferência do título
+
+**Estado em 16/12/2026 ~00h20 -03.** Buscas pt/en
+(Drex relatório fase 2; BCB Drex anúncio 15/12/2026;
+Open BRL dezembro 2026; Portaria CVM/PTE 269/2026;
+Brazil Drex 16/12/2026) não localizaram relatório
+da fase 2 nem anúncio novo do BCB. O card da
+CriptoNoticias continua a marcar 15/12 como data
+estimada, sem confirmação no calendário oficial
+(§10.83/§10.86); passada a data estimada, a ausência
+nas buscas desta ronda fica registada como verificação
+com hora, não como prova de que nada foi publicado.
+O 3º Encontro com o Mercado do GTT da CVM é hoje,
+16/12, das 9h às 13h (§10.38) — ainda não tinha
+ocorrido à hora desta ronda; a prévia da BitNotícias
+(15/12/2026, via busca) confirma a pauta (ações
+tokenizadas e avanços do Piloto DLT) e o resultado
+fica para rondas seguintes. O valor de mercado no
+título dessa prévia não foi verificado e não entra
+nos docs como facto. A Portaria CVM/PTE nº 269/2026
+continua conhecida via BitNotícias (14/12/2026);
+o texto primário no DOU continua por ler.
+
+### QiTech — tendências 2027 (atualizado 15/12/2026)
+
+Fonte independente nova nos docs, lida diretamente
+em 16/12/2026 (publicado 15/01/2025, atualizado
+15/12/2026 às 23h05 UTC). A secção 8, "Tokenização
+de garantias e a nova fase do Drex", confirma o
+estado registado — Drex não lançado ao público,
+plataforma de testes desligada em nov/2025, foco
+em tokenização de ativos para garantia de crédito —
+e acrescenta:
+
+1. **Escalonamento completo das duplicatas
+   escriturais.** Segundo a fonte, citando o BCB
+   (primário não lido nesta ronda), a adoção
+   obrigatória é escalonada por porte: grandes
+   empresas em meados de 2027, pequenas em meados
+   de 2028. Os docs já tinham o marco das grandes
+   (§10.35); o das pequenas é novo. Para o
+   BankProof: um registo de garantias em fase de
+   adoção obrigatória tem perímetro variável no
+   tempo — `registry_mandate_phase` (porte, data,
+   base normativa) acompanha qualquer prova sobre
+   esse registo, porque "não consta" significa
+   coisas diferentes antes e depois de cada fase.
+2. **Registo de garantias à frente da moeda
+   digital.** O juízo de tendência da fonte para
+   2027 é que o registo digital de garantias e
+   recebíveis avança mais rápido que a moeda
+   digital em si, com projetos de tokenização
+   independentes do Drex a seguir no mercado.
+   É opinião de mercado, registada como tal; o
+   desenho BankProof não depende dela — depende
+   de o perímetro do registo cruzado ser declarado
+   (§10.86, gravame como unicidade).
+
+Limite da fonte: página institucional de empresa
+de infraestrutura financeira, sem autor individual
+identificado na leitura; serve como confirmação
+independente do estado e do escalonamento relatado,
+não como fonte primária do BCB.
+
+### Dias & Bretones (2026) — artigo académico
+
+Fonte académica nova nos docs, lida diretamente em
+16/12/2026: Fernanda Dias e Lucas Bretones,
+"Managing risk and novelty in nascent markets: an
+overview of the regulation of digital assets, smart
+contracting, tokenisation and legaltech in Brazil",
+TalTech Journal of European Studies, 16(1), 2026,
+DOI 10.2478/bjes-2026-0010. Pontos que acrescentam
+ou confirmam de forma independente:
+
+1. **Prova de reservas na Res. BCB 520, confirmada
+   por fonte académica.** Segundo o artigo, as
+   SPSAV devem segregar ativos de clientes dos
+   próprios, adotar prova de reservas e controlos
+   relacionados, e passar por auditorias
+   independentes periódicas com garantia razoável
+   (reasonable assurance) sobre posições próprias
+   e de clientes. Confirma, por via independente,
+   o que os docs já registavam da prova de
+   reservas brasileira (§10.56 e anteriores) — e
+   nomeia o nível de garantia exigido, que é o
+   denominador contra o qual uma prova BankProof
+   pública e verificável por estranhos se compara:
+   `reserve_proof_basis` (reporte ao regulador,
+   auditoria com garantia razoável, prova pública
+   verificável) são três estados diferentes, não
+   sinónimos.
+2. **Reserva de stablecoin e proibição algorítmica,
+   outra confirmação independente.** O artigo
+   regista a definição de ativo virtual referenciado
+   a moeda fiduciária (Res. BCB 520, art. 2º, II)
+   com reservas limitadas à moeda de referência e
+   a títulos do mesmo soberano, e a proibição de
+   oferta/listagem, por SPSAV, de tokens cuja
+   reserva seja controlada por algoritmo — o mesmo
+   conteúdo já registado via CriptoMedios (§10.56),
+   agora com testemunha académica.
+3. **Transferência do token ≠ transferência do
+   título.** No plano do direito privado, segundo o
+   artigo, a transferência on-chain não substitui
+   as formalidades de transmissão do ativo
+   subjacente (endosso nos títulos à ordem, cessão
+   civil nos demais recebíveis); falhar a formalidade
+   pode comprometer cadeia de título e
+   exequibilidade, e a documentação deve ligar a
+   transferência on-chain à cessão/endosso legal,
+   com reconciliação pronta entre registos on-chain
+   e off-chain. Para o BankProof:
+   `title_formality_state` e
+   `on_off_chain_reconciliation_state` são campos
+   da prova de colateral, porque uma prova sobre o
+   token não prova, sozinha, quem detém o direito.
+4. **Fronteira funcional, não formal.** A fronteira
+   entre stablecoin, depósito tokenizado e token
+   com natureza de valor mobiliário é funcional:
+   se o token incorpora direitos de valor
+   mobiliário ou de securitização, aplica-se o
+   perímetro da CVM. Reforça, com fonte académica,
+   o campo `issuer_legal_form_state` da §10.86 —
+   a classificação prévia decide qual prova é
+   exigível e perante quem.
+
+Limite da fonte: artigo de revisão/overview, com
+acesso ao Drex registado em 01/12/2025 nas
+referências; serve como confirmação académica do
+quadro regulatório, não como fonte do estado atual
+do piloto.
+
+### Fonte desatualizada registada como tal: Coinbax
+
+O FAQ da Coinbax sobre o real digital, lido
+diretamente em 16/12/2026 (sem data visível na
+página extraída), descreve o Drex como estando
+atualmente em fase piloto sobre DLT, com soluções
+de privacidade em desenvolvimento — estado anterior
+ao desligamento da plataforma em nov/2025 registado
+nos docs. Não é usado como facto; fica registado
+como exemplo de fonte secundária desatualizada sem
+data, e a lição é mecânica: toda a fonte secundária
+entra com `source_date` e `source_freshness_state`,
+ou não entra.
+
+Não reproduzidos: nomes de instituições parceiras
+além do já registado nos docs, valores de mercado
+sem verificação primária nesta ronda, e qualquer
+alegação sobre solvência de instituição nomeada
+(nenhuma foi feita pelas fontes lidas).
+
+### Referências desta seção
+
+- QiTech (2026), "Tendências do mercado financeiro
+  para 2027", publicado 15/01/2025, atualizado
+  15/12/2026, lido diretamente em 16/12/2026 —
+  https://qitech.com.br/blog/tendencias-mercado-financeiro/
+- Dias, Fernanda; Bretones, Lucas (2026), "Managing
+  risk and novelty in nascent markets: an overview
+  of the regulation of digital assets, smart
+  contracting, tokenisation and legaltech in
+  Brazil", TalTech Journal of European Studies,
+  16(1), DOI 10.2478/bjes-2026-0010, lido
+  diretamente em 16/12/2026 —
+  https://reference-global.com/download/article/10.2478/bjes-2026-0010.pdf
+- Coinbax (sem data visível), "Digital Real and
+  Crypto Asset Regulation FAQ", lido diretamente em
+  16/12/2026 e registado como desatualizado —
+  https://www.coinbax.com/global-frameworks/resources/brazil-bcb-faq/
+- BitNotícias (15/12/2026), prévia do 3º Encontro
+  do GTT da CVM, via busca em 16/12/2026 —
+  https://bitnoticias.com.br/regulacao/b3-cvm-tokens-acoes-entidades-setor/
+- CriptoNoticias, Agenda Cripto e Regulatória
+  (card Drex 15/12/2026, data estimada sem
+  confirmação oficial), via busca em 16/12/2026 —
+  https://www.criptonoticias.com.br/agenda
+- Log da ronda: `docs/research/2026-12-16-round-288.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fontes independentes
+novas nos docs, lidas diretamente: QiTech
+(atualizado 15/12/2026 — escalonamento completo
+das duplicatas escriturais até às pequenas empresas
+em meados de 2028, relatado via BCB) e Dias &
+Bretones (2026 — confirmação académica da prova de
+reservas e da auditoria com garantia razoável na
+Res. BCB 520, da reserva limitada e da proibição
+algorítmica, e da separação entre transferência do
+token e transferência do título). Não é fato novo:
+ausência de relatório da fase 2 nas buscas depois da
+data estimada, prévia do encontro do GTT de hoje,
+Portaria 269/2026 ainda só via BitNotícias, FAQ da
+Coinbax desatualizado. Esta ronda pode ser proposta
+para upload nomeando estes fatos, a partir de clone
+limpo sincronizado com origin/main e respeitando as
+exclusões permanentes.
