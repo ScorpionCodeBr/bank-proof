@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.34, §9.8.6–§9.8.30), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.35, §9.8.6–§9.8.30), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -31,6 +31,7 @@
 | §9.5.32 | round 234 | 14 December 2026 | Twenty-fourth pass — an attribution floor jumps 245%, a mixed-vintage comparison table, and the tracker drifts up |
 | §9.5.33 | round 244 | 15 December 2026 | Twenty-fifth pass — 15 of 21 publish, 4 name an auditor, and a monitor that withholds the ratio |
 | §9.5.34 | round 254 | 15 December 2026 | Twenty-sixth pass — a comment letter asks for the denominator, a trust page consolidates, and supply is a definition |
+| §9.5.35 | round 290 | 16 December 2026 | Twenty-seventh pass — the buffer reprices between snapshots, a 51-exchange census, and the supervisor sees weekly what the public sees monthly |
 | §9.8.6 | round 19 | 7 December 2026 | Second pass — new neighbours, and the challenge's first day |
 | §9.8.7 | round 28 | 8 December 2026 | Third pass — the toolchain check, and the neighbours' second month |
 | §9.8.8 | round 36 | 8 December 2026 | Fourth pass — the vacuity re-read, and the neighbours' third month |
@@ -61,7 +62,7 @@ The per-round audit trail (what each round checked, live, and with what result) 
 
 > **Note on Lean (10 December 2026).** Lean was BankProof's formal layer when these passes were written. On 10 December 2026 Lean was removed from the project: it proved nothing — the challenge file still had 9 `sorry` placeholders across 7 theorems, with only the trivial `snapshot_decidable` proved — and it could not certify the implementation, which has no SHA-256 model in Lean, so the Lean file could never recompute the same Merkle root as the Python implementation. The dated entries below are left as written as a historical record. The current verification method is the hardened Python verifier (`src/bankproof/verify.py`, with `ratios.py`, `merkle.py` and `transparency.py`, plus golden regression vectors and the pytest suite).
 
-## Passes §9.5.10–§9.5.34 — proof of reserves
+## Passes §9.5.10–§9.5.35 — proof of reserves
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -3472,6 +3473,116 @@ Bybit 74,960 BTC (−61), US$ 7.53bn at published/
 clustered addresses. No solvency claim is made
 about any named entity; figures are the cited
 sources', attributed.
+
+
+### 9.5.35 Twenty-seventh pass — December 2026: the buffer reprices between snapshots, a 51-exchange census, and the supervisor sees weekly what the public sees monthly
+
+Research round 290 (16 December 2026, ~01:13
+America/Sao_Paulo) revisited proof of reserves.
+No proof artefact refreshed in the searches: OKX
+still the 49th report (31 October 2026 snapshot),
+Circle's newest linked examination still October
+2026, Tether's still the September 2026 BDO report.
+What is new is dated material after round 254
+(15 December, ~06:13): a repricing estimate of a
+reported buffer, an independent census with a
+wider denominator, the reporting-form detail of a
+final rule already recorded in §12.4.7, and a
+continuous-attestation launch claim.
+
+**The buffer is a market variable.** Bloomberg's
+15 December 2026 calculation (reported by KuCoin
+News, 15 December 2026 18:40 UTC, read directly;
+Bloomberg original not read) estimates that the
+Bitcoin/gold downturn could have cut Tether's
+excess reserves by about US$ 6.06bn (~76%), from
+US$ 7.95bn at end-September to around US$ 1.9bn at
+the sell-off lows — applying the estimate to the
+September balance sheet (BDO attestation: US$
+191.45bn assets vs US$ 183.50bn liabilities at
+30 September; gold US$ 19.08bn + Bitcoin US$
+8.37bn, ~14.3% of assets, valued at US$ 83,621.23
+and US$ 4,157.41/oz) gives ~US$ 185.39bn assets
+and a ratio near 101.03%, down from 104.34%. The
+estimate assumes holdings, other assets and
+liabilities unchanged; the losses are unrealised;
+Tether responded that interest-bearing investments
+keep generating profits, without an updated
+breakdown, and had earlier (9 December, via the
+same report) acknowledged excess down to just over
+US$ 6bn while stating the coins remain fully
+backed. No solvency claim is made here about any
+named entity; every figure is the cited source's.
+BankProof transfer: a surplus is only as still as
+its most volatile line. A proof must carry its
+valuation prices and a sensitivity delta
+(`valuation_prices`, `buffer_sensitivity`: buffer
+change per stated price move in each volatile
+asset class), or the reader cannot tell a buffer
+that decays between snapshots from one that does
+not.
+
+**A wider census, a thinner ratio.** Exchange
+Critique, "What crypto exchanges show as proof of
+reserves" (feed read 17 November–15 December 2026,
+read directly 16 December): of 51 graded exchanges,
+33 show no proof of reserves, 15 publish their own
+report and 3 have theirs checked by an outside
+auditor; only 6 publish a reserve ratio at all
+(100%–118%), and most rows record reserves against
+client balances as "Unknown" — including venues
+whose own pages state ratios elsewhere, which is
+itself the datum: a ratio that a census cannot
+find in a standard place is not yet disclosure.
+This widens §9.5.33's 21-exchange census (15
+publish, 4 name an auditor) without contradicting
+it: different denominator, different question.
+Design lesson unchanged and sharpened: the ratio,
+its denominator and its verifier belong in one
+machine-findable place (`ratio`, `liabilities_in_scope`,
+`verifier_independence` on the face), or each
+collector grades a different artefact.
+
+**The supervisor's clock is faster than the
+public's.** Coin Forge Hub, "How to read a
+stablecoin reserve report under the FDIC's final
+GENIUS Act rule" (14 December 2026, read directly;
+rule itself recorded in §12.4.7): the FDIC
+published the final rule 14 December 2026,
+effective 18 January 2027, revised reporting forms
+open for comment through 13 January 2027; the FDIC
+supervises no permitted issuer yet. Public monthly
+reports cover the previous month-end and may post
+up to the last day of the following month, with the
+registered-firm examination alongside; average tenor
+and custody per category are public, custodian
+names need not be. Weekly reports to the FDIC
+(proposed form PS-01: 20 largest redemptions,
+addresses above 2% of supply replacing the
+100-largest-wallets proposal, Treasury CUSIPs
+retained) would not be public; the quarterly PS-02
+would be. A shortfall notice goes to the supervisor,
+not the issuer's website — so a monthly report can
+accurately show full backing at its snapshot date
+after the supervisor has already been warned.
+BankProof transfer: never let a public proof imply
+"no warning exists"; carry `snapshot_as_of`,
+`publication_lag` and an explicit statement of
+what the proof cannot see between snapshots.
+
+**Continuous attestation, claimed.** Greywick
+Digital launched cLTC on Canton MainNet
+15 December 2026 (ad-hoc-news.de reporting EIN
+Presswire, read directly; announcement and
+proof-of-reserve engine not read): each token
+stated to correspond to one Litecoin in a published
+multi-signature reserve, "continuously attested
+and publicly verifiable" through the issuer's
+engine, supply tied to the attested reserve. This
+is an issuer claim of the cadence BankProof argues
+for; the verification surface (engine, addresses,
+liabilities side) was not read this round and is
+recorded as unverified, not as fact.
 
 
 ## Passes §9.8.6–§9.8.28 — formal foundations
@@ -9989,3 +10100,49 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     5 security reviews, 2 FV assignments + 1 FV fix;
     proposal 4.25 FTE for US$ 2.1m (previous 4.5 FTE,
     US$ 2.39m). Proposal, vendor-stated.
+
+## Bibliography — additions, research round 290 (16 Dec 2026)
+
+474. KuCoin News (2026). "Bloomberg Estimates
+    Tether's Excess Reserves Fell 76% Amid
+    Sell-Off" (kucoin.com/news/flash/bloomberg-
+    estimates-tether-s-excess-reserves-fell-76-
+    amid-sell-off), published 15 December 2026
+    18:40 UTC, read directly: Bloomberg 15 December
+    estimate, excess reserves down ~US$ 6.06bn
+    (~76%) from US$ 7.95bn (end-September) to
+    ~US$ 1.9bn at sell-off lows, holdings assumed
+    unchanged, ratio 104.34% to ~101.03% on the
+    September balance sheet; Tether response
+    without updated breakdown. Bloomberg original
+    not read.
+475. Exchange Critique (2026). "What crypto
+    exchanges show as proof of reserves"
+    (exchangecritique.com/explained/proof-of-
+    reserves/?country=all), feed read 17 November–
+    15 December 2026, read directly 16 December
+    2026: 51 graded exchanges — 33 no proof of
+    reserves, 15 own report, 3 outside-auditor
+    checked; 6 publish a ratio (100%–118%); most
+    rows "Unknown" for reserves against client
+    balances.
+476. Coin Forge Hub (2026). "How to read a
+    stablecoin reserve report under the FDIC's
+    final GENIUS Act rule" (coinforgehub.com/2026/
+    12/14/how-to-read-a-stablecoin-reserve-report-
+    under-the-fdics-final-genius-act-rule/),
+    14 December 2026, read directly: FDIC final
+    rule published 14 December 2026, effective
+    18 January 2027, forms comment to 13 January
+    2027; public monthly vs non-public weekly
+    (PS-01) reporting; shortfall notice to the
+    supervisor only.
+477. ad-hoc-news.de (2026). "Canton price: cLTC
+    launches on Canton MainNet" (ad-hoc-news.de/
+    boerse/news/marktberichte/canton-price-cltc-
+    launches-on-canton-mainnet/70675610), reporting
+    EIN Presswire, read directly 16 December 2026:
+    cLTC launched 15 December 2026, 1:1 Litecoin
+    reserve claim, continuous attestation via
+    issuer proof-of-reserve engine, multi-signature
+    reserve. Announcement and engine not read.
