@@ -4352,3 +4352,38 @@ banco.
   do registado no round 301 (fundo e rácio de
   30 set 2026, proposta de corte de prémios em análise)
   — re-verificação, não fato novo.
+
+## Actualização — round 314 (16 dez 2026)
+
+FATO NOVO: SIM. Regra final da NCUA "Accuracy of
+Advertising and Notice of Insured Status" (91 FR 73430,
+FR Doc. 2026-23288, RIN 3133-AF75, publicada 16/11/2026)
+entrou em vigor em 16/12/2026: elimina a declaração
+publicitária oficial (12 CFR 740.5 removido); a exigência
+do sinal oficial (740.4) não foi alterada. Fonte primária
+lida diretamente (govinfo, FR-2026-11-16, doc. 2026-23288).
+Proposta de 29/12/2025 (90 FR 60588), 19 comentários,
+adotada sem alteração; a NCUA reconhece risco de confusão
+com entidades não seguradas, mas julga que o sinal nos
+pontos de transação e o padrão de publicidade precisa e
+não enganosa (740.2) protegem o membro. Contraste FDIC
+por fonte secundária lida diretamente (Smart Money Daily,
+19/11/2026): declaração "Member FDIC" (12 CFR 328.6) segue
+obrigatória; aviso "not federally insured" segue obrigatório
+para instituições sem seguro federal (12 U.S.C. 1831t(b)).
+Cobertura inalterada (US$ 250.000 por titular/categoria).
+Implicação BankProof: ausência de declaração não prova
+ausência de seguro e presença voluntária não prova cobertura
+do produto anunciado — prova pública verificável, não selo
+publicitário, é o discriminador.
+
+## Bibliografia — adições, round 314 (16 dez 2026)
+
+- NCUA (2026). "Accuracy of Advertising and Notice of
+  Insured Status", regra final, Federal Register Vol. 91
+  n.º 219, 16/11/2026, pp. 73430-73434, FR Doc. 2026-23288
+  (govinfo.gov/content/pkg/FR-2026-11-16/html/2026-23288.htm,
+  lido diretamente em 16/12/2026).
+- Smart Money Daily (2026). "Credit Union Ads Can Drop
+  'Federally Insured by NCUA' on Dec. 16", 19/11/2026
+  (lido diretamente em 16/12/2026).

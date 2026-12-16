@@ -4785,3 +4785,94 @@ hegota-devnet-0, e a página primária do DIA ZK
      14/12 com rácios do corte de 1/12 e 198 tokens
      contra 199 noutras leituras; âmbito de entidade
      como ponto cego nomeado.
+
+## Actualização — ronda de pesquisa 315 (16 dez 2026)
+
+FATO NOVO: SIM — fontes novas lidas diretamente nesta
+ronda, com valores e limites datados:
+
+1. **Alphaday (2026), análise do Bankless de 7/12/2026
+   (alphaday.com/research/podcasts/what-backpacks-proof-of-reserves-claims-actually-verify,
+   lido diretamente)**: o CEO da Backpack afirmou que
+   qualquer pessoa pode provar independentemente a
+   solvência da exchange a partir da prova ZK diária.
+   A análise separa as metades: o código aberto OtterSec
+   PoRv2 prova que os saldos de utilizadores somam um
+   total e nenhum saldo líquido é negativo, com limite
+   explícito de que não garante que todos os utilizadores
+   foram incluídos (a verificação de inclusão de cada um
+   fecha esse buraco); os activos são conferidos nas
+   carteiras on-chain listadas. Prova de 13/12/2026
+   00:20 UTC marcada válida pelo verificador OtterSec
+   com total de passivos US$ 384.228.928,87; página de
+   reservas do mesmo dia: US$ 384.845.070,78 contra
+   US$ 383.933.527,29 de saldos de clientes (100,24%),
+   com o token próprio BP a 32,56% das reservas e a
+   100,00% do BP devido a clientes. Registo atribuído,
+   sem juízo sobre solvência de instituição alguma.
+   Para o BankProof: a alegação pública "qualquer um
+   prova a solvência" cobre, na evidência lida, prova de
+   passivos ZK + lista de carteiras conferível + inclusão
+   individual — três objectos distintos, e o token próprio
+   dentro das reservas exige campo próprio
+   (`own_token_share`), não diluído no rácio agregado.
+2. **ZeroJ (2026), "Proof of reserves"
+   (zeroj.dev/use-cases/proof-of-reserves/, lido
+   directamente)**: demonstração Groth16 (prova de
+   192 bytes) com folhas Poseidon salgadas por snapshot
+   (salt fresco de 252 bits por conta, slots de padding
+   com saldo 0), range-check de 64 bits, raiz e total
+   públicos, e atestação como token cunhado e bloqueado
+   em Cardano — só cunha com `isSolvent = 1`. Limites
+   declarados pela própria fonte: reservas são declaradas
+   pelo custodiante, não conferidas contra holdings
+   on-chain; o período não é input público da prova, logo
+   uma árvore antiga pode ser re-atestada ou um período
+   futuro pré-cunhado; um token por período é palavra do
+   custodiante e o cliente deve recusar período cunhado
+   duas vezes (risco de dividir passivos por várias
+   árvores contra as mesmas reservas). Para o BankProof:
+   `period` tem de ser input público ligado à prova e
+   `attestation_uniqueness` tem de ser verificável pelo
+   cliente, não prometido pelo provador.
+3. **Eati, Hari Priya (2026), "A Comparative Study of
+   Proof of Reserve Schemes with Post-Quantum Security
+   Analysis", tese de mestrado, Youngstown State
+   University, 103 pp. (OhioLINK ETD, resumo lido
+   directamente; texto completo retido até 01/05/2027)**:
+   15 exchanges analisadas; três problemas abertos —
+   exclusão (exclusion attack), trusted setup e computação
+   quântica — nenhum sistema actual resolve os três em
+   simultâneo; na comparação zk-SNARK/zk-STARK/Bulletproofs/
+   Plonky2/3, a tese conclui que só Plonky2/3 satisfaz
+   pós-quântico + sem trusted setup, com compromisso de
+   contagem de utilizadores para completude dos passivos,
+   benchmark Rust para 1.000-10.000 utilizadores. Conclusão
+   da tese registada como conclusão da tese, sem os dados
+   completos para conferir (embargo). Para o BankProof:
+   completude por contagem comprometida é campo distinto
+   de soma comprometida (`user_count_commitment`).
+
+## Bibliografia — adições, ronda de pesquisa 315 (16 dez 2026)
+
+155. Alphaday (2026). "Armani Ferrante: anyone can check
+     Backpack's solvency from its daily proof"
+     (alphaday.com/research/podcasts/what-backpacks-proof-of-reserves-claims-actually-verify)
+     — leitura directa, 16 dez 2026: Bankless 7/12/2026;
+     PoRv2 prova soma e não-negatividade, sem garantia de
+     inclusão total; prova de 13/12/2026 00:20 UTC válida,
+     passivos US$ 384.228.928,87; reservas 100,24% no mesmo
+     dia, token próprio 32,56% das reservas.
+156. ZeroJ (2026). "Proof of reserves"
+     (zeroj.dev/use-cases/proof-of-reserves/) — leitura
+     directa, 16 dez 2026: Groth16 192 bytes, folhas
+     Poseidon salgadas, atestação-token Cardano; limites
+     declarados: reservas declaradas, período fora dos
+     inputs públicos, unicidade por período não imposta
+     pelo script.
+157. Eati, Hari Priya (2026). "A Comparative Study of Proof
+     of Reserve Schemes with Post-Quantum Security
+     Analysis", Master's thesis, Youngstown State
+     University (OhioLINK ETD, acc_num=ysu1776976174768034)
+     — resumo lido directamente, 16 dez 2026; texto completo
+     retido até 01/05/2027.
