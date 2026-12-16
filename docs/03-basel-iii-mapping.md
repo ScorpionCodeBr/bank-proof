@@ -2222,6 +2222,79 @@ final standard still unpublished in search 16 December
 round 253 (Res. BCB 626/2026, 15 December 2026, concerns
 consortium administrators, outside this topic).
 
+
+**Pipeline 2026–2027 — update of 16 December 2026 (round
+299).** **A central hub does not validate what it
+publishes — new independent sources.** PwC Deutschland,
+"ECB and EBA sharpen the roadmap for the future of
+reporting" (Regulatory Blog article 258120, 30 November
+2026; read directly 16 December 2026) reports the EBA's
+11–13 November 2026 workshop clarifications on the
+Pillar 3 Data Hub: since January 2026 the platform gives
+central access for "large" and "other" institutions, with
+bulk downloads, automatic publication notifications and
+key-metric dashboards intended as further features; for
+small and non-complex institutions (SNCIs) the EBA
+intends to calculate and publish the quantitative
+disclosure itself from supervisory reporting already
+submitted, the first publication — originally planned for
+end-2026 — could slip to early 2027 to allow pilot
+testing of the calculations, a reduced scope is envisaged
+for 2027 and the full quantitative requirements for
+2028; and, on data quality, the EBA does not currently
+plan blocking business validation rules for publication
+through the hub, so institutions remain responsible for
+the accuracy of what is submitted. The same piece
+records that the European Commission had not yet adopted
+the revised Pillar 3 ESG disclosure ITS submitted in
+June 2026, that scope and application dates were still
+under discussion, and that the published technical
+packages do not by themselves create an obligation to
+apply the requirements. Baker Tilly Deutschland, "Pillar
+3 Data Hub: What Changes for Small Banks" (published
+24 November 2026, updated 25 November 2026; read
+directly 16 December 2026) supplies the institutional
+side: for SNCIs, CRR art. 434(4) makes the EBA publish
+the art. 433b disclosures from the art. 430 supervisory
+reports, initially the art. 447 key metrics (EU KM1 for
+the 31 December 2025 reference date from Q4 2026) and
+later art. 449a ESG; listed SNCIs keep publishing the
+rest themselves during the transition, with the full set
+aimed at the 31 December 2027 reference date and first
+central publication in 2028; the design rests on
+consultation papers (EBA/DP/2026/02 of 8 June 2026 and
+EBA/CP/2026/07 of 10 April 2026), so processes and dates
+are preliminary proposals; and removing the stand-alone
+report does not remove responsibility — completeness,
+accuracy and timely submission stay with the institution,
+while every supervisory-reporting error becomes publicly
+visible. Recorded limitation: both are secondary
+readings of workshop statements and consultation
+papers, not the EBA's own final texts, and the possible
+early-2027 slip is reported as a possibility, not a
+decision. Reading for BankProof: (i) centralisation
+changes who renders the disclosure, not who answers for
+it, and a hub without blocking validation will faithfully
+publish a wrong number — the proof layer's value is
+precisely the check the hub declines to perform, and its
+provenance tuple needs a "who calculated this cell"
+field (institution, supervisor, or hub from supervisory
+data), because the correction path and the responsible
+party differ in each case; (ii) derived disclosure
+(round 243's third kind of silence) now has a timetable
+and a scope ramp — reduced in 2027, full in 2028 — so an
+ingested SNCI cell must carry its derivation scope, or a
+2027 reduced set reads as missing templates; (iii) a
+published technical package is not a duty (the ESG ITS
+point), which is round 233's five-date tuple again:
+package, adoption, commencement, application and
+enforcement are five different dates. NOT new:
+machine-readable Pillar 3 final standard still
+unpublished in search 16 December 2026 (newest remains
+the 1 October 2026 approval, "around year-end");
+CP 132/133 deadline 24 February 2027 unchanged; no new
+BCB prudential act on this topic located since round 289.
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
