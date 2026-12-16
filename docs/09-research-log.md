@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.36, §9.8.6–§9.8.32), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.37, §9.8.6–§9.8.32), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -33,6 +33,7 @@
 | §9.5.34 | round 254 | 15 December 2026 | Twenty-sixth pass — a comment letter asks for the denominator, a trust page consolidates, and supply is a definition |
 | §9.5.35 | round 290 | 16 December 2026 | Twenty-seventh pass — the buffer reprices between snapshots, a 51-exchange census, and the supervisor sees weekly what the public sees monthly |
 | §9.5.36 | round 300 | 16 December 2026 | Twenty-eighth pass — two ratios in one report, agreed procedures with no assurance, and no addresses to match the coins that moved |
+| §9.5.37 | round 310 | 16 December 2026 | Twenty-ninth pass — the supervisor gets daily proofs, the public gets none by right, and a 411% ratio with no amounts |
 | §9.8.6 | round 19 | 7 December 2026 | Second pass — new neighbours, and the challenge's first day |
 | §9.8.7 | round 28 | 8 December 2026 | Third pass — the toolchain check, and the neighbours' second month |
 | §9.8.8 | round 36 | 8 December 2026 | Fourth pass — the vacuity re-read, and the neighbours' third month |
@@ -65,7 +66,7 @@ The per-round audit trail (what each round checked, live, and with what result) 
 
 > **Note on Lean (10 December 2026).** Lean was BankProof's formal layer when these passes were written. On 10 December 2026 Lean was removed from the project: it proved nothing — the challenge file still had 9 `sorry` placeholders across 7 theorems, with only the trivial `snapshot_decidable` proved — and it could not certify the implementation, which has no SHA-256 model in Lean, so the Lean file could never recompute the same Merkle root as the Python implementation. The dated entries below are left as written as a historical record. The current verification method is the hardened Python verifier (`src/bankproof/verify.py`, with `ratios.py`, `merkle.py` and `transparency.py`, plus golden regression vectors and the pytest suite).
 
-## Passes §9.5.10–§9.5.36 — proof of reserves
+## Passes §9.5.10–§9.5.37 — proof of reserves
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -3678,6 +3679,107 @@ engagement field must render as unknown, not be
 silently upgraded by the words "proof of
 reserves" in the title.
 
+### 9.5.37 Twenty-ninth pass — December 2026: the supervisor gets daily proofs, the public gets none by right, and a 411% ratio with no amounts
+
+Research round 310 (16 December 2026, ~11:13
+America/Sao_Paulo) revisited proof of reserves.
+What is new is a Brazilian reporting rule adopted
+the day before this pass and a December report
+announced the same morning round 300 closed. No
+solvency claim is made here about any named
+entity; every figure is the cited source's.
+
+**Daily to the supervisor, nothing to the public
+by right.** Resolução BCB nº 629, adopted
+15 December 2026 and in force 1 January 2027
+(full text read directly in English translation
+on RegAlert, 16 December 2026; the BCB's own
+Portuguese page was not read directly this round,
+so article wording is recorded from that
+translation, corroborated by Anvesan News,
+16 December 2026, and Investech/Portal do
+Bitcoin, 16 December 2026, both read directly),
+fills the periodicity gap Resolução BCB 589 had
+left open (§9.5.13, §9.5.18): art. 1, III requires
+"verifiable statements, in the form of proofs of
+reserves", broken down by virtual asset, against
+quantities held for clients and own treasury
+positions. Sufficiency is assessed in quantity,
+per asset, not in value: on-chain balance in each
+asset must equal or exceed client obligations
+plus the own treasury position in that asset
+(art. 6, §2) — the firm's own coins enlarge the
+denominator instead of padding the numerator,
+the inverse of round 300's headline ratio
+(§9.5.36). Each wallet is reported by asset,
+network and address, with who controls the keys
+(omnibus, segregated per client, or contracted
+custodian in Brazil or abroad), whose coins they
+are (clients, institution, or declared mixed
+wallet), and staking/remunerated use with
+validator or contract identified (art. 6, §1);
+the same address may not be reported twice for
+the same asset and network (§3), and a contracted
+custodian's addresses must be linked exclusively
+to the institution and its clients so balances
+are verifiable on-chain (§4). Client positions
+are individualised at or above US$ 10,000 of
+stock or gross flow, with account-splitting to
+avoid the threshold prohibited (art. 5).
+Fiat-linked assets are classified by the least
+liquid asset in their backing, levels 1–4, level 1
+being fiat/central-bank reserves and government
+securities up to 93 days (arts. 3, 10) — for
+reporting only, expressly not admission as
+reserve assets. Cadence: monthly proofs
+January–July 2027, then daily for every covered
+institution from 1 August 2027 (arts. 11–12),
+base date 23:59:59 Brasília including weekends
+and holidays, non-business days filed separately
+(arts. 3, 14), errors replaced within five
+business days (art. 15), a named director
+responsible (art. 17), records kept five years
+(art. 19); form, channel and code tables are
+still for the BCB to set (art. 20). Investech
+notes the resolution imposes no duty of public
+disclosure of the proofs. BankProof transfer:
+the strongest proof-of-reserves regime yet read
+in these passes — daily, per-asset, quantity-
+based, address-level — is addressed to the
+supervisor alone; the public artefact remains
+whatever the firm chooses to publish, monthly
+or never. A proof face must therefore carry
+`audience` (supervisor / public / both),
+`supervisor_cadence` and `public_cadence`
+separately, and `denominator_scope` naming
+whether own-treasury obligations are inside the
+denominator, or "daily proof of reserves" will
+be read as a public guarantee it never was.
+
+**A 411% ratio with no amounts.** A December
+2026 proof-of-reserves report announced
+16 December 2026, 10:00 UTC, by press release
+(Chainwire via TradingView, read directly),
+headlines reserve ratios of 411% BTC, 134% USDC,
+130% USDT and 111% ETH, names an outside firm
+as auditor, says users can verify inclusion of
+their balances, and gives a protection fund of
+100 million USDT plus 2,000 BTC with public
+addresses. The release states no snapshot date,
+no reserve or liability amounts, and no
+engagement type or standard, so none of the four
+ratios can be recomputed, dated, or weighted from
+the announcement itself; a 411% ratio over an
+unstated denominator is compatible with a small
+customer book and says nothing about absolute
+coverage. BankProof transfer: a ratio announced
+without `snapshot_as_of`, amounts and
+`engagement_type` is a marketing artefact, not
+evidence, however large the percentage; render
+it as unverifiable-by-construction, and never
+rank venues by headline ratios whose denominators
+are undisclosed.
+
 ## Passes §9.8.6–§9.8.28 — formal foundations
 
 ### 9.8.6 Second pass — December 2026: new neighbours, and the challenge's first day
@@ -7141,7 +7243,7 @@ bank — per the rules.
 
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–484 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–488 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10510,3 +10612,77 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     favouring the pool; vendor-reported 4,498/4,498
     bit-exact vectors, 0 profitable cycles in 50,000
     boundary probes, drift ≤341 wei.
+
+## Bibliography — additions, research round 310 (16 Dec 2026)
+
+485. Banco Central do Brasil (2026). Resolução
+    BCB nº 629, 15 December 2026, on submission
+    of information on custodied virtual assets,
+    client obligations, proofs of reserves and
+    staking (regalert.today/document/bcb-
+    resolution-no-629-submission-of-information-
+    on-custodied-virtual-assets-clie-03f7d0bc-
+    f40d-4581-bc32-892653551fc2), full text read
+    directly in English translation
+    16 December 2026; BCB Portuguese page not
+    read directly this round: in force
+    1 January 2027 (art. 21); per-asset verifiable
+    proof-of-reserves statements (art. 1, III);
+    on-chain balance per asset at least client
+    obligations plus own treasury position,
+    assessed in quantity (art. 6, §2); wallet
+    address, network, key controller, ownership
+    and staking use reported, no duplicate
+    address per asset/network, contracted-
+    custodian addresses exclusively linked and
+    on-chain verifiable (art. 6, §§1, 3, 4);
+    individual client reporting at US$ 10,000
+    stock or gross flow, splitting prohibited
+    (art. 5); backing liquidity levels 1–4 by
+    least liquid asset, level 1 up to 93-day
+    government securities, reporting only
+    (arts. 3, 10); monthly January–July 2027,
+    daily for all covered institutions from
+    1 August 2027 (arts. 11–12); form/channel/
+    code tables still to be set (art. 20).
+486. Anvesan News (2026). "Brazil's central bank
+    sets reporting rules for custodied virtual
+    assets, proofs of reserves and staking"
+    (anvesan.org/news/bcb-virtual-asset-custody-
+    proof-of-reserves-reporting), published
+    16 December 2026, read directly: corroborates
+    adoption 15 December, entry into force
+    1 January 2027, US$ 10,000 individualisation,
+    daily reporting from 1 August 2027, five-year
+    records and responsible director.
+487. Investech / Portal do Bitcoin (2026).
+    "Banco Central publica novas regras para
+    monitorar reservas e investidores de
+    criptomoedas" (investech.com.br/2026/12/16/
+    banco-central-publica-novas-regras-para-
+    monitorar-reservas-e-investidores-de-
+    criptomoedas/), published 16 December 2026,
+    read directly: off-chain/on-chain
+    reconciliation with wallet addresses, networks
+    and key controllers; per-asset sufficiency
+    including own treasury (1,000 client BTC plus
+    100 treasury BTC requires 1,100 shown);
+    third-party custodians abroad included; no
+    duty of public disclosure of the proofs;
+    monthly January–July 2027, daily from
+    1 August 2027 including weekends/holidays.
+488. MEXC via Chainwire (2026). "MEXC Releases
+    December 2026 Proof of Reserves, Confirming
+    Solid Backing for User Assets"
+    (tradingview.com/news/chainwire:
+    97e959c1d094b:0-mexc-releases-december-2026-
+    proof-of-reserves-confirming-solid-backing-
+    for-user-assets/), published 16 December 2026
+    10:00 UTC, read directly: ratios 411% BTC,
+    134% USDC, 130% USDT, 111% ETH attributed to
+    Hacken's December report; monthly publication
+    and user inclusion verification claimed;
+    Guardian Fund 100 million USDT and 2,000 BTC
+    with public addresses; no snapshot date, no
+    reserve/liability amounts and no engagement
+    type stated in the release.
