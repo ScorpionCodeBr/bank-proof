@@ -15863,3 +15863,115 @@ sem nov/2026. Esta ronda pode ser proposta para
 upload nomeando estes fatos, a partir de clone
 limpo sincronizado com origin/main e respeitando
 as exclusões permanentes.
+
+## 10.94 Vigésima nona volta MED/SPI (dez/2026): dia 15/12 entra na série diária (270.514.339 transações, R$ 170,58 bi) e o dia 14/12 é revisado para cima (+33.235 transações); a leitura primária do MED volta a responder (HTTP 403 da ronda 297 fechado) com out/2026 ainda como último mês
+
+Coleta direta em 16/12/2026 (~09h50 -03) dos payloads
+do BCB/Olinda, comparada com a §10.91 (ronda 297,
+16/12/2026 ~04h45 -03).
+
+### 1. Série diária: dia novo e revisão do dia anterior
+
+- `PixLiquidadosAtual` (10 dias mais recentes lidos):
+  o dia mais recente agora é **15/12/2026,
+  270.514.339 transações, R$ 170,58 bi, ticket médio
+  R$ 630,59** (canal primário 269.117.832; canal
+  secundário 1.396.507) — dia que ainda não constava
+  na leitura da ronda 297.
+- **14/12/2026 foi revisado:** 253.104.957 →
+  **253.138.192 transações (+33.235)**, total
+  R$ 180,43 bi (180.433.792,07 R$ mil), ticket médio
+  R$ 712,86 → **R$ 712,79**. É a primeira revisão
+  registada nesta sequência de voltas para o dia da
+  alegada falha da manhã de 14/12; a revisão é
+  pequena (0,013% da quantidade) e para cima, o que
+  não confirma nem refuta a alegação — liquidação
+  diária agregada não resolve uma janela de horas.
+  A fonte staging única da alegada confirmação
+  oficial do BCB continua única e sem corroboração
+  localizada; a alegação segue **não verificada**.
+- Os dias 09–13/12 relidos conferem com os valores
+  já registados (ex.: 13/12, 199.137.550; 12/12,
+  265.983.356; 11/12, 300.941.934).
+
+### 2. Disponibilidade, interrupções e MED
+
+- `PixDisponibilidadeSPI` imóvel: nov/2026 =
+  **100,00000%** (mínimo normativo 99,9); out/2026
+  99,99176%, set/2026 99,99100%.
+- `PixInterrupcaoSPI` imóvel: 1 registo TOTAL "-",
+  janela de três meses vazia. A divulgação de
+  janeiro (janela out–dez/2026) segue sendo a
+  verificação decisiva sobre 14/12.
+- **Lacuna da ronda 297 fechada:**
+  `EstatisticasFraudesPix (Database='')` voltou a
+  responder (HTTP 200) nesta leitura. Último mês
+  segue **out/2026**: 4.072.588 contestados,
+  350.127 aceitos, 3.722.461 rejeitados, valor
+  aceito R$ 775,54 mi, percentual de devolução
+  11,38% — sem nov/2026, esperado ~28/12/2026
+  (30 dias após o fim do mês, §10.88). Set/2026
+  relido: 3.746.627 contestados, 274.793 aceitos,
+  devolução 14,50%.
+- Fontes secundárias relidas nesta ronda repetem
+  jan–out/2026 já registados (31,67 mi contestados;
+  R$ 855,1 mi devolvidos de R$ 6,49 bi aceitos,
+  13,18%) e o quadro MED 2.0 / IN BCB 766 já
+  documentado (§10.15 e seguintes); nenhum valor
+  novo nelas.
+
+### 3. Lição para o BankProof
+
+A revisão de 14/12 é o caso concreto da regra que
+a §10.93 desenhou para o SGS: série pública sem
+cópia as-first-published muda debaixo da citação.
+Quem citou 253.104.957 às 04h45 e quem cita
+253.138.192 às 09h50 citam "o mesmo" dia com
+números diferentes, e nenhum dos dois payloads
+carrega vintage, motivo da revisão ou carimbo de
+extração. Um objeto de prova verificável precisa
+declarar, por valor, o instante de coleta e o
+hash do payload coletado — sem isso, uma revisão
+legítima de 0,013% é indistinguível, para quem
+verifica depois, de um erro de transcrição de quem
+citou. O mesmo vale para o MED: a lacuna HTTP 403
+fechou sem aviso; só o registo datado da falha
+impede ler a ausência de leitura como ausência de
+mudança.
+
+Fontes desta ronda:
+
+- BCB/Olinda, coleta direta 16/12/2026:
+  `SPI/PixLiquidadosAtual` (10 dias mais recentes;
+  último dia 15/12/2026: 270.514.339 transações,
+  R$ 170,58 bi, média R$ 630,59; 14/12/2026
+  revisado para 253.138.192, média R$ 712,79),
+  `SPI/PixDisponibilidadeSPI` (nov/2026 =
+  100,00000%), `SPI/PixInterrupcaoSPI` (1 registo
+  TOTAL "-"), `Pix_DadosAbertos/
+  EstatisticasFraudesPix (Database='')` (HTTP 200;
+  último mês out/2026: 4.072.588 contestados,
+  350.127 aceitos, devolução 11,38%).
+- Buscas de 16/12/2026 por MED/SPI em dez/2026:
+  fontes secundárias repetem jan–out/2026 e o
+  quadro MED 2.0 / IN BCB 766 já registados; fonte
+  staging de 14/12 segue única e sem corroboração
+  da alegada confirmação oficial.
+- Log da ronda: `docs/research/2026-12-16-round-307.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Dia novo na série
+diária primária (15/12/2026, 270.514.339
+transações, R$ 170,58 bi, média R$ 630,59);
+(b) valor alterado versus a coleta anterior —
+14/12/2026 revisado de 253.104.957 para
+253.138.192 transações (+33.235), média
+R$ 712,86 → R$ 712,79; (e) fechamento da lacuna
+de leitura do MED da ronda 297 (HTTP 403 →
+HTTP 200, último mês out/2026 confirmado na fonte
+primária). Não é fato novo: disponibilidade
+nov/2026 e interrupções imóveis, MED sem nov/2026,
+números secundários jan–out/2026 repetidos. Esta
+ronda pode ser proposta para upload nomeando estes
+fatos, a partir de clone limpo sincronizado com
+origin/main e respeitando as exclusões permanentes.
