@@ -16097,3 +16097,145 @@ repetido. Esta ronda pode ser proposta para
 upload nomeando estes fatos, a partir de clone
 limpo sincronizado com origin/main e respeitando
 as exclusões permanentes.
+
+## 10.96 Trigésima volta SGS (dez/2026): agregados imóveis em out/2026, sem nov/2026 nem revisão; o fato novo é a camada cliente que se forma sobre a troca SOAP→OData — catálogo OData v4 com metadados onde o REST não os tem, cache com intervalos de cobertura e revalidação de cauda, e truncamento silencioso como risco de citação
+
+**Estado em 16/12/2026 ~14h13 -03.** Coleta direta
+na API do BCB (HTTP 200 nas sete séries): os
+estoques de fim de período seguem a terminar em
+out/2026 — M1 (27791) 650.687.929, M2 (27810)
+7.910.949.081, M3 (27813) 14.266.116.876, M4
+(27815) 16.173.898.265, base restrita (1788)
+438.019.276 (R$ mil), K (7534) 1,47 em set e
+out/2026, M1 dessazonalizado (27841) ainda
+set/2026 em 650.724.890. Sem valor de nov/2026,
+sem revisão dos valores registados na §10.93 —
+re-verificação, não fato novo.
+
+### Fontes novas: três clientes, três estados que a citação precisa declarar
+
+Fontes independentes novas nos docs, lidas
+diretamente em 16/12/2026:
+
+1. **bcb-mcp 0.2.1 (PyPI, ficheiros publicados
+   15/12/2026).** Servidor MCP em Python,
+   contrapartida do pacote R GetBCBData. Declara
+   três origens públicas distintas: REST de séries
+   (`api.bcb.gov.br`), catálogo OData v4 do SGS
+   (`www3.bcb.gov.br/sgspub/rest/odata`) e Olinda
+   OData para o Focus. Isto refina a §10.93: o
+   REST de observações não tem endpoint de
+   metadados, mas o catálogo OData v4 é pesquisável
+   ao vivo (nomes em português) e devolve nome,
+   unidade, frequência e fonte — metadado existe,
+   só não na mesma interface que a observação.
+   Para o BankProof: `metadata_source` passa a
+   distinguir `rest_observation` de
+   `odata_catalog`, e uma citação que junta valor
+   REST com unidade do catálogo declara as duas
+   origens e os dois instantes.
+2. **Cache como parte do dado citado.** O mesmo
+   cliente guarda cada consulta em parquet,
+   acompanha intervalos de cobertura (pedir
+   2010–2024 tendo 2015–2024 baixa só 2010–2014),
+   revalida a cauda (últimos 3 dias, no máximo a
+   cada 60 min por omissão) quando o pedido chega
+   ao presente, e limita datas futuras a hoje para
+   não marcar como guardado o que ainda não existe.
+   Revisões do BCB só aparecem dentro dessa janela
+   de revalidação. Para o BankProof:
+   `cache_state` (cobertura, idade da cópia,
+   janela de revalidação) entra no bloco de
+   proveniência da §10.93 — dois leitores com o
+   mesmo código de série podem estar a citar
+   cópias de idades diferentes, e a diferença é
+   invisível sem esse campo.
+3. **Truncamento e transformação declarados ou
+   não.** O cliente limita por omissão a 1.000
+   observações por série e oferece transformações
+   (`diff`, `pct_change`, `yoy`, `acc12m`,
+   `index100`) e reamostragem no mesmo caminho da
+   recolha. Uma série diária longa citada a partir
+   daí pode vir cortada ou já transformada sem que
+   o número o denuncie. Para o BankProof:
+   `truncation_state` (limite aplicado, linhas
+   devolvidas vs existentes) e o `derived` por
+   campo da §10.93 estendem-se a qualquer
+   transformação do cliente, não só às do autor.
+   O dicionário curado de 151 séries com aliases
+   PT/EN é outra camada de seleção: série fora do
+   dicionário só aparece pela pesquisa ao catálogo,
+   pelo que `dictionary_state` (curado vs catálogo
+   completo) também é perímetro.
+4. **GetBCBData (R, README lido diretamente).**
+   Descreve o acesso ao SGS como API OData v4
+   oficial, com portal e documentação Swagger
+   (`www3.bcb.gov.br/sgspub/rest/swagger-ui/`),
+   pesquisa ao catálogo com filtros de estado,
+   frequência e recência, consulta de metadados
+   sem baixar observações, cache com TTL opcional
+   e inspeção/limpeza, descarga paralela e
+   reintentos com erro por série sem abortar o
+   lote. A página Swagger foi pedida nesta ronda e
+   respondeu sem texto extraível — limite
+   registado, documentação primária da API nova
+   continua por ler diretamente.
+5. **Análise Macro (atualizado 12/12/2026, código
+   reexecutado com python-bcb 0.5.0).** Mostra o
+   caminho Python estabelecido: `sgs.get()` por
+   código e período, data mensal no dia 1 do mês
+   de referência (confirma a §10.93 por via nova),
+   conversor de moedas por raspagem (277 moedas
+   no teste de dez/2026 — raspagem, não API, com a
+   fragilidade que isso implica) e OData por
+   `describe()` de endpoints antes da consulta.
+   Para o BankProof: `access_mode` distingue API
+   de raspagem; dado raspado não tem contrato de
+   esquema e a citação deve dizê-lo.
+
+Limite das fontes: páginas de projeto e artigo de
+uso, não documentação primária do BCB; números de
+uso/desempenho são dos próprios projetos. Nenhuma
+alegação sobre solvência de instituição nomeada
+foi feita ou registada.
+
+### Referências desta seção
+
+- bcb-mcp 0.2.1 (2026), página do projeto no PyPI,
+  ficheiros publicados 15/12/2026, lida diretamente
+  em 16/12/2026 — https://pypi.org/project/bcb-mcp/
+- GetBCBData (msperlin), repositório e README,
+  lidos diretamente em 16/12/2026 —
+  https://github.com/msperlin/GetBCBData
+- Análise Macro (2026), "Dados do Banco Central
+  com Python: SGS, FOCUS e OData", atualizado
+  12/12/2026, lido diretamente em 16/12/2026 —
+  https://analisemacro.com.br/economia/indicadores/coletando-dados-do-banco-central-com-python/
+- BCB/SGS, coleta direta 16/12/2026: séries 27791,
+  27810, 27813, 27815, 1788, 7534, 27841, todas
+  HTTP 200, valores idênticos aos da §10.93.
+- Buscas de 16/12/2026 por agregados de nov/2026:
+  sem valor novo localizado; páginas encontradas
+  repetem definições M1–M4 já registadas.
+- Log da ronda: `docs/research/2026-12-16-round-316.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Publicação datada
+nova desde a última volta do tema: bcb-mcp 0.2.1
+no PyPI em 15/12/2026; (c) fontes independentes
+novas nos docs (bcb-mcp, GetBCBData, Análise
+Macro/python-bcb) com material ausente: catálogo
+OData v4 pesquisável com metadados onde o REST
+não os tem (`metadata_source`), cache com
+intervalos de cobertura e revalidação de cauda
+(`cache_state`), limite de 1.000 linhas e
+transformações do cliente (`truncation_state`,
+`derived`), dicionário curado vs catálogo
+(`dictionary_state`) e raspagem vs API
+(`access_mode`). Não é fato novo: agregados
+imóveis em out/2026, K imóvel, ausência de
+nov/2026 e definições M1–M4 repetidas. Esta ronda
+pode ser proposta para upload nomeando estes
+fatos, a partir de clone limpo sincronizado com
+origin/main e respeitando as exclusões
+permanentes.
