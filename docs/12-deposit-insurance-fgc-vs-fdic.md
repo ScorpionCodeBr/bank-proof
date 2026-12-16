@@ -1349,6 +1349,76 @@ regulatória com data de vigência: o mesmo saldo muda de
 cobertura em 1 dez 2026 sem o depositante mexer um dólar —
 a prova precisa da versão da regra, não só do saldo.
 
+### 12.4.15 Atualização (round 304, 16 dez 2026) — a saída negociada antes do decreto: federalização descartada, reunião com o FGC sem anúncio
+
+Duas fontes lidas diretamente em 16 dez 2026 registam
+eventos datados de 14–15 dez 2026 que os docs ainda não
+tinham, no caso já acompanhado nas rondas anteriores
+(PL 2.551/2026 aprovado na CLDF em 9 dez, sanção não
+localizada):
+
+1. **A compra pela Caixa foi descartada publicamente**
+   (Times Brasil/CNBC, 15 dez 2026; SpaceMoney, publicado
+   15 dez 2026): em 14 dez o ministro da Fazenda, Dario
+   Durigan, afirmou que os estudos da Caixa estavam
+   concluídos e que comprar o BRB não era o caminho,
+   descartando a aquisição/federalização via Caixa — a
+   opção preferencial do texto aprovado na CLDF. A
+   SpaceMoney acrescenta, como relato da fonte e sem
+   confirmação primária nesta ronda, que de maio a
+   outubro de 2026 se discutiu um socorro de
+   R$ 6,6 bilhões garantido pelo fundo, a ser quitado
+   pelo governo distrital ao longo de décadas, e que o
+   acordo não foi adiante; em dezembro, Caixa e BRB
+   chegaram a firmar termo de sigilo, mas a Fazenda
+   rejeitou a entrega do controle à esfera federal.
+2. **Reunião de 15 dez terminou sem anúncio** (Times
+   Brasil/CNBC, 15 dez 2026): a nova rodada de
+   negociações na Fazenda, com a governadora do DF,
+   Celina Leão, o ministro Durigan, o presidente do
+   Banco Central, Gabriel Galípolo, o presidente da
+   Caixa, Carlos Vieira, o presidente do BRB, Nelson
+   Antônio de Souza, e Luiz Carlos Trabuco por
+   videoconferência, entre outras autoridades, terminou
+   sem anúncio de solução; a assessoria da governadora
+   informou que ela não se pronunciaria. A SpaceMoney
+   (15 dez 2026, antes da reunião) listava entre os
+   esperados o presidente do FGC, Genaro Lins, e o
+   diretor de Fiscalização do BC, Ailton Aquino, e
+   registava que o conteúdo da proposta em discussão
+   seguia sigiloso. O objetivo declarado nas fontes é
+   recapitalizar a instituição, viabilizar a divulgação
+   dos balanços e evitar uma eventual liquidação —
+   registo do que as fontes dizem procurar, não juízo
+   deste projeto sobre a solvência de instituição
+   alguma. Após a reunião de 14 dez, a governadora
+   afirmou que uma solução definitiva deveria ser
+   anunciada nos próximos dias (Times Brasil/CNBC).
+
+Re-verificação sem fato novo: buscas de 16 dez 2026
+seguem sem localizar sanção do PL 2.551/2026; o Bill
+C-43 canadiano continua em comissão após a 2.ª leitura
+de 7 dez 2026 (170–152), sem assentimento real; censo e
+balancete do FGC continuam em agosto/2026 nas fontes
+consultadas.
+
+**Leitura para o BankProof (não é fato):** o seguro de
+depósitos aparece aqui antes de qualquer decreto, como
+parte da mesa de negociação — o fundo garantidor sentado
+com Fazenda, BC e o banco público federal enquanto a
+saída é sigilosa e o balanço não é publicado há mais de
+um ano (SpaceMoney). É o inverso do desenho da §12.5:
+lá, o decreto dispara um processo com lista, prazo e
+pagamento; aqui, a ausência de números públicos
+auditáveis é o que torna a negociação opaca para o
+depositante segurado, que só conhece o teto
+(R$ 250 mil) e não o estado que decide se ele será
+acionado. Um compromisso contínuo e público de passivos
+não resolve recapitalização nem controle acionário, mas
+separaria a pergunta do depositante — "quanto devo, a
+quem, com que cobertura" — da pergunta societária que a
+reunião sigilosa tenta responder.
+
 ## 12.5 Velocidade de pagamento: do decreto ao dinheiro
 
 ### 12.5.1 FDIC — o fim de semana como unidade de resolução
@@ -4149,3 +4219,46 @@ banco.
   7 dez 2026 (170–152), sem assentimento real; números do
   FGC inalterados nas fontes consultadas (censo e
   balancete base ago/2026) — re-verificação, não fato novo.
+
+## Bibliografia — adições, round 304 (16 dez 2026)
+
+- Times Brasil | CNBC. "Funcionários do BRB protestam
+  contra privatização do banco"
+  (timesbrasil.com.br/brasil/funcionarios-do-brb-protestam-
+  contra-privatizacao-durante-negociacoes-com-a-fazenda/,
+  15 dez 2026, lido diretamente em 16 dez 2026): em
+  14 dez 2026 o ministro da Fazenda, Dario Durigan,
+  descartou a aquisição do BRB pela Caixa; a reunião de
+  15 dez na Fazenda (Celina Leão, Durigan, Gabriel
+  Galípolo, Carlos Vieira, Nelson Antônio de Souza,
+  Luiz Carlos Trabuco por videoconferência, entre
+  outras autoridades) terminou sem anúncio de solução e
+  sem pronunciamento da governadora; o governo do DF
+  busca recapitalizar a instituição, viabilizar a
+  divulgação dos balanços e evitar eventual liquidação;
+  após a reunião de 14 dez, a governadora afirmou que
+  uma solução definitiva deveria ser anunciada nos
+  próximos dias. Registo do relato da fonte, sem juízo
+  sobre solvência de instituição alguma.
+- SpaceMoney. "Durigan e Celina Leão voltam a negociar
+  saída para o BRB" (spacemoney.com.br/economia/brb-
+  reuniao-solucao-sigilosa/, publicado 15 dez 2026, lido
+  diretamente em 16 dez 2026): Durigan afirmou, horas
+  antes da reunião de 14 dez, que os estudos da Caixa
+  estavam concluídos e comprar o BRB não era o caminho;
+  relato da fonte, sem confirmação primária nesta ronda,
+  de socorro de R$ 6,6 bilhões garantido pelo fundo,
+  discutido de maio a outubro de 2026 e não levado
+  adiante; termo de sigilo Caixa–BRB em dezembro e
+  rejeição da Fazenda à entrega do controle à esfera
+  federal; entre os esperados na reunião de 15 dez, o
+  presidente do FGC, Genaro Lins, e o diretor de
+  Fiscalização do BC, Ailton Aquino; proposta em
+  discussão sigilosa; mais de um ano sem publicação de
+  balanços e registro suspenso na CVM, segundo a fonte.
+- Buscas de re-verificação (16 dez 2026): nenhuma sanção
+  do PL 2.551/2026 localizada; Bill C-43 canadiano
+  continua em comissão após a 2.ª leitura de 7 dez 2026
+  (170–152), sem assentimento real; números do FGC
+  inalterados nas fontes consultadas (censo e balancete
+  base ago/2026) — re-verificação, não fato novo.
