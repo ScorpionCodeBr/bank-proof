@@ -4672,3 +4672,116 @@ hegota-devnet-0, e a página primária do DIA ZK
      directa, 16 dez 2026: TLS 1.2 reformado, PQC híbrida
      em teste, CBOM, rotação de endereços; reservas só
      Merkle, sem alegação de solvência.
+
+## Actualização — ronda de pesquisa 305 (16 dez 2026)
+
+1. **Vault Capital (2026), "Is OKX Safe? Authorization,
+   Reserves and Track Record", fontes verificadas a
+   8/12/2026 (vaultcapital.com.br, lido directamente;
+   fonte nova nos documentos)**: fecha a tensão de datas
+   registada na ronda 295 — o 49.º relatório da OKX tem
+   corte a 1/11/2026 00:00 UTC+8, ou seja 31/10/2026
+   16:00 UTC, e foi anunciado na página a 8/12/2026.
+   Três datas distintas para o mesmo objecto (corte,
+   mês do relatório, anúncio), e o fuso do corte só
+   aparece na página de detalhe: campo candidato
+   `snapshot_cutoff` com fuso explícito, nunca inferido
+   do mês do relatório. A mesma fonte data o fim do
+   verificador nomeado: a Hacken aparece como auditora
+   no 27.º relatório (30/1/2025); a página actual e o
+   comunicado do 49.º não nomeiam auditor nem verificador
+   externo — a prova ZK continua, a assinatura de
+   terceiro saiu, e nada na página assinala a mudança.
+   Campo candidato: `named_verifier` com histórico, para
+   a saída de um verificador ser um facto registado e
+   não uma ausência silenciosa. Por fim, a fonte separa
+   a entidade que contrata com o cliente brasileiro da
+   entidade global cuja prova é publicada, e regista que
+   a autorização local estava "em exame" a 8/12/2026, sem
+   autorização concedida: a prova de passivos cobre a
+   entidade que a publica, não necessariamente a que
+   deve ao cliente que a lê. Campos candidatos:
+   `proof_entity` ≠ `contracting_entity`, e o estado de
+   autorização da entidade contratante como contexto da
+   prova, não como parte dela.
+2. **Kriptotech News (2026), "Exchange proof of reserves:
+   what the check covers and misses", publicado
+   8/12/2026, actualizado 13/12/2026 (kriptotech.news,
+   lido directamente; fonte nova nos documentos)**:
+   comparação datada das três venues com a data que
+   cada página carrega — Kraken 30/9/2026 (contabilista,
+   Merkle), OKX novembro de 2026, 49.º relatório
+   (zk-STARK), Binance reportado a 7/12/2026
+   (zk-SNARK) — e nenhuma das três páginas nomeia firma
+   de auditoria. Dois desajustes internos registados pela
+   fonte: a página da OKX diz US$ 33,87 mil milhões em
+   21 activos num sítio e "22 moedas" noutro; o FAQ da
+   Kraken lista seis activos em âmbito enquanto a tabela
+   mostra também ADA e USDG. E uma divergência entre
+   fontes a registar sem resolver: esta fonte dá o BTC
+   da Binance a 100,15% (via relato ChainCatcher de
+   7/12/2026 de uma publicação da Binance), enquanto o
+   censo da ronda 295 e outras leituras do mesmo corte
+   de 1/12 dão 100,11%, com BNB, ETH, USDT e USDC
+   idênticos nas duas leituras — divergência isolada num
+   único rácio, compatível com erro de transcrição numa
+   das cadeias, não verificada na fonte primária nesta
+   ronda. Para o BankProof: âmbito declarado e âmbito
+   tabelado são campos diferentes (`declared_scope` ≠
+   `tabulated_scope`) e a sua divergência é detectável
+   mecanicamente; e um rácio republicado sem os valores
+   brutos não pode ser conferido — só a forma com
+   numerador e denominador permite apanhar o erro de
+   0,04 pontos.
+3. **BlokWiki (2026), guia de verificação de prova de
+   reservas, 14/12/2026, actualizado 16/12/2026
+   (blokwiki.com, lido directamente)**: afirma um
+   snapshot "novo" publicado a 14/12/2026 cobrindo 198
+   tokens, mas os rácios que mostra (BTC 100,11%, ETH
+   100,58%, USDT 102,80%, BNB 100,23%) são os do corte
+   de 1/12/2026 registado na ronda 295, e outras
+   leituras desse corte contam 199 moedas. Instância
+   nova da confusão que a ronda 295 nomeou: data de
+   leitura/publicação da página tratada como data do
+   corte, e contagem de âmbito divergente entre
+   republicações (198 vs 199) sem que nenhuma carregue
+   a lista. A fonte acrescenta ainda o âmbito de
+   entidade como ponto cego nomeado ("uma prova pode
+   cobrir só uma entidade ou região; a sua conta pode
+   estar noutra"), corroborando por fonte independente
+   a distinção `proof_entity`/`contracting_entity` do
+   item 1. Regra operacional: republicação sem
+   `snapshot_cutoff`, sem lista de âmbito e sem valores
+   brutos é alegação sobre uma prova, não a prova.
+
+## Bibliografia — adições, ronda de pesquisa 305 (16 dez 2026)
+
+152. Vault Capital (2026). "Is OKX Safe? Authorization,
+     Reserves and Track Record", fontes verificadas a
+     8 dez 2026 (vaultcapital.com.br/en/blog/is-okx-safe-
+     authorization-reserves-and-track-record) — leitura
+     directa, 16 dez 2026: corte do 49.º relatório OKX
+     a 1/11/2026 00:00 UTC+8 (31/10 16:00 UTC), anúncio
+     8/12/2026; Hacken nomeada no 27.º relatório
+     (30/1/2025), nenhum verificador nomeado no 49.º;
+     entidade contratante brasileira distinta da
+     entidade global da prova, autorização local "em
+     exame" a 8/12/2026.
+153. Kriptotech News (2026). "Exchange proof of reserves:
+     what the check covers and misses", 8 dez 2026,
+     actualizado 13 dez 2026 (kriptotech.news/articles/
+     exchange-proof-of-reserves-how-it-works-and-what-it-
+     cannot-prove) — leitura directa, 16 dez 2026:
+     nenhuma das três páginas nomeia firma; OKX 21
+     activos vs "22 moedas" na mesma página; FAQ Kraken
+     seis activos vs tabela com ADA/USDG; BTC Binance
+     100,15% via ChainCatcher 7/12 contra 100,11% do
+     corte de 1/12 noutras leituras, divergência não
+     resolvida na fonte primária.
+154. BlokWiki (2026). "Check Your Exchange's Proof of
+     Reserves in 30 Min", 14 dez 2026, actualizado
+     16 dez 2026 (blokwiki.com/en/news/309.html) —
+     leitura directa, 16 dez 2026: snapshot dito novo a
+     14/12 com rácios do corte de 1/12 e 198 tokens
+     contra 199 noutras leituras; âmbito de entidade
+     como ponto cego nomeado.
