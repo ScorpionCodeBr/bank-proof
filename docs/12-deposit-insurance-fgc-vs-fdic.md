@@ -2426,6 +2426,35 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
     de prova de activos (doc 05). O âmbito do BankProof tem de
     ficar explícito: provar o passivo sem provar o activo é
     provar metade da solvência.
+15. **Quem paga a resolução tem de estar escrito antes da
+    falha (round 291).** O depoimento do presidente do FDIC
+    de 15 dez 2026 (bibliografia, round 291) expõe um buraco
+    de desenho no regime norte-americano de stablecoins: a
+    §11(g) do GENIUS Act sugere que o FDIC resolve um
+    emissor que seja banco nacional não segurado, mas a lei
+    não diz como a resolução é conduzida nem quem paga os
+    seus custos — e o presidente do FDIC declara crítico
+    que o DIF, pago pelas instituições seguradas, não
+    financie a resolução de quem nunca contribuiu para ele,
+    pedindo emenda técnica ao Congresso. É a mesma pergunta
+    que o caso brasileiro deixou em aberto pelo outro lado:
+    no FGC, a assistência discricionária anterior ao decreto
+    (§12.8, item 12) gastou o fundo antes de qualquer
+    liquidação, com a decisão tomada em informação privada.
+    Nos dois regimes, o ponto frágil não é o teto da
+    garantia — é a fronteira do fundo: quem pode sacar dele,
+    em que evento, e com que publicidade. Uma prova pública
+    contínua de passivos não decide essa fronteira, mas torna
+    o saque observável em tempo real: se o balanço do fundo e
+    os passivos cobertos fossem publicados e verificados, um
+    financiamento de resolução fora do perímetro contributivo
+    apareceria como movimento de números públicos, não como
+    descoberta posterior em depoimento ou investigação. O
+    desenho do BankProof deve, por isso, tratar o próprio
+    fundo garantidor como mais um publicador provado — o seu
+    balanço e os seus compromissos contingentes na mesma
+    forma verificável que os passivos dos bancos segurados —
+    e não apenas como o pagador silencioso no fim da cadeia.
 
 ## 12.9 Registo de frescor (dez/2026) — o fundo parado
 
@@ -3999,3 +4028,48 @@ banco.
 - Buscas de re-verificação (15 dez 2026): nenhuma sanção
   do PL 2.551/2026 localizada; números do FGC inalterados
   nas fontes consultadas — re-verificação, não fato novo.
+
+## Bibliografia — adições, round 291 (16 dez 2026)
+
+- Federal Deposit Insurance Corporation. "Oversight of
+  Prudential Regulators", depoimento escrito do presidente
+  Travis Hill ao Senate Banking Committee, 15 dez 2026
+  (fdic.gov/news/speeches/2026/oversight-prudential-
+  regulators-1, lido directamente em 16 dez 2026): secção
+  "GENIUS Act—Resolution" — a §11(g) sugere que um emissor
+  de payment stablecoin que seja um banco nacional não
+  segurado será resolvido pelo FDIC, enquanto emissores
+  não-bancários (incl. subsidiárias de instituições
+  seguradas) vão, em geral, ao Bankruptcy Code; a lei não
+  responde como essa resolução seria conduzida nem como os
+  seus custos seriam financiados; o FDIC considera uma
+  rulemaking de transparência sobre como conduziria tal
+  resolução; posição expressa do presidente: é crítico que
+  o DIF não esteja disponível para financiar essa
+  resolução, porque o DIF é pago por instituições seguradas
+  e não por instituições não seguradas; encorajamento forte
+  ao Congresso para rever a disposição e considerar
+  emendas técnicas que clarifiquem a intenção e reduzam o
+  risco de impugnação judicial por ambiguidade estatutária.
+  O mesmo depoimento regista que, em 10 dez 2026, o FDIC
+  publicou formulários semanais/trimestrais revistos para
+  PPSIs supervisionados, para novo período de comentários
+  de 30 dias.
+- PANews. "US FDIC Chair and Senator Hagerty Plan to Amend
+  GENIUS Act to Clarify Resolution Rules for Failed
+  Stablecoin-Issuing Banks", 16 dez 2026
+  (panews.io/articles/01a27cc1-8aae-74a0-96e5-9ac1223abb5b,
+  lido directamente em 16 dez 2026; fonte declarada: Crypto
+  Briefing): em 15 dez 2026, o senador Bill Hagerty disse
+  estar disposto a ajudar o FDIC a avançar a emenda
+  legislativa técnica sobre a §11(g). Fonte secundária; a
+  declaração de Hagerty não foi lida directamente.
+- Buscas de re-verificação (16 dez 2026): nenhuma sanção
+  do PL 2.551/2026 localizada (fontes de 9–10 dez ainda
+  tratam a sanção como pendente e o 2º turno da PELO
+  23/2026 como previsto para 21–23 dez); balancete mensal
+  do FGC continua em agosto/2026 nas fontes consultadas
+  (fgc.org.br, demonstrações de ago/2026); Bill C-43
+  canadiano continua em comissão após a 2ª leitura de
+  7 dez 2026 (170–152), sem assentimento real —
+  re-verificação, não fato novo.
