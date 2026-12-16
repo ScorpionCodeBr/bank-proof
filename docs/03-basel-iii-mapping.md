@@ -2295,6 +2295,101 @@ the 1 October 2026 approval, "around year-end");
 CP 132/133 deadline 24 February 2027 unchanged; no new
 BCB prudential act on this topic located since round 289.
 
+**Pipeline 2026–2027 — update of 16 December 2026 (round
+309).** **An averaged ratio hides its own recent movement,
+and the archive is what recovers it — new independent
+source.** RiskHub, "How Can Treasury Teams Use Regulatory
+Disclosure Market Discipline And Best Practices?"
+(published 6 December 2026, updated the same day; read
+directly 16 December 2026) works a five-factor
+counterparty scorecard for unsecured interbank placements
+built only from public Pillar 3 disclosures, on fictional
+EU banks (all figures simulated, thresholds stated as
+illustrative practice, not regulation). Its load-bearing
+point is the EU LCR's construction: CRR art. 451a(2)
+requires the average LCR based on end-of-month
+observations over the preceding 12 months, whereas Basel
+LIQ1 uses simple averages of daily observations over the
+previous quarter and the US rule (12 CFR 249.91, as cited
+there) daily averages over the calendar quarter — so an
+EU/UK figure and a US/Basel figure for the same reference
+date measure different windows and are not like for like.
+The recovery identity it derives: when a new quarter's
+12-month average is published, three month-ends enter and
+three leave, so the newest three month-ends sit four times
+the quarterly change in the published average away from
+the three that dropped out; approximating the dropped
+three by the average published a year earlier estimates
+the recent position. In its worked example a published
+150.4% (down 10.14 points in a quarter) implies an
+estimated 122.6% for the newest three month-ends against
+a simulated truth of 122.7% and a latest month-end of
+116.3% — the published figure, correctly computed,
+overstates the recent position by almost 28 points, and
+the lag test cuts the fictional placement limit from
+EUR 150 million/3 months to EUR 50 million/1 month. The
+same piece independently corroborates round 299's hub
+finding from the consumer side: the EBA hub (live
+28 January 2026, submissions from 26 January) shows
+figures "exactly as reported" — it collects and displays,
+it does not validate — and lists the disclosure limits a
+lender faces (newest month-end up to two months old at
+reading, single all-currency group figure, consolidated
+assets possibly trapped in subsidiaries, assurance at
+management-commentary level not full audit, smaller
+institutions less frequent). Reading for BankProof:
+(i) an average is a window, not a value — the proof's
+provenance tuple needs the averaging window and
+observation frequency (12 month-ends vs daily-quarter)
+as fields, because two identical LCR cells from
+different regimes are different measurements, the same
+class of error as round 289's transition clock;
+(ii) the lag identity only works for a reader who kept
+last year's disclosure — discarding old vintages destroys
+information the current cell cannot reproduce, which is
+the consumer-side argument for the proof archive keeping
+every vintage addressable (round 253's restatement field,
+now with a worked cost); (iii) silence scored as risk
+(their rubric scores missing concentration/transferability
+disclosure at 2 of 5, not neutral) is round 243's absence
+taxonomy applied by a market user, not a supervisor.
+**A same-day source presents a contested date as settled
+— new independent source, recorded as divergence.**
+PwC Malta, "How Pillar 3 ESG disclosures are changing
+under CRR III" (10 December 2026; read directly
+16 December 2026; the page discloses generative AI was
+used to draft it) states the EBA/ITS/2026/02 framework
+plainly: scope extends beyond large listed institutions
+to all institutions differentiated by type and size,
+first reference date 31 December 2026 for most
+institutions, SNCIs 31 December 2027 with central
+pre-filling through the Pillar 3 Data Hub, EU Taxonomy
+GAR/BTAR templates and the top-20 carbon-intensive
+exposures template removed, alignment with ESRS and the
+draft ESG reporting ITS. It does not mention the
+European Commission's 25 November 2026 letter asking the
+EBA to resubmit at a later stage with a first reference
+date no earlier than 31 December 2027 (Legiseye,
+10 December 2026, already in these docs) — so two
+sources dated the same day present the 31 December 2026
+reference date as, respectively, the framework's date
+and a date no longer to be treated as confirmed. Neither
+is the Commission's or the EBA's own text; the divergence
+is recorded, not resolved, and the date stays contested
+in these docs until a primary text settles it. Reading
+for BankProof: a reference date carried without its
+adoption state is round 233's five-date tuple failing in
+the wild — an ingested template must name which of
+package/adoption/commencement/application/enforcement
+its date belongs to, or a contested date reads as a
+duty. NOT new: machine-readable Pillar 3 final standard
+still unpublished in search 16 December 2026 (newest
+remains the 1 October 2026 approval, "around year-end");
+CP 132/133 deadline 24 February 2027 unchanged; no new
+BCB prudential act on this topic located since round 299
+(Res. BCB 613/2026 on SPB infrastructures, already
+recorded as adjacent).
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
