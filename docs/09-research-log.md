@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.37, §9.8.6–§9.8.32), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.37, §9.8.6–§9.8.33), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -61,6 +61,7 @@
 | §9.8.30 | round 256 | 15 December 2026 | Twenty-sixth pass — Lusterna: agents propose, the kernel decides; Mathlib still targets rc2 |
 | §9.8.31 | round 292 | 16 December 2026 | Twenty-seventh pass — stable Lean/Mathlib 4.37.0 pairing closes, downstream incompatibilities remain |
 | §9.8.32 | round 302 | 16 December 2026 | Twenty-eighth pass — primary release notes read directly, cslib presentation corrected, and the closed-cycle invariant |
+| §9.8.33 | round 312 | 16 December 2026 | Twenty-ninth pass — zero sorry is not an independent check: the Delegate audit, the ChemLean specification gap, and a financial proof-gate synthesis |
 
 The per-round audit trail (what each round checked, live, and with what result) stays in `docs/research/2026-12-*-round-*.md`, one file per round.
 
@@ -7241,9 +7242,107 @@ proved in Lean; none was, and Lean stays removed.
 No real bank data, no solvency claim about any named
 bank — per the rules.
 
+### 9.8.33 Twenty-ninth pass — December 2026: zero
+sorry is not an independent check
+
+Research round 312 (16 December 2026) revisited the
+formal-foundations topic, updating round 302 (§9.8.32).
+Framing unchanged: Lean was removed from BankProof on
+10 December 2026; the neighbour ecosystem is evidence
+for a future purpose-built "Lean for bank auditing",
+not the present method. No Lean material was touched.
+
+**New source: an independent audit of a headline Lean
+proof.** Delegate (2026), "Gemini 4's 3D quantum memory
+Lean proof, audited", published 16 December 2026 and
+read directly (entry 489), audits the public repository
+behind a 15 December announcement: 132,925 lines of
+Lean 4.35.0 across 233 files at a named commit, 1,002
+theorems and 2,987 lemmas, zero `sorry` outside the two
+challenge stubs, and zero hits for custom axioms,
+`native_decide`, `implemented_by`, `@[extern]`, `unsafe`
+or `skipKernelTC`. Yet the audit's headline is what is
+missing: the comparator configuration explicitly sets
+`"enable_nanoda": false`, so no independent Rust kernel
+replayed the proof — only Lean's own kernel inside the
+author's CI (24m 5s); the review status is
+"author-verified" and the project is absent from the
+Palomar registry despite shipping its manifest. The
+combined theorem the announcement implies sits in an
+unpublished Part II (47,007 of the lines), and the
+human-readable trust boundary is 2,219 lines (1.7%).
+Reading for BankProof, marked as reading: "zero sorry"
+is a numerator; the denominator is who else checked,
+against which statement, with which kernel. A future
+formal layer for bank auditing should therefore publish,
+alongside any proof, the independent-kernel replay
+result and the small statement file a non-specialist
+must read — the same discipline §9.8.32 applied to
+extracts, now applied to proofs themselves. BankProof's
+present Python verifier already separates the checker
+from the proof object; what it does not yet have is an
+independent second implementation replaying golden
+vectors, which is the analogue of the disabled kernel.
+
+**The specification gap, measured.** The same audit
+cites the ChemLean benchmark (arXiv:2612.24774v1,
+15 December 2026, as reported by Delegate, not read
+directly this round): 2 of 41 compiling, axiom-clean
+certified chemical relations failed to express their
+intended statements, one manifest pointing to a
+four-field `True` structure. Compilation and axiom
+cleanliness certify internal consistency, not that the
+formal statement says what the prose claims. For an
+accounting-invariant corpus this is the load-bearing
+risk: a solvency invariant that compiles can still
+quantify over the wrong population (the §9.8.22
+completeness lesson) or state a ratio whose denominator
+silently excludes a liability class. The defence is a
+small, separately reviewed statement layer plus
+counterexample vectors that must fail — a proof that
+cannot be made to fail on a deliberately insolvent
+synthetic balance sheet proves nothing about solvency.
+
+**New neighbour synthesis: the financial proof gate.**
+DATFX Labs (2026), "Lean 4 for Financial Analysis
+Agents: Architecture & Guardrails", 15 December 2026,
+read directly (entry 490), is a vendor synthesis, and
+its deployment claims are recorded as claims, not
+findings. Its architecture is nevertheless a clean
+statement of a pattern BankProof's verifier already
+embodies in Python: separate proof search (offline,
+slow) from proof checking (deterministic, at runtime);
+never trust balances or exposures supplied inside the
+proposer's own arguments — hydrate them from an
+authoritative snapshot; do ratio arithmetic by integer
+cross-multiplication with explicit positivity guards,
+avoiding division-by-zero and truncating-subtraction
+traps; and bind each verdict to a receipt tuple
+(proposal hash, snapshot id, policy digest, verdict).
+The synthesis also repeats the closed-cycle asymmetry
+of §9.8.32 in financial dress: risk-expanding actions
+fail closed, monotonically risk-reducing ones need a
+separate path, approvals are single-use, and delegated
+authority only attenuates. Transfer, marked as reading:
+a BankProof proof object should likewise be checkable
+without trusting any number inside it that the checker
+cannot recompute, and its receipt should name the
+snapshot and rule-set digest it was checked against.
+
+Re-verification, not new fact: the Mathlib downstream
+dashboard values in search results this round match
+§9.8.32 (PrimeCert still incompatible against v4.37.0,
+checked 2026-12-16); wanderbooks and Pacioli appear
+unchanged from earlier passes.
+
+No claim is made that any BankProof invariant was
+proved in Lean; none was, and Lean stays removed.
+No real bank data, no solvency claim about any named
+bank — per the rules.
+
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–488 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–490 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10686,3 +10785,32 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     with public addresses; no snapshot date, no
     reserve/liability amounts and no engagement
     type stated in the release.
+
+## Bibliography — additions, research round 312 (16 Dec 2026)
+
+489. Delegate (2026). "Gemini 4's 3D quantum memory
+    Lean proof, audited" (dlgt.io/blog/gemini-4-
+    passive-quantum-memory-lean-audit), published
+    16 December 2026, read directly: 132,925 lines of
+    Lean 4.35.0, 233 files, commit 469790f, Mathlib
+    56a00585; zero sorry outside challenge stubs and
+    zero proof-escape hits; comparator sets
+    "enable_nanoda": false, so no independent kernel
+    replay; review status "author-verified", absent
+    from the Palomar registry; combined theorem in
+    unpublished Part II; trust boundary 2,219 lines
+    (1.7%); cites ChemLean (arXiv:2612.24774v1,
+    15 December 2026, not read directly) finding 2 of
+    41 compiling axiom-clean relations failing to
+    express their intended statements.
+490. DATFX Labs (2026). "Lean 4 for Financial Analysis
+    Agents: Architecture & Guardrails" (datfxlabs.com/
+    en/posts/lean-4-financial-analysis-agents-
+    deterministic-proofs), 15 December 2026, read
+    directly: vendor synthesis recorded as claims —
+    proof-search/proof-checking split, gate never
+    trusting proposer-supplied balances, integer
+    cross-multiplication with positivity guards,
+    verdict receipts binding proposal hash, snapshot
+    id, policy digest and verdict; single-use
+    approvals and attenuating delegation.
