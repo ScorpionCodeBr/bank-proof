@@ -15975,3 +15975,125 @@ números secundários jan–out/2026 repetidos. Esta
 ronda pode ser proposta para upload nomeando estes
 fatos, a partir de clone limpo sincronizado com
 origin/main e respeitando as exclusões permanentes.
+
+## 10.95 Vigésima nona volta Drex/tokenização (dez/2026): nenhum relatório da fase 2 localizado; o 3º Encontro do GTT da CVM decorre hoje (16/12, 9h–13h) e fonte nova nos docs dimensiona o perímetro que a tokenização herdaria — mercado regulado de R$ 57,18 tri no 3º tri/2026 (Boletim Econômico da CVM, via imprensa) — e separa token de direito de acionista
+
+**Estado em 16/12/2026 ~10h13 -03.** Buscas pt/en
+(Drex relatório fase 2/tokenização; CVM GTT
+16/12/2026; Brazil Drex dezembro 2026) não
+localizaram relatório da fase 2 nem anúncio novo
+do BCB depois da §10.92. O 3º Encontro com o
+Mercado do GTT da CVM está a decorrer nesta
+manhã (16/12, 9h–13h, híbrido, transmissão no
+canal da CVM); à hora desta ronda ainda não há
+resultado publicado localizado — fica para a
+próxima volta. A ausência nas buscas fica
+registada como verificação com hora, não como
+prova de que nada foi publicado.
+
+### Fonte nova: o tamanho do perímetro e o limite do token
+
+Fonte independente nova nos docs, lida
+diretamente em 16/12/2026 (BitNotícias, matéria
+de véspera do encontro, sem autor individual
+visível na leitura). Material ausente dos docs:
+
+1. **Perímetro regulado dimensionado.** Citando o
+   Boletim Econômico da CVM do 3º trimestre de
+   2026 (primário não relido nesta ronda): valor
+   total estimado do mercado regulado de
+   R$ 57,18 tri ao fim de set/2026 incluindo
+   nocional de derivativos; R$ 19,65 tri sem
+   nocionais; fundos R$ 12,17 tri; capitalização
+   acionária R$ 5,24 tri; 93.426 registos ativos
+   de participantes selecionados; emissões
+   jan–set/2026 de R$ 708,2 bi. Para o BankProof:
+   qualquer prova sobre ativo tokenizado declara
+   `perimeter_state` — se o denominador inclui
+   nocional, fundos e derivativos ou só o ativo
+   subjacente; "mercado de R$ 57 tri" e "mercado
+   de R$ 19,65 tri" são o mesmo mercado com
+   perímetros diferentes, e um rácio sem perímetro
+   declarado não é verificável.
+2. **Token não é direito de acionista.** A matéria
+   regista, em termos gerais, que a existência de
+   representação tokenizada de uma ação não
+   garante por si só os mesmos direitos
+   económicos, políticos e jurídicos de um
+   acionista tradicional — dependem da estrutura
+   de emissão, custódia e regulamentação de cada
+   produto. Confirma por via nova a separação já
+   registada (transferência do token ≠
+   transferência do título, §10.89) e pede campo
+   próprio: `rights_bundle_state` (quais direitos
+   o token carrega, quais ficam no registo
+   tradicional, quem os exerce).
+3. **Capacidade de supervisão como variável.**
+   Especialista citado (ex-procurador do BC,
+   opinião atribuída, não dado primário) aponta
+   autarquia com pouco menos de 600 servidores
+   para esse perímetro, com custo em tempo de
+   análise e seletividade da fiscalização; as
+   frentes do GTT incluem infraestrutura para
+   acompanhar operações em DLT, cibersegurança e
+   novos modelos de supervisão. Para o BankProof:
+   `supervisor_capacity_state` não é premissa
+   gratuita — uma prova desenhada para ser
+   verificada por máquina, sem leitura humana
+   caso a caso, é resposta a uma restrição real
+   de capacidade, não preferência estética.
+4. **Volume tokenizado alegado, não verificado.**
+   Executivo de plataforma estrangeira citado
+   afirma volume de ações tokenizadas acima de
+   US$ 10 bi até 09/12/2026 e mais de 17 milhões
+   de transações on-chain desde 24/08/2026, com
+   previsão sobre agentes de IA até ao fim de
+   2027. Alegação de parte interessada, sem
+   fonte primária relida: registada como alegação
+   datada, não como facto; nenhum número dela
+   entra em cálculo dos docs.
+
+Limite da fonte: imprensa especializada de
+criptoativos, sem autor visível, números da CVM
+citados de segunda mão e alegações de executivos
+sem verificação independente. Serve como fonte
+nova do dimensionamento e da separação
+token/direitos, não como fonte primária da CVM
+nem do BCB. Nenhuma alegação sobre solvência de
+instituição nomeada foi feita ou registada.
+
+### Referências desta seção
+
+- BitNotícias (dez/2026), "CVM se reúne amanhã
+  para debater o futuro das ações tokenizadas no
+  Brasil em mercado de R$ 57 trilhões", lido
+  diretamente em 16/12/2026 —
+  https://bitnoticias.com.br/regulacao/b3-cvm-tokens-acoes-entidades-setor/
+  (fontes citadas pela matéria: Boletim
+  Econômico da CVM, 3º tri/2026; Ofício Circular
+  CVM/SEP nº 8/2026; declarações de executivos e
+  de especialista — nenhum destes textos relido
+  na fonte primária nesta ronda).
+- Buscas de 16/12/2026 por Drex/tokenização e
+  CVM GTT: sem relatório da fase 2 nem anúncio
+  novo localizado; encontro do GTT a decorrer
+  9h–13h, resultado ainda não localizado à hora
+  da ronda.
+- Log da ronda: `docs/research/2026-12-16-round-308.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fonte independente
+nova nos docs (BitNotícias, dez/2026) com
+material ausente: dimensionamento do mercado
+regulado no 3º tri/2026 com e sem nocional de
+derivativos (R$ 57,18 tri / R$ 19,65 tri, via
+Boletim Econômico da CVM citado), separação
+token ≠ direitos de acionista
+(`rights_bundle_state`) e capacidade de
+supervisão como variável de desenho. Não é fato
+novo: ausência de relatório da fase 2 nas buscas,
+encontro do GTT já registado e estado do Drex
+repetido. Esta ronda pode ser proposta para
+upload nomeando estes fatos, a partir de clone
+limpo sincronizado com origin/main e respeitando
+as exclusões permanentes.
