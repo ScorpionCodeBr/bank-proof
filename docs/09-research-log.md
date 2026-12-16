@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.35, §9.8.6–§9.8.30), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.35, §9.8.6–§9.8.31), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -57,6 +57,7 @@
 | §9.8.28 | round 236 | 14 December 2026 | Twenty-fourth pass — the certificate has a size limit, and covenants as formulas |
 | §9.8.29 | round 246 | 15 December 2026 | Twenty-fifth pass — Lean 4.37.0 reaches FreeBSD ports, and solvency floor vs monotonicity |
 | §9.8.30 | round 256 | 15 December 2026 | Twenty-sixth pass — Lusterna: agents propose, the kernel decides; Mathlib still targets rc2 |
+| §9.8.31 | round 292 | 16 December 2026 | Twenty-seventh pass — stable Lean/Mathlib 4.37.0 pairing closes, downstream incompatibilities remain |
 
 The per-round audit trail (what each round checked, live, and with what result) stays in `docs/research/2026-12-*-round-*.md`, one file per round.
 
@@ -6876,9 +6877,79 @@ pairing rule made visible: one side stable does not
 make the pair stable. No real bank data, no solvency
 claim about any named bank — per the rules.
 
+### 9.8.31 Twenty-seventh pass — December 2026: the
+stable pair closes, compatibility does not follow
+
+Research round 292 (16 December 2026) revisited the
+formal-foundations topic, updating round 256 (§9.8.30).
+Framing unchanged: Lean was removed from BankProof on
+10 December 2026; the neighbour ecosystem is evidence
+for a future purpose-built "Lean for bank auditing",
+not the present method. No Lean material was touched;
+this pass records published toolchain facts only.
+
+**Stable pairing closed — the open item from §9.8.30.**
+On 15 December the Mathlib Downstream Status dashboard
+still targeted Mathlib v4.37.0-rc2, so the stable
+Lean/Mathlib pairing was not shown closed (entry 472).
+The dashboard rows checked 2026-12-16 now target
+Mathlib v4.37.0 without the rc suffix, with downstreams
+such as add-combi, cam-combi, flt-regular, mean-fourier
+and PFR reported compatible against v4.37.0 (entry 479;
+seen via search extract of the dashboard, crawled
+within the hour — the page itself was not read directly
+this round, and that limit is recorded rather than
+smoothed over). Separately, the Lean Focused Research
+Organization announced on 16 December 2026
+(00:15 UTC) that "Lean 4.37.0 is out with 376 changes",
+naming vcgen join points avoiding per-branch blowup
+after if/match, a grind branches option with clearer
+failure messages, and a new epr tactic (entry 478;
+announcement seen via search extract, release notes
+not read directly this round). Together these close
+the pairing question left open in rounds 246/256:
+both sides now carry the stable 4.37.0 label.
+
+**Stable is not compatible — the same dashboard says
+so.** The 2026-12-16 dashboard extract also reports
+new incompatibilities against the v4.37.0 target:
+cslib (leanprover/cslib) is flagged "new
+incompatibility", incompatible checked 2026-12-16,
+and PrimeCert is likewise incompatible against
+v4.37.0, while other rows still target v4.37.0-rc2
+(entry 479). So the dashboard's own evidence separates
+three states that a version label collapses: stable
+release exists, a given downstream builds against it,
+and a given downstream has even moved its target.
+Only the first closed this round.
+
+**Why this is BankProof material.** Two transfers,
+marked as reading. First, the pairing rule from
+§9.8.29/§9.8.30 can now be stated in its finished
+form: a future BankProof formal layer must publish
+its exact toolchain pin (prover + library, both
+versions) AND a downstream-style compatibility check
+of its own statement corpus against that pin, because
+this round shows a stable pair coexisting with named
+incompatible downstreams — the label is necessary,
+never sufficient. A proof artefact that names only
+"Lean 4.37" is the formal analogue of a reserve ratio
+without its denominator definition (§9.5.34). Second,
+the named 4.37.0 features are the ones an accounting-
+invariant corpus would actually consume — vcgen
+(verification-condition generation over imperative
+code, the shape of a ledger update) and grind/epr
+(automation for arithmetic and EPR-shaped goals) —
+so the release is relevant to the cost of stating
+BankProof's invariants, not only to its versioning.
+No claim is made that any BankProof invariant was
+proved in Lean; none was, and Lean stays removed.
+No real bank data, no solvency claim about any named
+bank — per the rules.
+
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–473 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–479 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10146,3 +10217,28 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     reserve claim, continuous attestation via
     issuer proof-of-reserve engine, multi-signature
     reserve. Announcement and engine not read.
+
+## Bibliography — additions, research round 292 (16 Dec 2026)
+
+478. Lean Focused Research Organization (2026).
+    Announcement post, 16 December 2026 00:15 UTC
+    (bsky.app/profile/lean-lang.org/post/3n4qopkspas2d),
+    seen via search extract 16 December 2026, page not
+    read directly this round: "Lean 4.37.0 is out with
+    376 changes"; vcgen join points avoid per-branch
+    blowup after if and match, grind gains a branches
+    option and clearer failure messages, new epr
+    tactic solves EPR problems. Release notes linked
+    from the post were not read this round.
+479. Leanprover Community (2026). "Mathlib Downstream
+    Status" (leanprover-community.github.io/
+    downstream-reports/), seen via search extract
+    16 December 2026 (crawl under one hour old), page
+    not read directly this round: rows checked
+    2026-12-16 target Mathlib v4.37.0 (stable, no rc
+    suffix) with add-combi, cam-combi, flt-regular,
+    mean-fourier and PFR compatible; cslib flagged
+    "new incompatibility" and incompatible against
+    v4.37.0, PrimeCert likewise incompatible, other
+    rows still targeting v4.37.0-rc2. Closes the
+    stable-pairing question left open at entry 472.
