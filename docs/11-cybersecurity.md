@@ -4058,6 +4058,61 @@ oficial do valor nas fontes desta ronda; agenda de
 segurança do Pix 2027 (Fórum Pix 26/11) sem
 desenvolvimento novo localizado.
 
+### 11.6.30 16 de dezembro de 2026: a vigésima oitava volta — a nota primária da PF fecha o item aberto e a Caixa fala pela primeira vez no caso dos tokens
+
+Três fontes lidas diretamente em 16/12/2026: nota
+primária da Polícia Federal no gov.br sobre a
+Operação Serviço Especializado (publicada
+15/12/2026 08h49, atualizada 09h10 — a nota que a
+ronda 293 registou como "não localizada"), Reuters
+(15/12/2026) e SBT News (15/12/2026, com a nota da
+Caixa). Nenhuma afirmação sobre solvência de
+instituição nomeada; caso registado como
+investigação, não condenação.
+
+- **A fonte primária confirma e precisa (§11.6.29).**
+  Os números da reprodução conferem com a nota
+  oficial: ao menos 3.168 tokens gerados em menos de
+  um mês e consultas a dados de 25.839 CPFs, segundo
+  o material analisado. A nota primária acrescenta o
+  que a reprodução não trazia: a operação é trabalho
+  conjunto da PF com a Centralizadora de Tratamento
+  de Incidentes e Fraudes da própria instituição;
+  dois investigados participaram na instalação e
+  execução do programa malicioso nos servidores, além
+  do suspeito que o desenvolveu; os crimes imputados
+  incluem associação criminosa, invasão de
+  dispositivo informático, corrupção ativa e passiva
+  e peculato-furto. Para o BankProof: a deteção
+  existiu dentro do banco (central de incidentes
+  própria, investigação desde setembro de 2023) mas
+  só se tornou pública via operação policial dois
+  anos depois — deteção interna sem publicação
+  verificável deixa o depositante sem sinal durante
+  todo o intervalo. É o argumento operacional pela
+  contagem pública agregada de credenciais geradas
+  (§11.6.29): o sinal tem de sair por construção,
+  não por operação.
+- **Confirmação independente e a voz do banco.**
+  A Reuters (15/12) confirma de forma independente
+  mandados, aliciamento de empregados e
+  terceirizados e os mesmos 3.168/25.839. O SBT News
+  (15/12) traz a primeira manifestação da Caixa
+  neste caso: atua em conjunto com a PF colaborando
+  com as investigações e no combate a fraudes e
+  golpes, com informações sob sigilo. Registado como
+  declaração da instituição, não como verificação:
+  "colaborando" é auto-declaração do mesmo tipo que
+  §11.6.29 assinalou nos add-ons — vale como posição
+  pública datada, não como evidência do estado dos
+  sistemas.
+
+**Verificado sem mudança (não é facto novo):** caso
+Caixa R$ 140 milhões/~90% segue sem confirmação
+oficial do valor; guias MED de 14–15/12/2026
+repetem as regras já registadas (80 dias, MED 2.0
+desde fev/2026) sem desenvolvimento novo.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -4460,6 +4515,16 @@ desenvolvimento novo localizado.
   parallel electronic bank-fraud structure found via
   Operação Decrypted, over R$ 7.2m moved by one
   suspect in 2023-2024, Projeto Tentáculos data used.
+  **Update (round 303, §11.6.30):** primary PF note
+  on gov.br located and read directly (published
+  15/12/2026 08h49) — confirms 3,168 tokens /
+  25,839 CPFs, adds joint work with the bank's own
+  incident centre and two suspects who installed/ran
+  the malware; Reuters independently confirms;
+  Caixa's first statement in the token case (via SBT
+  News 15/12): collaborating with PF, information
+  under secrecy — recorded as dated self-declaration,
+  not verification.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot
