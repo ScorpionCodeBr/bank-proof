@@ -4569,3 +4569,106 @@ hegota-devnet-0, e a página primária do DIA ZK
      actualização de 14/12; votos ainda em BLS
      (registo EIP-8483 é preparatório); meta era
      11/12; Glamsterdam na Hoodi 15/12/2026.
+
+## Actualização — ronda de pesquisa 295 (16 dez 2026)
+
+1. **Formance (2026), "Proof of reserves: methods, limits,
+   and attestation", 9/12/2026 (formance.com, lido
+   directamente; fonte nova nos documentos)**: a prova ZK
+   de passivos prova cada folha não-negativa e a soma das
+   folhas igual ao total comprometido, sem revelar saldo
+   nem identidade — e cobre só o lado dos passivos. Todos
+   os métodos partilham quatro pontos cegos: actividade
+   entre snapshots, moedas emprestadas contadas como
+   reservas, controlo de chave ≠ propriedade, e fiat em
+   bancos fora de qualquer prova de carteira. O conteúdo
+   novo é de desenho, e é anterior à criptografia: a prova
+   começa no livro-razão central. (a) Um único corte,
+   lido por consulta point-in-time sobre registo imutável
+   encadeado por hash, para passivos e reservas lerem o
+   mesmo instante mesmo que as consultas corram horas
+   depois; correcções retrodatadas distinguem data de
+   efeito de data de registo. (b) Levantamentos em trânsito
+   vão para uma conta de passivo pendente: a obrigação
+   fica nos livros até as moedas saírem da carteira
+   (exemplo trabalhado: 18.400 BTC de passivos, 12,5 BTC
+   pendentes; sem a conta pendente o rácio é sobrestimado).
+   (c) Uma folha por cliente com identificador único, para
+   o mesmo saldo não ser mostrado a dois clientes e contado
+   duas vezes; as folhas são afirmadas somando o total do
+   livro antes de qualquer hash. (d) Reconciliação por
+   custodiante e por banco, e unidades penhoradas/
+   oneradas excluídas do total de reservas reportado.
+   (e) Cadência de atestação definida pelo volume de
+   levantamentos: o que sai entre atestações é o valor que
+   uma prova velha descreve mal. Para o BankProof, campos
+   candidatos do objecto de prova: `cutoff_basis`
+   (efeito vs registo), `pending_withdrawals_included`,
+   `leaf_uniqueness_asserted`, `encumbered_units_excluded`,
+   `attestation_cadence_basis`. A lição geral: o circuito
+   ZK prova a soma; quem decide se a soma é a obrigação
+   certa é a disciplina de corte do livro — exactamente o
+   limite "prova os números reportados, não a honestidade
+   da entrada" já registado, agora com a lista operacional
+   do que essa entrada tem de fazer.
+2. **kelvinwang.info, "Crypto Exchange Proof of Reserves
+   Compared (2026)", dados recolhidos 15/12/2026 20:01 UTC
+   (lido directamente)**: das 12 exchanges acompanhadas, só
+   duas usam prova ZK de passivos — Binance (Merkle +
+   zk-SNARK, snapshot 1/12/2026) e OKX (Merkle + zk-STARK,
+   snapshot datado 31/10/2026 na página recolhida); as
+   outras dez são só-Merkle, só-rácios, só-saldos-de-
+   carteira ou sem dados actuais. Os rácios são
+   recalculados dos valores brutos oficiais; rácios
+   oficiais em percentagem inteira não distinguem
+   exactamente coberto de ligeiramente curto. Tensão de
+   datas a registar: a data de snapshot recolhida da OKX
+   (31/10) convive com a cobertura do "49.º relatório" de
+   novembro registada em rondas anteriores — mês do
+   relatório e data do snapshot são campos diferentes, e o
+   objecto de prova deve carregar os dois
+   (`report_period` ≠ `snapshot_cutoff`). O censo também
+   fixa a base de comparação: em dez/2026, ZK de passivos
+   continua excepção de duas venues, não prática de
+   mercado — qualquer alegação de "padrão da indústria"
+   deve ser lida contra este denominador.
+3. **Phemex, passos pós-quânticos aos sete anos (The
+   Crypto News Feed, 15/12/2026 10:45 UTC, via BeInCrypto,
+   lido directamente)**: reforma do TLS 1.2 nos gateways
+   de API (anunciada 7/12), testes de compatibilidade PQC
+   híbrida, Cryptographic Bill of Materials, redução de
+   exposição de hot wallet e rotação de endereços; a
+   verificação de reservas continua só árvore de Merkle,
+   declaradamente nem auditoria completa nem garantia de
+   solvência. Sequência a registar: a migração PQ da camada
+   de comunicações chega antes de qualquer prova ZK de
+   passivos na mesma venue — inventário criptográfico
+   (CBOM) como pré-requisito prático de qualquer das duas
+   migrações, campo candidato `crypto_inventory_ref`.
+
+## Bibliografia — adições, ronda de pesquisa 295 (16 dez 2026)
+
+149. Formance (2026). "Proof of reserves: methods, limits,
+     and attestation", 9 dez 2026
+     (formance.com/blog/industry-analysis/proof-of-reserves-for-digital-assets)
+     — leitura directa, 16 dez 2026: prova ZK de passivos
+     cobre só passivos; quatro pontos cegos partilhados;
+     desenho ledger-first (corte point-in-time, conta de
+     pendentes, folha única por cliente, exclusão de
+     unidades oneradas, cadência por volume de
+     levantamentos).
+150. kelvinwang.info (2026). "Crypto Exchange Proof of
+     Reserves Compared (2026)"
+     (kelvinwang.info/en/exchanges/proof-of-reserves/),
+     dados recolhidos 15 dez 2026 20:01 UTC — leitura
+     directa, 16 dez 2026: 2 de 12 venues com prova ZK de
+     passivos (Binance zk-SNARK snapshot 1/12; OKX
+     zk-STARK snapshot 31/10); rácios recalculados;
+     percentagem inteira não distingue coberto de curto.
+151. The Crypto News Feed (2026). "Phemex Outlines
+     Post-Quantum Security Steps as It Reaches Seven
+     Years", 15 dez 2026 10:45 UTC
+     (thecryptonewsfeed.com), via BeInCrypto — leitura
+     directa, 16 dez 2026: TLS 1.2 reformado, PQC híbrida
+     em teste, CBOM, rotação de endereços; reservas só
+     Merkle, sem alegação de solvência.
