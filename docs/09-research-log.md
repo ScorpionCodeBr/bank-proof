@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.36, §9.8.6–§9.8.31), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.36, §9.8.6–§9.8.32), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -59,6 +59,7 @@
 | §9.8.29 | round 246 | 15 December 2026 | Twenty-fifth pass — Lean 4.37.0 reaches FreeBSD ports, and solvency floor vs monotonicity |
 | §9.8.30 | round 256 | 15 December 2026 | Twenty-sixth pass — Lusterna: agents propose, the kernel decides; Mathlib still targets rc2 |
 | §9.8.31 | round 292 | 16 December 2026 | Twenty-seventh pass — stable Lean/Mathlib 4.37.0 pairing closes, downstream incompatibilities remain |
+| §9.8.32 | round 302 | 16 December 2026 | Twenty-eighth pass — primary release notes read directly, cslib presentation corrected, and the closed-cycle invariant |
 
 The per-round audit trail (what each round checked, live, and with what result) stays in `docs/research/2026-12-*-round-*.md`, one file per round.
 
@@ -7038,9 +7039,109 @@ proved in Lean; none was, and Lean stays removed.
 No real bank data, no solvency claim about any named
 bank — per the rules.
 
+### 9.8.32 Twenty-eighth pass — December 2026: the
+primary text replaces the extract, and the invariant
+must close the cycle
+
+Research round 302 (16 December 2026) revisited the
+formal-foundations topic, updating round 292 (§9.8.31).
+Framing unchanged: Lean was removed from BankProof on
+10 December 2026; the neighbour ecosystem is evidence
+for a future purpose-built "Lean for bank auditing",
+not the present method. No Lean material was touched;
+this pass records published toolchain facts and one
+new neighbour source only.
+
+**The extract-only limit of §9.8.31 is closed.** Round
+292 recorded the Lean 4.37.0 announcement and the
+Mathlib downstream dashboard from search extracts,
+with direct fetches failed (entries 478–479). This
+round read both directly, plus the release notes the
+announcement links to (entry 482). The primary text
+adds facts the extract did not carry: the release is
+dated 14 December 2026 (the announcement post is
+16 December); the 376 changes decompose as 71 feature
+additions, 161 fixes, 7 refactorings, 1 documentation
+improvement, 109 performance improvements, 4 test-suite
+improvements and 23 other changes; building Mathlib
+takes about 24% less time than with Lean 4.36;
+`vcgen +jp` is opt-in and `vcgen` remains experimental
+(each use warns unless explicitly enabled); `grind`'s
+new `branches` option (1024 by default) replaces a
+limit of 9 case splits per branch; and the new `epr`
+tactic, built on `bv_decide`, proves 769 of the 792
+EPR-shaped verification conditions in the Veil protocol
+verifier's examples, returning a finite counterexample
+model when a statement fails. For an accounting-invariant
+corpus the relevant reading is unchanged from §9.8.31
+but now primary-sourced: the automation a ledger proof
+would consume improved, and it is still labelled
+experimental where it matters most (`vcgen`).
+
+**Dashboard read directly — one presentation
+corrected.** The Mathlib Downstream Status dashboard,
+read directly this round (entry 483), confirms the
+§9.8.31 picture for the named rows: add-combi,
+cam-combi, flt-regular, mean-fourier and PFR compatible
+against Mathlib v4.37.0, checked 2026-12-16; PrimeCert
+still pinned to v4.37.0-rc2 and incompatible against
+v4.37.0 (last known good 47177e5, first known bad
+7170c59, safe bump +212 commits); other rows still
+target rc2; hex-dev reports a validation error against
+v4.37.0; compfiles is already compatible past the
+release, against master commit d9b52be. But cslib —
+reported in §9.8.31, from the extract, as flagged "new
+incompatibility" — appears in the direct read only as
+"Not shown: cslib — no commit-distance data" in the
+advance map, with no compatibility verdict visible.
+The extract's cslib claim is therefore not confirmed
+by the primary page as read this round and should not
+be cited as a dashboard verdict; PrimeCert remains
+the confirmed incompatible downstream. This is the
+§9.8.31 lesson applied to this project's own record:
+an extract is a ratio without its denominator, and
+the correction belongs in the log, not in a silent edit
+of §9.8.31.
+
+**New neighbour: the closed-cycle invariant.**
+Liebreich Software (2026), "Formal Fixed-Point &
+2^k-Boundary Invariant Proof", published 15 December
+2026, read directly (entry 484), is a vendor engineering
+note — marketing for an audit service, claims not
+reproduced here — but its stated discipline is a clean
+statement of a rule BankProof's formal layer should
+adopt. A single-leg rounding anomaly (1 ULP at a
+power-of-two boundary) is not by itself a solvency
+defect; it becomes one only if a closed cycle
+(swap→swap back, mint→redeem) yields Δnet > 0. So the
+invariant to prove is the closed-loop one — for all
+valid states, the roundtrip returns no more than it
+took and the reserve product does not decrease — with
+rounding asymmetry (inputs round up, outputs round
+down) making every step favour the pool. Their numbers
+(4,498/4,498 bit-exact vectors against an independent
+arbitrary-precision model; 0 profitable cycles in
+50,000 boundary probes; drift ≤341 wei) are the
+vendor's own and are recorded as claims, not findings.
+Transfer, marked as reading: BankProof's invariants
+should likewise be stated over closed operation cycles
+(liability created → settled → extinguished; deposit →
+withdrawal), not over single transitions, and the
+rounding direction of every published ratio should be
+chosen and declared so that rounding can only
+understate, never overstate, coverage — the same
+asymmetry, applied to a solvency proof instead of a
+pool. A verifier that checks each snapshot in isolation
+can pass every leg of a cycle that leaks.
+
+No claim is made that any BankProof invariant was
+proved in Lean; none was, and Lean stays removed.
+No real bank data, no solvency claim about any named
+bank — per the rules.
+
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–481 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–484 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10362,3 +10463,50 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     registry carries an explicit engagement-type
     field and prints "Not stated on file" rather
     than guessing.
+
+## Bibliography — additions, research round 302 (16 Dec 2026)
+
+482. Lean Focused Research Organization (2026).
+    "Lean 4.37.0 (2026-12-14)", release notes
+    (lean-lang.org/doc/reference/latest/releases/
+    v4.37.0/), read directly 16 December 2026, with
+    the announcement post of 16 December 2026
+    (bsky.app/profile/lean-lang.org/post/
+    3n4qopkspas2d) also read directly: 376 changes
+    (71 features, 161 fixes, 7 refactorings,
+    1 documentation, 109 performance, 4 test suite,
+    23 other); Mathlib build about 24% faster than
+    with Lean 4.36; `vcgen +jp` join points opt-in,
+    `vcgen` still experimental; `grind` `branches`
+    option (1024 default) replacing 9 splits per
+    branch; new `epr` tactic via `bv_decide`, 769 of
+    792 EPR verification conditions in Veil's
+    examples, finite counterexample models.
+    Closes the extract-only limit of entry 478.
+483. Leanprover Community (2026). "Mathlib Downstream
+    Status" (leanprover-community.github.io/
+    downstream-reports/), read directly 16 December
+    2026: add-combi, cam-combi, flt-regular,
+    mean-fourier and PFR compatible against Mathlib
+    v4.37.0 (checked 2026-12-16); PrimeCert pinned
+    v4.37.0-rc2, incompatible against v4.37.0 (last
+    known good 47177e5, first known bad 7170c59,
+    bump +212); hex-dev validation error against
+    v4.37.0; compfiles compatible against master
+    d9b52be, past the release; cslib shown only as
+    "Not shown — no commit-distance data", so the
+    extract-based "new incompatibility" wording of
+    entry 479 is not confirmed by the primary page.
+484. Liebreich Software (2026). "Formal Fixed-Point &
+    2^k-Boundary Invariant Proof (2026)"
+    (liebreichsoftware.com/research/fixed-point-
+    invariant-proof-2026/), published 15 December
+    2026, read directly: vendor note (audit-service
+    marketing, claims not reproduced) stating the
+    closed-cycle discipline — a single-leg rounding
+    anomaly is a solvency defect only if a closed
+    roundtrip cycle yields Δnet > 0; prove the
+    roundtrip invariant with rounding asymmetry
+    favouring the pool; vendor-reported 4,498/4,498
+    bit-exact vectors, 0 profitable cycles in 50,000
+    boundary probes, drift ≤341 wei.
