@@ -2455,6 +2455,31 @@ são *loss* ou *risk minimisers* (83% *risk minimisers*).
     balanço e os seus compromissos contingentes na mesma
     forma verificável que os passivos dos bancos segurados —
     e não apenas como o pagador silencioso no fim da cadeia.
+16. **A meta do fundo é uma variável de política, não um
+    invariante (round 301).** A análise do The Global
+    Banker de 15 dez 2026 (bibliografia, round 301) mostra
+    o FDIC a propor cortar prémios com o rácio de reserva
+    em 1,50% — acima do mínimo legal de 1,35%, abaixo da
+    meta de longo prazo de 2% que o aumento de 2023 devia
+    perseguir "unless and until" ela fosse atingida — e com
+    o próprio conselho autorizado a repor até 2 pontos base
+    sem nova rulemaking, ou seja, a anular o corte por
+    decisão interna. Pelos números citados, o corte adia a
+    meta de 2031 para 2035 e a almofada acima do mínimo
+    (~US$ 16 mil milhões, cálculo da fonte) é da ordem de
+    nove falhas do tamanho do United Fidelity. Para o
+    BankProof a lição é de modelação: publicar o saldo do
+    fundo garantidor não basta, porque o mesmo saldo é
+    "confortável" ou "fino" conforme a meta e a tabela de
+    contribuições vigentes — e ambas mudam por decisão,
+    não por aritmética. O objecto de prova do fundo deve
+    comprometer, em cada publicação, o rácio, a distância
+    ao mínimo legal, a meta declarada e a tabela de taxas
+    em vigor, de modo que um corte de prémios antes da meta
+    apareça como mudança verificável de parâmetros, e não
+    como descoberta posterior em depoimento. É o espelho
+    norte-americano do problema brasileiro do §12.9: lá o
+    fundo publica tarde; aqui publica, mas a régua mexe.
 
 ## 12.9 Registo de frescor (dez/2026) — o fundo parado
 
@@ -4073,3 +4098,54 @@ banco.
   canadiano continua em comissão após a 2ª leitura de
   7 dez 2026 (170–152), sem assentimento real —
   re-verificação, não fato novo.
+
+## Bibliografia — adições, round 301 (16 dez 2026)
+
+- The Global Banker. "FDIC plans a premium cut its board
+  could offset without a new rule, and its fund's cushion
+  is about $16bn", 15 dez 2026, atualizado 16 dez 2026
+  (theglobalbanker.com/fdic-plans-a-premium-cut-its-board-
+  could-offset-without-a-new-rule-and-its-funds-cushion-is-
+  about-16bn, lido directamente em 16 dez 2026): o plano de
+  corte de prémios do FDIC (proposto em junho, comentários
+  encerrados em 31 ago, ainda em análise) foi exposto no
+  depoimento escrito ao Senate Banking Committee de
+  15 dez; o conselho pode elevar a tabela de taxas-base,
+  uniformemente, até 2 pontos base sem nova rulemaking —
+  tanto quanto o corte proposto para instituições pequenas
+  (< US$ 30 mil milhões de activos; poupança anual estimada
+  pelo FDIC em ~US$ 917 milhões, 7,5% do total) e o dobro
+  do corte de 1 pb para as grandes (que podem ganhar mais
+  1 pb por um ajustamento de prontidão: data room virtual
+  rápido e acesso a prestadores/sistemas). O rácio de
+  reserva era 1,50% em 30 set 2026 contra mínimo legal de
+  1,35% e meta de longo prazo de 2%, sem ano no depoimento
+  para atingir a meta; o aumento de 2 pb de jan/2023, do
+  plano de restauração, devia durar "unless and until the
+  reserve ratio meets or exceeds 2 percent", salvo acção
+  do conselho, e o plano terminou quando o rácio passou o
+  mínimo (1,36% no fim de jun/2025). Cálculo da própria
+  fonte (rotulado como cálculo, não número oficial): fundo
+  de US$ 163,5 mil milhões a 1,50% implica depósitos
+  segurados de ~US$ 10,9 biliões e almofada de ~US$ 16 mil
+  milhões acima do mínimo legal; a Better Markets cita
+  estimativa do FDIC de menos US$ 22,6 mil milhões de
+  receita acumulada até 2031 e projecção de atingir 2% no
+  fim de 2031 às taxas actuais contra só em 2035 com o
+  corte; redução anual de prémios de ~US$ 4 mil milhões
+  segundo a mesma organização. O custo estimado da falha
+  do United Fidelity Bank (fechado em 27 nov, ~US$ 5,9 mil
+  milhões de activos) é US$ 1,83 mil milhões — ~11% da
+  almofada de setembro pelo cálculo da fonte, parte já
+  reflectida nos números de setembro e o resto no 4.º
+  trimestre. O fundo cresceu US$ 2,4 mil milhões no
+  3.º trimestre após provisão de US$ 933 milhões; lista de
+  problem banks em 39.
+- Buscas de re-verificação (16 dez 2026): nenhuma sanção
+  do PL 2.551/2026 localizada (fontes de 9–10 dez ainda
+  tratam a sanção como pendente e o 2.º turno da PELO
+  23/2026 como previsto para 21–23 dez); Bill C-43
+  canadiano continua em comissão após a 2.ª leitura de
+  7 dez 2026 (170–152), sem assentimento real; números do
+  FGC inalterados nas fontes consultadas (censo e
+  balancete base ago/2026) — re-verificação, não fato novo.
