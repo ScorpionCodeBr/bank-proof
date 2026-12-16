@@ -15574,3 +15574,143 @@ como lacuna. Esta ronda pode ser proposta para
 upload nomeando estes fatos, a partir de clone limpo
 sincronizado com origin/main e respeitando as
 exclusões permanentes.
+
+## 10.92 Vigésima oitava volta Drex/tokenização (dez/2026): nenhum relatório da fase 2 localizado; fonte nova nos docs (Kaleidos, atualizado há ~8h à leitura de 16/12/2026) detalha as quatro arquiteturas de privacidade da fase 1 — duas descartadas — e a tensão anonimato × visibilidade do supervisor como tese, não bug
+
+**Estado em 16/12/2026 ~05h13 -03.** Buscas pt/en
+(Drex relatório fase 2/tokenização; CVM GTT
+16/12/2026; Brazil Drex dezembro 2026) não
+localizaram relatório da fase 2 nem anúncio novo
+do BCB depois da §10.89. O 3º Encontro com o
+Mercado do GTT da CVM é hoje, 16/12, das 9h às
+13h — ainda não tinha ocorrido à hora desta
+ronda; o resultado fica para rondas seguintes.
+A ausência nas buscas fica registada como
+verificação com hora, não como prova de que nada
+foi publicado.
+
+### Kaleidos — o cronograma que escorrega (dez/2026)
+
+Fonte independente nova nos docs, lida
+diretamente em 16/12/2026 (página de agência de
+marketing de fintech; sem autor individual nem
+data de publicação visíveis na leitura, busca
+indicava atualização há ~8h). Confirma o estado
+registado — plataforma Hyperledger Besu das
+fases 1 e 2 desligada em nov/2025, sem Drex
+disponível ao cidadão e sem data oficial de
+lançamento — e acrescenta material ausente dos
+docs:
+
+1. **Quatro arquiteturas de privacidade, duas
+   descartadas.** Segundo a fonte, citando o
+   relatório da fase 1 (26/02/2025) e cobertura
+   da Agência Brasil (primários não relidos nesta
+   ronda), a fase 1 avaliou prova de conhecimento
+   zero (ZKP), segregação de redes, computação
+   confidencial e privacidade por controle de
+   acesso; as duas últimas foram descartadas.
+   Os docs registavam o desligamento por
+   privacidade não resolvida, mas não o inventário
+   das arquiteturas nem quais caíram. Para o
+   BankProof: `privacy_architecture_state`
+   (avaliada, descartada, em teste, adotada) é
+   campo de qualquer prova que dependa de camada
+   de confidencialidade — "privacidade em
+   desenvolvimento" sem dizer qual arquitetura
+   sobreviveu não é estado verificável.
+2. **Anonimato que funciona tira a visibilidade
+   do supervisor.** O achado central relatado:
+   as soluções de anonimato funcionaram, mas ao
+   funcionar também retiravam do próprio BC a
+   visibilidade operacional necessária à
+   supervisão; as autoridades precisam de
+   visibilidade e controle sobre o token para
+   cumprir obrigações legais. É a mesma tensão
+   sigilo × supervisão já registada em abstrato
+   nos docs, agora com o mecanismo nomeado: não
+   foi falha de implementação, foi desenho — as
+   duas propriedades não couberam juntas, em
+   escala, em nenhuma arquitetura testada. Para
+   o BankProof, que prova solvência sem expor
+   clientes: `supervisor_visibility_state`
+   declara quem vê o quê (público, auditor,
+   supervisor) em cada camada da prova; uma
+   prova que esconde tudo de todos e uma que
+   esconde dos pares mas não do supervisor são
+   objetos diferentes e não podem partilhar o
+   mesmo nome.
+3. **Dívida de conteúdo: piloto comunicado como
+   roadmap, roadmap como lançamento.** A leitura
+   de mercado da fonte: cada anúncio do regulador
+   gerou material construído como se a etapa
+   anterior estivesse confirmada, e quem amarrou
+   narrativa a data pública de terceiro reescreveu
+   a história pelo menos três vezes desde
+   ago/2023. A regra prática proposta — nomear a
+   variável em aberto dentro do argumento, não
+   em nota de rodapé — traduz-se mecanicamente
+   para o objeto de prova: `dependency_state`
+   (piloto, roadmap, lançamento, desligado) e
+   `open_variable` acompanham qualquer afirmação
+   que dependa de infraestrutura de terceiro;
+   afirmação sem esses campos é promessa, não
+   prova. Reforça, por via independente, a lição
+   de frescura de fonte da §10.89
+   (`source_date`, `source_freshness_state`).
+4. **Natureza jurídica inalterada, segunda
+   testemunha.** A fonte cita a afirmação pública
+   de 26/08/2026 do chefe do Departamento de
+   Regulação do BC, em painel da Febraban Tech
+   via Exame (primário não lido nesta ronda):
+   tokenizar não muda a natureza jurídica do
+   ativo — duplicata escritural tokenizada
+   continua duplicata. Confirma, por fonte nova,
+   o que os docs já registavam (§10.86 e
+   anteriores) e o campo
+   `issuer_legal_form_state`: o token herda o
+   regime do ativo, não cria um.
+
+Limite da fonte: página institucional de agência,
+interesse comercial em comunicação de fintech,
+sem autor nem data visíveis; serve como fonte
+nova do inventário de arquiteturas e da leitura
+de mercado, não como fonte primária do BCB nem
+do relatório da fase 1. Nomes de ferramentas e
+empresas citadas pela fonte não são reproduzidos
+além do necessário; nenhuma alegação sobre
+solvência de instituição nomeada foi feita ou
+registada.
+
+### Referências desta seção
+
+- Kaleidos (2026), "Drex: o que muda no marketing
+  de fintech quando o cronograma escorrega", lido
+  diretamente em 16/12/2026 —
+  http://kaleidos.com.br/blog/drex-o-que-muda-no-marketing-de-fintech?lang=en
+  (fontes citadas pela página: InfoMoney,
+  04/11/2025; Agência Brasil sobre o relatório
+  da fase 1, 26/02/2025; Exame, 26/08/2026 —
+  nenhum destes textos relido na fonte primária
+  nesta ronda).
+- Buscas de 16/12/2026 por Drex/tokenização e
+  CVM GTT: sem relatório da fase 2 nem anúncio
+  novo localizado; encontro do GTT hoje 9h–13h
+  ainda não ocorrido à hora da ronda.
+- Log da ronda: `docs/research/2026-12-16-round-298.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fonte independente
+nova nos docs (Kaleidos, dez/2026) com material
+ausente: inventário das quatro arquiteturas de
+privacidade da fase 1 com duas descartadas
+(computação confidencial e controle de acesso),
+mecanismo da tensão anonimato × visibilidade do
+supervisor e a regra de nomear a variável em
+aberto (`dependency_state`/`open_variable`).
+Não é fato novo: ausência de relatório da fase 2
+nas buscas e estado do Drex repetido. Esta ronda
+pode ser proposta para upload nomeando estes
+fatos, a partir de clone limpo sincronizado com
+origin/main e respeitando as exclusões
+permanentes.
