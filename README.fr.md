@@ -149,7 +149,7 @@ python -m pytest tests/ -q
 python -m bankproof.demo
 ```
 
-Suite de tests : 219 tests réussis (`python -m pytest tests/ -q`).
+Suite de tests : 226 tests réussis (`python -m pytest tests/ -q`).
 La démo synthétique calcule les ratios de capital, de levier, le LCR
 et le NSFR, construit l'arbre de somme de Merkle sur les passifs et
 émet une preuve d'inclusion pour un compte pseudonymisé — prouvant le

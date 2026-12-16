@@ -198,7 +198,22 @@
   not a finished state.
 - Formal engagement with the Basel Committee / national
   supervisors (including the BCB) on continuous Pillar 3
-  disclosure.
+  disclosure — **material prepared 2026-12-15 (round 283)**:
+  `docs/24-formal-engagement.md` is the submission-ready package
+  (proposal and non-proposal, honest limit in full, mapping to
+  the KM1/CC1/CC2/OV1/LIQ/Pillar 2 elements already named in
+  this repo with NOT PUBLISHED rows never invented, draft
+  comment-letter template signed pseudonymously, questions in
+  both directions, generic channel notes with no invented
+  address/URL/deadline/contact, re-runnable evidence index),
+  mechanically checked by `tests/test_formal_engagement.py` and
+  referencing the adoption path in `docs/15` rather than
+  duplicating it. Honest limit: the package has **not been
+  sent**; sending it and any reply, acceptance or silence from
+  the Basel Committee, the BCB or any supervisor is a
+  post-v1.0 limit under "só nós e código", not a gate, and no
+  endorser/signatory/affiliation is invented for the anonymous
+  authorship.
 
 ## Beyond v1.0
 
