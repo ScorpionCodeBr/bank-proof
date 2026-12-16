@@ -15714,3 +15714,152 @@ pode ser proposta para upload nomeando estes
 fatos, a partir de clone limpo sincronizado com
 origin/main e respeitando as exclusões
 permanentes.
+
+## 10.93 Vigésima nona volta SGS (dez/2026): agregados imóveis em out/2026 e M3 volta a responder; fontes novas nos docs medem os limites da API que publica as séries — janela de 10 anos recusada com HTTP 406, `ultimos/N` limitado a 20, sem endpoint de metadados — e desenham o bloco de proveniência que uma citação verificável precisa
+
+Ronda 306, 16/12/2026. Recolha primária direta na API
+do BCB em 16/12/2026, todas HTTP 200: M1 (27791)
+out/2026 650.687.929, M2 (27810) 7.910.949.081,
+M3 (27813) 14.266.116.876, M4 (27815)
+16.173.898.265, base restrita (1788) 438.019.276
+(todos R$ mil, saldo de fim de período), K (7534)
+1,47 em set e out/2026, M1 com ajuste sazonal
+(27841) ainda em set/2026 (650.724.890) — nenhum
+valor de nov/2026, nenhuma revisão: re-verificação,
+não fato novo. A leitura de M3, que falhou com
+HTTP 403 na ronda 296 (§10.90), respondeu nesta
+ronda com o mesmo valor já registado: a lacuna de
+leitura fecha-se, sem mudar o número.
+
+1. **Os limites da API são parte do dado citado.**
+   Fonte nova nos docs (projeto comunitário
+   bcb-br-mcp, página atualizada em 05/12/2026,
+   lida diretamente em 16/12/2026; cliente
+   independente, sem afiliação com o BCB, limites
+   declarados como medidos contra a API viva, não
+   inferidos de documentação): janela diária acima
+   de 10 anos é recusada com HTTP 406, e janela
+   aberta também (sem `dataFinal`, a API assume
+   hoje — o limite aplica-se à janela implícita);
+   `dados/ultimos/N` é limitado a 20 em qualquer
+   periodicidade; não há endpoint de metadados por
+   série (`/metadados` responde 404), pelo que a
+   frequência é inferida do espaçamento das
+   observações e a unidade não vem de fonte
+   nenhuma da API. Lição BankProof: citar "SGS
+   27791, out/2026" sem registar a janela pedida e
+   o canal é citação incompleta — o mesmo pedido
+   pode ser recusado, truncado a 20 pontos ou
+   respondido sem unidade conforme a forma da
+   consulta. Campos: `query_window`,
+   `query_form` (ultimos/janela), `unit_source`
+   (portal/inferida/ausente).
+2. **Bloco de proveniência por resposta, não por
+   documento.** A mesma fonte descreve um bloco de
+   proveniência em cada resposta: fonte, URL
+   canónica que reproduz a consulta, vintage dos
+   dados, instante real de extração e licença —
+   com três cuidados que estes docs ainda não
+   tinham nomeado: (a) `retrieved_at` é o instante
+   real da extração, não "agora" (resposta servida
+   de cache de 24h reporta a hora em que o índice
+   foi de facto buscado); (b) um bloco por
+   proveniência, nunca fundidos (índice do portal
+   e catálogo próprio separados); (c) uma
+   observação SGS é só `{data, valor}` — a data de
+   série mensal é o primeiro dia do período de
+   referência e algumas séries já chegam acumuladas
+   (só o nome o diz), e o SGS não guarda cópia
+   as-first-published: o valor citado é a versão
+   publicada no instante da extração, revisões
+   posteriores apagam a anterior. Valores calculados
+   pela fonte são marcados `derived: true` com as
+   convenções; valor publicado pelo BCB volta
+   verbatim. É o desenho que falta a uma prova que
+   cita séries externas: `retrieved_at_real`,
+   `as_first_published_available: false`,
+   `derived` por campo, proveniências separadas.
+3. **Licença não é domínio público.** A mesma fonte
+   regista que os dados do BCB são publicados sob
+   ODbL v1.0 (4.259 dos 4.260 datasets do portal
+   declaram `license_id: "odc-odbl"`, segundo a
+   fonte) — atribuição, share-alike em bases
+   derivadas e cláusula anti-DRM; não é CC0 nem
+   CC BY. Quem republica agregados dentro de uma
+   prova pública herda a licença do dado citado:
+   campo `data_licence` ao lado de cada série
+   externa, distinto da licença do código.
+4. **Migração SOAP→OData já tem ecossistema, e ele
+   cobra.** Fonte nova nos docs (Oliveira,
+   10/12/2026, lida diretamente): um intermediário
+   comercial já vende acesso às séries do SGS
+   (endpoints pagos por chamada, em USDC) com
+   "driver OData primário pronto para ativar quando
+   o BCB publicar a documentação em 15/12/2026",
+   fallback REST e assinatura ECDSA das respostas.
+   Registado como alegação do vendedor, não
+   verificado: nem os preços nem a assinatura
+   foram testados nesta ronda. O ponto estrutural
+   é outro: entre o anúncio (09/12) e o
+   desligamento do SOAP (15/01/2027, §10.90) nasce
+   uma camada paga de intermediação sobre dado
+   público — quem não migrar a tempo passa a
+   depender dela ou fica sem canal automatizado.
+   Para uma prova pública, depender de
+   intermediário pago para o verificador reler a
+   série citada quebra o "verifique você mesmo"
+   gratuito: o canal primário gratuito tem de estar
+   nomeado e testado antes do sunset, não depois.
+   Fonte adicional nova (Inovação Financeira,
+   15/12/2026, lida diretamente) confirma de forma
+   independente a data de 15/12/2026 da nova
+   plataforma e regista que a publicação do BCB
+   não detalhou cada recurso do novo ambiente —
+   segunda testemunha da data, e do limite do que
+   foi anunciado.
+
+### Referências desta seção
+
+- BCB SGS séries 27791, 27810, 27813, 27815, 1788,
+  7534, 27841 via API, lidas diretamente em
+  16/12/2026 (todas HTTP 200; out/2026, 27841 em
+  set/2026) —
+  https://api.bcb.gov.br/dados/serie/bcdata.sgs.27791/dados/ultimos/3?formato=json
+- Projeto bcb-br-mcp (2026), "Banco Central do
+  Brasil (BCB) — SGS Time Series MCP Server",
+  página atualizada em 05/12/2026, lida diretamente
+  em 16/12/2026 — https://ai.tn/mcp/io-github-sidneybissoli--bcb-br-mcp
+  (cliente comunitário independente; limites da
+  API declarados como medidos contra a API viva;
+  nenhum dado pessoal da página é reproduzido).
+- Oliveira, T. C. (2026), "Migrating from BCB SGS
+  SOAP to REST, OData, and MCP Before Jan 15,
+  2027", DEV Community, 10/12/2026, lido
+  diretamente em 16/12/2026 —
+  https://community.benhalpern.com/oliveiratc/migrating-from-bcb-sgs-soap-to-rest-odata-and-mcp-before-jan-15-2027-19l1
+  (material de vendedor; preços e assinaturas não
+  verificados).
+- Inovação Financeira (2026), "Banco Central
+  atualiza sistema de dados financeiros e prepara
+  nova plataforma", 15/12/2026, lido diretamente
+  em 16/12/2026 —
+  https://inovacaofinanceira.com.br/banco-central-atualiza-sistema-dados-financeiros-nova-plataforma
+- Log da ronda: `docs/research/2026-12-16-round-306.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (c) Fontes independentes
+novas nos docs lidas diretamente — limites medidos
+da API do SGS (HTTP 406 acima de 10 anos/janela
+aberta, `ultimos/N` ≤ 20, sem endpoint de
+metadados), desenho do bloco de proveniência por
+resposta (`retrieved_at` real, sem cópia
+as-first-published, `derived` por campo), licença
+ODbL dos dados e camada paga de intermediação
+nascida na janela de migração SOAP→OData; (e)
+fechamento da lacuna de leitura do M3 da ronda
+296 (HTTP 403 → HTTP 200, mesmo valor). Não é
+fato novo: M1–M4/base/K de out/2026 idênticos,
+sem nov/2026. Esta ronda pode ser proposta para
+upload nomeando estes fatos, a partir de clone
+limpo sincronizado com origin/main e respeitando
+as exclusões permanentes.
