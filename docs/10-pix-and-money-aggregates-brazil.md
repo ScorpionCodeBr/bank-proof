@@ -14968,3 +14968,138 @@ PODE ser proposta para um lote de upload nomeando
 estes fatos — sujeita ao upload hold vigente do
 BankProof (lote local entrelaça material excluído;
 nada proposto nem enviado agora).
+
+## 10.88 Vigésima sétima volta MED/SPI (dez/2026): a série diária publica 14/12/2026 com queda de 13,4% na contagem vs a segunda-feira anterior — primeira evidência quantitativa primária sobre a alegada falha do SPI de 14/12, ainda sem nota do BCB localizada; MED e disponibilidade imóveis
+
+Coleta direta em 15/12/2026 (~23h20 -03) dos quatro
+payloads do BCB/Olinda, comparada com a §10.85
+(ronda 261, 15/12/2026 ~04h43 -03).
+
+### 1. O dia 14/12 entrou na série diária — e destoa
+
+- `PixLiquidadosAtual` passou de 2.232 para **2.233
+  dias**: o dia novo é **14/12/2026 (segunda-feira),
+  253.104.957 transações liquidadas, R$ 180,43 bi,
+  ticket médio R$ 712,86**. Contra a segunda-feira
+  anterior (07/12/2026: 292.350.878 transações,
+  R$ 187,60 bi), a contagem cai **13,4%** e o valor
+  cai 3,8%. Contra 30/11/2026 (294.313.817;
+  R$ 231,60 bi, recorde de valor) a contagem cai
+  14,0%. Nas dez segundas-feiras anteriores da série
+  primária, contagens abaixo de 254 milhões só
+  ocorreram em 12/10 (191,9 mi, feriado), 19/10
+  (216,1 mi), 26/10 (211,0 mi), 02/11 (180,3 mi,
+  feriado), 16/11 (241,3 mi) e 23/11 (238,9 mi) —
+  ou seja, 14/12 está abaixo das duas segundas
+  imediatamente anteriores por margem larga, mas
+  dentro da faixa histórica de segundas de
+  outubro/novembro. Leitura honesta: é **evidência
+  quantitativa primária compatível** com uma manhã
+  de degradação (a alegação da §10.79/§10.82/§10.85
+  era falha na manhã de 14/12, reclamações 9h–12h),
+  mas **não é prova** de falha do SPI: a série é
+  diária e agregada, não separa manhã de tarde, e
+  variação de calendário/demanda não foi controlada.
+  O ticket médio mais alto (R$ 712,86 vs R$ 641,70
+  em 07/12) é consistente com perda concentrada em
+  transações pequenas (varejo da manhã), mas também
+  é consistente com composição de fim de ano; fica
+  registado como observação, não como conclusão.
+- A fonte staging única (ecloudms/RBMT, atualizada
+  15/12/2026) continua a ser a **única** localizada
+  que afirma comunicado do BCB confirmando
+  "problemas técnicos no SPI" na manhã de 14/12,
+  com reclamações Downdetector 9h–12h (Banco
+  Central 1.908; demais instituições na casa das
+  centenas/milhar). Buscas desta ronda pela frase
+  do alegado comunicado não localizaram nota do BCB
+  nem segunda fonte independente com a confirmação.
+  Registos D24 de 14/12 localizados são de
+  instituição (canal/home banking afetando Pix),
+  não do trilho. A alegação segue **não verificada**
+  quanto à confirmação oficial; o que mudou é que
+  agora existe um número primário do próprio dia
+  para confrontar, e ele aponta para baixo.
+- A verificação decisiva continua a ser o payload
+  de interrupções de janeiro (janela out–dez/2026),
+  pela divulgação mensal até o dia 20 (§10.85).
+
+### 2. Imóveis — MED, disponibilidade, interrupções
+
+- **MED imóvel:** três coletas de
+  `EstatisticasFraudesPix(Database='')` (serviço
+  `Pix_DadosAbertos`) devolveram o mesmo hash
+  `83157d70516f…` (62.574 bytes, 58 meses,
+  jan/2022–out/2026), idêntico ao da §10.85. Sem
+  nov/2026 (esperado ~28/12/2026, 30 dias após o
+  fim do mês, conforme a descrição do recurso no
+  Portal de Dados Abertos lida nesta ronda).
+- **Disponibilidade imóvel:** `PixDisponibilidadeSPI`
+  byte a byte idêntico (SHA-256 `b2e7fb3a…`, 70
+  meses, nov/2026 = 100,00000%).
+- **Interrupções imóveis:** `PixInterrupcaoSPI`
+  idêntico (SHA-256 `e7c56a88…`, 1 registo TOTAL
+  "-"): janela de três meses ainda vazia, como
+  esperado antes da divulgação de janeiro.
+- Fontes secundárias relidas (aktium, creditometro,
+  ecarts, guardardinheiro — dez/2026) repetem os
+  números jan–out/2026 já registados (31,67 mi
+  contestados; 90,92% rejeitados; R$ 855,1 mi
+  devolvidos de R$ 6,49 bi aceitos, 13,18%); nenhum
+  valor novo. A projeção Silverguard de ~39 mi de
+  contestações em 2026 (via Agência O Globo,
+  07/12/2026) já constava do material registado;
+  projeção não é dado primário e não entra como
+  fato.
+
+### 3. Lição para o BankProof
+
+A sequência 14/12 mostra o custo de um trilho sem
+prova contínua pública: três dias de alegação
+(14–15/12) sustentada por uma fonte staging e por
+reclamações sem denominador, enquanto o primeiro
+número primário do dia só aparece na série diária
+seguinte e mesmo assim não separa hora, componente
+nem causa. Um objeto de prova horário por
+instituição e um índice de disponibilidade do
+trilho com janela curta e denominador declarado
+teriam resolvido a pergunta "foi o SPI ou foram os
+canais?" no próprio dia, sem depender de comunicado
+posterior. É a mesma lição da taxonomia de evidência
+da §10.85, agora com o dado do dia na mesa.
+
+Fontes desta ronda:
+
+- BCB/Olinda, coleta direta 15/12/2026:
+  `SPI/PixLiquidadosAtual` (2.233 dias; 14/12/2026:
+  253.104.957 transações, R$ 180,43 bi),
+  `SPI/PixDisponibilidadeSPI` (70 meses, hash
+  `b2e7fb3a…`), `SPI/PixInterrupcaoSPI` (1 registo,
+  hash `e7c56a88…`),
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (58 meses, hash `83157d70…`, 3 coletas idênticas).
+- BCB, Portal de Dados Abertos, descrição do recurso
+  Estatísticas de suspeitas de fraudes no Pix (MED)
+  (publicação 30 dias após o fim do mês), lida via
+  busca em 15/12/2026 —
+  https://dadosabertos.bcb.gov.br/dataset/pix/resource/7eb5efdd-d4dd-47da-a74a-d93ce68ea185
+- RBMT/ecloudms (staging), "Pix está fora do ar?
+  Usuários relatam problema em transação nesta
+  segunda (14)", atualizado 15/12/2026 — fonte única
+  da alegada confirmação do BCB, não verificada.
+- Buscas de 15/12/2026 pela frase do alegado
+  comunicado e por instabilidade em 15/12: nenhuma
+  nota do BCB localizada; registos D24 de 14/12 são
+  de instituição.
+- Log da ronda: `docs/research/2026-12-15-round-287.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (b) Valor novo na série
+primária: 14/12/2026 publicado em
+`PixLiquidadosAtual` (253.104.957 transações,
+-13,4% vs 07/12), primeira evidência quantitativa
+primária sobre o dia da alegada falha. Não é fato
+novo: MED, disponibilidade e interrupções idênticos
+à §10.85; números secundários jan–out/2026
+repetidos. Alegação de confirmação oficial segue
+não verificada e registada como tal.
