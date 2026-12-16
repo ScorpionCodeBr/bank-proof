@@ -48,8 +48,19 @@
   Ed25519 mirror-receipt verification in both implementations,
   registry as authority on kind/independence), 30 ratios
   cases, 24 freshness cases and the transparency vectors with
-  identical verdicts, flags and per-check results). Rust/Go port
-  still open.
+  identical verdicts, flags and per-check results). Third
+  implementation added 2026-12-15 (round 284): dependency-free
+  C11 in `impl-c/` (own SHA-256 from FIPS 180-4; canonical
+  encoding v1 core only — account-id derivation, leaf/node/group
+  hashes, tree build, inclusion proofs and the standalone
+  inclusion verifier; no snapshot verifier, ratios, Ed25519 or
+  transparency log, which remain Python/JS), cross-checked
+  against Python-generated vectors (272/272 checks, incl. the
+  golden roots) and wired into `scripts/ci_check.py` as step 7
+  (`c-cross-check`; a missing C compiler fails, never skips).
+  C was chosen because a C compiler is available in this
+  environment and no Rust/Go toolchain is. Rust/Go port still
+  open.
 - Machine-readable schemas validated in CI; proof-object
   examples; reproducible builds; pinned dependencies. Schemas
   done locally 2026-12-15 (round 264): `spec/proof-object.schema.json`

@@ -15,6 +15,7 @@ a time):
 4. JS cross-check     node impl-js/test.mjs           (round 261)
 5. dashboard test     node dashboard/test.mjs         (round 262)
 6. reproducible build scripts/reproducible_build.py --check (docs/17)
+7. C cross-check      impl-c/run_crosscheck.py        (round 284)
 
 The GitHub Actions workflow (.github/workflows/ci.yml) runs exactly
 this script after installing the pinned toolchain, so "green in CI"
@@ -22,8 +23,10 @@ and "green locally" mean the same thing. Standard library only.
 Exit code: 0 when every selected step passes, 1 when any fails,
 2 on usage error. A missing `node` is a failure, not a skip: the
 second implementation agreeing with the first is a v0.2 gate, and
-silently skipping it would fake that gate. Use --skip-node only
-for a deliberate partial local run; CI never passes it.
+silently skipping it would fake that gate. Likewise a missing C
+compiler makes step 7 exit 127 (impl-c/run_crosscheck.py), never a
+silent skip. Use --skip-node only for a deliberate partial local
+run; CI never passes it.
 """
 import argparse
 import shutil
@@ -44,6 +47,7 @@ def build_steps(python=sys.executable):
         ("dashboard-test", ["node", "dashboard/test.mjs"]),
         ("reproducible-build",
          [python, "scripts/reproducible_build.py", "--check"]),
+        ("c-cross-check", [python, "impl-c/run_crosscheck.py"]),
     ]
 
 

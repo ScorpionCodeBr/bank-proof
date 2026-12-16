@@ -145,7 +145,7 @@ python -m pytest tests/ -q
 python -m bankproof.demo
 ```
 
-Suite de pruebas: 226 pruebas superadas (`python -m pytest tests/ -q`).
+Suite de pruebas: 231 pruebas superadas (`python -m pytest tests/ -q`).
 La demo sintética calcula razones de capital, apalancamiento, LCR y
 NSFR, construye el árbol de suma de Merkle sobre los pasivos y emite
 una prueba de inclusión para una cuenta seudonimizada — probando el
