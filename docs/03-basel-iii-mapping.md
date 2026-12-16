@@ -2149,6 +2149,79 @@ Pillar 3 final standard still unpublished in search
 15 December 2026; CP 132/133 deadline 24 February 2027
 unchanged; EBA ESG ITS (EBA/ITS/2026/02) unchanged.
 
+**Pipeline 2026–2027 — update of 16 December 2026 (round
+289).** **First RCAP assessment of the December 2017 RWA
+revisions — Hong Kong SAR compliant (15 December 2026),
+with a material transition-clock finding.** The Basel
+Committee's media release of 15 December 2026 (read
+directly) publishes the RCAP assessment of Hong Kong
+SAR's implementation of the Basel III credit and
+operational risk-weighted asset standards: overall grade
+**compliant**, the highest, and explicitly the first
+jurisdictional assessment of the December 2017 RWA
+revisions; market-risk and output-floor assessments
+follow once credit/operational reviews complete. The
+Global Banker (published 16 December 2026, read
+directly; secondary, documents used listed) reports the
+component detail the release omits: three of four
+components compliant, the standardised approach to
+credit risk **largely compliant** on one material and
+twelve non-material findings, team led by Steven Maijoor
+(De Nederlandsche Bank). The material finding is a
+transition-clock dispute: Basel bars ratings embedding
+implicit government support for exposures to banks,
+allowing up to five years' transition from 1 January
+2023; Hong Kong implemented on 1 January 2025 and ran
+the full five years from local adoption, ending
+1 January 2030 — two years past Basel's cut-off — and
+the assessors measured the relief against Basel's
+original end date, not the local start. The HKMA called
+the parallel shift "a conscious decision" and estimated
+low impact on a five-bank sample, but that estimate
+assumed a planned portfolio adjustment by the most
+affected bank; the Basel method grades balance sheets
+as they stand, so the finding is material for the whole
+transition. **ECB extension lands one day inside the
+Basel limit (14 December 2026).** The ECB's press
+release of 14 December 2026 (read directly) extends to
+31 December 2027 the transitional arrangement letting
+banks use ECAI ratings that assume implicit government
+support for exposures to institutions (amending
+Regulation (EU) 2016/445 and Guideline (EU) 2017/697;
+CRR art. 138(g) prohibition, art. 495e transition
+available to 31 December 2029 at the latest). The ECB
+had set 1 January 2027 in its 2025 options-and-
+discretions review because ECAIs needed methodology
+time; several now publish support-free ratings, the EBA
+clarified the same day that existing ECAI mappings apply
+to them, and the extra year is for banks' systems. The
+Global Banker's reading: after Hong Kong, using the EU
+headroom to 2029 would knowingly choose a deviation
+already classed material. Reading for BankProof: (i) a
+transition is a dated state, not a duration — the proof's
+provenance tuple needs the relief's Basel end date and
+the jurisdiction's chosen end date as separate fields,
+because the same five-year relief is compliant or
+material depending on which clock it is measured
+against; a Pillar 3 cell computed under a relief must
+name the relief, its basis and its expiry, or two banks'
+identical risk weights are not the same number. (ii)
+"Planned adjustment" is not evidence: RCAP grades the
+balance sheet as it stands, which is exactly the
+discipline a daily proof enforces mechanically — a
+committed snapshot cannot borrow credibility from an
+intended future portfolio. (iii) Support-assuming
+ratings are a disclosure-basis problem of the same kind
+as round 213's tuple: the rating's support assumption is
+part of the number's definition and belongs in the
+committed metadata. NOT new: machine-readable Pillar 3
+final standard still unpublished in search 16 December
+2026 (newest remains the 1 October 2026 approval,
+"around year-end"); CP 132/133 deadline 24 February
+2027 unchanged; no new BCB prudential act located since
+round 253 (Res. BCB 626/2026, 15 December 2026, concerns
+consortium administrators, outside this topic).
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
