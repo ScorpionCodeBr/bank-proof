@@ -13,8 +13,9 @@ JavaScript version (round 261) was the interim cross-check because
 no Rust or Go toolchain was available in the environment where it
 was written; that is still true here — `gcc`/`cc` is available,
 `rustc`/`go` are not. This C version is therefore an **additional
-compiled-language cross-check**, not the Rust/Go port: **the
-Rust/Go port remains open** and should reproduce the same vectors.
+compiled-language cross-check**, not the Rust/Go port. (Update,
+round 285: the Go port now exists in `impl-go/`, reproducing the
+same vectors; a Rust port remains possible future work.)
 
 ## What is here
 
@@ -69,11 +70,13 @@ exits 0/1.
   verifier, no Basel ratio checks, no Ed25519 signatures, no
   freshness policy, no transparency log or archivist — those
   remain Python/JS. This proves the encoding core agrees across
-  three implementations; it does not re-verify whole snapshots.
-- **The Rust/Go port is still open.** C was chosen because a C
-  compiler exists in this environment and Rust/Go toolchains do
-  not; that is an environment fact, not a claim that C discharges
-  the roadmap item.
+  implementations (Python, JS, C, and Go since round 285); it
+  does not re-verify whole snapshots.
+- **The Go port landed in round 285** (`impl-go/`); Rust remains
+  unported. C was chosen because a C compiler existed in this
+  environment and no Rust/Go toolchain did at the time; that was
+  an environment fact, not a claim that C discharged the
+  roadmap item (the Go port does, round 285).
 - **Not audited.** The SHA-256 and the tree code are prototype
   implementations written for cross-checking. No constant-time
   claim is made or needed for hashing public proof data; do not

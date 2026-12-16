@@ -59,8 +59,17 @@
   golden roots) and wired into `scripts/ci_check.py` as step 7
   (`c-cross-check`; a missing C compiler fails, never skips).
   C was chosen because a C compiler is available in this
-  environment and no Rust/Go toolchain is. Rust/Go port still
-  open.
+  environment and no Rust/Go toolchain was. Go port done
+  2026-12-15 (round 285): dependency-free Go in `impl-go/`
+  (standard library only; same canonical encoding v1 core scope
+  as impl-c — id derivation, tree build, inclusion proofs and
+  standalone inclusion verifier; no snapshot verifier, ratios,
+  Ed25519 or transparency log), cross-checked against the same
+  Python-generated cases/tampers as impl-c (84 checks, golden
+  roots pinned) and wired into `scripts/ci_check.py` as step 8
+  (`go-cross-check`; a missing Go toolchain fails, never skips).
+  The named "Rust or Go" item is met by the Go port; a Rust port
+  remains possible future work, not a gate.
 - Machine-readable schemas validated in CI; proof-object
   examples; reproducible builds; pinned dependencies. Schemas
   done locally 2026-12-15 (round 264): `spec/proof-object.schema.json`

@@ -214,7 +214,7 @@ Inclusion proof for account acct-00000: 16 group leaf hashes + 10 main-proof ste
 
 The inclusion proof has two parts: the group's 16 leaf hashes plus the group
 sum, and a 10-step main-tree path with direction bits, over 775 groups of
-16 accounts. Test suite: 231 tests passing (`python -m pytest tests/ -q`).
+16 accounts. Test suite: 236 tests passing (`python -m pytest tests/ -q`).
 
 No real bank data is included. All examples are synthetic.
 

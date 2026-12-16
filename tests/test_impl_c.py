@@ -5,14 +5,14 @@ These never compile C (that is scripts/ci_check.py step 7,
 impl-c/run_crosscheck.py): they pin that the impl-c files exist,
 that the checked-in vectors.h still matches what the Python
 reference generates (roots recomputed here, header byte-identical
-to the generator's render), and that the honest limits — Rust/Go
-port still open, not audited, core only — cannot be silently
+to the generator's render), and that the honest limits — Go port in impl-go/ (round 285), not
+audited, core only — cannot be silently
 dropped from impl-c/README.md.
 
 Mutation check (by construction): editing a root in vectors.h
 fails test_vectors_header_matches_generator_render; changing a
 case balance in the generator without regenerating fails the same
-test; deleting the "Rust/Go port remains open" or "Not audited"
+test; deleting the "Go port now exists" or "Not audited"
 lines fails test_readme_states_honest_limits.
 """
 import importlib.util
@@ -53,7 +53,7 @@ def test_vectors_header_matches_generator_render():
 
 def test_readme_states_honest_limits():
     text = (IMPL_C / "README.md").read_text(encoding="utf-8")
-    assert "Rust/Go port remains open" in text
+    assert "Go port now exists" in text
     assert "Not audited" in text
     assert "Core encoding only" in text
     assert "no Ed25519" in text

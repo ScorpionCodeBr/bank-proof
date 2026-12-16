@@ -1,0 +1,2418 @@
+{
+  "_generated_by": "impl-go/generate_go_vectors.py from the Python reference (src/bankproof/merkle.py + verify.py); do not edit by hand, regenerate instead. Synthetic data only.",
+  "cases": [
+    {
+      "accounts": [],
+      "grouped": false,
+      "k_anonymity": 0,
+      "name": "empty",
+      "privacy_floor_met": false,
+      "proofs": [],
+      "root_hex": "36a552945c27d8d09db2f359ab93b1f85a3e1e92216a04344748c8a42ae0e2e7",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 0
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "a1"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 1,
+      "name": "one",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": []
+          },
+          "ref": "a1"
+        }
+      ],
+      "root_hex": "9031fe373744c91ff2ea5efdd4c7f9f60b8d9b16bf2bd3b3cbf42b0e4f7f5f22",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 100
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "a1"
+        },
+        {
+          "balance": 200,
+          "ref": "a2"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 2,
+      "name": "two",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "d8f7c281e75e2b1dd634cd02faa09f4f7d30fdbc3b22e667f342c6c03da9fc72",
+                "sibling_sum": 200
+              }
+            ]
+          },
+          "ref": "a1"
+        },
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "9031fe373744c91ff2ea5efdd4c7f9f60b8d9b16bf2bd3b3cbf42b0e4f7f5f22",
+                "sibling_sum": 100
+              }
+            ]
+          },
+          "ref": "a2"
+        }
+      ],
+      "root_hex": "a8a76cb2bb9882a5c24e1d9a84743910479bc8235a68f1e4f5d2325f5f9ac6d4",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 300
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "a1"
+        },
+        {
+          "balance": 200,
+          "ref": "a2"
+        },
+        {
+          "balance": 300,
+          "ref": "a3"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 3,
+      "name": "three",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "eb98966862c662c8e62ecb811111557e146982a928c358b6718a43501f650de3",
+                "sibling_sum": 300
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "9031fe373744c91ff2ea5efdd4c7f9f60b8d9b16bf2bd3b3cbf42b0e4f7f5f22",
+                "sibling_sum": 100
+              }
+            ]
+          },
+          "ref": "a2"
+        }
+      ],
+      "root_hex": "f711bf2d47027dd12017b56cd001a918bbb2ee274b0ba83df11b52936bd9ff10",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 600
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "a1"
+        },
+        {
+          "balance": 200,
+          "ref": "a2"
+        },
+        {
+          "balance": 300,
+          "ref": "a3"
+        },
+        {
+          "balance": 400,
+          "ref": "a4"
+        },
+        {
+          "balance": 50,
+          "ref": "a5"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 5,
+      "name": "five",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              null,
+              null,
+              {
+                "direction": "L",
+                "sibling_hex": "786cb3a63b587464bde58a756e1fdfefac1cb8b52149f078c6a84a0ffff36835",
+                "sibling_sum": 950
+              }
+            ]
+          },
+          "ref": "a1"
+        },
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "d8f7c281e75e2b1dd634cd02faa09f4f7d30fdbc3b22e667f342c6c03da9fc72",
+                "sibling_sum": 200
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "1190ade4ac4c2c0b2ecc5b8da0f0b8617a75164e9c4b50b9d311183a4a73be39",
+                "sibling_sum": 700
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "9031fe373744c91ff2ea5efdd4c7f9f60b8d9b16bf2bd3b3cbf42b0e4f7f5f22",
+                "sibling_sum": 100
+              }
+            ]
+          },
+          "ref": "a5"
+        }
+      ],
+      "root_hex": "bce83506297ba5aec130fc1feb2332b67a5f81d474d8d88b17927c6a37d2443e",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 1050
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 15,
+      "name": "sub-floor-15",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+                "sibling_sum": 433
+              },
+              {
+                "direction": "L",
+                "sibling_hex": "b4fc4a2ca6287c6eb0cbd0d41ad3a12d9ecd1ee8e09f36aad81947bd7bc9454b",
+                "sibling_sum": 422
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "cdf8f81b71e52d8b5302199519d241116b1c4f03cc3558562c958fdf5f967bef",
+                "sibling_sum": 1695
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "724d904a119421bdf68a724281bd90a18d1f83191bc9e3a657e2558709c6a6b2",
+                "sibling_sum": 2735
+              }
+            ]
+          },
+          "ref": "acct-0001"
+        },
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9",
+                "sibling_sum": 396
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "1c0761e29993dcc0383e37cb7fb8fbe21b9fc4f36b41d2c7686f2f8cd0f506ee",
+                "sibling_sum": 211
+              },
+              {
+                "direction": "L",
+                "sibling_hex": "a7830d867064779fdd5aa49cb9317ef491aba120ac582b425d96461cae810ae4",
+                "sibling_sum": 1510
+              },
+              {
+                "direction": "L",
+                "sibling_hex": "dd9c44c39f5770b289c66d708aea0c73db164c4e3576fa4c764ad52f96d59928",
+                "sibling_sum": 2650
+              }
+            ]
+          },
+          "ref": "acct-0015"
+        }
+      ],
+      "root_hex": "af59c8bd35c313c93e59449d28ee71bc3b5df1eaeeb0d5bbb2d7608c1e4635ae",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 5385
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "floor-16",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "2070ec4c92239f4c1d8a71830ae9b5bd5e2f9b08e2fede48b8a1d818b2d028c2",
+              "4e08e60d43e7dd78f0ddeb95e0739f4332b4da4a9b57fd1ef585abc7fabddcfa",
+              "b70111b0700a4a538864152a66620c76576b4ea9926a26ee8c6d77b5ed0cf0f8",
+              "28d00a86f674ab894e78e2b8a09677b1326dac2778c2a6269dc5429a36b45ef8",
+              "1c0761e29993dcc0383e37cb7fb8fbe21b9fc4f36b41d2c7686f2f8cd0f506ee",
+              "fca5191373dd3ee7bd52c71f365305bcbb85b0f1f28694ee0b28c544781871a0",
+              "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9",
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 6040,
+            "main_proof": []
+          },
+          "ref": "acct-0001"
+        }
+      ],
+      "root_hex": "8bbeaf5a6d2168a8cc47d7fbd9f99cee97164c185319b1c150bbd28b2a55f6dc",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 6040
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-17",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "2070ec4c92239f4c1d8a71830ae9b5bd5e2f9b08e2fede48b8a1d818b2d028c2",
+              "4e08e60d43e7dd78f0ddeb95e0739f4332b4da4a9b57fd1ef585abc7fabddcfa",
+              "b70111b0700a4a538864152a66620c76576b4ea9926a26ee8c6d77b5ed0cf0f8",
+              "28d00a86f674ab894e78e2b8a09677b1326dac2778c2a6269dc5429a36b45ef8",
+              "1c0761e29993dcc0383e37cb7fb8fbe21b9fc4f36b41d2c7686f2f8cd0f506ee",
+              "fca5191373dd3ee7bd52c71f365305bcbb85b0f1f28694ee0b28c544781871a0",
+              "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9",
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "3c170568f6c0422b924b8476b88035791ab6f00aa9431829b3b6052b5d3a6374",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 6732,
+            "main_proof": []
+          },
+          "ref": "acct-0017"
+        }
+      ],
+      "root_hex": "36667b31bc1bf4fa64ddac6971746b5a59affdd658d440b30f1601dddbbf1d53",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 6732
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        },
+        {
+          "balance": 840,
+          "ref": "acct-0021"
+        },
+        {
+          "balance": 877,
+          "ref": "acct-0022"
+        },
+        {
+          "balance": 914,
+          "ref": "acct-0023"
+        },
+        {
+          "balance": 951,
+          "ref": "acct-0024"
+        },
+        {
+          "balance": 988,
+          "ref": "acct-0025"
+        },
+        {
+          "balance": 1025,
+          "ref": "acct-0026"
+        },
+        {
+          "balance": 1062,
+          "ref": "acct-0027"
+        },
+        {
+          "balance": 1099,
+          "ref": "acct-0028"
+        },
+        {
+          "balance": 1136,
+          "ref": "acct-0029"
+        },
+        {
+          "balance": 1173,
+          "ref": "acct-0030"
+        },
+        {
+          "balance": 1210,
+          "ref": "acct-0031"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-31",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "2070ec4c92239f4c1d8a71830ae9b5bd5e2f9b08e2fede48b8a1d818b2d028c2",
+              "640076a9de82617e91476b4fdf919dfbcdae88b10a14656953b1caf9160ec734",
+              "69ba3a762775984a949cfd0ff185213c95b8d4669fde653656d9c44a4cfbafc9",
+              "4e08e60d43e7dd78f0ddeb95e0739f4332b4da4a9b57fd1ef585abc7fabddcfa",
+              "b70111b0700a4a538864152a66620c76576b4ea9926a26ee8c6d77b5ed0cf0f8",
+              "28d00a86f674ab894e78e2b8a09677b1326dac2778c2a6269dc5429a36b45ef8",
+              "162b7d84c41abbf41d6bc47269d65185b3e845f0d7d28ba9ad9dc71200a5882b",
+              "1c0761e29993dcc0383e37cb7fb8fbe21b9fc4f36b41d2c7686f2f8cd0f506ee",
+              "fca5191373dd3ee7bd52c71f365305bcbb85b0f1f28694ee0b28c544781871a0",
+              "45feb35e6dd6cfe57d6280daa55ec62ab47563d82bd1b183b6cd6d00ba3ad26a",
+              "c66591cc988797ef0ce802ded529f663ad007243ae457dc189043839bf3a4ee5",
+              "25e35c015a87794e7454d45352469161001fb421d3487aba6eb577365cb9b329",
+              "a9b25b4e5cfd038bdcd93f609f778fdd4362cc2746dadc977a9a619b19e8db1b",
+              "db7bdc91454a820917a9b2132d2f8b3fbc792002795d3703883dff8d91138a22",
+              "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9",
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "3c170568f6c0422b924b8476b88035791ab6f00aa9431829b3b6052b5d3a6374",
+              "5c8f68c87f64d2aacefc3f9014dcf5d406c6e5ebfe327fa2f3e7ecc27413789c",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "2f62a871764984b9ee63085603087c2338a970602a59a29ed2f327b5f19ca6c1",
+              "ae3960eccd8601f7fd356198c8da84b0a2a2569c82d34bef194210af7b14302c",
+              "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 20305,
+            "main_proof": []
+          },
+          "ref": "acct-0001"
+        }
+      ],
+      "root_hex": "35bd5cea1cf054c4c949a92eca01462dd529a5b70f857c1f3ca38c92f9e2bb66",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 20305
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        },
+        {
+          "balance": 840,
+          "ref": "acct-0021"
+        },
+        {
+          "balance": 877,
+          "ref": "acct-0022"
+        },
+        {
+          "balance": 914,
+          "ref": "acct-0023"
+        },
+        {
+          "balance": 951,
+          "ref": "acct-0024"
+        },
+        {
+          "balance": 988,
+          "ref": "acct-0025"
+        },
+        {
+          "balance": 1025,
+          "ref": "acct-0026"
+        },
+        {
+          "balance": 1062,
+          "ref": "acct-0027"
+        },
+        {
+          "balance": 1099,
+          "ref": "acct-0028"
+        },
+        {
+          "balance": 1136,
+          "ref": "acct-0029"
+        },
+        {
+          "balance": 1173,
+          "ref": "acct-0030"
+        },
+        {
+          "balance": 1210,
+          "ref": "acct-0031"
+        },
+        {
+          "balance": 1247,
+          "ref": "acct-0032"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-32",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "2070ec4c92239f4c1d8a71830ae9b5bd5e2f9b08e2fede48b8a1d818b2d028c2",
+              "640076a9de82617e91476b4fdf919dfbcdae88b10a14656953b1caf9160ec734",
+              "69ba3a762775984a949cfd0ff185213c95b8d4669fde653656d9c44a4cfbafc9",
+              "4e08e60d43e7dd78f0ddeb95e0739f4332b4da4a9b57fd1ef585abc7fabddcfa",
+              "b70111b0700a4a538864152a66620c76576b4ea9926a26ee8c6d77b5ed0cf0f8",
+              "28d00a86f674ab894e78e2b8a09677b1326dac2778c2a6269dc5429a36b45ef8",
+              "162b7d84c41abbf41d6bc47269d65185b3e845f0d7d28ba9ad9dc71200a5882b",
+              "1c0761e29993dcc0383e37cb7fb8fbe21b9fc4f36b41d2c7686f2f8cd0f506ee",
+              "fca5191373dd3ee7bd52c71f365305bcbb85b0f1f28694ee0b28c544781871a0",
+              "45feb35e6dd6cfe57d6280daa55ec62ab47563d82bd1b183b6cd6d00ba3ad26a",
+              "c66591cc988797ef0ce802ded529f663ad007243ae457dc189043839bf3a4ee5",
+              "f176289c7f62567a5869ad5fae70e750a763b648251ec831645faea5cb9c5f32",
+              "25e35c015a87794e7454d45352469161001fb421d3487aba6eb577365cb9b329",
+              "a9b25b4e5cfd038bdcd93f609f778fdd4362cc2746dadc977a9a619b19e8db1b",
+              "db7bdc91454a820917a9b2132d2f8b3fbc792002795d3703883dff8d91138a22",
+              "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9"
+            ],
+            "group_sum": 11923,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "ca9cd3808922e215d9d7d716e96b6d0476a01e458c2e0328f838dc78fb46ddff",
+                "sibling_sum": 9629
+              }
+            ]
+          },
+          "ref": "acct-0032"
+        }
+      ],
+      "root_hex": "4186c48578e99e9f37446f205351ee0daab510997a88e7cc7c3f85f1c03c264b",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 21552
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        },
+        {
+          "balance": 840,
+          "ref": "acct-0021"
+        },
+        {
+          "balance": 877,
+          "ref": "acct-0022"
+        },
+        {
+          "balance": 914,
+          "ref": "acct-0023"
+        },
+        {
+          "balance": 951,
+          "ref": "acct-0024"
+        },
+        {
+          "balance": 988,
+          "ref": "acct-0025"
+        },
+        {
+          "balance": 1025,
+          "ref": "acct-0026"
+        },
+        {
+          "balance": 1062,
+          "ref": "acct-0027"
+        },
+        {
+          "balance": 1099,
+          "ref": "acct-0028"
+        },
+        {
+          "balance": 1136,
+          "ref": "acct-0029"
+        },
+        {
+          "balance": 1173,
+          "ref": "acct-0030"
+        },
+        {
+          "balance": 1210,
+          "ref": "acct-0031"
+        },
+        {
+          "balance": 1247,
+          "ref": "acct-0032"
+        },
+        {
+          "balance": 1284,
+          "ref": "acct-0033"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-33",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "ea7c27d7ec9809997b568e381b145cd0413f1e42bfc8c8dea5147c548cdb3e93",
+              "3c170568f6c0422b924b8476b88035791ab6f00aa9431829b3b6052b5d3a6374",
+              "5c8f68c87f64d2aacefc3f9014dcf5d406c6e5ebfe327fa2f3e7ecc27413789c",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "2f62a871764984b9ee63085603087c2338a970602a59a29ed2f327b5f19ca6c1",
+              "ae3960eccd8601f7fd356198c8da84b0a2a2569c82d34bef194210af7b14302c",
+              "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 10913,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "a99557f31a4481ac249cac72ec08164582e3bb96f492e8a0a1efe3a60e068caf",
+                "sibling_sum": 11923
+              }
+            ]
+          },
+          "ref": "acct-0001"
+        },
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "ea7c27d7ec9809997b568e381b145cd0413f1e42bfc8c8dea5147c548cdb3e93",
+              "3c170568f6c0422b924b8476b88035791ab6f00aa9431829b3b6052b5d3a6374",
+              "5c8f68c87f64d2aacefc3f9014dcf5d406c6e5ebfe327fa2f3e7ecc27413789c",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "2f62a871764984b9ee63085603087c2338a970602a59a29ed2f327b5f19ca6c1",
+              "ae3960eccd8601f7fd356198c8da84b0a2a2569c82d34bef194210af7b14302c",
+              "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 10913,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "a99557f31a4481ac249cac72ec08164582e3bb96f492e8a0a1efe3a60e068caf",
+                "sibling_sum": 11923
+              }
+            ]
+          },
+          "ref": "acct-0033"
+        }
+      ],
+      "root_hex": "c3ee104243265750c45f81c37babc9981f62ad611ee957c173e4544350a0569d",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 22836
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        },
+        {
+          "balance": 840,
+          "ref": "acct-0021"
+        },
+        {
+          "balance": 877,
+          "ref": "acct-0022"
+        },
+        {
+          "balance": 914,
+          "ref": "acct-0023"
+        },
+        {
+          "balance": 951,
+          "ref": "acct-0024"
+        },
+        {
+          "balance": 988,
+          "ref": "acct-0025"
+        },
+        {
+          "balance": 1025,
+          "ref": "acct-0026"
+        },
+        {
+          "balance": 1062,
+          "ref": "acct-0027"
+        },
+        {
+          "balance": 1099,
+          "ref": "acct-0028"
+        },
+        {
+          "balance": 1136,
+          "ref": "acct-0029"
+        },
+        {
+          "balance": 1173,
+          "ref": "acct-0030"
+        },
+        {
+          "balance": 1210,
+          "ref": "acct-0031"
+        },
+        {
+          "balance": 1247,
+          "ref": "acct-0032"
+        },
+        {
+          "balance": 1284,
+          "ref": "acct-0033"
+        },
+        {
+          "balance": 1321,
+          "ref": "acct-0034"
+        },
+        {
+          "balance": 1358,
+          "ref": "acct-0035"
+        },
+        {
+          "balance": 1395,
+          "ref": "acct-0036"
+        },
+        {
+          "balance": 1432,
+          "ref": "acct-0037"
+        },
+        {
+          "balance": 1469,
+          "ref": "acct-0038"
+        },
+        {
+          "balance": 1506,
+          "ref": "acct-0039"
+        },
+        {
+          "balance": 1543,
+          "ref": "acct-0040"
+        },
+        {
+          "balance": 1580,
+          "ref": "acct-0041"
+        },
+        {
+          "balance": 1617,
+          "ref": "acct-0042"
+        },
+        {
+          "balance": 1654,
+          "ref": "acct-0043"
+        },
+        {
+          "balance": 1691,
+          "ref": "acct-0044"
+        },
+        {
+          "balance": 1728,
+          "ref": "acct-0045"
+        },
+        {
+          "balance": 1765,
+          "ref": "acct-0046"
+        },
+        {
+          "balance": 1802,
+          "ref": "acct-0047"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-47-last-merge",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "db7bdc91454a820917a9b2132d2f8b3fbc792002795d3703883dff8d91138a22",
+              "54b435c1743d2fa827187ac545f296fd259c6921f5a5d5ab1481424144f46b61",
+              "e0677fca36abad8d0e5e7c8d6e280b0379cffd2c2a89aa562b1a304ab1c9de1b",
+              "8d506af0434311b96b8f3ac5d4ffc81967f8c99fa1752d4ff83cad31b1785242",
+              "e7d865aac7c590b473b01bbc36e816b88d210db745caa7a3583d58e4bc422c6a",
+              "5b069a0f632d0beccfb8f9ca3d2fcacc91c9f870eed76b676ca7cbc9bdfd58b9",
+              "0bd9f4c0ffc925d6d6fbefc4eb245b9620fb21ff934a97b9dbfbd3d19fb9beba",
+              "d756069ff380554b3e1ef38731c0524b86e80b2f9433c6fffce72421b25c0b81",
+              "ea7c27d7ec9809997b568e381b145cd0413f1e42bfc8c8dea5147c548cdb3e93",
+              "3c170568f6c0422b924b8476b88035791ab6f00aa9431829b3b6052b5d3a6374",
+              "20bf25d65cca5fd8626768dbf47f88160964f66155a1c0a42fde0aadc18e39f6",
+              "e10dd49f6622645158694675631ae4c8c35b1e8bb3945e35a1a3a7cdc5d775f7",
+              "5c8f68c87f64d2aacefc3f9014dcf5d406c6e5ebfe327fa2f3e7ecc27413789c",
+              "4609393dba1ba297bd02809a81f4e7493e2791d87038a920b5087781401bfe52",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "03159adcc51901a1d735523c058343b2b99ca0b2f47d26b8d1deea54be666572",
+              "270502ceb71952648b642ebf142e8bdf17f92b924eaacf0e8d648665b4375725",
+              "2f62a871764984b9ee63085603087c2338a970602a59a29ed2f327b5f19ca6c1",
+              "ae3960eccd8601f7fd356198c8da84b0a2a2569c82d34bef194210af7b14302c",
+              "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+              "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+              "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+              "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+              "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 31035,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "a5fa77ed585edfa655ed600d726d3196c96cde197bb508e73027751ceb3b2c00",
+                "sibling_sum": 13662
+              }
+            ]
+          },
+          "ref": "acct-0047"
+        }
+      ],
+      "root_hex": "3dcf9721610fea6423825504fd4827302980206cfe6079d6ae1f8e2590080868",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 44697
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        },
+        {
+          "balance": 840,
+          "ref": "acct-0021"
+        },
+        {
+          "balance": 877,
+          "ref": "acct-0022"
+        },
+        {
+          "balance": 914,
+          "ref": "acct-0023"
+        },
+        {
+          "balance": 951,
+          "ref": "acct-0024"
+        },
+        {
+          "balance": 988,
+          "ref": "acct-0025"
+        },
+        {
+          "balance": 1025,
+          "ref": "acct-0026"
+        },
+        {
+          "balance": 1062,
+          "ref": "acct-0027"
+        },
+        {
+          "balance": 1099,
+          "ref": "acct-0028"
+        },
+        {
+          "balance": 1136,
+          "ref": "acct-0029"
+        },
+        {
+          "balance": 1173,
+          "ref": "acct-0030"
+        },
+        {
+          "balance": 1210,
+          "ref": "acct-0031"
+        },
+        {
+          "balance": 1247,
+          "ref": "acct-0032"
+        },
+        {
+          "balance": 1284,
+          "ref": "acct-0033"
+        },
+        {
+          "balance": 1321,
+          "ref": "acct-0034"
+        },
+        {
+          "balance": 1358,
+          "ref": "acct-0035"
+        },
+        {
+          "balance": 1395,
+          "ref": "acct-0036"
+        },
+        {
+          "balance": 1432,
+          "ref": "acct-0037"
+        },
+        {
+          "balance": 1469,
+          "ref": "acct-0038"
+        },
+        {
+          "balance": 1506,
+          "ref": "acct-0039"
+        },
+        {
+          "balance": 1543,
+          "ref": "acct-0040"
+        },
+        {
+          "balance": 1580,
+          "ref": "acct-0041"
+        },
+        {
+          "balance": 1617,
+          "ref": "acct-0042"
+        },
+        {
+          "balance": 1654,
+          "ref": "acct-0043"
+        },
+        {
+          "balance": 1691,
+          "ref": "acct-0044"
+        },
+        {
+          "balance": 1728,
+          "ref": "acct-0045"
+        },
+        {
+          "balance": 1765,
+          "ref": "acct-0046"
+        },
+        {
+          "balance": 1802,
+          "ref": "acct-0047"
+        },
+        {
+          "balance": 1839,
+          "ref": "acct-0048"
+        },
+        {
+          "balance": 1876,
+          "ref": "acct-0049"
+        },
+        {
+          "balance": 1913,
+          "ref": "acct-0050"
+        },
+        {
+          "balance": 1950,
+          "ref": "acct-0051"
+        },
+        {
+          "balance": 1987,
+          "ref": "acct-0052"
+        },
+        {
+          "balance": 2024,
+          "ref": "acct-0053"
+        },
+        {
+          "balance": 2061,
+          "ref": "acct-0054"
+        },
+        {
+          "balance": 2098,
+          "ref": "acct-0055"
+        },
+        {
+          "balance": 2135,
+          "ref": "acct-0056"
+        },
+        {
+          "balance": 2172,
+          "ref": "acct-0057"
+        },
+        {
+          "balance": 2209,
+          "ref": "acct-0058"
+        },
+        {
+          "balance": 2246,
+          "ref": "acct-0059"
+        },
+        {
+          "balance": 2283,
+          "ref": "acct-0060"
+        },
+        {
+          "balance": 2320,
+          "ref": "acct-0061"
+        },
+        {
+          "balance": 2357,
+          "ref": "acct-0062"
+        },
+        {
+          "balance": 2394,
+          "ref": "acct-0063"
+        },
+        {
+          "balance": 2431,
+          "ref": "acct-0064"
+        },
+        {
+          "balance": 2468,
+          "ref": "acct-0065"
+        },
+        {
+          "balance": 2505,
+          "ref": "acct-0066"
+        },
+        {
+          "balance": 2542,
+          "ref": "acct-0067"
+        },
+        {
+          "balance": 2579,
+          "ref": "acct-0068"
+        },
+        {
+          "balance": 2616,
+          "ref": "acct-0069"
+        },
+        {
+          "balance": 2653,
+          "ref": "acct-0070"
+        },
+        {
+          "balance": 2690,
+          "ref": "acct-0071"
+        },
+        {
+          "balance": 2727,
+          "ref": "acct-0072"
+        },
+        {
+          "balance": 2764,
+          "ref": "acct-0073"
+        },
+        {
+          "balance": 2801,
+          "ref": "acct-0074"
+        },
+        {
+          "balance": 2838,
+          "ref": "acct-0075"
+        },
+        {
+          "balance": 2875,
+          "ref": "acct-0076"
+        },
+        {
+          "balance": 2912,
+          "ref": "acct-0077"
+        },
+        {
+          "balance": 2949,
+          "ref": "acct-0078"
+        },
+        {
+          "balance": 2986,
+          "ref": "acct-0079"
+        },
+        {
+          "balance": 3023,
+          "ref": "acct-0080"
+        },
+        {
+          "balance": 3060,
+          "ref": "acct-0081"
+        },
+        {
+          "balance": 3097,
+          "ref": "acct-0082"
+        },
+        {
+          "balance": 3134,
+          "ref": "acct-0083"
+        },
+        {
+          "balance": 3171,
+          "ref": "acct-0084"
+        },
+        {
+          "balance": 3208,
+          "ref": "acct-0085"
+        },
+        {
+          "balance": 3245,
+          "ref": "acct-0086"
+        },
+        {
+          "balance": 3282,
+          "ref": "acct-0087"
+        },
+        {
+          "balance": 3319,
+          "ref": "acct-0088"
+        },
+        {
+          "balance": 3356,
+          "ref": "acct-0089"
+        },
+        {
+          "balance": 3393,
+          "ref": "acct-0090"
+        },
+        {
+          "balance": 3430,
+          "ref": "acct-0091"
+        },
+        {
+          "balance": 3467,
+          "ref": "acct-0092"
+        },
+        {
+          "balance": 3504,
+          "ref": "acct-0093"
+        },
+        {
+          "balance": 3541,
+          "ref": "acct-0094"
+        },
+        {
+          "balance": 3578,
+          "ref": "acct-0095"
+        },
+        {
+          "balance": 3615,
+          "ref": "acct-0096"
+        },
+        {
+          "balance": 3652,
+          "ref": "acct-0097"
+        },
+        {
+          "balance": 3689,
+          "ref": "acct-0098"
+        },
+        {
+          "balance": 3726,
+          "ref": "acct-0099"
+        },
+        {
+          "balance": 3763,
+          "ref": "acct-0100"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "grouped-100",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+              "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+              "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+              "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+              "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+              "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+              "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+              "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+              "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+              "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+              "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+              "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+              "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+              "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+              "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+              "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+              "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+              "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+              "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+              "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+            ],
+            "group_sum": 36151,
+            "main_proof": [
+              {
+                "direction": "L",
+                "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+                "sibling_sum": 37194
+              },
+              null,
+              {
+                "direction": "L",
+                "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+                "sibling_sum": 119805
+              }
+            ]
+          },
+          "ref": "acct-0001"
+        },
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "bd24a0df7e705b93ecc8a12623ef47839388d6fec170c51f879f68682288233d",
+              "432d715f5a0fa4d7016dfacf4b9ca13ec4bcbc0f273247c7f0c18faeea572ea5",
+              "86e0f09363b6591f0706ac8a1ff944db6450e476abdbfa0403d236b9a727f3af",
+              "9ceddcc7a521b0d1e5663faa9441b27af392d28694337c2fefd816c68073b958",
+              "3a38d223b19e5c1c948f1def3cb26f113acfca5ef59081ace4a41050493732c2",
+              "03159adcc51901a1d735523c058343b2b99ca0b2f47d26b8d1deea54be666572",
+              "830260be291a004c3cf62dd366219ecdb502df083de33e60f878c8c2681ff4f0",
+              "c4e944f53f3f480b22849b4dd2e1b223395c3a090b5fb6ee2f569160915d22fa",
+              "270502ceb71952648b642ebf142e8bdf17f92b924eaacf0e8d648665b4375725",
+              "719ff70dd3e3a7ff710734535c77689f1251149caa4c63ffc3ed213d63962001",
+              "d02f43dbbbb3da2fab9a649aab7ec2b7ba661ffe2c8c0db8f6386dea111590d5",
+              "a81a0f2b0d175bdf1f782d0c88aab08f5907056eea1c2d235d2442957577f253",
+              "2f62a871764984b9ee63085603087c2338a970602a59a29ed2f327b5f19ca6c1",
+              "164aeaff957fc2f40b16c7222f9e0c3d69641c90bb513d1149ad58522f2ba27c",
+              "001606edca621e668daf3184bd447ba012e617ef5dbc30187e764f5d7d575f22",
+              "ae3960eccd8601f7fd356198c8da84b0a2a2569c82d34bef194210af7b14302c"
+            ],
+            "group_sum": 37194,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "06c98fb91a8c9c12b7fefebbdb2a54b19fbcefb1c946599f8d49254feabe2909",
+                "sibling_sum": 36151
+              },
+              null,
+              {
+                "direction": "L",
+                "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+                "sibling_sum": 119805
+              }
+            ]
+          },
+          "ref": "acct-0100"
+        }
+      ],
+      "root_hex": "b22c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 193150
+    },
+    {
+      "accounts": [
+        {
+          "balance": 100,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 137,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 174,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 211,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 248,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 285,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 322,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 359,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 396,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 433,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 470,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 507,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 544,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 581,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 618,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 655,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 692,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 729,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 766,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 803,
+          "ref": "acct-0020"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "nonzero-salt-20",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "be6cb1fb362a5b73eeab7c8e1e0854bf1704b3a21fb9333c167c548ecda7ff74",
+              "4fe7201b29980f53966eb22b6c3e36f3f4ec9bbdf85405e56535c9b2f544cd68",
+              "8fdebe3f1e033330354779bde6e817184e406d98024bc21651feb5fba1433b68",
+              "705c99d86069c268ba6177bcb8f69d47738a57866233d193e01123eba45aa7d9",
+              "73c632038ef63c31a43feb44a03851f19436ac0fdc9aea218028c1ca03ff8261",
+              "ebe5d3adeee468cbf315446d7e16e4867a9d8d3828eac641b2a026f1dbd0da66",
+              "c912a7535526f4672901da0a9ad455942f0161bab1abb85043aada85d9853e0f",
+              "b60e15f19377aa164e7c08569f900a0a741b8c649cdff7971ffecf40a632dd81",
+              "820b091cc129aa9abf1299a34d32bfef21787a2d8a22b2e23288fc3903d1cbc2",
+              "2bb336e59aec57c0e52be70fc4c2e3aa49129a8f58134327a0ceaba0a41ae191",
+              "2a4fa4c37471d1b43f49aef205d65e4cc1d5ec11367f4b5cd50df691ebf3f79b",
+              "a1bab92f89d0002f0ad9683f918e71231367e4b69d87424104f281f554c1b281",
+              "a78f34867784ea6d62463912b87ebeefbf1a5de2718582954b8acba74d862fe2",
+              "354f17376953c4e7715d959ba855f17751db34b8f8ab41128aaa975e013af703",
+              "a23aada458064b68ca5f1395c2f4d664f8b5db25315b12960a5a342dd373477b",
+              "133cdd19adcf11dc951f91d839383f927fc2548d1e9e2b66deaa5dd18cec3f13",
+              "5e48da26f115140b8a6f2e7051f57ab3f9be07962ab7ec16e10368e5b5a72312",
+              "42331bb3f4cf7ae2e2fd4b46fdb8c034ee7b48769a910960d4b5d05d2cc89ab7",
+              "cd6b22977357296c85316a4bb8cd5fa3f73b04baf0c458b4f544a09d904ed239",
+              "11093bf7a1f5bf023b0eacb13de6fd9c9f4f0dc23d6bfd2b0237a85369edd1a1"
+            ],
+            "group_sum": 9030,
+            "main_proof": []
+          },
+          "ref": "acct-0007"
+        }
+      ],
+      "root_hex": "febedbb324617e9caed6bb552b5ecf550f54b84b3caf3dcf81d53adfd6a0910d",
+      "salt_hex": "0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20",
+      "total": 9030
+    },
+    {
+      "accounts": [
+        {
+          "balance": 18446744073709551613,
+          "ref": "big-1"
+        },
+        {
+          "balance": 1,
+          "ref": "big-2"
+        },
+        {
+          "balance": 1,
+          "ref": "big-3"
+        }
+      ],
+      "grouped": false,
+      "k_anonymity": 3,
+      "name": "large-balances",
+      "privacy_floor_met": false,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": null,
+            "group_sum": null,
+            "main_proof": [
+              {
+                "direction": "R",
+                "sibling_hex": "74f5dd63472ab1deedfe0e03d2e3c0da4b8c54662053986d845f9c6fdc7191ad",
+                "sibling_sum": 1
+              },
+              {
+                "direction": "R",
+                "sibling_hex": "cba7227d5e5a5fbddd5be5b05aeca5b6c494c1ab2180e20bf2ce4f20bd0ce434",
+                "sibling_sum": 1
+              }
+            ]
+          },
+          "ref": "big-1"
+        }
+      ],
+      "root_hex": "b36618e4faaec98d76eb4ff9530d95d3f6fe4177997e3151eb2f0a38c5bafe7b",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 18446744073709551615
+    },
+    {
+      "accounts": [
+        {
+          "balance": 0,
+          "ref": "acct-0001"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0002"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0003"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0004"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0005"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0006"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0007"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0008"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0009"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0010"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0011"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0012"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0013"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0014"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0015"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0016"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0017"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0018"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0019"
+        },
+        {
+          "balance": 0,
+          "ref": "acct-0020"
+        }
+      ],
+      "grouped": true,
+      "k_anonymity": 16,
+      "name": "zero-balances-20",
+      "privacy_floor_met": true,
+      "proofs": [
+        {
+          "proof": {
+            "group_leaf_hashes": [
+              "f7df7619a4e66d95af2ff52904786c2cf38451a3360900c2bf1887bc7869dab6",
+              "fc9fce243d960c5a2f076edeee83e800875ccd4ffbcf06531279fbb8392e4ac0",
+              "54e19dc827615d86acbe462ed14f1b6d2eca8314d098a3efe66746dbad321b2b",
+              "75c91f529904cbf4b8fed621f7f92a9ed233279abaab81551cdbb2ebef00be76",
+              "71fb11b42e884f25d1de9730de49c5150e3549514f22d9873cb7aca7342b0a3d",
+              "76e006abd2278dad0f8a8048c6d5dba3dccee79393570509a0ddf24822df6aae",
+              "76e37345fe56d1d6c9502b9313525089cc705ee4446920363312c53fca593255",
+              "b146aacb36ac314dfe3b8cbc8ef6d6476d8e2780b105d14fd66da7901ccf1908",
+              "04e8daa6c120277094746203e8a60766cc99bd53ba44b3e59ab2b3c2a0118e40",
+              "63324b31c371f4838b2e5798e62aba4467649d9a37b215a8853c3e0995de722c",
+              "0fa33b7e6b5a2529154d162dc0ca72036edc060a69f72640022913423cfa0080",
+              "298f1155c1f3df7bb46688f8c0ebf0ba1cea33b49ecfcd871b295acbfa72af88",
+              "be59fbb9379b0206b86f1cdc1b86033c50baad61032cd27e7c66e2b19da250e5",
+              "5e22b027ca74602f1067ac0ea2f246a34ab11e3ac323e9d21e7757f989a9630d",
+              "eaff43484693b21740e6c2b1497fbee915eddfba035bc8c327ff341bce4b2fca",
+              "49f76e02051a9a48b0cb30acc955f5bf3060327ff0f18ebc066ae17b3523573b",
+              "b32ee09dc55be1ca72f70eb063db2dfba00db58b4af3a487ace2519eec51f401",
+              "af4047e2efb7b77f22403d03bf279d3e89413a21f1414a8a0f10c08669388c93",
+              "66bc7676dd4cf4bc6ee90a66c31c0b2a8c073f462855b65c1cf2993cb7f4449b",
+              "a5bb93caca5caabdce143ae32f8b65fae6dbafbac56d76bd6478b637e93a0389"
+            ],
+            "group_sum": 0,
+            "main_proof": []
+          },
+          "ref": "acct-0001"
+        }
+      ],
+      "root_hex": "5c4cb4a1acf6a3ee1722678e42909f1af9edfc0b14d11d86224396a64a4c9fb8",
+      "salt_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+      "total": 0
+    }
+  ],
+  "tampers": [
+    {
+      "account_id_hex": "3292ef9a0f1dd6acf8b98975cba75519",
+      "balance": 101,
+      "label": "grouped wrong balance",
+      "proof": {
+        "group_leaf_hashes": [
+          "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+          "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+          "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+          "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+          "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+          "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+          "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+          "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+          "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+          "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+          "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+          "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+          "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+          "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+          "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+          "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+          "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+          "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+          "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+          "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+        ],
+        "group_sum": 36151,
+        "main_proof": [
+          {
+            "direction": "L",
+            "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+            "sibling_sum": 37194
+          },
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+            "sibling_sum": 119805
+          }
+        ]
+      },
+      "root_hex": "b22c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "total": 193150
+    },
+    {
+      "account_id_hex": "3292ef9a0f1dd6acf8b98975cba75519",
+      "balance": 100,
+      "label": "grouped wrong root",
+      "proof": {
+        "group_leaf_hashes": [
+          "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+          "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+          "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+          "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+          "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+          "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+          "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+          "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+          "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+          "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+          "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+          "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+          "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+          "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+          "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+          "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+          "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+          "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+          "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+          "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+        ],
+        "group_sum": 36151,
+        "main_proof": [
+          {
+            "direction": "L",
+            "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+            "sibling_sum": 37194
+          },
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+            "sibling_sum": 119805
+          }
+        ]
+      },
+      "root_hex": "022c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "total": 193150
+    },
+    {
+      "account_id_hex": "3292ef9a0f1dd6acf8b98975cba75519",
+      "balance": 100,
+      "label": "grouped flipped direction",
+      "proof": {
+        "group_leaf_hashes": [
+          "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+          "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+          "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+          "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+          "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+          "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+          "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+          "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+          "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+          "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+          "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+          "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+          "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+          "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+          "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+          "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+          "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+          "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+          "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+          "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+        ],
+        "group_sum": 36151,
+        "main_proof": [
+          {
+            "direction": "R",
+            "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+            "sibling_sum": 37194
+          },
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+            "sibling_sum": 119805
+          }
+        ]
+      },
+      "root_hex": "b22c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "total": 193150
+    },
+    {
+      "account_id_hex": "3292ef9a0f1dd6acf8b98975cba75519",
+      "balance": 100,
+      "label": "grouped altered sibling sum",
+      "proof": {
+        "group_leaf_hashes": [
+          "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+          "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+          "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+          "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+          "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+          "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+          "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+          "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+          "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+          "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+          "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+          "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+          "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+          "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+          "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+          "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+          "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+          "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+          "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+          "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+        ],
+        "group_sum": 36151,
+        "main_proof": [
+          {
+            "direction": "L",
+            "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+            "sibling_sum": 37195
+          },
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+            "sibling_sum": 119805
+          }
+        ]
+      },
+      "root_hex": "b22c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "total": 193150
+    },
+    {
+      "account_id_hex": "3292ef9a0f1dd6acf8b98975cba75519",
+      "balance": 100,
+      "label": "grouped altered group sum",
+      "proof": {
+        "group_leaf_hashes": [
+          "3f707de264be3d16ce7df5e551ea32da7532415bf1f872268eecbd5db986e396",
+          "c32d7c0d07cd6b89a9e31373334cdb295d02ddaf151bb37d651aa52ae2cf67f4",
+          "1fd6857cb94b292a06af5345842e6dd6494476d283925047dcad441f8f36063d",
+          "ec94ad392eccf0baa3e5a0ded1a8f225c4fc73b68d15f0fa9a5e4051b6970b58",
+          "6ffefa1e88c76f8964a3c3865471834e3ea4d684777b5c1a2a7412be264a475a",
+          "719040684aafc86b000edc42cb9bb29336a815ba76670c6dd26e94d611c4b029",
+          "be3a4330fc932e8b10e6f0bae733ad555e1b17e268ad26be4df09477a2727d7c",
+          "a3a59fd075eeedbd13a690df752d99d64eb19fbfccb1fc93e5768b1a34e65c91",
+          "211545834df889233f195b28ccc48c3722c38931a28ed6657337446f424eaefe",
+          "b53b5a70cba9b5eeefc3831ba6bb63dbc07016e9c74d1d7663abaa5a46d74748",
+          "cc1835952c3ef7d9e55be86597f21b3bd5ccc8a3366856ea3f4f7b9bbad85b36",
+          "0654e65c19c95ea6e3a61738a9ea057a749fcf279984636d04740f0dfaaabe46",
+          "d0d17f3ac2c69a9394f7461ee09a16644b64f6045c36d458d095c92f76d51d02",
+          "824cf6f7054a1f0f35c31118dac2d8327c7b9a499d51b01dc60074fb93c2ab0d",
+          "b29cd35b77c5078953539f3cc77e4b49637200a28f6e5fc445236728929aeb85",
+          "233e62679950cc1e1187e998adc674a611a36855ea3760d9ee642dedf0e2c872",
+          "30630bcc5708f93ca30531361ae7f2f85020ec614acb868026ef44751c0af488",
+          "63e117849efffccfa9603a2d731d5404c563e823f5b9338c6d380ddd585df512",
+          "5328547d07a9b2ea62c66cbc2cfd29bf19cbffbf7827265c9f5a5ab0b3668482",
+          "cdfa3b1e55b9562d41d3bbcaee426fbbb26d01b3258c8120f671ff65e763d485"
+        ],
+        "group_sum": 36152,
+        "main_proof": [
+          {
+            "direction": "L",
+            "sibling_hex": "edb859b56852cab058eeb7584497ce5198cbcfd0938c63453518ed266aaa979b",
+            "sibling_sum": 37194
+          },
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "848bcbf70c537f8faed55a3eca2c2ca5d91bd971e6f29c1c079ee53eedffa916",
+            "sibling_sum": 119805
+          }
+        ]
+      },
+      "root_hex": "b22c2ae5a4d54f2208637d348b80a571841ba452a05d3441e3be140f75ba09ce",
+      "total": 193150
+    },
+    {
+      "account_id_hex": "e53d33f4f5dea19c60618bf4f753aef1",
+      "balance": 101,
+      "label": "plain wrong balance",
+      "proof": {
+        "group_leaf_hashes": null,
+        "group_sum": null,
+        "main_proof": [
+          null,
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "786cb3a63b587464bde58a756e1fdfefac1cb8b52149f078c6a84a0ffff36835",
+            "sibling_sum": 950
+          }
+        ]
+      },
+      "root_hex": "bce83506297ba5aec130fc1feb2332b67a5f81d474d8d88b17927c6a37d2443e",
+      "total": 1050
+    },
+    {
+      "account_id_hex": "e53d33f4f5dea19c60618bf4f753aef1",
+      "balance": 100,
+      "label": "plain flipped direction",
+      "proof": {
+        "group_leaf_hashes": null,
+        "group_sum": null,
+        "main_proof": [
+          null,
+          null,
+          {
+            "direction": "R",
+            "sibling_hex": "786cb3a63b587464bde58a756e1fdfefac1cb8b52149f078c6a84a0ffff36835",
+            "sibling_sum": 950
+          }
+        ]
+      },
+      "root_hex": "bce83506297ba5aec130fc1feb2332b67a5f81d474d8d88b17927c6a37d2443e",
+      "total": 1050
+    },
+    {
+      "account_id_hex": "e53d33f4f5dea19c60618bf4f753aef1",
+      "balance": 100,
+      "label": "plain altered sibling sum",
+      "proof": {
+        "group_leaf_hashes": null,
+        "group_sum": null,
+        "main_proof": [
+          null,
+          null,
+          {
+            "direction": "L",
+            "sibling_hex": "786cb3a63b587464bde58a756e1fdfefac1cb8b52149f078c6a84a0ffff36835",
+            "sibling_sum": 951
+          }
+        ]
+      },
+      "root_hex": "bce83506297ba5aec130fc1feb2332b67a5f81d474d8d88b17927c6a37d2443e",
+      "total": 1050
+    }
+  ]
+}

@@ -46,7 +46,7 @@ fails.
 
 | Identifier | Kind | Defined in |
 |---|---|---|
-| `bankproof-id-v1` | account-id hash domain | `src/bankproof/merkle.py`, `impl-js/bankproof.mjs`, `impl-c/bankproof.c` |
+| `bankproof-id-v1` | account-id hash domain | `src/bankproof/merkle.py`, `impl-js/bankproof.mjs`, `impl-c/bankproof.c`, `impl-go/bankproof.go` |
 | `bankproof-snapshot-v1:` | bank-signature domain (prefix + 32 raw hash bytes) | `src/bankproof/verify.py`, `impl-js/bankproof.mjs` |
 | `bankproof-log-entry-v1` | transparency-log leaf domain | `src/bankproof/transparency.py`, `impl-js/transparency.mjs` |
 | `bankproof-sth-v1` | signed-tree-head domain | `src/bankproof/transparency.py`, `impl-js/transparency.mjs` |
