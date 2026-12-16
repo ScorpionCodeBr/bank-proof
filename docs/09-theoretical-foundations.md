@@ -14,7 +14,7 @@ the synthesis; the log is the audit trail.
 > quoted as established. Contributors: add a source, or remove
 > the claim.
 
-> **Split note (9 December 2026 — council phase 2, R12; updated 10 December 2026, round 96).** The detailed research-round passes that used to live in this file — §9.5.10–§9.5.37 (proof of reserves) and §9.8.6–§9.8.32 (formal foundations) — now live verbatim in `docs/09-research-log.md`, with their dates, sources and bibliography. Cross-references in this file to those sections (for example in §9.5.9) point there. This file keeps the normative foundations (§9.1–§9.9) and the bibliography entries its own text cites; entries cited only by the round passes moved with them, keeping their original numbers — so the bibliography below has gaps, and the gaps are the log's entries.
+> **Split note (9 December 2026 — council phase 2, R12; updated 10 December 2026, round 96).** The detailed research-round passes that used to live in this file — §9.5.10–§9.5.38 (proof of reserves) and §9.8.6–§9.8.32 (formal foundations) — now live verbatim in `docs/09-research-log.md`, with their dates, sources and bibliography. Cross-references in this file to those sections (for example in §9.5.9) point there. This file keeps the normative foundations (§9.1–§9.9) and the bibliography entries its own text cites; entries cited only by the round passes moved with them, keeping their original numbers — so the bibliography below has gaps, and the gaps are the log's entries.
 
 ## 9.1 Banks create most money — by lending
 
@@ -1045,7 +1045,29 @@ borrowed-for-the-day asset leaves a visible discontinuity.
     never ranked against dated, amount-bearing
     proofs.
 
-> **Round passes §9.5.10–§9.5.37 live in `docs/09-research-log.md`.** Second to twenty-ninth proof-of-reserves passes (research rounds 16, 25, 33, 43, 53, 63, 73, 84, 94, 104, 114, 124, 134, 144, 154, 164, 174, 184, 194, 204, 214, 224, 234, 244, 254, 290, 300, 310; 7–16 December 2026): the month after the October 2026 Binance hack, the own-token question, the December snapshot, the regulator's rule read in the primary text, the refresh that did not come, the snapshot that moved, the figure that reconciled, the migration that outran the snapshot, the custody details and the corrected report number, the daily snapshot that moved while the empty page locked, the coins that moved while the proof page did not, the destinations announced off-proof while one test spend exposed the key the migration exists to hide, the batch declared complete while only part of the coins reappeared in the old lists, and an independent on-chain check filling part of the manifest gap while the tracker drifted down, and a reporter naming the destination set with one fifth landing off-list while a same-day source missed the sweep, the flow sign flipping in six hours while open interest joined the reserve table, in-transit coins counted with both legs verified while pledged coins stayed unanswered, a reported surplus smaller than five hours of drift at the old lists, and a four-year-old proof still speaking in the present tense while a collector keeps corrections, balances without ratios while a column went blank, the blank column returning at the same value while the proof's layer had to be named, an unweighted average of ratios hiding the thinnest asset while a monthly proof stood one day from a collector's freshness threshold, an attribution floor jumping 245% while a mixed-vintage comparison table named each column's age, and a 21-exchange census in which only 4 of 15 publishers name an auditor while a monitor withholds ratios over a partial denominator, and a comment letter asking for the denominator while supply turns out to be a definition with an exclusion ledger, and a buffer repricing between snapshots while a 51-exchange census finds only 6 published ratios and the supervisor's weekly clock outruns the public monthly one, and two ratios in one report — the customer ratio thin, the headline padded with the firm's own coins at its own prices — under agreed procedures expressing no assurance and listing no addresses, and a supervisor who will receive daily per-asset proofs while the public has no right to any, beside a 411% headline ratio announced with no date, amounts or engagement type.
+42. **Name the compulsion; rotation needs a
+    manifest.** Round 320: a Brazilian exchange's
+    first public proof (§9.5.38) nets credit
+    granted to clients out of the denominator,
+    counts only observed wallet/custodian assets
+    as reserves, labels unobserved assets instead
+    of blanking them, and warns on sub-100%
+    coverage with the divergence in reais — but
+    it was published ten days after a court
+    ordered it under a daily fine, compliance
+    unconfirmed. The same day, a major exchange
+    began moving cold coins to unexposed-key
+    addresses, amount and completion undisclosed,
+    monthly proofs continuing. A BankProof proof
+    must therefore carry `compulsion`,
+    `compliance_status`, gross as well as net
+    denominator figures, and a signed migration
+    manifest (old/new address-set hashes, window)
+    whenever addresses rotate — otherwise hygiene
+    reads as disappearance, and disappearance can
+    plead hygiene.
+
+> **Round passes §9.5.10–§9.5.38 live in `docs/09-research-log.md`.** Second to thirtieth proof-of-reserves passes (research rounds 16, 25, 33, 43, 53, 63, 73, 84, 94, 104, 114, 124, 134, 144, 154, 164, 174, 184, 194, 204, 214, 224, 234, 244, 254, 290, 300, 310, 320; 7–16 December 2026): the month after the October 2026 Binance hack, the own-token question, the December snapshot, the regulator's rule read in the primary text, the refresh that did not come, the snapshot that moved, the figure that reconciled, the migration that outran the snapshot, the custody details and the corrected report number, the daily snapshot that moved while the empty page locked, the coins that moved while the proof page did not, the destinations announced off-proof while one test spend exposed the key the migration exists to hide, the batch declared complete while only part of the coins reappeared in the old lists, and an independent on-chain check filling part of the manifest gap while the tracker drifted down, and a reporter naming the destination set with one fifth landing off-list while a same-day source missed the sweep, the flow sign flipping in six hours while open interest joined the reserve table, in-transit coins counted with both legs verified while pledged coins stayed unanswered, a reported surplus smaller than five hours of drift at the old lists, and a four-year-old proof still speaking in the present tense while a collector keeps corrections, balances without ratios while a column went blank, the blank column returning at the same value while the proof's layer had to be named, an unweighted average of ratios hiding the thinnest asset while a monthly proof stood one day from a collector's freshness threshold, an attribution floor jumping 245% while a mixed-vintage comparison table named each column's age, and a 21-exchange census in which only 4 of 15 publishers name an auditor while a monitor withholds ratios over a partial denominator, and a comment letter asking for the denominator while supply turns out to be a definition with an exclusion ledger, and a buffer repricing between snapshots while a 51-exchange census finds only 6 published ratios and the supervisor's weekly clock outruns the public monthly one, and two ratios in one report — the customer ratio thin, the headline padded with the firm's own coins at its own prices — under agreed procedures expressing no assurance and listing no addresses, and a supervisor who will receive daily per-asset proofs while the public has no right to any, beside a 411% headline ratio announced with no date, amounts or engagement type, and a court-ordered first proof netting granted credit out of its denominator while cold coins move to unexposed keys between monthly snapshots.
 
 ## 9.6 Cyber risk is now a solvency risk
 
@@ -3183,7 +3205,7 @@ FSB finds missing in most jurisdictions.
 
 ## Bibliography — note on the split (9 December 2026)
 
-This bibliography keeps the entries cited by the normative text above. Entries cited only by the research-round passes (§9.5.10–§9.5.37, §9.8.6–§9.8.32) moved to `docs/09-research-log.md`, keeping their **original numbers** — so the numbering below has gaps, and each gap is an entry that lives in the log. Entries cited by both documents (78, 83, 128, 170) stay here; the log refers to them by these numbers. No entry was duplicated and none was dropped: together the two files hold entries 1–488 exactly once.
+This bibliography keeps the entries cited by the normative text above. Entries cited only by the research-round passes (§9.5.10–§9.5.38, §9.8.6–§9.8.32) moved to `docs/09-research-log.md`, keeping their **original numbers** — so the numbering below has gaps, and each gap is an entry that lives in the log. Entries cited by both documents (78, 83, 128, 170) stay here; the log refers to them by these numbers. No entry was duplicated and none was dropped: together the two files hold entries 1–493 exactly once.
 
 ## Bibliography (v0.1 — first round, 6 Dec 2026)
 

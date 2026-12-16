@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.37, §9.8.6–§9.8.33), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.38, §9.8.6–§9.8.33), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -34,6 +34,7 @@
 | §9.5.35 | round 290 | 16 December 2026 | Twenty-seventh pass — the buffer reprices between snapshots, a 51-exchange census, and the supervisor sees weekly what the public sees monthly |
 | §9.5.36 | round 300 | 16 December 2026 | Twenty-eighth pass — two ratios in one report, agreed procedures with no assurance, and no addresses to match the coins that moved |
 | §9.5.37 | round 310 | 16 December 2026 | Twenty-ninth pass — the supervisor gets daily proofs, the public gets none by right, and a 411% ratio with no amounts |
+| §9.5.38 | round 320 | 16 December 2026 | Thirtieth pass — a court-ordered first proof nets credit out of the denominator, and cold coins move to unexposed keys between snapshots |
 | §9.8.6 | round 19 | 7 December 2026 | Second pass — new neighbours, and the challenge's first day |
 | §9.8.7 | round 28 | 8 December 2026 | Third pass — the toolchain check, and the neighbours' second month |
 | §9.8.8 | round 36 | 8 December 2026 | Fourth pass — the vacuity re-read, and the neighbours' third month |
@@ -67,7 +68,7 @@ The per-round audit trail (what each round checked, live, and with what result) 
 
 > **Note on Lean (10 December 2026).** Lean was BankProof's formal layer when these passes were written. On 10 December 2026 Lean was removed from the project: it proved nothing — the challenge file still had 9 `sorry` placeholders across 7 theorems, with only the trivial `snapshot_decidable` proved — and it could not certify the implementation, which has no SHA-256 model in Lean, so the Lean file could never recompute the same Merkle root as the Python implementation. The dated entries below are left as written as a historical record. The current verification method is the hardened Python verifier (`src/bankproof/verify.py`, with `ratios.py`, `merkle.py` and `transparency.py`, plus golden regression vectors and the pytest suite).
 
-## Passes §9.5.10–§9.5.37 — proof of reserves
+## Passes §9.5.10–§9.5.38 — proof of reserves
 
 ### 9.5.10 Second pass — December 2026: the month after the hack
 
@@ -3781,6 +3782,96 @@ it as unverifiable-by-construction, and never
 rank venues by headline ratios whose denominators
 are undisclosed.
 
+### 9.5.38 Thirtieth pass — December 2026: a court-ordered first proof nets credit out of the denominator, and cold coins move to unexposed keys between snapshots
+
+Research round 320 (16 December 2026, ~18:05
+America/Sao_Paulo) revisited proof of reserves.
+What is new is a first public proof by a
+Brazilian-founded exchange, absent from these
+docs until now, and a same-day announcement
+that cold-storage coins are moving to addresses
+whose public keys were never exposed, while the
+monthly proof cadence continues. No solvency
+claim is made here about any named entity; every
+figure is the cited source's.
+
+**A first proof, published under court pressure,
+with credit netted out.** A Brazilian exchange's
+own guide (published 10 December 2026, updated
+15 December 2026, read directly) presents its
+Report #1, position 10 December 2026 00:00
+Brasília, covering 208 assets, per-asset client
+balances and reserves, Merkle-tree inclusion
+receipts checked by the client, a zk-SNARK over
+the sum, downloadable edition files and a public
+verifier, and on-chain addresses downloadable
+separately from custodian-reported amounts. The
+six headlined assets read BTC 101.77%
+(66.15625241 client / 67.32910194 reserve),
+USDT 116.97%, ETH 100.6%, XRP 100.25%, USDC
+106.79%, SOL 102.02%. Two design choices earn
+recording. First, the denominator is net of
+credit the firm granted clients, and what
+clients owe is not counted as a reserve either:
+only observed wallet/custodian assets count —
+a stated `denominator_scope` and
+`numerator_scope` on the face, exactly what
+§9.5.36–§9.5.37 found missing elsewhere.
+Second, absence is a rendered state, not a
+blank: an asset with no reserve observation in
+the edition is labelled as such, and coverage
+below 100% carries a warning with the estimated
+divergence in reais. The guide itself states the
+limits plainly: a snapshot, not solvency, not an
+audit, wallet balances do not prove key control.
+Independent coverage the same day (BitNotícias,
+10 December 2026, read directly) adds the
+provenance the guide omits: publication came ten
+days after a court ordered administrators to
+produce the proof under a daily fine, alongside
+a judicial observer with unrestricted access,
+and whether the report fully complies with the
+order was unconfirmed. BankProof transfer:
+`compulsion` (voluntary / supervisor-required /
+court-ordered) and `compliance_status` belong on
+the proof face — a first proof born of litigation
+is evidence of a different kind from a routine
+monthly one, and its absence of a second edition
+would itself be a signal. Netting granted credit
+out of both sides is defensible only if the
+gross figures are also committed; otherwise
+credit becomes a lever that shrinks the
+denominator invisibly.
+
+**The coins move for quantum hygiene; the proof
+stays monthly.** Reporting published
+16 December 2026 (Crypto Lived, read directly,
+citing crypto.news) says a major exchange has
+begun moving cold-storage assets to addresses
+with unexposed public keys, amount and
+completion undisclosed, hot wallets spread across
+separately secured wallets with individual
+balances limited (a suggested ~US$ 10 million
+per wallet/key not confirmed as a formal cap),
+and monthly proof-of-reserves publication
+continuing during the migration. Its November
+report (49th, snapshot 31 October 2026) listed
+US$ 33.87bn across 21 assets, BTC 169,755 held
+against 156,609 client balances (108%), without
+saying how much sat at exposed-key addresses.
+BankProof transfer: address rotation for key
+hygiene breaks the continuity an address list
+exists to provide — between snapshots, coins
+legitimately leave the published set, so a
+tracker reading old lists (§9.5.33) will report
+drift that is migration, not loss, and cannot
+tell the two apart. A proof regime that expects
+rotation must commit a signed migration manifest
+(old set hash, new set hash, window) or every
+hygiene move reads as a disappearance and every
+disappearance can plead hygiene.
+
+
 ## Passes §9.8.6–§9.8.28 — formal foundations
 
 ### 9.8.6 Second pass — December 2026: new neighbours, and the challenge's first day
@@ -7342,7 +7433,7 @@ bank — per the rules.
 
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–490 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–493 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10814,3 +10905,54 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     verdict receipts binding proposal hash, snapshot
     id, policy digest and verdict; single-use
     approvals and attenuating delegation.
+
+## Bibliography — additions, research round 320 (16 Dec 2026)
+
+491. Brasil Bitcoin (2026). "Prova de Reservas da
+    Brasil Bitcoin: como ler e conferir"
+    (brasilbitcoin.com.br/blog/
+    prova-de-reservas-brasil-bitcoin/), published
+    10 December 2026, updated 15 December 2026,
+    read directly: Report #1, position
+    10 December 2026 00:00 Brasília, 208 assets,
+    per-asset client balances and reserves
+    (BTC 101.77%, USDT 116.97%, ETH 100.6%,
+    XRP 100.25%, USDC 106.79%, SOL 102.02% on
+    the six headlined assets); denominator net
+    of credit granted to clients, client debts
+    not counted as reserves; on-chain addresses
+    downloadable, custodian amounts reported;
+    unobserved assets labelled, sub-100%
+    coverage warned with estimated divergence
+    in reais; Merkle inclusion receipts and
+    zk-SNARK sum proof, public verifier; stated
+    limits — snapshot, not solvency, not an
+    audit, balances do not prove key control.
+492. BitNotícias (2026). "Brasil Bitcoin anuncia
+    prova de reservas com 208 criptomoedas"
+    (bitnoticias.com.br/regulacao/
+    brasil-bitcoin-material-fiscalizacao-
+    exchange/), published 10 December 2026, read
+    directly: first proof announced the same day
+    a court-appointed independent observer was
+    ordered, ten days after administrators were
+    ordered to produce a proof of reserves under
+    a daily fine; full compliance of the report
+    with that order unconfirmed; figures and
+    Merkle/zk-SNARK method as in entry 491.
+493. Crypto Lived (2026). "OKX moves cold-storage
+    assets to addresses with unexposed public
+    keys" (cryptolived.com/2026/12/15/
+    okx-moves-cold-storage-assets-to-addresses-
+    with-unexposed-public-keys/), published
+    15 December 2026 20:09 UTC, reporting
+    crypto.news of 16 December 2026, read
+    directly: cold-storage migration to
+    unexposed-public-key addresses begun, amount
+    and completion undisclosed, monthly
+    proof-of-reserves publication continuing
+    during migration; November report US$ 33.87bn
+    across 21 assets, BTC 169,755 held against
+    156,609 client balances (108%), exposed-key
+    share unstated; ~US$ 10 million per
+    wallet/key suggested, not confirmed as a cap.
