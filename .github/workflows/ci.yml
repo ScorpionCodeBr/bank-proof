@@ -1,0 +1,58 @@
+# Hosted CI for BankProof.
+#
+# This workflow deliberately runs exactly one project command:
+# scripts/ci_check.py, the single entry point for every check.
+# That script already runs, in order, the secret scan, schema
+# validation, the full Python test suite, the JS cross-check,
+# the dashboard test, the reproducible-build check, and the C
+# and Go cross-checks -- so "green in CI" and "green locally"
+# mean the same thing, and nothing is duplicated here.
+# A missing node, C compiler, or Go toolchain fails the run
+# inside ci_check.py; no gate is silently skipped.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # go.mod in impl-go/ pins go 1.23; the cross-check runs
+      # offline (GOPROXY=off, GOTOOLCHAIN=local), standard
+      # library only, so there is no module cache to restore.
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+          cache: false
+
+      # Exact pins from pyproject.toml: pytest from the test
+      # extra, setuptools and wheel from [build-system]. The
+      # reproducible-build step fails closed if the installed
+      # build toolchain differs from those pins. The project
+      # itself has zero runtime dependencies. A C compiler is
+      # already present on the runner image.
+      - name: Install pinned test and build toolchain
+        run: >-
+          python -m pip install
+          "pytest==9.2.0" "setuptools==68.1.2" "wheel==0.42.0"
+
+      - name: Run every BankProof check
+        run: python scripts/ci_check.py
