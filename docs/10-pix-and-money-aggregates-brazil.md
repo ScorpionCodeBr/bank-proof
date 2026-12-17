@@ -8269,7 +8269,7 @@ compulsório Res. BCB 512/2025; IN BCB 765/2026), com
 publicações de 07/12 e 10/12/2026, entra pela primeira vez
 na documentação. Esta ronda PODE ser proposta para um lote
 de upload, nomeando estes factos — sujeita ao freeze de
-upload vigente até à decisão de the author em 17/12/2026.
+upload vigente até à decisão de ScorpionCodeBr em 17/12/2026.
 
 ## 10.43 Décima segunda volta MED/SPI (dez/2026): nenhum mês novo — mas a quinta revisão em massa (201 campos, todos para baixo, abaixo de todos os instantâneos anteriores); dia novo 10/12 no SPI e revisão de 09/12; correcção do mês do maior movimento das marcações
 
@@ -8429,7 +8429,7 @@ campos, todos para baixo, novo mínimo da série); dia novo
 §10.40 (set/2025, não set/2026). Esta ronda PODE ser
 proposta para um lote de upload, nomeando estes factos —
 sujeita ao freeze de upload vigente até ao relatório e à
-decisão de the author em 31/12/2026.
+decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.44 Décima segunda volta Drex (dez/2026): a página oficial segue imóvel pela oitava leitura seguida; a Open BRL (B3 + seis instituições, 27/11/2026) entra nos docs pela fonte primária — o real tokenizado privado avança sem data, sem composição de reserva e sem regra de resgate no comunicado
 
@@ -8447,7 +8447,7 @@ incorporação, com fonte primária, de um facto de 27/11/2026
 que as voltas Drex ainda não tinham registado. Esta ronda
 PODE ser proposta para um lote de upload, nomeando este
 facto — sujeita ao freeze de upload vigente até ao
-relatório e à decisão de the author em 31/12/2026; nada foi
+relatório e à decisão de ScorpionCodeBr em 31/12/2026; nada foi
 enviado ao GitHub.
 
 ### 1. Página oficial do Piloto Drex — leitura ao vivo, 11/12/2026, 12h37–12h38 -03
@@ -8579,7 +8579,7 @@ leitura), a 11ª busca TCU sem registo e a 10ª falha da API
 da Câmara não são factos novos. Esta ronda PODE ser proposta
 para um lote de upload, nomeando o facto acima — sujeita ao
 freeze de upload vigente até ao relatório e à decisão de
-the author em 31/12/2026.
+ScorpionCodeBr em 31/12/2026.
 
 ## 10.45 Décima terceira volta SGS (dez/2026): nenhum mês novo nos agregados — décima terceira coleta seguida idêntica; a divergência da Constru News resolve-se (era poupança SBPE, não o total); a IN BCB 765/2026 é lida na fonte primária e as janelas de contagem (2–7 anos) entram nos docs
 
@@ -8714,7 +8714,7 @@ coleta idêntica dos agregados e a ausência de avanço das
 séries diárias não são factos novos. Esta ronda PODE ser
 proposta para um lote de upload, nomeando estes factos —
 sujeita ao freeze de upload vigente até ao relatório e à
-decisão de the author em 31/12/2026.
+decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.46 Décima terceira volta MED/SPI (dez/2026): nenhuma revisão — os quatro payloads idênticos aos da ronda 111; a série do MED estabiliza (por ora) no fundo da quinta onda
 
@@ -8898,7 +8898,7 @@ autorização reportada (Broadcast Notícias via Newisty,
 01/12/2026), com a CriptoView (06/12/2026) como testemunha
 do perímetro oficial ainda sem detalhe. Esta ronda PODE ser
 proposta para um lote de upload nomeando estes factos —
-sujeita ao freeze vigente até à decisão de the author em
+sujeita ao freeze vigente até à decisão de ScorpionCodeBr em
 31/12/2026.
 
 ## 10.48 Décima quarta volta SGS (dez/2026): agregados ainda em out/2026; o recorte SBPE de novembro entra nos docs (−R$ 10,9 bi, saldo R$ 746,7 bi) e o anúncio de IOF sobre títulos incentivados (07/12) atinge a fonte que substituiu a poupança
@@ -9021,7 +9021,7 @@ editado, com a participação LCI+LIG no SBPE em 58%
 divulgação nova dos agregados não é facto novo. Esta ronda
 PODE ser proposta para um lote de upload, nomeando estes
 factos — sujeita ao freeze de upload vigente até ao
-relatório e à decisão de the author em 31/12/2026.
+relatório e à decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.49 Décima quarta volta MED/SPI (dez/2026): nenhuma revisão — os quatro payloads idênticos aos das rondas 111 e 121; o dia 11/12 do SPI ainda por publicar na manhã de 12/12
 
@@ -9214,7 +9214,7 @@ no calendário do BCB (CriptoNoticias BR, lida em
 oficial imóvel (9ª leitura) não é, por si, facto novo. Esta
 ronda PODE ser proposta para um lote de upload nomeando
 estes factos — sujeita ao freeze vigente até à decisão de
-the author em 31/12/2026.
+ScorpionCodeBr em 31/12/2026.
 
 ## 10.51 Décima quinta volta SGS (dez/2026): agregados idênticos em out/2026 — mas o IOF por decreto da §10.48 virou IR de 5% em lei (PL 6.155/2026 aprovado e enviado à sanção)
 
@@ -9386,7 +9386,7 @@ a FII/Fiagro e CSLL dos bancos de 20% para 25% — factos
 datados ainda sem entrada nos docs. Os agregados idênticos
 não são facto novo. Esta ronda PODE ser proposta para um
 lote de upload nomeando estes factos — sujeita ao freeze
-vigente até à decisão de the author em 31/12/2026.
+vigente até à decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.52 Décima quinta volta MED/SPI (dez/2026): o dia 11/12 do SPI entra (300,89 milhões de Pix, R$ 150,17 bi) e 10/12 é revisto em alta (+47.217 Pix); MED imóvel pela quarta coleta seguida
 
@@ -9492,7 +9492,7 @@ alta de 10/12/2026 (+47.217 Pix), fechando o lag aberto na
 §10.49. O MED imóvel e a disponibilidade idêntica não são
 facto novo. Esta ronda PODE ser proposta para um lote de
 upload nomeando estes factos — sujeita ao freeze vigente
-até à decisão de the author em 31/12/2026.
+até à decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.53 Décima quinta volta Drex (dez/2026): página oficial imóvel na décima leitura; testemunha independente de 11/12/2026 confirma o estado e traz dois registos oficiais que faltavam (nota da Secom actualizada em 27/10/2026; relatório da fase 2 era esperado no 3º trimestre de 2025); escala das stablecoins de real medida pela primeira vez nos docs (~US$ 71 milhões)
 
@@ -9662,7 +9662,7 @@ milhões — DIA/DeFiLlama via CoinDesk, via Zayra
 página oficial imóvel (10ª leitura) não é, por si, facto
 novo. Esta ronda PODE ser proposta para um lote de upload
 nomeando estes factos — sujeita ao freeze vigente até à
-decisão de the author em 31/12/2026.
+decisão de ScorpionCodeBr em 31/12/2026.
 
 ## 10.54 Décima sexta volta SGS (dez/2026): agregados idênticos em out/2026; a trava de DTA do Senado caiu na Câmara, o prazo de sanção vai a 04/01/2027 e o IPCA de novembro (4,82% em 12 meses) entra na fonte primária
 

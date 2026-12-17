@@ -262,6 +262,7 @@ export function verifyInclusion(rootHex, total, accountId, balance, proof,
     if (leafCount !== null) {
       const maxDepth = leafCount > 1 ? Math.ceil(Math.log2(leafCount)) + 1 : 1;
       if (mainProof.length > maxDepth) return false;
+      if ((leafCount >= K_ANONYMITY) !== (groupLeafHashes !== null)) return false;
     }
 
     let h = leafHash(accountId, bal);
@@ -269,6 +270,13 @@ export function verifyInclusion(rootHex, total, accountId, balance, proof,
     if (groupLeafHashes !== null) {
       if (groupSumRaw === null || groupSumRaw === undefined) return false;
       const groupSum = toU64(groupSumRaw, "group_sum");
+      // Asserted, not derived: must cover the known balance; format
+      // v1 groups are 16..31 unique leaves (2026-12-17 correction).
+      if (groupSum < bal) return false;
+      if (groupLeafHashes.length < K_ANONYMITY
+          || groupLeafHashes.length > 2 * K_ANONYMITY - 1) return false;
+      if (new Set(groupLeafHashes.map((x) => String(x).toLowerCase())).size
+          !== groupLeafHashes.length) return false;
       const leafHexes = groupLeafHashes.map((x) => {
         if (!isHex(x, 64)) throw new TypeError("bad group leaf hash");
         return Buffer.from(x, "hex");
@@ -516,6 +524,19 @@ export function verifySnapshot(proofObject,
              `floor not reached (n=${n} < 16); K_FLOOR_NOT_REACHED is published honestly`);
   }
 
+  if (schemaOk) {
+    const cov = obj.coverage;
+    if (cov.coverage_count > obj.liabilities_leaf_count
+        || cov.coverage_value > obj.liabilities_total_committed)
+      record("coverage", "fail",
+             "coverage_count/coverage_value exceed the committed " +
+             "leaf count / liabilities total");
+    else
+      record("coverage", "pass",
+             "coverage within committed leaf count and total " +
+             "(unsigned metadata; not proof anyone checked)");
+  }
+
   // (iii) Root and total by recomputation from the published data.
   if (schemaOk && obj.hash_function === HASH_FUNCTION
       && obj.encoding_version === ENCODING_VERSION) {
@@ -526,7 +547,8 @@ export function verifySnapshot(proofObject,
           { snapshotSalt: Buffer.from(obj.snapshot_salt, "hex") });
         recomputed = { rootHex: tree.rootHex, total: tree.total,
                        depth: tree.treeDepth, kAn: tree.kAnonymity,
-                       floor: tree.privacyFloorMet };
+                       floor: tree.privacyFloorMet,
+                       leafN: Object.keys(leaves).length };
       } catch (exc) {
         record("root_recomputation", "fail",
                `leaf list does not build a valid tree: ${exc.message}`);
@@ -534,12 +556,19 @@ export function verifySnapshot(proofObject,
     } else if (groupRoots !== null) {
       try {
         if (!Array.isArray(groupRoots)) throw new TypeError("group_roots must be a list");
+        const expectedGroups = partitionGroups(obj.liabilities_leaf_count).length;
+        if (expectedGroups === 0)
+          throw new TypeError("group_roots supplied for a sub-floor leaf count");
+        if (groupRoots.length !== expectedGroups)
+          throw new TypeError(`group_roots count != ${expectedGroups} groups required by liabilities_leaf_count`);
         const nodes = groupRoots.map((entry) => {
           const hash = isPlainObject(entry) ? entry.hash : entry?.[0];
           const sum = isPlainObject(entry) ? entry.sum : entry?.[1];
           if (!isHex(hash, 64)) throw new TypeError("group root hash must be 64 hex");
           return [Buffer.from(hash, "hex"), toU64(sum, "group root sum")];
         });
+        if (new Set(nodes.map(([h]) => h.toString("hex"))).size !== nodes.length)
+          throw new TypeError("duplicate group roots");
         const levels = buildLevels(nodes);
         if (levels.length === 0)
           record("root_recomputation", "fail",
@@ -547,7 +576,7 @@ export function verifySnapshot(proofObject,
         else {
           const [root, total] = levels[levels.length - 1][0];
           recomputed = { rootHex: root.toString("hex"), total,
-                         depth: levels.length - 1, kAn: null, floor: null };
+                         depth: levels.length - 1, kAn: null, floor: null, leafN: null };
         }
       } catch (exc) {
         if (!checks.root_recomputation)
@@ -566,6 +595,8 @@ export function verifySnapshot(proofObject,
         problems.push(`k_anonymity mismatch (recomputed ${recomputed.kAn})`);
       if (recomputed.floor !== null && recomputed.floor !== obj.privacy_floor_met)
         problems.push("privacy_floor_met mismatch");
+      if (recomputed.leafN !== null && recomputed.leafN !== obj.liabilities_leaf_count)
+        problems.push(`liabilities_leaf_count mismatch (list has ${recomputed.leafN})`);
       if (problems.length)
         record("root_recomputation", "fail", problems.join("; "));
       else
@@ -623,8 +654,8 @@ export function verifySnapshot(proofObject,
     record("bank_signature", "fail",
            "bank_signature malformed (expected 64 bytes, hex)");
   else if (!hasKeyLog)
-    record("bank_signature", "pass",
-           "signature present and well-formed (64 bytes, hex). NOTE: " +
+    record("bank_signature", "incomplete",
+           "signature present and well-formed (64 bytes, hex) but " +
            "NOT cryptographically verified because no key log was " +
            "supplied; supply a key log to verify it under the " +
            "key for key_id");
@@ -687,8 +718,20 @@ export function verifySnapshot(proofObject,
   else if (!isPlainObject(anchor) || !("method" in anchor)
            || !("anchored_at" in anchor))
     record("anchor", "fail", "anchor malformed (needs method, anchored_at)");
-  else
-    record("anchor", "pass", `anchor present (method ${JSON.stringify(anchor.method)})`);
+  else if (!("snapshot_hash" in anchor))
+    record("anchor", "incomplete",
+           "anchor is not bound to this snapshot (no snapshot_hash); " +
+           "an unbound anchor cannot be checked");
+  else {
+    let canonical = null;
+    try { canonical = canonicalSnapshotHash(obj); } catch { canonical = null; }
+    if (canonical === null || anchor.snapshot_hash !== canonical)
+      record("anchor", "fail",
+             "anchor snapshot_hash does not match the canonical snapshot hash");
+    else
+      record("anchor", "pass",
+             `anchor bound to the canonical snapshot hash (method ${JSON.stringify(anchor.method)}; the external ledger entry itself is checked deployment-side)`);
+  }
 
   // (vii) key_id present; revocation judged against the supplied
   // key log, or honestly not_checked when none was supplied.

@@ -73,6 +73,7 @@ from .merkle import (
     _group_root,
     _leaf_hash,
     _node_hash,
+    _partition_groups,
 )
 
 HASH_FUNCTION = "SHA-256"
@@ -234,7 +235,7 @@ def _normalise_proof(proof):
         return None
     if group_leaf_hashes is not None and not isinstance(group_leaf_hashes, list):
         return None
-    if group_sum is not None and not isinstance(group_sum, int):
+    if group_sum is not None and not _is_int(group_sum):
         return None
     if not isinstance(main_proof, list):
         return None
@@ -252,7 +253,7 @@ def _normalise_proof(proof):
         if (not isinstance(entry, (tuple, list)) or len(entry) != 3
                 or entry[0] not in ("L", "R")
                 or not isinstance(entry[1], str)
-                or not isinstance(entry[2], int)):
+                or not _is_int(entry[2])):
             return None
         normalised.append((entry[0], entry[1], entry[2]))
     return (group_leaf_hashes, group_sum, normalised)
@@ -296,17 +297,32 @@ def verify_inclusion(root_hex: str, total: int, account_id: bytes,
             max_depth = math.ceil(math.log2(leaf_count)) + 1 if leaf_count > 1 else 1
             if len(main_proof) > max_depth:
                 return False
+            if (leaf_count >= K_ANONYMITY) != (group_leaf_hashes is not None):
+                return False  # grouped/plain shape contradicts leaf_count
 
         h = _leaf_hash(bytes(account_id), balance)
         if group_leaf_hashes is not None:
             # Stage 1 grouped proof: (a) group membership, (b) group to root.
-            if group_sum is None or not isinstance(group_sum, int) or group_sum < 0:
+            # The group sum is ASSERTED, not derived from the hidden
+            # leaf balances, so it must at least cover the one balance
+            # this verifier knows: group_sum < balance is the grouped
+            # form of negative-balance cancellation (a bank could
+            # commit a total smaller than this depositor alone and
+            # the proof still recomputed the root; found 2026-12-17).
+            # Group shape is format v1: 16..31 leaves, no duplicates
+            # (a duplicated hash inflates apparent k-anonymity).
+            if group_sum is None or not _is_int(group_sum) \
+                    or group_sum < balance or group_sum >= 2**64:
+                return False
+            if not K_ANONYMITY <= len(group_leaf_hashes) <= 2 * K_ANONYMITY - 1:
                 return False
             leaf_hexes = []
             for hex_hash in group_leaf_hashes:
                 if not _is_hex(hex_hash, 64):
                     return False
                 leaf_hexes.append(bytes.fromhex(hex_hash))
+            if len(set(leaf_hexes)) != len(leaf_hexes):
+                return False
             if h not in leaf_hexes:
                 return False
             h = _group_root(leaf_hexes, group_sum)
@@ -323,7 +339,7 @@ def verify_inclusion(root_hex: str, total: int, account_id: bytes,
             direction, sib_hex, sib_sum = entry
             if not _is_hex(sib_hex, 64):
                 return False
-            if not isinstance(sib_sum, int) or sib_sum < 0:
+            if not _is_int(sib_sum) or sib_sum < 0:
                 return False
             sh = bytes.fromhex(sib_hex)
             if direction == "R":  # sibling on the right: we are the left child
@@ -498,6 +514,21 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
                    f"floor not reached (n={n} < 16); "
                    "K_FLOOR_NOT_REACHED is published honestly")
 
+    # Coverage claims cannot exceed what was committed: coverage is
+    # unsigned metadata, so an unbounded value lets a publisher claim
+    # more depositors checked (or more value) than the tree contains.
+    if schema_ok:
+        cov = obj["coverage"]
+        if cov["coverage_count"] > obj["liabilities_leaf_count"] \
+                or cov["coverage_value"] > obj["liabilities_total_committed"]:
+            record("coverage", "fail",
+                   "coverage_count/coverage_value exceed the committed "
+                   "leaf count / liabilities total")
+        else:
+            record("coverage", "pass",
+                   "coverage within committed leaf count and total "
+                   "(unsigned metadata; not proof anyone checked)")
+
     # (iii) Root and total by recomputation from the published data.
     if schema_ok and obj.get("hash_function") == HASH_FUNCTION \
             and obj.get("encoding_version") == ENCODING_VERSION:
@@ -507,31 +538,50 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
                 salt = bytes.fromhex(obj["snapshot_salt"])
                 tree = MerkleSumTree(leaves, snapshot_salt=salt)
                 recomputed = (tree.root_hex, tree.total, tree.tree_depth,
-                              tree.k_anonymity, tree.privacy_floor_met)
+                              tree.k_anonymity, tree.privacy_floor_met,
+                              len(leaves))
             except (ValueError, TypeError) as exc:
                 record("root_recomputation", "fail",
                        f"leaf list does not build a valid tree: {exc}")
         elif group_roots is not None:
             try:
+                # Strict types: int("123")/int(True) coercion and an
+                # unreconciled group count let one group root stand
+                # for a million claimed leaves (found 2026-12-17).
+                expected_groups = len(_partition_groups(
+                    obj["liabilities_leaf_count"]))
+                if expected_groups == 0:
+                    raise ValueError("group_roots supplied for a sub-floor "
+                                     "leaf count")
+                if not isinstance(group_roots, (list, tuple)) \
+                        or len(group_roots) != expected_groups:
+                    raise ValueError(
+                        f"group_roots count != {expected_groups} groups "
+                        "required by liabilities_leaf_count")
                 nodes = []
                 for entry in group_roots:
                     if isinstance(entry, dict):
-                        nodes.append((bytes.fromhex(entry["hash"]),
-                                      int(entry["sum"])))
+                        h_hex, g_sum = entry["hash"], entry["sum"]
                     else:
-                        nodes.append((bytes.fromhex(entry[0]), int(entry[1])))
+                        h_hex, g_sum = entry[0], entry[1]
+                    if not _is_hex(h_hex, 64) or not _is_int(g_sum) \
+                            or not 0 <= g_sum < 2**64:
+                        raise ValueError("group root hash/sum malformed")
+                    nodes.append((bytes.fromhex(h_hex), g_sum))
+                if len({h for h, _ in nodes}) != len(nodes):
+                    raise ValueError("duplicate group roots")
                 levels = _build_levels(nodes)
                 if not levels:
                     record("root_recomputation", "fail",
                            "empty group_roots cannot recompute a root")
                 else:
                     root, total = levels[-1][0]
-                    recomputed = (root.hex(), total, len(levels) - 1, None, None)
+                    recomputed = (root.hex(), total, len(levels) - 1, None, None, None)
             except (ValueError, TypeError, KeyError) as exc:
                 record("root_recomputation", "fail",
                        f"group_roots malformed: {exc}")
         if recomputed is not None and "root_recomputation" not in checks:
-            root_hex, total, depth, k_an, floor = recomputed
+            root_hex, total, depth, k_an, floor, leaf_n = recomputed
             problems = []
             if root_hex != obj["liabilities_merkle_root"].lower():
                 problems.append("root mismatch")
@@ -544,6 +594,9 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
                 problems.append(f"k_anonymity mismatch (recomputed {k_an})")
             if floor is not None and floor != obj["privacy_floor_met"]:
                 problems.append("privacy_floor_met mismatch")
+            if leaf_n is not None and leaf_n != obj["liabilities_leaf_count"]:
+                problems.append(
+                    f"liabilities_leaf_count mismatch (list has {leaf_n})")
             if problems:
                 record("root_recomputation", "fail", "; ".join(problems))
             else:
@@ -593,8 +646,12 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
         record("bank_signature", "fail",
                "bank_signature malformed (expected 64 bytes, hex)")
     elif key_log is None:
-        record("bank_signature", "pass",
-               "signature present and well-formed (64 bytes, hex). NOTE: "
+        # A well-formed 64-byte string is not a signature: without a
+        # key log this required check cannot be performed, so the
+        # verdict is capped at INCOMPLETE (conformance rule 3). An
+        # all-zero "signature" previously reached PASS (2026-12-17).
+        record("bank_signature", "incomplete",
+               "signature present and well-formed (64 bytes, hex) but "
                "NOT cryptographically verified because no key log was "
                "supplied; supply a key log to verify it under the "
                "published key for key_id")
@@ -651,9 +708,21 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
             or "anchored_at" not in anchor:
         record("anchor", "fail",
                "anchor malformed (needs method, anchored_at)")
+    elif "snapshot_hash" not in anchor:
+        # An anchor that does not name what it anchors can be replayed
+        # onto any snapshot; presence alone proved nothing.
+        record("anchor", "incomplete",
+               "anchor is not bound to this snapshot (no snapshot_hash); "
+               "an unbound anchor cannot be checked")
+    elif anchor["snapshot_hash"] != canonical_snapshot_hash(obj):
+        record("anchor", "fail",
+               "anchor snapshot_hash does not match the canonical "
+               "snapshot hash")
     else:
         record("anchor", "pass",
-               f"anchor present (method {anchor['method']!r})")
+               f"anchor bound to the canonical snapshot hash "
+               f"(method {anchor['method']!r}; the external ledger "
+               "entry itself is checked deployment-side)")
 
     # (vii) key_id present; revocation judged against the supplied
     # key log, or honestly not_checked when none was supplied.

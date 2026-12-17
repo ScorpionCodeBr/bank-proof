@@ -160,7 +160,7 @@ racine ne peut pas être recalculée sans la liste des feuilles, donc
 un vérificateur honnête ne peut pas l'appeler PASS. La suite
 complète prend quelques minutes.
 
-Suite de tests : 264 tests réussis (`python -m pytest tests/ -q`).
+Suite de tests : 273 tests réussis (`python -m pytest tests/ -q`).
 La démo synthétique calcule les ratios de capital, de levier, le LCR
 et le NSFR, construit l'arbre de somme de Merkle sur les passifs et
 émet une preuve d'inclusion pour un compte pseudonymisé — prouvant le

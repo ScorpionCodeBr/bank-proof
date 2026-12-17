@@ -64,6 +64,7 @@ def base_object(tree):
         "snapshot_hash": canonical_snapshot_hash(obj),
         "observed_at": "2026-12-15T00:02:00-03:00",
     }
+    obj["anchor"]["snapshot_hash"] = canonical_snapshot_hash(obj)
     return obj
 
 
@@ -146,6 +147,7 @@ def main():
         obj.update(changes)
         obj["archivist_receipt"]["snapshot_hash"] = \
             canonical_snapshot_hash(obj)
+        obj["anchor"]["snapshot_hash"] = canonical_snapshot_hash(obj)
         obj["bank_signature"] = sign_snapshot(obj, secret)
         return obj
 

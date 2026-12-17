@@ -78,6 +78,7 @@ def _complete_proof_object(tree, balances, salt=DEFAULT_SNAPSHOT_SALT):
         "snapshot_hash": canonical_snapshot_hash(obj),
         "observed_at": "2026-12-06T23:01:00-03:00",
     }
+    obj["anchor"]["snapshot_hash"] = canonical_snapshot_hash(obj)
     return obj
 
 
@@ -209,16 +210,17 @@ def test_standalone_verifier_rejects_malformed_input():
 
 # --- verify_snapshot ---
 
-def test_verify_snapshot_passes_with_complete_object_and_leaves():
+def test_verify_snapshot_structure_passes_but_no_key_log_is_incomplete():
     balances = _grouped_balances(32)
     tree = MerkleSumTree(balances)
     obj = _complete_proof_object(tree, balances)
     result = verify_snapshot(obj, leaves=balances)
-    assert result["verdict"] == "PASS", result
+    assert result["verdict"] == "INCOMPLETE", result  # signature unchecked
+    assert result["failures"] == []
     assert result["checks"]["root_recomputation"]["status"] == "pass"
 
 
-def test_verify_snapshot_passes_with_group_roots():
+def test_verify_snapshot_group_roots_recompute_but_no_key_log():
     balances = _grouped_balances(32)
     tree = MerkleSumTree(balances)
     obj = _complete_proof_object(tree, balances)
@@ -228,7 +230,9 @@ def test_verify_snapshot_passes_with_group_roots():
         group_sum = sum(b for _, _, b, _ in group)
         group_roots.append((_group_root(leaf_hashes, group_sum).hex(), group_sum))
     result = verify_snapshot(obj, group_roots=group_roots)
-    assert result["verdict"] == "PASS", result
+    assert result["verdict"] == "INCOMPLETE", result  # signature unchecked
+    assert result["failures"] == []
+    assert result["checks"]["root_recomputation"]["status"] == "pass"
 
 
 def test_verify_snapshot_fails_on_totals_mismatch():
@@ -301,7 +305,9 @@ def test_verify_snapshot_sub_floor_flag_is_honest():
     tree = MerkleSumTree(balances)
     obj = _complete_proof_object(tree, balances)
     result = verify_snapshot(obj, leaves=balances)
-    assert result["verdict"] == "PASS", result
+    # No key log: signature unchecked, so INCOMPLETE, never PASS.
+    assert result["verdict"] == "INCOMPLETE", result
+    assert result["failures"] == []
     assert result["checks"]["privacy_floor"]["status"] == "pass"
     # Lying about the floor is a failure, not an incompleteness.
     lying = copy.deepcopy(obj)
@@ -458,14 +464,14 @@ def test_verify_snapshot_malformed_key_inputs_fail_closed():
 
 
 def test_verify_snapshot_no_key_log_unchanged_but_honest():
-    # Backward compatible verdict; reason strings no longer claim the
-    # key log does not exist — they say none was supplied.
+    # 2026-12-17 correction: a placeholder signature with no key log
+    # can no longer reach PASS; the check cannot be performed.
     balances = _grouped_balances(32)
     tree = MerkleSumTree(balances)
     obj = _complete_proof_object(tree, balances)  # placeholder signature
     result = verify_snapshot(obj, leaves=balances)
-    assert result["verdict"] == "PASS", result
-    assert result["checks"]["bank_signature"]["status"] == "pass"
+    assert result["verdict"] == "INCOMPLETE", result
+    assert result["checks"]["bank_signature"]["status"] == "incomplete"
     assert "no key log was supplied" in \
         result["checks"]["bank_signature"]["detail"]
     assert result["checks"]["key_revocation"]["status"] == "not_checked"

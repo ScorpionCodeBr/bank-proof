@@ -8,6 +8,39 @@ in this repository — it is not a claim that any bank, supervisor or
 auditor has adopted BankProof, and nothing here is production
 software for judging a real bank.
 
+## [1.0.1] — 2026-12-17
+
+Total-correction adversarial pass. Every defect below verified
+PASS/True before the fix and has a regression test
+(`tests/test_correction_2026_12_17.py`); Python and JavaScript stay
+in agreement, and the inclusion fixes are mirrored in C and Go.
+
+### Fixed
+
+- Grouped inclusion proof: the asserted `group_sum` could be smaller
+  than the depositor's own balance (grouped negative-balance
+  cancellation), groups could be oversized or full of duplicate leaf
+  hashes, and grouped/plain shape was not checked against
+  `leaf_count`. All rejected now. Honest limit remains: within a
+  group, only depositors who check can detect a sum that omits
+  others — completeness still needs coverage, not arithmetic.
+- `liabilities_leaf_count` was not reconciled with the supplied leaf
+  list, and one group root could stand for a million claimed leaves;
+  group-root count, types and uniqueness are now strict.
+- An unbound or replayed anchor, absurd unsigned coverage, and an
+  all-zero bank signature with no key log could all reach PASS.
+  Anchors must name the canonical snapshot hash, coverage is bounded
+  by the commitment, and a signature that cannot be cryptographically
+  checked caps the verdict at INCOMPLETE.
+- Ed25519 (Python): non-canonical point encodings and small-order
+  public keys / R rejected (identity key verified any message).
+- Personal-name occurrences removed from the published tree
+  (anonymous authorship, ScorpionCodeBr); broken README link to an
+  unpublished deliberation removed; demo prints the real version.
+
+Post-v1.0 limits unchanged: emulated forms, engagement package not
+sent, no real bank, real-person acts never invented.
+
 ## [1.0.0] — 2026-12-15
 
 The v1.0 denominator ("só nós e código": everything closable in

@@ -145,8 +145,8 @@ active formal contributor, or the project owner's express decision.
 It is not built now because building it first would delay the
 verifier and real use by months, for assurance the verifier
 already provides. See [`CHALLENGE.md`](CHALLENGE.md) for the full
-retirement record and [`docs/research/council-phase2-2026-12-09.md`](docs/research/council-phase2-2026-12-09.md)
-for the council deliberation that designed it.
+retirement record. (The council deliberation that designed it is not
+published in this repository.)
 
 Lean is not a dead end; it is an inspiration, with a working
 precedent. In December 2026, Lexifina published the whole of US
@@ -195,7 +195,7 @@ The prototype computes, from a synthetic bank balance sheet:
 - A pass/fail verdict against Basel III minima, with every input shown
 
 ```text
-BankProof v0.2 — synthetic demo (NOT a real bank)
+BankProof 1.0.1 — synthetic demo (NOT a real bank)
 
 [PASS] balance-sheet identity  A = L + E 0.00   (minimum 0.00%)
 [PASS] CET1 / RWA                       12.40%   (minimum 7.00%)
@@ -222,7 +222,7 @@ Inclusion proof for account acct-00000: 16 group leaf hashes + 10 main-proof ste
 
 The inclusion proof has two parts: the group's 16 leaf hashes plus the group
 sum, and a 10-step main-tree path with direction bits, over 775 groups of
-16 accounts. Test suite: 264 tests passing (`python -m pytest tests/ -q`).
+16 accounts. Test suite: 273 tests passing (`python -m pytest tests/ -q`).
 
 No real bank data is included. All examples are synthetic.
 
@@ -322,7 +322,7 @@ real bank. The paper has not yet been submitted to arXiv (see
 
 ## Origin
 
-Proposed by the author (ScorpionCodeBr) on 6 December 2026, as a public,
+Proposed by ScorpionCodeBr on 6 December 2026, as a public,
 open project: a world banking system that is more solid, credible
 and auditable daily — starting from the observation that
 Bitcoin already proves its supply in public, while banks do not.

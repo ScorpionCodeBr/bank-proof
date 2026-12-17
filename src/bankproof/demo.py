@@ -4,6 +4,7 @@ import random
 from pathlib import Path
 from .ratios import Snapshot, check_snapshot_v2
 from .merkle import MerkleSumTree
+from . import __version__
 
 
 def _generate_balances(total: int = 920_000_000, n: int = 12_400, seed: int = 42) -> dict[str, int]:
@@ -50,7 +51,7 @@ SYNTHETIC = Snapshot(
 
 
 def main() -> None:
-    print("BankProof v0.2 — synthetic demo (NOT a real bank)\n")
+    print(f"BankProof {__version__} — synthetic demo (NOT a real bank)\n")
     result = check_snapshot_v2(SYNTHETIC)
     for c in result.checks:
         mark = "PASS" if c.passed else "FAIL"

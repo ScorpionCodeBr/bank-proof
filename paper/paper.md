@@ -8,6 +8,22 @@
 
 ---
 
+> **Errata (2026-12-17).** This v0.1 draft predates the current
+> implementation and must not be read as its description: (1) Lean was
+> removed on 2026-12-10 (see `../CHALLENGE.md`); the method is the
+> hardened Python verifier, and §5.4's Lean challenge is retired.
+> (2) The §5.3 "prototype gap" is closed: sums are bound into node
+> hashes (canonical encoding v1), with JavaScript/C/Go cross-checks.
+> (3) Theorems 1–5 are about the honest construction. Against an
+> adversarial reporter, the grouped inclusion proof's `group_sum` is
+> asserted, not derived from hidden balances: the verifier now
+> rejects `group_sum` below the checking depositor's own balance,
+> oversized/duplicate groups, and unreconciled leaf counts, but a
+> group sum that omits *other* depositors is detectable only by
+> those depositors checking — completeness needs coverage, not
+> arithmetic alone. A revised manuscript is future work; this draft
+> is kept for the record and has not been submitted.
+
 ## Abstract
 
 Fractional-reserve banking is lawful in every country in the world. Banks have nevertheless failed — and committed accounting fraud — throughout economic history. The problem is not fractional reserve itself. The problem is that solvency is asserted in a quarterly PDF and verified by a handful of people behind closed doors, months after the fact.

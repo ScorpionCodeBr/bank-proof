@@ -152,7 +152,7 @@ banco, recibo de arquivista nem âncora, e a raiz não pode ser
 recomputada sem a lista de folhas, então um verificador honesto não
 pode chamá-lo de PASS. A suíte completa leva alguns minutos.
 
-Suíte de testes: 264 testes passando (`python -m pytest tests/ -q`).
+Suíte de testes: 273 testes passando (`python -m pytest tests/ -q`).
 O demo sintético calcula razões de capital, alavancagem, LCR e NSFR,
 monta a árvore de soma de Merkle sobre os passivos e emite uma prova
 de inclusão para uma conta pseudonimizada — provando o total sem

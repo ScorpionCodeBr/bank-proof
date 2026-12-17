@@ -2637,7 +2637,7 @@ aberto para uma ronda futura.
 ## 12.10 A governança do FGC — posição do proponente, fora do núcleo técnico
 
 **Estatuto desta secção (leitura obrigatória antes do conteúdo).**
-O que segue é a **posição do proponente** (the author, idealizador do
+O que segue é a **posição do proponente** (ScorpionCodeBr, idealizador do
 projeto) sobre a governança do Fundo Garantidor de Créditos,
 registada com a sua fundamentação completa. **Não é uma recomendação
 do projeto nem do Conselho Consultivo.** O conselho adotou, por 7–0,

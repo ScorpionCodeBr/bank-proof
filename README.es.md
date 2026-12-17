@@ -155,7 +155,7 @@ banco, recibo de archivista ni ancla, y su raíz no puede
 recalcularse sin la lista de hojas, así que un verificador honesto
 no puede llamarlo PASS. La suite completa tarda unos minutos.
 
-Suite de pruebas: 264 pruebas superadas (`python -m pytest tests/ -q`).
+Suite de pruebas: 273 pruebas superadas (`python -m pytest tests/ -q`).
 La demo sintética calcula razones de capital, apalancamiento, LCR y
 NSFR, construye el árbol de suma de Merkle sobre los pasivos y emite
 una prueba de inclusión para una cuenta seudonimizada — probando el

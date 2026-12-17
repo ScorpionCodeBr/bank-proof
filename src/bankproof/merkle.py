@@ -7,7 +7,7 @@ right_hash, right_sum). The root therefore commits to the total —
 changing any balance, or the published total, changes the root.
 
 Canonical encoding v1 (length-prefix binary; see the encoding
-decision in docs/research/council-phase2/crypto-consensus.md §2.1):
+decision recorded 2026-12-09; the deliberation itself is not published):
 the previous f-string encoding (``f"leaf:{id}:{balance}"``) was
 injective, so the migration is NOT justified by a ``:`` collision —
 it is justified by canonicity between implementations: the f-string

@@ -141,6 +141,8 @@ def _decodeint(s):
 
 def _decodepoint(s):
     y = _decodeint(s) & ((1 << 255) - 1)
+    if y >= _Q:
+        raise ValueError("non-canonical point encoding (y >= q)")
     sign = (s[31] >> 7) & 1
     x = _xrecover(y)
     if x & 1 != sign:
@@ -193,6 +195,11 @@ def ed25519_verify(signature: bytes, message: bytes, public_key: bytes) -> bool:
         R = _decodepoint(signature[:32])
         A = _decodepoint(public_key)
     except ValueError:
+        return False
+    # Small-order A or R makes signatures forgeable for any message
+    # (identity public key: R = [S]B verifies everything).
+    if _affine(_scalarmult(A, 8)) == (0, 1) \
+            or _affine(_scalarmult(R, 8)) == (0, 1):
         return False
     S = _decodeint(signature[32:])
     if S >= _L:

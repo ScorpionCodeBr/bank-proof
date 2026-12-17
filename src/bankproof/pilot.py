@@ -241,6 +241,9 @@ class EmulatedPilot:
             "snapshot_hash": canonical_snapshot_hash(obj),
             "observed_at": ts,
         }
+        # Anchor names what it anchors, or it can be replayed onto
+        # any other snapshot (verifier caps unbound anchors).
+        obj["anchor"]["snapshot_hash"] = canonical_snapshot_hash(obj)
         obj["bank_signature"] = sign_snapshot(obj, self.secret)
         verdict = verify_snapshot(obj, leaves=leaves, key_log=self.key_log)
         row = {

@@ -648,6 +648,21 @@ int bp_verify_inclusion(const uint8_t root[BP_HASH_LEN], uint64_t total,
         if (proof->group_leaf_hashes == NULL) {
             return 0;
         }
+        /* Asserted group sum must cover the known balance; format v1
+         * groups are 16..31 unique leaves (2026-12-17 correction). */
+        if (proof->group_sum < balance || proof->group_count < BP_K_ANONYMITY
+            || proof->group_count > 2 * BP_K_ANONYMITY - 1) {
+            return 0;
+        }
+        for (i = 0; i < proof->group_count; i++) {
+            size_t j;
+            for (j = i + 1; j < proof->group_count; j++) {
+                if (memcmp(proof->group_leaf_hashes[i],
+                           proof->group_leaf_hashes[j], BP_HASH_LEN) == 0) {
+                    return 0;
+                }
+            }
+        }
         for (i = 0; i < proof->group_count; i++) {
             if (memcmp(proof->group_leaf_hashes[i], h, BP_HASH_LEN) == 0) {
                 member = 1;

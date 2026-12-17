@@ -365,6 +365,11 @@ async function verify(sample, balance) {
   let h = await sha256(cat(be32(0), id, be64(balance)));
   const p = sample.proof;
   const group = p.group_leaf_hashes.map(hexToBytes);
+  // Asserted group sum must cover the known balance; 16..31 unique
+  // leaves (2026-12-17 correction, mirrors verify.py).
+  if (BigInt(p.group_sum) < BigInt(balance) || group.length < 16
+      || group.length > 31
+      || new Set(p.group_leaf_hashes).size !== group.length) return false;
   if (!group.some(g => bytesToHex(g) === bytesToHex(h))) return false;
   h = await sha256(cat(be32(2), be32(group.length), ...group, be64(p.group_sum)));
   let s = BigInt(p.group_sum);

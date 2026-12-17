@@ -6,7 +6,7 @@ Usage:
 
 With no PATH, scans the current directory tree ("."). Each PATH may
 be a file or a directory; directories are walked recursively.
-Skipped: .git, __pycache__ and node_modules directories, symbolic
+Skipped: .git, __pycache__, node_modules, .venv/venv, caches and build output, symbolic
 links, files larger than 2 MiB, and binary files (a NUL byte in the
 first 8 KiB, or content that is not valid UTF-8).
 
@@ -40,7 +40,7 @@ import re
 import sys
 from pathlib import Path
 
-SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+SKIP_DIRS = {".git", "__pycache__", "node_modules", ".venv", "venv", ".pytest_cache", "build", "dist"}  # .venv: quickstart creates it; pip internals are not this repo
 MAX_FILE_BYTES = 2 * 1024 * 1024
 ALLOW_MARKER = "secret-scan: allow"
 

@@ -369,6 +369,19 @@ func VerifyInclusion(rootHex string, total uint64, id [16]byte, balance uint64, 
 		if proof.GroupSum == nil {
 			return false
 		}
+		// Asserted group sum must cover the known balance; format v1
+		// groups are 16..31 unique leaves (2026-12-17 correction).
+		if *proof.GroupSum < balance || len(proof.GroupLeafHashes) < 16 ||
+			len(proof.GroupLeafHashes) > 31 {
+			return false
+		}
+		seen := map[string]bool{}
+		for _, x := range proof.GroupLeafHashes {
+			if seen[lowerHex(x)] {
+				return false
+			}
+			seen[lowerHex(x)] = true
+		}
 		var leafHashes [][32]byte
 		found := false
 		for _, hexHash := range proof.GroupLeafHashes {
