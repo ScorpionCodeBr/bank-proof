@@ -14,7 +14,7 @@ the synthesis; the log is the audit trail.
 > quoted as established. Contributors: add a source, or remove
 > the claim.
 
-> **Split note (9 December 2026 — council phase 2, R12; updated 10 December 2026, round 96).** The detailed research-round passes that used to live in this file — §9.5.10–§9.5.38 (proof of reserves) and §9.8.6–§9.8.32 (formal foundations) — now live verbatim in `docs/09-research-log.md`, with their dates, sources and bibliography. Cross-references in this file to those sections (for example in §9.5.9) point there. This file keeps the normative foundations (§9.1–§9.9) and the bibliography entries its own text cites; entries cited only by the round passes moved with them, keeping their original numbers — so the bibliography below has gaps, and the gaps are the log's entries.
+> **Split note (9 December 2026 — council phase 2, R12; updated 10 December 2026, round 96).** The detailed research-round passes that used to live in this file — §9.5.10–§9.5.38 (proof of reserves) and §9.8.6–§9.8.34 (formal foundations) — now live verbatim in `docs/09-research-log.md`, with their dates, sources and bibliography. Cross-references in this file to those sections (for example in §9.5.9) point there. This file keeps the normative foundations (§9.1–§9.9) and the bibliography entries its own text cites; entries cited only by the round passes moved with them, keeping their original numbers — so the bibliography below has gaps, and the gaps are the log's entries.
 
 ## 9.1 Banks create most money — by lending
 
@@ -1396,7 +1396,7 @@ Merkle *sum* trees already exists anywhere — none was found
 in this round, and if one exists it would shorten the
 challenge considerably.
 
-> **Round passes §9.8.6–§9.8.32 live in `docs/09-research-log.md`.** Second to twenty-second formal-foundations passes (research rounds 19, 28, 36, 46, 56, 66, 76, 86, 96, 106, 116, 126, 136, 146, 156, 166, 176, 186, 196, 206, 216; 7–14 December 2026): new neighbours and the challenge's first day, the toolchain check, the vacuity re-read, the satisfiability witness, the Horvath paper, Geiger's audit of Alpöge's files, Prizmic building on Alpöge's statements, Palomar's first 10-December entries with the Lean files gone, and the tenth pass: five more 10-December Palomar entries, the explicit abc corrected by a direct read of the archive, and Turchet's conditional-consequences catalogue.
+> **Round passes §9.8.6–§9.8.34 live in `docs/09-research-log.md`.** Second to twenty-second formal-foundations passes (research rounds 19, 28, 36, 46, 56, 66, 76, 86, 96, 106, 116, 126, 136, 146, 156, 166, 176, 186, 196, 206, 216; 7–14 December 2026): new neighbours and the challenge's first day, the toolchain check, the vacuity re-read, the satisfiability witness, the Horvath paper, Geiger's audit of Alpöge's files, Prizmic building on Alpöge's statements, Palomar's first 10-December entries with the Lean files gone, and the tenth pass: five more 10-December Palomar entries, the explicit abc corrected by a direct read of the archive, and Turchet's conditional-consequences catalogue.
 
 ## 9.9 Case log: bank failures 2023–2026
 
@@ -3205,7 +3205,7 @@ FSB finds missing in most jurisdictions.
 
 ## Bibliography — note on the split (9 December 2026)
 
-This bibliography keeps the entries cited by the normative text above. Entries cited only by the research-round passes (§9.5.10–§9.5.38, §9.8.6–§9.8.32) moved to `docs/09-research-log.md`, keeping their **original numbers** — so the numbering below has gaps, and each gap is an entry that lives in the log. Entries cited by both documents (78, 83, 128, 170) stay here; the log refers to them by these numbers. No entry was duplicated and none was dropped: together the two files hold entries 1–493 exactly once.
+This bibliography keeps the entries cited by the normative text above. Entries cited only by the research-round passes (§9.5.10–§9.5.38, §9.8.6–§9.8.34) moved to `docs/09-research-log.md`, keeping their **original numbers** — so the numbering below has gaps, and each gap is an entry that lives in the log. Entries cited by both documents (78, 83, 128, 170) stay here; the log refers to them by these numbers. No entry was duplicated and none was dropped: together the two files hold entries 1–495 exactly once.
 
 ## Bibliography (v0.1 — first round, 6 Dec 2026)
 

@@ -1,6 +1,6 @@
 # 09 — Research log: the December 2026 passes (moved from docs/09-theoretical-foundations.md)
 
-> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.38, §9.8.6–§9.8.33), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
+> **Origin and preservation rule (9 December 2026 — council phase 2, R12, item 13).** This file holds, verbatim and unsummarised, the research-round pass sections that were removed from `docs/09-theoretical-foundations.md` when that document was split into a normative document and a research log. Nothing was summarised away: each pass keeps its date, its sources and its hash references as written. Section numbers are preserved (§9.5.10–§9.5.38, §9.8.6–§9.8.34), so cross-references from `docs/09` (§9.5.9) and from the round logs in `docs/research/` still resolve — here. The normative document keeps its name and its normative content, and points here.
 
 ## Index of moved passes
 
@@ -63,6 +63,7 @@
 | §9.8.31 | round 292 | 16 December 2026 | Twenty-seventh pass — stable Lean/Mathlib 4.37.0 pairing closes, downstream incompatibilities remain |
 | §9.8.32 | round 302 | 16 December 2026 | Twenty-eighth pass — primary release notes read directly, cslib presentation corrected, and the closed-cycle invariant |
 | §9.8.33 | round 312 | 16 December 2026 | Twenty-ninth pass — zero sorry is not an independent check: the Delegate audit, the ChemLean specification gap, and a financial proof-gate synthesis |
+| §9.8.34 | round 321 | 17 December 2026 | Thirtieth pass — faithfulness tiers and vacuity: Coelho's audited mathematical-finance library, and a TLS client proved against a 14,000-line specification |
 
 The per-round audit trail (what each round checked, live, and with what result) stays in `docs/research/2026-12-*-round-*.md`, one file per round.
 
@@ -7431,9 +7432,80 @@ proved in Lean; none was, and Lean stays removed.
 No real bank data, no solvency claim about any named
 bank — per the rules.
 
+
+### 9.8.34 Thirtieth pass — December 2026: tier the claim, witness the hypothesis
+
+Research round 321 (17 December 2026) revisited the
+formal-foundations topic, updating round 312 (§9.8.33).
+Framing unchanged: Lean was removed from BankProof on
+10 December 2026; the neighbour ecosystem is evidence
+for a future purpose-built "Lean for bank auditing",
+not the present method. No Lean material was touched.
+
+**New source: a faithfulness audit for formalised
+finance.** Coelho (2026), "A Formally Verified Library
+of Mathematical Finance in Lean 4" (arXiv:2606.01356,
+November 2026 version read directly; entry 494),
+describes a library of about 158,000 lines with no
+`sorry`, whose benchmark records 804 literature
+results: 766 proved in full, 18 restating an upstream
+theorem, and 20 reduced cores that prove less than
+the result they are named after. Every entry carries
+one of four tiers (`full`, `library wrapper`,
+`reduced_core`, `placeholder` — none remain), a
+description of what the entry proves rather than of
+the textbook theorem it is named after, and a
+published disclosure of what it leaves out. Build
+gates pin 1,111 distinct constants to Lean's three
+standard axioms, forbid assumed structure fields in
+full entries, and keep a verification ledger whose
+rows go stale when inputs change. The transferable
+lesson is §8.3, what the gates cannot see: vacuity.
+Convergence theorems reported as checked in an earlier
+version hypothesised an arbitrage-free tree for every
+*n*, which fails at *n* = 0, so they were true of no
+market; no axiom audit, kernel replay or sorry gate
+detected it — reading the statement did, and the fix
+pairs the theorem with a satisfiability witness.
+Reading for BankProof, marked as reading: every
+published claim should carry a tier and a scope
+disclosure (proved / restated / reduced core), and
+every invariant should ship a witness that its
+hypotheses are satisfiable plus a counterexample
+vector that must fail — a solvency theorem whose
+hypotheses no balance sheet can satisfy is the
+accounting form of the *n* = 0 tree.
+
+**New dated announcement: implementation against
+specification at scale.** Crypto Briefing (2026),
+reporting an announcement of 16 December 2026, read
+directly (entry 495): Axiom Math, working with the
+OpenSSL Foundation, says AI agent swarms produced
+over 11 million lines of machine-checked Lean 4
+proofs in under a month, comparing a WebAssembly
+binary compiled from the OpenSSL TLS 1.3 client's C
+code (about 345,000 lines of WebAssembly) against a
+human-readable reference specification of about
+14,000 lines, described as the first formal proof of
+functional correctness for that client; the process
+reportedly surfaced subtle logical issues testing had
+missed, and the repository (`lean-openssl`) is open.
+Recorded as an announcement claim, not independently
+verified this round. Reading, marked as reading: the
+ratio is the point — a 14,000-line human-readable
+specification is the trust boundary, the 11 million
+lines are not; BankProof's analogue is a small
+statement layer a supervisor can read, with the
+verifier and golden vectors carrying the bulk.
+
+No claim is made that any BankProof invariant was
+proved in Lean; none was, and Lean stays removed.
+No real bank data, no solvency claim about any named
+bank — per the rules.
+
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
-The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–493 exactly once, with no duplication.
+The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–495 exactly once, with no duplication.
 
 ## Bibliography — additions, research round 16 (7 Dec 2026)
 
@@ -10956,3 +11028,30 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     156,609 client balances (108%), exposed-key
     share unstated; ~US$ 10 million per
     wallet/key suggested, not confirmed as a cap.
+
+## Bibliography — additions, research round 321 (17 Dec 2026)
+
+494. Coelho, R. (2026). "A Formally Verified Library
+    of Mathematical Finance in Lean 4"
+    (arXiv:2606.01356), November 2026 version, read
+    directly: about 158,000 lines, no sorry; 804
+    benchmark results — 766 full, 18 library wrappers,
+    20 reduced cores, 0 placeholders; four faithfulness
+    tiers with per-entry scope disclosure; axiom pins
+    on 1,111 distinct constants; vacuity failure
+    (arbitrage-free tree for every n, false at n = 0)
+    invisible to mechanical gates, fixed with a
+    satisfiability witness; artifact release v1.11.0.
+495. Crypto Briefing (2026). "Axiom's AI agents prove
+    OpenSSL's TLS 1.3 client matches its
+    specification" (cryptobriefing.com/axiom-ai-
+    proves-openssl-tls-client/), reporting an
+    announcement of 16 December 2026, read directly:
+    over 11 million lines of machine-checked Lean 4
+    proofs in under a month, WebAssembly binary from
+    the client's C code (about 345,000 lines) checked
+    against a human-readable specification of about
+    14,000 lines; described as the first formal proof
+    of functional correctness for that client;
+    repository `lean-openssl` open. Announcement
+    claim, not independently verified this round.
