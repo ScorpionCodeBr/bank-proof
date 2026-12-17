@@ -4193,6 +4193,59 @@ R$ 140 milhões/~90% segue sem confirmação oficial
 do valor.
 
 
+### 11.6.32 17 December 2026: thirtieth cyber pass — correction on the sixth DICT incident, and velocity as evidence
+
+Correction to §11.6.31 (round 313). Antisec Blog,
+"Dados de chaves Pix ficaram expostos por quase um mês
+num sistema do Ministério Público do Paraná",
+16/12/2026 (read directly 17/12/2026), states the BCB
+communiqué itself carries neither the number of keys
+nor the period: the 530 keys and the August window are
+what was reported, not what BCB confirmed, and reported
+access ran 3–28 August 2026, not 3–26 as recorded in
+round 313 from an AI-assisted note. The 2026 and
+cumulative totals in §11.6.31 therefore rest on a
+reported, not primary-confirmed, increment and must be
+read with that label until the BCB incident register is
+re-read. New attributed containment facts: the
+prosecutor's office says its technical team found the
+problem in a routine check on 28 August and cut access
+the same day, blocked compromised accounts, restricted
+the system to internal network/VPN, rotated encryption
+keys, strengthened authentication and preserved
+evidence. Neither BCB nor the office explained the
+access vector; a reused-credential mechanism is
+explicitly a hypothesis in that source, not a finding.
+
+Design reading: an incident aggregate is only as good
+as the provenance of each increment. A BankProof
+incident/snapshot record should carry, per figure, a
+source tier (primary register / operator statement /
+press report) and must not let arithmetic on mixed
+tiers present as a confirmed total — the same rule
+already applied to solvency figures. Detection by
+routine check after ~25 days also underlines that
+query-volume/velocity logging at directory readers,
+not only at the core, is the control; the core being
+intact did not protect the data.
+
+New dated case: Polícia Federal, "PF investiga fraudes
+bancárias eletrônicas em São José dos Campos/SP",
+gov.br, published 17/12/2026 08h05 (read directly):
+search warrant served 17/12; investigation identified
+49 fraudulent transfers in just over four minutes in
+August 2024, to a single account, totalling about
+R$ 33 thousand, later reimbursed by the institution
+to victims; investigated in thesis as theft by
+electronic fraud. Small in value, instructive in
+shape: many victims, one destination, minutes-long
+burst — a velocity/concentration signature detectable
+at settlement time, whereas a periodic solvency proof
+would see nothing. BankProof must not claim fraud
+prevention; at most, published aggregates can include
+reimbursed-fraud totals so the cost is visible, while
+interdiction belongs to transaction monitoring.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
@@ -4618,6 +4671,15 @@ do valor.
   stated as voluntary transparency — incident
   signalling by operator discretion is the failure
   mode a proof system must not reproduce.
+  **Update (round 323, §11.6.32):** correction — BCB
+  communiqué carries neither key count nor period
+  (Antisec 16/12, read directly); 530 keys / 3–28 Aug
+  are reported, not BCB-confirmed, so §11.6.31 totals
+  are mixed-tier arithmetic; detection by routine
+  check 28 Aug, containment attributed. PF 17/12/2026
+  (gov.br, primary): 49 fraudulent transfers in just
+  over four minutes to one account, ~R$ 33k, reimbursed
+  — velocity signature a periodic proof cannot see.
 - How should a *cyber* failure be scored in the dashboard?
   A bank under attack that cannot publish is not necessarily
   insolvent — but the market must be able to tell "cannot
