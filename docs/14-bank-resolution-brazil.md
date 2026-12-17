@@ -1053,6 +1053,40 @@ e comunicados do FGC.
   como facto). Nenhuma afirmação de
   solvência/insolvência além dos actos regulatórios
   citados; nenhum dado real de clientes.
+- **Actualização round 322 (17 dez 2026) — Medway
+  Credit Union (Reino Unido) em administração, payout
+  automático datado:** segundo a FCA (15 dez 2026,
+  lido directamente), a Medway Credit Union Limited
+  foi colocada em administração em 15 dez 2026 e
+  cessou actividade, com administradores conjuntos
+  nomeados; é cooperativa de membros regulada por PRA
+  e FCA (FRN 213130). Segundo o FSCS (15 dez 2026,
+  lido directamente), a instituição está em default,
+  o FSCS espera pagar £328.175,73 no total a 399
+  membros, a maioria automaticamente em sete dias
+  úteis sem necessidade de reclamação, com tecto de
+  £120.000 por pessoa por firma autorizada; a FCA
+  data o retorno do dinheiro até 24 dez 2026 e o
+  FSCS pede contacto se não houver contacto até
+  22 dez 2026. Leitura para o BankProof (rotulada):
+  o contraste com moratórias/freezes registados
+  acima é o relógio público do payout — data-limite,
+  canal sem reclamação e valor agregado esperado
+  publicados no acto inicial; um snapshot de
+  resolução deve carregar `payout_deadline`,
+  `payout_channel` (automático vs. reclamação) e
+  `payout_aggregate_expected`, porque «coberto até
+  X» sem prazo nem canal não diz quando o depositante
+  volta a ter o dinheiro. Causa da falha não consta
+  dos primários lidos — não registada. Nenhuma
+  afirmação de solvência/insolvência além dos actos
+  citados; nenhum dado real de clientes. Fontes:
+  FCA, "Medway Credit Union Limited enters
+  administration", 15 dez 2026
+  (fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration);
+  FSCS, "FSCS steps in to protect 399 members of
+  Medway Credit Union", 15 dez 2026
+  (fscs.org.uk/media/press/fscs-steps-in-to-protect-399-members-of-medway-credit-union/).
 
 O que o caso mostra, do ponto de vista da resolução:
 
