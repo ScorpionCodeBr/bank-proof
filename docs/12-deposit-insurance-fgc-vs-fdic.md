@@ -4387,3 +4387,79 @@ publicitário, é o discriminador.
 - Smart Money Daily (2026). "Credit Union Ads Can Drop
   'Federally Insured by NCUA' on Dec. 16", 19/11/2026
   (lido diretamente em 16/12/2026).
+
+## Atualização — round 324 (17 dez 2026)
+
+FATO NOVO: SIM. Dois eventos datados desde o round 314:
+
+- Proposta relatada em 17/12/2026 (UOL Economia, lido
+  diretamente): o ministro da Fazenda apresentaria ao
+  relator no STF uma proposta de segregação de parte dos
+  passivos de um banco controlado por ente distrital — pelo
+  menos R$ 24 bilhões de depósitos judiciais a devolver aos
+  tribunais, mais outros passivos a detalhar no acordo — a
+  administrar pelo governo distrital com instrumentos
+  próprios, inclusive fundos constitucionais; sem
+  federalização, sem garantia do Tesouro Nacional, banco
+  federal só em apoio operacional, limites de liquidez do
+  banco central a cumprir; a participação do fundo
+  garantidor com algum aporte de liquidez era possibilidade
+  a discutir na audiência, não valor acordado. Relato
+  atribuído; nenhum texto primário de acordo foi lido nesta
+  rodada; nenhum juízo de solvência sobre instituição
+  alguma.
+- NCUA, 17/12/2026 (primário, lido diretamente): quatro
+  regras finais de desregulamentação — referências obsoletas
+  a reservas regulares removidas (12 CFR 700/704/725/741),
+  alívio de capital da COVID-19 expirado removido (Part
+  702), correções técnicas do CECL restaurando disposições
+  omitidas por engano quando a regra de capital baseada em
+  risco entrou em vigor em 01/01/2022 e corrigindo o valor
+  da transição de três anos do CECL, e a IRPS 02-3 revogada.
+  A agência afirma que nada disso muda nem cria exigências
+  atuais para cooperativas de crédito com seguro federal.
+  Cobertura inalterada.
+
+Conferência primária (FAQ do FGC, lido diretamente em
+17/12/2026): depósitos judiciais expressamente NÃO são
+cobertos pela garantia ordinária, e a finalidade declarada
+do fundo inclui também operações de assistência financeira e
+de liquidez com instituições associadas — logo, um eventual
+aporte de liquidez e a cobertura ordinária de pagamento são
+instrumentos diferentes sobre perímetros de passivo
+diferentes, e nunca devem ser confundidos.
+
+Implicação BankProof: mudança de perímetro de passivos é
+evento relevante para a prova. Se passivos são segregados
+para outro administrador, uma prova de solvência posterior
+sobre o perímetro menor não é comparável a uma anterior,
+salvo se o objeto da prova / a publicação declarar, com
+data: (1) quais classes de passivo saíram do perímetro e
+para quem; (2) se eram seguradas, não seguradas (ex.:
+depósitos judiciais) ou mistas; (3) o valor por classe, não
+só um total de manchete; e (4) que nenhuma folha de
+depositante desapareceu em silêncio — o registro deve mostrar
+uma entrada de mudança de perímetro, nunca uma raiz que muda
+quieta. Do mesmo modo, assistência de liquidez do garantidor
+não é cobertura: a prova não pode apresentar uma linha de
+liquidez possível ou efetiva do fundo garantidor como se
+passivos não segurados tivessem virado segurados. Limpezas
+técnicas de regra que o regulador diz não mudar nenhuma
+exigência atual (NCUA, 17/12) também não mudam nenhum campo
+da prova; registra-se, não se reversiona.
+
+## Bibliografia — adições, round 324 (17 dez 2026)
+
+- UOL Economia (coluna Jessica Sant'Ana), 17/12/2026
+  (economia.uol.com.br/colunas/jessica-sant-ana/2026/12/17/durigan-levara-ao-stf-proposta-para-salvar-brb-com-segregacao-de-dividas.htm,
+  lido diretamente): proposta relatada de segregação de
+  passivos descrita acima; relato atribuído, sem texto
+  primário de acordo nesta rodada, sem juízo de solvência.
+- NCUA. "NCUA Announces Four Final Rules for Deregulation",
+  comunicado, Alexandria, VA, 17/12/2026
+  (ncua.gov/newsroom/press-release/2026/ncua-announces-four-final-rules-deregulation,
+  primário, lido diretamente).
+- FGC. FAQ (em inglês), fgc.org.br/en/faq (primário, lido
+  diretamente em 17/12/2026: depósitos judiciais fora da
+  cobertura; finalidade de assistência de liquidez; limite
+  de R$ 250.000).
