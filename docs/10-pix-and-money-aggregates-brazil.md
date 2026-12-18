@@ -16530,3 +16530,130 @@ repetido. Esta ronda pode ser proposta para upload
 nomeando estes fatos, a partir de clone limpo
 sincronizado com origin/main e respeitando as
 exclusões permanentes.
+
+## 10.99 Trigésima primeira volta SGS (dez/2026): agregados imóveis em out/2026; o risco de dicionário da §10.96 deixa de ser hipótese — um catálogo de cliente para agentes de IA rotula 27788–27791 como M1–M4 e 27815 como multiplicador, e a aritmética primária o refuta
+
+**Estado em 18/12/2026 ~06h05 -03.** Coleta direta
+na API do BCB (HTTP 200 nas dez séries): estoques
+de fim de período ainda em out/2026, idênticos à
+§10.96 — M1 (27791) 650.687.929, M2 (27810)
+7.910.949.081, M3 (27813) 14.266.116.876, M4
+(27815) 16.173.898.265, base restrita (1788)
+438.019.276 (R$ mil), K (7534) 1,47 em set e
+out/2026, M1 dessazonalizado (27841) ainda
+set/2026 em 650.724.890. Nov/2026 continua
+esperado ~28/12/2026; a base de nov/2026 inferida
+de agregadores já registrada nos docs não entrou
+no SGS. Re-verificação, não fato novo.
+
+### Fonte nova: dicionário curado errado, medido contra o primário
+
+A §10.96 registrou `dictionary_state` como risco:
+série fora do dicionário curado só aparece pelo
+catálogo. Esta rodada mediu o risco inverso e
+pior — série dentro do dicionário, com rótulo
+errado. O projeto aberto bcb-br-mcp (servidor MCP
+do SGS para assistentes de IA, página do projeto
+lida diretamente em 18/12/2026) promete números
+exatos com proveniência, vindos ao vivo da API do
+BCB, e o seu catálogo de "Monetary Aggregates"
+lista: 1788 base monetária, "27788-27791 Money
+supply M1, M2, M3, M4" e "27815 Money multiplier".
+
+Conferência contra o primário na mesma coleta:
+
+- 27788 é M1 em média dos dias úteis
+  (638.228.514 em out/2026), não o M1 de fim de
+  período; 27789 é papel-moeda em poder do público
+  (334.122.529); 27790 é depósitos à vista
+  (316.565.399); 27791 é o M1 de fim de período.
+  Oráculo aritmético independente de qualquer
+  rótulo: 334.122.529 + 316.565.399 = 650.687.928,
+  o M1 publicado (650.687.929) a menos de R$ 1 mil
+  de arredondamento — os três códigos são os
+  componentes e o total do M1, não quatro
+  agregados.
+- 27815 é o M4 (16.173.898.265 R$ mil). O
+  multiplicador K é a série 7534, 1,47. Um agente
+  que cite "multiplicador" a partir do catálogo
+  recebe um estoque de R$ 16,2 trilhões no lugar
+  de um número adimensional perto de 1,5.
+- Magnitudes do erro se os rótulos forem seguidos:
+  "M2" via 27789 entrega 4,2% do M2 real, "M3" via
+  27790 entrega 2,2%, "M4" via 27791 entrega 4,0%.
+  O único erro de aparência plausível é o primeiro:
+  M1 médio no lugar do M1 de fim de período difere
+  só −1,9% em out/2026 — pequeno o bastante para
+  passar por qualquer checagem de sanidade que não
+  declare média vs fim de período.
+
+### Lição para o BankProof
+
+Proveniência de transporte não é proveniência de
+significado. A resposta vem mesmo ao vivo da API
+oficial, com código e instante — e mesmo assim
+está errada, porque o mapa código→conceito vive no
+cliente e ninguém o assina. Três consequências
+para o bloco de proveniência das §§10.93/10.96:
+
+1. `dictionary_state` ganha estado medido:
+   `curated_unverified` vs `catalog_primary`. Rótulo
+   de dicionário curado só entra numa citação depois
+   de conferido contra o catálogo primário (nome,
+   unidade, frequência) ou contra uma identidade
+   aritmética que o rótulo implica.
+2. Identidade como oráculo barato: componentes que
+   somam o total, agregados aninhados
+   (M1 ⊆ M2 ⊆ M3 ⊆ M4) e faixas adimensionais
+   (K perto de 1,5, nunca 10^10) refutam este
+   catálogo inteiro sem ler documentação nenhuma.
+   É o mesmo desenho do verificador do BankProof:
+   não confiar no rótulo declarado, recomputar a
+   relação que ele promete.
+3. O erro perigoso não é o absurdo, é o plausível:
+   média vs fim de período (−1,9%) sobrevive a
+   checagem de magnitude. `stock_convention`
+   (média dos dias úteis / fim de período /
+   dessazonalizado) é campo obrigatório da citação,
+   não detalhe de rodapé — três séries distintas do
+   SGS respondem por "M1 de outubro" com três
+   valores diferentes.
+
+Limite da fonte: página do projeto lida
+diretamente; não foi verificado se o código em
+execução usa exatamente a tabela da página, nem
+versão datada do catálogo — o fato registrado é o
+catálogo publicado em 18/12/2026. Nenhuma alegação
+sobre solvência de instituição nomeada.
+
+### Referências desta seção
+
+- bcb-br-mcp (SidneyBissoli), página do projeto,
+  lida diretamente em 18/12/2026 —
+  https://www.skillget.dev/listings/sidneybissoli-bcb-br-mcp?lang=en
+  (repositório: https://github.com/SidneyBissoli/bcb-br-mcp)
+- BCB/SGS, coleta direta 18/12/2026: séries 27788,
+  27789, 27790, 27791, 27810, 27813, 27815, 1788,
+  7534, 27841, todas HTTP 200; valores de out/2026
+  idênticos aos da §10.96 onde se sobrepõem.
+- BCB, Portal de Dados Abertos, conjunto 27791-sgs
+  (metadados: M1 fim de período, mensal, milhares
+  de unidades monetárias correntes), consultado em
+  18/12/2026 — https://dadosabertos.bcb.gov.br/dataset/27791-sgs
+- Log da rodada: `docs/research/2026-12-18-round-326.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** Critério (c): fonte
+independente nova nos docs (bcb-br-mcp), lida
+diretamente, cujo catálogo publicado rotula errado
+os códigos dos agregados (27788–27791 como M1–M4;
+27815 como multiplicador), refutada nesta rodada
+pela aritmética primária do SGS — primeira instância
+medida do risco de dicionário da §10.96, com campos
+novos (`curated_unverified`, `stock_convention`) e
+identidade aritmética como oráculo. Nenhum evento
+datado de 17–18/12/2026 nos agregados foi
+localizado, e isso fica dito. Não é fato novo:
+agregados imóveis em out/2026, K imóvel, ausência
+de nov/2026 no SGS e a base de nov/2026 de
+agregadores já registrada.
