@@ -8,6 +8,43 @@ in this repository — it is not a claim that any bank, supervisor or
 auditor has adopted BankProof, and nothing here is production
 software for judging a real bank.
 
+## [1.0.2] — 2026-12-18
+
+First systematic response-time and hostile-cost measurement
+(round 327; synthetic data only, shared-VM CPU times). No proof
+format change: same verdicts, rejections and roots.
+
+### Fixed
+
+- Denial of service in the snapshot verifier (Python and JS): the
+  expected group count was computed by materialising the group
+  partition of the leaf count an untrusted object merely declared.
+  160M declared leaves with one group root supplied burned ~3 s of
+  CPU, and 10**12 got the Python process OOM-killed. Counting is
+  now O(1) arithmetic, proven equal to the partition length by
+  brute force (n=0..1999, four group sizes), with the same FAILED
+  verdict at every scale.
+- The JS permutation sort hashed twice per comparison (n log n
+  SHA-256s): a 100k-leaf build went from 14.1 s to 3.7 s of CPU,
+  roots byte-identical before/after.
+- A 5,000-digit JSON integer crashed the CLI with a traceback
+  instead of the documented input error (now exit 2).
+
+### Measured, with honest limits
+
+- Depositor inclusion-proof verification against a 1,000,000-leaf
+  tree: 150 µs of CPU, 2,517-byte proof. Tree build (pure Python):
+  5.5 ms / 87 ms / 1.43 s / 17.5 s of CPU at 1k / 10k / 100k / 1M
+  leaves. Snapshot verification from group roots is ~32x cheaper
+  than from leaves at 100k.
+- Still no declared cap on CLI file size, bundle publications,
+  proof depth without a leaf count, or field sizes — linear, not
+  bounded; a cap is a format decision, recorded, not silently
+  patched. The emulated volunteer run rebuilds the tree per
+  volunteer (quadratic, measured, queued). C/Go and 10M leaves not
+  measured. Post-v1.0 limits unchanged: no real bank, package not
+  sent, ScorpionCodeBr / The BankProof Contributors.
+
 ## [1.0.1] — 2026-12-17
 
 Total-correction adversarial pass. Every defect below verified

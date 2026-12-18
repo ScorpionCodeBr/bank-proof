@@ -70,10 +70,10 @@ from .merkle import (
     K_ANONYMITY,
     MerkleSumTree,
     _build_levels,
+    _group_count,
     _group_root,
     _leaf_hash,
     _node_hash,
-    _partition_groups,
 )
 
 HASH_FUNCTION = "SHA-256"
@@ -548,8 +548,12 @@ def verify_snapshot(proof_object: dict, *, leaves: dict[str, int] | None = None,
                 # Strict types: int("123")/int(True) coercion and an
                 # unreconciled group count let one group root stand
                 # for a million claimed leaves (found 2026-12-17).
-                expected_groups = len(_partition_groups(
-                    obj["liabilities_leaf_count"]))
+                # O(1) count, never the partition list: the leaf
+                # count is declared by the untrusted object, and
+                # materialising it OOM-killed the verifier on a
+                # 10**12-leaf claim (round 327).
+                expected_groups = _group_count(
+                    obj["liabilities_leaf_count"])
                 if expected_groups == 0:
                     raise ValueError("group_roots supplied for a sub-floor "
                                      "leaf count")

@@ -10,7 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   MerkleSumTree, verifyInclusion, deriveAccountId, canonicalSnapshotHash,
-  signSnapshot, verifySnapshot,
+  signSnapshot, verifySnapshot, groupCount, partitionGroups,
 } from "./bankproof.mjs";
 import { checkSnapshotV2, parseDecimal } from "./ratios.mjs";
 import {
@@ -625,6 +625,27 @@ check("canonical hash: nested key order does not matter, floats throw", () => {
   const bad = structuredClone(pub.object);
   bad.reconciliation.unreconciled = 0.5;
   assert.throws(() => canonicalSnapshotHash(bad), TypeError);
+});
+
+// Round 327 hostile cost: counting groups must never pay for a
+// leaf count an untrusted object merely declares (160M declared
+// leaves cost ~3.6s CPU / ~900MiB materialising the partition;
+// the Python mirror was OOM-killed at 10**12).
+check("groupCount equals partitionGroups length", () => {
+  for (const size of [2, 3, 16, 17])
+    for (let n = 0; n < 2000; n++)
+      assert.equal(groupCount(n, size), partitionGroups(n, size).length);
+});
+check("declared 10**12 leaves, one group root: fast FAILED", () => {
+  const obj = structuredClone(pilot.publications[0].object);
+  obj.liabilities_leaf_count = 10 ** 12;
+  obj.k_anonymity = 16; obj.privacy_floor_met = true;
+  obj.coverage = { coverage_count: 0, coverage_value: 0 };
+  const cpu0 = process.cpuUsage();
+  const v = verifySnapshot(obj, { groupRoots: [["00".repeat(32), 0]] });
+  const cpu = process.cpuUsage(cpu0);
+  assert.equal(v.verdict, "FAILED");
+  assert.ok((cpu.user + cpu.system) / 1000 < 500, "counting is arithmetic");
 });
 
 console.log(`\n${passed} checks passed — JS and Python agree.`);

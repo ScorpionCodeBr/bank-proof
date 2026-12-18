@@ -186,6 +186,15 @@ def main(argv=None) -> int:
         print(f"error: {args.file} is not valid JSON: {exc}",
               file=sys.stderr)
         return 2
+    except ValueError:
+        # json.loads raises a plain ValueError (not JSONDecodeError)
+        # for an integer literal past Python's digit limit: a
+        # crafted 5,000-digit amount crashed the CLI with a
+        # traceback instead of the documented input error
+        # (round 327). No proof-object integer needs 4,300 digits.
+        print(f"error: {args.file} contains an integer too large "
+              "to be a proof object", file=sys.stderr)
+        return 2
     except UnicodeDecodeError:
         print(f"error: {args.file} is not UTF-8 text "
               "(a proof object is a JSON text file)", file=sys.stderr)

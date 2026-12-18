@@ -198,6 +198,24 @@ def _partition_groups(n: int, size: int = K_ANONYMITY) -> list[tuple[int, int]]:
     return groups
 
 
+def _group_count(n: int, size: int = K_ANONYMITY) -> int:
+    """``len(_partition_groups(n, size))`` in O(1), without the list.
+
+    The verifier needs only the count, and there ``n`` is a leaf
+    count DECLARED by an untrusted proof object: materialising the
+    partition made a one-line object claiming 10**12 leaves (with a
+    single group root actually supplied) allocate tuples until the
+    process was OOM-killed, and 160M declared leaves cost ~3s of
+    CPU before the count mismatch was even reported (measured
+    2026-12-18, round 327). Counting must never cost more than the
+    data actually supplied. ``_partition_groups`` itself stays for
+    tree building, where ``n`` is the real leaf list length.
+    """
+    if n < size:
+        return 0
+    return (n - size) // size + 1
+
+
 def _proof_for_index(levels: list[list[tuple[bytes, int]]],
                      idx: int) -> list[tuple[str, str, int] | None]:
     """Direction-bit proof for the node at index ``idx`` of levels[0].

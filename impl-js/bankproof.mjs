@@ -119,6 +119,18 @@ export function partitionGroups(n, size = K_ANONYMITY) {
   return groups;
 }
 
+/** partitionGroups(n, size).length in O(1), without the list.
+ * The verifier's n is DECLARED by an untrusted proof object:
+ * materialising the partition for 160M declared leaves cost
+ * ~3.6s of CPU and ~900MiB before the count mismatch was
+ * reported, and the Python mirror was OOM-killed at 10**12
+ * (measured 2026-12-18, round 327). partitionGroups stays for
+ * tree building, where n is the real leaf list length. */
+export function groupCount(n, size = K_ANONYMITY) {
+  if (n < size) return 0;
+  return Math.floor((n - size) / size) + 1;
+}
+
 // Python compares str by code point; JS "<" compares UTF-16 code
 // units, which differs for characters outside the BMP. Compare by
 // code point so leaf order matches Python for every account ref.
@@ -190,10 +202,16 @@ export class MerkleSumTree {
       this.kAnonymity = leafEntries.length; this.privacyFloorMet = false;
     } else {
       // Stage 1: permute by H(snapshot_salt || account_id), then group.
-      const permuted = leafEntries.slice().sort((a, b) =>
-        Buffer.compare(sha256(Buffer.concat([snapshotSalt, a.id])),
-                       sha256(Buffer.concat([snapshotSalt, b.id])))
-        || Buffer.compare(a.id, b.id));
+      // Hash each leaf ONCE before sorting: hashing inside the
+      // comparator cost two SHA-256 per comparison (n log n of
+      // them) and made a 100k-leaf build ~10x the Python CPU
+      // (14.1s vs 1.4s, measured 2026-12-18, round 327). Same
+      // keys, same tie-break, stable sort: identical order.
+      const permuted = leafEntries
+        .map((e) => [sha256(Buffer.concat([snapshotSalt, e.id])), e])
+        .sort((a, b) => Buffer.compare(a[0], b[0])
+                        || Buffer.compare(a[1].id, b[1].id))
+        .map(([, e]) => e);
       const groupNodes = [];
       for (const [start, length] of partitionGroups(permuted.length, minGroup)) {
         const group = permuted.slice(start, start + length);
@@ -556,7 +574,7 @@ export function verifySnapshot(proofObject,
     } else if (groupRoots !== null) {
       try {
         if (!Array.isArray(groupRoots)) throw new TypeError("group_roots must be a list");
-        const expectedGroups = partitionGroups(obj.liabilities_leaf_count).length;
+        const expectedGroups = groupCount(obj.liabilities_leaf_count);
         if (expectedGroups === 0)
           throw new TypeError("group_roots supplied for a sub-floor leaf count");
         if (groupRoots.length !== expectedGroups)

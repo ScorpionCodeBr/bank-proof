@@ -16657,3 +16657,121 @@ localizado, e isso fica dito. Não é fato novo:
 agregados imóveis em out/2026, K imóvel, ausência
 de nov/2026 no SGS e a base de nov/2026 de
 agregadores já registrada.
+
+## 10.100 Trigésima primeira volta MED/SPI (dez/2026): quinta versão viva da série do MED (`6467cab9…`, 12/12 coletas) — contestados de jan–out/2026 sobem 10.286 e aceitas caem; série diária ganha 16 e 17/12 e revisa 15/12 para cima (+42.179)
+
+Coleta direta em 18/12/2026 (~12h07–12h12 -03) dos
+payloads do BCB/Olinda, comparada com a §10.97
+(ronda 317, 16/12/2026).
+
+### 1. Quinta versão viva do MED, desta vez uniforme (fato novo)
+
+Doze coletas de `EstatisticasFraudesPix(Database='')`
+devolveram, todas, o mesmo payload de 62.574 bytes e
+58 meses (jan/2022–out/2026, ainda sem nov/2026), com
+um hash ainda não registrado nos docs:
+`6467cab98cc507b29110db7016ca5e9d220a5dd42639473c771b48a689ef949f`.
+É a primeira amostragem uniforme registrada — na
+§10.97 a janela alternava 10/2 entre a quarta versão
+(`969c51e7…cdf`) e a terceira (`83157d70…b6625`) — mas
+uniformidade numa janela prova só o que foi servido
+nela, não convergência da série.
+
+E não é a mesma série com outra ordem: os valores
+diferem das duas versões da §10.97, e não ficam de um
+lado só. Out/2026 tem 4.072.618 contestados — entre a
+quarta (4.072.588) e a terceira (4.072.634) — com
+350.120 aceitas, abaixo das duas (350.127 / 350.133),
+3.722.498 rejeitadas e valor aceito de
+R$ 775.502.103,04, R$ 35.944,00 abaixo da quarta.
+Set/2026: 3.746.675 / 274.791 contra 3.746.627 /
+274.793. Na soma jan–out/2026 o sinal mistura de vez:
+31.674.875 contestados, **10.286 acima** da quarta
+versão, com 2.876.278 aceitas (11 abaixo) e
+R$ 6.488.116.823,79 aceitos (R$ 36.674,00 abaixo), sem
+nota de revisão localizada. Percentual de devolução de
+out/2026 imóvel: 11,38%. Limite registrado: o diff
+campo a campo contra a quarta versão não foi
+recalculado nesta ronda (payload anterior não
+arquivado nesta frente), e o salto de jan–out não é
+atribuído aqui a um mês específico.
+
+Para o BankProof, a lição da §10.97 ganha um corolário:
+a revisão silenciosa não é monotônica. Quem assumisse
+"a versão nova é sistematicamente menor" — verdade da
+quarta contra a terceira — erraria o sinal em dois dias.
+Um objeto de prova que cite série pública não pode
+carregar regra de reconciliação do tipo "aceitar se
+menor/mais recente": só payload, hash e instante de
+coleta ancorados distinguem revisão oficial de erro de
+quem citou, e uma amostragem uniforme não dispensa o
+hash — ela só esconde, naquela janela, que houve outras
+versões.
+
+### 2. SPI: dois dias novos e revisão do dia anterior
+
+- `PixLiquidadosAtual` (2.236 dias, SHA-256
+  `8d1589de…0d4d0` nesta coleta) ganha **16/12/2026:
+  261.594.892 transações, R$ 149,12 bi, média
+  R$ 570,03** e **17/12/2026: 261.682.294,
+  R$ 160,70 bi, média R$ 614,11** (canal secundário de
+  987.796 e 1.052.024 transações, respectivamente).
+- **15/12 foi revisado para cima**: 270.514.339 →
+  270.556.518 (+42.179 transações), total R$ 170,59 bi,
+  média R$ 630,59 → R$ 630,52 — mesmo padrão da §10.94,
+  em que 14/12 subira +33.235 na coleta seguinte; 14/12
+  segue imóvel em 253.138.192. Ou seja: também a série
+  diária é provisória no dia da publicação, e citar o
+  último dia sem instante de coleta repete, em escala
+  diária, o problema de versões do MED.
+- `PixDisponibilidadeSPI` imóvel: nov/2026 =
+  **100,00000%** (mínimo normativo 99,9), out/2026
+  99,99176%, set/2026 99,99100%. `PixInterrupcaoSPI`
+  imóvel: 1 registro TOTAL "-". A alegação de falha do
+  SPI na manhã de 14/12 continua apoiada numa única
+  fonte staging, sem corroboração localizada — **não
+  verificada**; a divulgação de janeiro (janela
+  out–dez/2026) segue a verificação decisiva. Relatos de
+  agregadores de status e de usuários sobre 17/12 são
+  camada de participante/reclamação (§10.97), sem
+  comunicado do BCB sobre o SPI localizado nas buscas
+  de 18/12 — não entram como evento do SPI.
+- Secundários de 17–18/12/2026 repetem o já registrado:
+  IN BCB 774 / Manual v7.4 (contestação do MED a partir
+  de 01/03/2027), IN BCB 766, ferramenta de devolução
+  de Pix enviado por engano anunciada na 29ª Reunião do
+  Fórum Pix (26/11/2026) e IN BCB 793 (§10.87). Nenhuma
+  regra nova do BCB sobre o MED datada de 17–18/12/2026
+  foi localizada; o incidente de dados do Pix
+  comunicado em 16/12/2026 está na ronda 323 (docs/11).
+
+Fontes desta ronda:
+
+- BCB/Olinda, coleta direta 18/12/2026 ~12h07–12h12 -03
+  (host público `olinda.bcb.gov.br`, HTTP 200):
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (12 coletas, 12× hash `6467cab9…949f`; out/2026
+  4.072.618 contestados / 350.120 aceitas),
+  `SPI/PixLiquidadosAtual` (2.236 dias; 17/12/2026
+  261.682.294 transações; 15/12 revisado a 270.556.518),
+  `SPI/PixDisponibilidadeSPI` (nov/2026 = 100,00000%),
+  `SPI/PixInterrupcaoSPI` (1 registro TOTAL "-").
+- Buscas de 18/12/2026 por MED/SPI de 17–18/12/2026:
+  secundários repetem IN 774/766/793 e a agenda do Fórum
+  Pix já registradas; agregadores de status sem
+  comunicado do BCB; fonte staging de 14/12 segue única.
+- Log da ronda: `docs/research/2026-12-18-round-327.md`.
+
+**Classificação do gate (decisão de 09/12/2026, 22h08):
+FATO NOVO: SIM.** (b) Valores alterados — quinta versão
+viva do MED (hash `6467cab9…949f`, 12/12 coletas;
+jan–out/2026 31.674.875 contestados, +10.286 contra a
+quarta versão, aceitas abaixo) e 15/12 da série diária
+revisado +42.179; (a) dias novos 16 e 17/12/2026 no SPI
+(261.594.892 e 261.682.294 transações). Não é fato novo:
+disponibilidade e interrupções imóveis, MED sem
+nov/2026, secundários repetidos, relatos de participante
+não verificados como evento do SPI. Esta ronda pode ser
+proposta para upload nomeando estes fatos, a partir de
+clone limpo sincronizado com origin/main e respeitando
+as exclusões permanentes.

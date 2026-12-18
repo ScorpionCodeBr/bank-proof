@@ -11,7 +11,7 @@ def test_versions_agree():
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     match = re.search(r'^version = "([^"]+)"', pyproject, re.M)
     assert match, "pyproject version missing"
-    assert match.group(1) == bankproof.__version__ == "1.0.1"
+    assert match.group(1) == bankproof.__version__ == "1.0.2"
 
 
 def test_changelog_top_entry_is_current_version_with_limits():
