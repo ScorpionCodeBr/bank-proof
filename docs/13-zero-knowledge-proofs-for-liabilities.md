@@ -4876,3 +4876,63 @@ ronda, com valores e limites datados:
      University (OhioLINK ETD, acc_num=ysu1776976174768034)
      — resumo lido directamente, 16 dez 2026; texto completo
      retido até 01/05/2027.
+
+## Atualização — rodada 325 (18 dez 2026)
+
+Nenhum evento datado novo de 17–18/12/2026 sobre provas ZK de
+passivos foi localizado nas buscas desta rodada; o fato novo é
+uma fonte independente ainda não registrada aqui, lida
+diretamente no resumo do arquivo primário:
+
+1. **Li, Zonglun & Liu, Xue (2026), "SPAN: Privacy-Preserving
+   Proofs of Sustained Aggregate Holdings in UTXO Privacy
+   Pools", IACR Cryptology ePrint Archive, atualizado em
+   21/11/2026 (resumo lido diretamente no espelho do ePrint;
+   número do relatório não exibido na listagem lida, logo não
+   citado)**: define uma prova de intervalo de detenção com
+   privacidade (PP-IPoH) para pools UTXO de valor arbitrário.
+   Duas computações incrementalmente verificáveis (IVCs)
+   autenticam registros selecionados e estabelecem a
+   completude dos gastos, certificando um limite inferior de
+   saldo após cada transação finalizada; um argumento sucinto
+   ZK independente prova que esse limite cumpre um limiar
+   durante todo um intervalo e admite consultas posteriores
+   sobre o mesmo histórico certificado. Os autores afirmam
+   provar completude, solidez de conhecimento e privacidade
+   sob as condições declaradas de componentes e de ledger.
+   Experimentos relatados no resumo: tempo de prova linear,
+   cerca de 2,9 segundos por transação adicional, e memória
+   máxima essencialmente constante perto de 3,8 GB.
+
+Para o BankProof, a distinção que importa é snapshot versus
+intervalo. As rodadas anteriores registraram que sistemas por
+snapshot não impedem empréstimo de reservas de curto prazo
+("window dressing") e que período fora dos inputs públicos
+permite re-atestar árvore antiga (rodada 315). O SPAN mostra,
+do lado dos ativos/detenção e em UTXO, a forma do conserto:
+limite inferior certificado após cada evento finalizado, com
+completude dos gastos provada — não basta provar o saldo nos
+extremos do intervalo se as saídas dentro dele puderem ser
+omitidas. Transposto com honestidade: um banco não é um pool
+UTXO público, o ledger dele não é finalizado por terceiros, e
+2,9 s por transação não escala para o fluxo de um banco de
+varejo; o que transfere é o requisito, não a construção.
+Campos que uma prova de intervalo do BankProof teria de
+declarar: `interval_start`/`interval_end` como inputs públicos,
+a regra de finalidade dos eventos dentro do intervalo, como a
+completude das saídas é estabelecida (não apenas a soma das
+folhas nos extremos), e o limiar provado como limite inferior,
+nunca como saldo exato disfarçado. Sem completude de saídas,
+"provou o intervalo inteiro" é uma frase maior que a prova.
+
+## Bibliografia — adições, rodada de pesquisa 325 (18 dez 2026)
+
+158. Li, Zonglun & Liu, Xue (2026). "SPAN: Privacy-Preserving
+     Proofs of Sustained Aggregate Holdings in UTXO Privacy
+     Pools", IACR Cryptology ePrint Archive, atualizado em
+     21/11/2026 (eprint.iacr.asia, categoria Applications;
+     resumo também em news.snark.express/paper/984) — resumo
+     lido diretamente, 18 dez 2026: PP-IPoH, duas IVCs,
+     completude de gastos, limite inferior após cada transação
+     finalizada, ~2,9 s/transação adicional, ~3,8 GB de memória
+     máxima. Número do relatório não exibido nas páginas lidas.
