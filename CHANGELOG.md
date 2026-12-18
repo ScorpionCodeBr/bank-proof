@@ -8,6 +8,44 @@ in this repository — it is not a claim that any bank, supervisor or
 auditor has adopted BankProof, and nothing here is production
 software for judging a real bank.
 
+## [1.0.3] — 2026-12-18
+
+Response-time round 328 (synthetic data only, shared-VM CPU times).
+No proof format change: same verdicts, rejections, roots and
+exceptions.
+
+### Fixed
+
+- `volunteer_run` was quadratic: it rebuilt the whole day's
+  Merkle-sum tree and re-verified the auditor attestation for every
+  volunteer. 500 volunteers over 502 leaves cost 7.179 s of CPU;
+  32,000 over 32,002 extrapolated to about 3.5 h. Day-level inputs
+  are now shared once, lazily, while each volunteer's inclusion
+  proof is still recomputed against the published root and total:
+  500/502 now 0.068 s (~106x), 32,000/32,002 measured 5.478 s,
+  ~0.17 ms per volunteer flat in leaf count. Equivalence is pinned
+  against the pre-fix loop rebuilt from the unchanged public
+  `issue_receipt`/`verify_receipt` (96 seeded/ordered cases plus
+  named adversarial cases, exact dict and exception equality, and
+  structural counters: one tree build, one attestation check,
+  exactly v proofs). A lone depositor's standalone check is not
+  cheaper; the docstrings say so.
+
+### Measured, with honest limits
+
+- The C implementation was measured for the first time and is
+  quadratic: `bp_tree_build` 0.070 / 0.310 / 1.171 / 4.271 s of CPU
+  at 5k / 10k / 20k / 40k leaves — about 10x slower than pure
+  Python at 40k on identical inputs (roots byte-identical), 1M
+  leaves extrapolating to ~45 min against Python's measured 17.5 s.
+  Causes named with ready fix designs in the round log: pairwise
+  duplicate detection, and a linear ref scan in `bp_tree_proof`.
+  "Compiled" does not mean faster here above ~5k leaves. The C fix
+  is a named queue slice, not done silently in this round.
+- Go still unmeasured (no toolchain on the measurement VM); 10M
+  leaves unmeasured; still no declared size caps (linear, not
+  bounded — a cap is a format decision).
+
 ## [1.0.2] — 2026-12-18
 
 First systematic response-time and hostile-cost measurement

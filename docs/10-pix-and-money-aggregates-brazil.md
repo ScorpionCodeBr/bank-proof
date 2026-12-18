@@ -16775,3 +16775,245 @@ não verificados como evento do SPI. Esta ronda pode ser
 proposta para upload nomeando estes fatos, a partir de
 clone limpo sincronizado com origin/main e respeitando
 as exclusões permanentes.
+
+## 10.101 Trigésima primeira volta Drex/tokenização (dez/2026): fecha o item aberto do 3º Encontro do GTT — a CVM publica em 16/12/2026, depois da §10.98, oito propostas aprovadas automaticamente de 11 inscritas, testes em sete redes DLT desde 03/12 e primeiro relatório de seis projetos; Drex segue sem relatório da fase 2 nem anúncio novo do BCB
+
+**Estado em 18/12/2026 ~18h -03.** A §10.98
+(16/12/2026 ~15h13) registrou como não localizado o
+resultado do 3º Encontro com o Mercado do Grupo de
+Trabalho de Tokenização (GTT) da CVM daquele dia.
+Duas publicações primárias da CVM do próprio
+16/12/2026 — uma às 15h09, outra às 17h42, esta
+depois da leitura da §10.98 — fecham esse item com
+evidência nova. Buscas de 18/12/2026 (relatório da
+fase 2 do Drex; comunicado do BCB sobre Drex/
+tokenização em 17–18/12; stablecoin/SPSAV em
+dezembro de 2026) não localizaram relatório da
+fase 2, anúncio novo do BCB sobre o Drex nem
+autorização nova de SPSAV: os secundários repetem
+o estado já registrado (fases 1 e 2 encerradas,
+relatório da fase 2 "em construção", sem data de
+lançamento; fila SPSAV de 14/12/2026 com 120
+pedidos, 118 em exame, 1 indeferido, 1 arquivado,
+0 autorizados — §§ anteriores). Ausência registrada
+como verificação com hora, não como prova de que
+nada foi publicado.
+
+### Fontes primárias novas: as duas notícias da CVM de 16/12/2026
+
+1. **Oito de 11, aprovação automática, sete redes.**
+   CVM (16/12/2026 17h42), lida diretamente em
+   18/12/2026: o GTT registrou a aprovação
+   automática de oito propostas de projetos para
+   testes em redes de ativos tokenizados no
+   Programa Piloto DLT, de 11 projetos inscritos;
+   já há testes em andamento em sete redes DLT. O
+   art. 9º da Resolução CVM 249 (publicada em
+   14/10/2026) previa aprovação automática das
+   propostas adequadas aos requisitos e documentos
+   exigidos. Os testes começaram oficialmente em
+   3 de dezembro; o período de avaliação das
+   operações experimentais poderá se estender até
+   3 de fevereiro (a notícia não escreve o ano
+   nessa frase; o contexto é 2027, confirmado só
+   pela imprensa abaixo). Ativos em teste: ações,
+   debêntures, notas comerciais, cotas de fundos
+   de investimento e certificados de recebíveis.
+   Propostas aceitas até o momento, na lista
+   oficial: ABcripto; ABFintech; ABToken
+   multichain; ABToken em Stellar; ANBIMA; B3;
+   BEE4 & Nuclea; CSD. A notícia não publica o
+   mapa projeto→rede nem nomeia as três propostas
+   não aceitas até aqui — nenhum dos dois é
+   inferido nestes docs.
+2. **Experimental, não real; governança, não
+   mercado.** Na mesma notícia, a coordenação do
+   GTT declara que a Resolução CVM 249 não criou
+   um ambiente de tokenização no mercado, e sim
+   uma governança para a CVM acompanhar testes já
+   em funcionamento, e que são operações
+   experimentais, não operações reais. O programa
+   institucionaliza a participação da autarquia em
+   redes e ambientes de teste do mercado para
+   avaliar viabilidade técnica, operacional e
+   jurídica, testar interoperabilidade, identificar
+   riscos e lacunas e subsidiar propostas
+   normativas. Isto confirma, por fonte primária
+   do próprio regulador, o limite que a §10.98
+   registrou a partir do comunicado da gestora de
+   uma rede: admissão ao piloto não é autorização
+   de negociação com investidores reais.
+3. **Relatórios com buraco de completude
+   declarado.** Ao longo dos testes, os
+   participantes deverão emitir quatro relatórios;
+   a CVM já recebeu o primeiro relatório de seis
+   projetos participantes. Oito propostas aceitas,
+   sete redes em teste, seis primeiros relatórios
+   recebidos: três contagens diferentes do mesmo
+   programa, na mesma notícia, sem que nenhuma
+   seja erro. Os relatórios conclusivos irão ao
+   Colegiado em documento final de avaliação
+   (resultados, riscos, recomendações normativas
+   ou legais), sob o Comitê Gestor da CVM. Das
+   quatro frentes do GTT, a Regulatória e Normativa
+   encerrou a missão com a resolução (proposta
+   entregue no prazo de 60 dias); seguem
+   Infraestrutura e Cibersegurança; Governança,
+   Estudos e Articulação Institucional; e
+   Supervisão de mercado.
+4. **Supervisão de dentro, atas auditáveis, sem
+   escolher vencedores.** A presidência da CVM
+   declara, na notícia das 17h42, que a autarquia
+   vai acompanhar os testes "de dentro, com acesso
+   direto aos dados", que pela primeira vez todas
+   as reuniões produzem atas auditáveis, que não
+   escolherá vencedores de infraestrutura e que
+   haverá uma "futura Resolução" além da 249 —
+   **sem data na fonte primária**. A divisão de
+   tecnologia financeira lista as perguntas que o
+   piloto já rendeu: papel da blockchain,
+   titularidade e identidade, liquidação, acesso
+   de supervisão, privacidade, automação de
+   contratos, recuperação de ativos e perda de
+   chaves, saída de participantes, resiliência,
+   criptoagilidade e interoperabilidade.
+5. **O encontro em si (15h09).** CVM (16/12/2026
+   15h09), lida diretamente: 3º Encontro com o
+   Mercado do GTT em São Paulo, em parceria com o
+   Insper, quatro painéis (estratégia regulatória;
+   Piloto DLT como experimentação regulatória;
+   novas possibilidades tecnológicas para
+   emissores; ações tokenizadas e impactos sobre
+   emissores), GTT reunindo 14 superintendências,
+   gravação no canal da CVM. Nenhum número novo
+   além dos da notícia das 17h42; vale como
+   registro primário do evento que a §10.98 não
+   tinha.
+
+### Imprensa, rotulada como tal
+
+BitNotícias (17/12/2026), lido diretamente, relata
+do evento de 16/12 o que a primária não escreve:
+nova resolução de tokenização prevista para
+janeiro de 2027, sem conteúdo detalhado; cronograma
+apresentado com encerramento inicial dos testes em
+04/01/2027, prorrogável até 03/02, relatórios
+conclusivos das gestoras até 22/02 se houver
+prorrogação e relatório final ao Colegiado até o
+fim daquele mês; intenção de tornar permanente a
+estrutura de discussão do GTT; proposta regulatória
+podendo alcançar normas, leis ou orientações.
+Registrado como relato de imprensa sobre falas no
+evento, **não verificado** em texto primário nesta
+ronda: em particular, "janeiro de 2027" não está na
+notícia oficial, que só anuncia uma futura
+resolução sem data. Nenhum prazo da imprensa entra
+nestes docs como prazo oficial.
+
+### Lição para o BankProof
+
+- **Projeto ≠ rede ≠ relatório.** Oito propostas,
+  sete redes, seis primeiros relatórios: uma prova
+  de solvência sobre ativos tokenizados precisa
+  declarar três identificadores separados
+  (`project_id`, `network_id`, `report_state`) e a
+  data de cada um. Contar redes como projetos
+  subestima o perímetro; contar projetos aceitos
+  como projetos reportados inventa completude que
+  a própria notícia nega (6 de 8).
+- **Aprovação automática é checagem de
+  conformidade, não de mérito.** O art. 9º da
+  Resolução 249 aprova quem entrega requisitos e
+  documentos. É o análogo regulatório de uma prova
+  que verifica forma (assinaturas, somas, formato)
+  sem verificar a verdade econômica das folhas:
+  o estado a declarar é
+  `admission_state = automatic_conformity`, nunca
+  "aprovado pelo regulador" sem o qualificador.
+  Transportar a admissão sem o qualificador é a
+  mesma falha de perímetro das §§10.95/10.98.
+- **Passivos fragmentados entre registros.** Se um
+  mesmo emissor tiver obrigações em mais de uma
+  das sete redes e ainda no registro tradicional,
+  nenhuma árvore de uma rede só prova o total de
+  passivos: a prova precisa de um inventário de
+  registros declarado (`ledger_inventory`), com
+  regra contra dupla contagem do mesmo título em
+  duas redes e contra omissão da perna
+  tradicional. Sem inventário, "soma das folhas
+  desta rede" é um número exato sobre um perímetro
+  não declarado — consistente e incompleto, como
+  o dado mal estruturado da §10.98.
+- **Acesso do supervisor não substitui prova
+  pública, e a lista de perguntas da CVM vira
+  checklist de folhas.** "De dentro, com acesso
+  direto" generaliza para sete redes o modelo da
+  §10.98 (`supervisor_access_state`); quem está
+  fora continua sem verificar nada. E três
+  perguntas oficiais têm consequência direta no
+  desenho de uma folha de passivo: recuperação de
+  ativos/perda de chaves (a folha sobrevive à
+  troca de chave do titular? quem assina a
+  recuperação?), saída de participantes (o que
+  acontece às folhas de quem sai da rede no meio
+  do período provado?) e criptoagilidade (a prova
+  declara algoritmo e versão, para continuar
+  verificável depois de uma migração?). São
+  estados a declarar, não detalhes de
+  implementação.
+
+Limites: notícias do próprio regulador sobre o
+próprio programa, sem os relatórios dos projetos
+(não públicos nesta ronda), sem mapa projeto→rede,
+sem as três propostas não aceitas nomeadas e sem
+texto da futura resolução; prazos de
+janeiro/fevereiro de 2027 só via imprensa, exceto
+o "até 3 de fevereiro" sem ano da primária; Drex
+sem relatório da fase 2 nem anúncio novo do BCB
+localizados nas buscas de 18/12/2026. Nenhuma
+alegação sobre solvência de instituição nomeada foi
+feita ou registrada; nenhum dado real de cliente.
+
+### Referências desta seção
+
+- CVM (16/12/2026 17h42), "Grupo de Trabalho de
+  Tokenização da CVM admite propostas de pilotos e
+  já acompanha testes em sete redes DLT", lido
+  diretamente em 18/12/2026 —
+  https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-admite-propostas-de-pilotos-e-ja-acompanha-testes-em-sete-redes-dlt
+- CVM (16/12/2026 15h09), "CVM debate avanços da
+  tokenização no 3º Encontro com o Mercado do
+  GTT", lido diretamente em 18/12/2026 —
+  https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-debate-avancos-da-tokenizacao-no-3o-encontro-com-o-mercado-do-gtt
+- BitNotícias (17/12/2026), "CVM prepara resolução
+  de tokenização para janeiro e avança na
+  regulamentação definitiva do tema no Brasil",
+  lido diretamente (imprensa; prazos não
+  verificados em primária) —
+  https://bitnoticias.com.br/regulacao/cvm-11-propostas-tokens-sete-redes/
+- Buscas de 18/12/2026 por relatório da fase 2 do
+  Drex, comunicado do BCB de 17–18/12/2026 e
+  stablecoin/SPSAV: sem relatório, sem anúncio
+  novo e sem autorização nova localizados;
+  secundários repetem o estado já registrado.
+- Log da ronda: `docs/research/2026-12-18-round-328.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** (a) Publicações datadas
+novas desde a §10.98: as duas notícias primárias da
+CVM de 16/12/2026 (15h09 e 17h42) com oito de 11
+propostas aprovadas automaticamente, testes em sete
+redes DLT desde 03/12, quatro relatórios devidos e
+primeiro relatório de seis projetos já recebido;
+(e) fechamento, com evidência primária, do item
+aberto da §10.98 sobre o resultado do 3º Encontro
+do GTT; (c) confirmação primária do regulador de
+que o piloto é experimental e não criou ambiente
+de mercado, limite antes apoiado no comunicado de
+uma gestora de rede. Não é fato novo: ausência de
+relatório da fase 2 do Drex, estado do Drex e fila
+SPSAV repetidos, prazos de janeiro/fevereiro de
+2027 só via imprensa. Esta ronda pode ser proposta
+para upload nomeando estes fatos, a partir de clone
+limpo sincronizado com origin/main e respeitando as
+exclusões permanentes.

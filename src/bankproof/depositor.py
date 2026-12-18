@@ -65,25 +65,20 @@ def _proof_json(proof) -> dict:
     }
 
 
-def issue_receipt(bundle: dict, snapshot_id: str,
-                  account_ref: str) -> dict:
-    """Bank side: receipt for one depositor on one published day.
-
-    Raises KeyError if the snapshot was never published or the
-    account is not in that day's tree — the two cases the dispute
-    path exists for, so issuance must not fabricate a receipt.
-    """
-    pub = _publication(bundle, snapshot_id)
-    if pub is None:
-        raise KeyError(f"snapshot {snapshot_id!r} not published")
-    leaves = pub["leaves"]
-    if account_ref not in leaves:
-        raise KeyError(f"account not in tree for {snapshot_id!r}")
+def _checked_tree(pub: dict) -> MerkleSumTree:
+    """The day's tree, refused unless it recomputes the published root."""
     obj = pub["object"]
-    salt = bytes.fromhex(obj["snapshot_salt"])
-    tree = MerkleSumTree(leaves, snapshot_salt=salt)
+    tree = MerkleSumTree(pub["leaves"],
+                         snapshot_salt=bytes.fromhex(obj["snapshot_salt"]))
     if tree.root_hex != obj["liabilities_merkle_root"]:
         raise ValueError("bundle leaves do not recompute published root")
+    return tree
+
+
+def _receipt(pub: dict, snapshot_id: str, account_ref: str,
+             tree: MerkleSumTree) -> dict:
+    obj = pub["object"]
+    leaves = pub["leaves"]
     return {
         "format": RECEIPT_FORMAT,
         "emulated": True,
@@ -101,10 +96,60 @@ def issue_receipt(bundle: dict, snapshot_id: str,
     }
 
 
+def issue_receipt(bundle: dict, snapshot_id: str,
+                  account_ref: str) -> dict:
+    """Bank side: receipt for one depositor on one published day.
+
+    Raises KeyError if the snapshot was never published or the
+    account is not in that day's tree — the two cases the dispute
+    path exists for, so issuance must not fabricate a receipt.
+    Rebuilding the day's tree here is the honest cost of a single
+    receipt (the leaves must recompute the published root before
+    anything is issued); a batch over one day shares that one
+    checked tree instead — see ``volunteer_run``.
+    """
+    pub = _publication(bundle, snapshot_id)
+    if pub is None:
+        raise KeyError(f"snapshot {snapshot_id!r} not published")
+    if account_ref not in pub["leaves"]:
+        raise KeyError(f"account not in tree for {snapshot_id!r}")
+    return _receipt(pub, snapshot_id, account_ref, _checked_tree(pub))
+
+
+# Sentinel for "not supplied by a batch caller": a supplied value may
+# legitimately be None (no such publication), so None cannot serve.
+_UNSET = object()
+
+
+def _attestation_state(attestation: dict, bundle: dict | None,
+                       snapshot_id) -> tuple[dict, dict | None]:
+    """(stranger check, attested day) — depends on the day, not the leaf."""
+    check = verify_attestation(attestation, bundle)
+    day = next((d for d in attestation.get("days", [])
+                if d["snapshot_id"] == snapshot_id), None)
+    return check, day
+
+
 def verify_receipt(receipt: dict, *, bundle: dict | None = None,
                    attestation: dict | None = None,
                    expected_balance: int | None = None) -> dict:
     """Depositor side: standalone check. Fail-closed, never raises."""
+    return _verify_receipt(receipt, bundle=bundle,
+                           attestation=attestation,
+                           expected_balance=expected_balance)
+
+
+def _verify_receipt(receipt: dict, *, bundle, attestation,
+                    expected_balance, pub=_UNSET,
+                    attestation_state=_UNSET) -> dict:
+    """``verify_receipt``, with day-level inputs optionally precomputed.
+
+    ``pub`` and ``attestation_state`` (a zero-argument callable) are
+    for a batch over one published day, where both are the same for
+    every receipt; when unset they are derived here exactly as the
+    standalone path derives them. The receipt's own inclusion proof
+    is recomputed on every call, batch or not.
+    """
     failures = []
     if receipt.get("format") != RECEIPT_FORMAT:
         failures.append("unknown receipt format")
@@ -129,7 +174,8 @@ def verify_receipt(receipt: dict, *, bundle: dict | None = None,
             f"receipt balance {receipt.get('balance_minor')} != "
             f"expected {expected_balance} minor units")
     if bundle is not None:
-        pub = _publication(bundle, receipt.get("snapshot_id", ""))
+        if pub is _UNSET:
+            pub = _publication(bundle, receipt.get("snapshot_id", ""))
         if pub is None:
             failures.append("snapshot not in published bundle")
         elif pub["snapshot_hash"] != receipt.get("snapshot_hash") or \
@@ -138,13 +184,13 @@ def verify_receipt(receipt: dict, *, bundle: dict | None = None,
             failures.append(
                 "receipt root/hash does not match published day")
     if attestation is not None:
-        check = verify_attestation(attestation, bundle)
+        check, day = (_attestation_state(attestation, bundle,
+                                         receipt.get("snapshot_id"))
+                      if attestation_state is _UNSET
+                      else attestation_state())
         if check["verdict"] != "PASS":
             failures.append("auditor attestation does not verify: "
                             + "; ".join(check["failures"]))
-        day = next((d for d in attestation.get("days", [])
-                    if d["snapshot_id"] == receipt.get("snapshot_id")),
-                   None)
         if day is None:
             failures.append("auditor did not attest this day")
         elif day["status"] == "DISPUTED":
@@ -205,14 +251,59 @@ def adjudicate_dispute(dispute: dict, bundle: dict,
 
 def volunteer_run(bundle: dict, attestation: dict,
                   account_refs: list[str]) -> dict:
-    """Emulated volunteers: every ref verifies on the latest day."""
+    """Emulated volunteers: every ref verifies on the latest day.
+
+    One published day, so the day-level work is done once, lazily:
+    the publication lookup, the tree rebuild that must recompute
+    the published root before any receipt is issued, and the
+    auditor attestation's stranger check (pure-Python Ed25519 plus
+    the bundle binding). What stays per volunteer is what is
+    actually theirs: their inclusion proof, recomputed against the
+    published root and total for exactly their balance, the bundle
+    binding of their receipt and the attested status of the day.
+
+    Until round 328 this called ``issue_receipt`` + ``verify_receipt``
+    per volunteer, rebuilding the whole tree and re-verifying the
+    attestation signature every time: cost per volunteer grew with
+    the leaf count (measured 83 ms of CPU at 8,002 leaves, 389 ms
+    at 32,002), so a run over most of the depositors was quadratic.
+    Sharing day-level inputs changes no output — same receipts,
+    verdicts, failures and exceptions, in the same order, pinned
+    against the per-volunteer loop in
+    ``tests/test_volunteer_run_cost.py`` — and it is also the shape
+    of a real deployment, where the bank holds the day's tree and
+    each depositor checks only their own receipt on their own
+    machine. It does NOT make a lone depositor's standalone check
+    cheaper; that path is ``verify_receipt``, unchanged.
+
+    Laziness is semantic, not decorative: an empty run touches
+    nothing, and a missing account raises KeyError before the tree
+    is built, exactly as single issuance does.
+    """
     snapshot_id = bundle["publications"][-1]["object"]["snapshot_id"]
+    pub = tree = state = None
+
+    def attestation_state():
+        nonlocal state
+        if state is None:
+            state = _attestation_state(attestation, bundle, snapshot_id)
+        return state
+
     results = []
     for ref in account_refs:
-        receipt = issue_receipt(bundle, snapshot_id, ref)
-        results.append(verify_receipt(
+        if pub is None:
+            pub = _publication(bundle, snapshot_id)
+            if pub is None:
+                raise KeyError(f"snapshot {snapshot_id!r} not published")
+        if ref not in pub["leaves"]:
+            raise KeyError(f"account not in tree for {snapshot_id!r}")
+        if tree is None:
+            tree = _checked_tree(pub)
+        receipt = _receipt(pub, snapshot_id, ref, tree)
+        results.append(_verify_receipt(
             receipt, bundle=bundle, attestation=attestation,
-            expected_balance=receipt["balance_minor"]))
+            expected_balance=receipt["balance_minor"], pub=pub,
+            attestation_state=attestation_state))
     return {
         "snapshot_id": snapshot_id,
         "volunteers": len(results),
