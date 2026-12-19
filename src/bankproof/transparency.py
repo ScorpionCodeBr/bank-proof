@@ -384,7 +384,7 @@ class TransparencyLog:
             return False
         h = bytes(leaf_hash)
         for (sib_hex, sibling_is_left), expected_left in zip(
-                proof, expected_sides):
+                proof, expected_sides, strict=True):
             if bool(sibling_is_left) != expected_left:
                 return False
             if not _is_hex64(sib_hex):
