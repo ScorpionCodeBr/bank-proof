@@ -58,6 +58,7 @@ fails.
 | `bankproof-supervisor-report-v1` | supervisor report `format` value (derived view, commits nothing new) | `src/bankproof/supervisor.py` |
 | `bankproof-cross-bank-comparison-v1` | cross-bank comparison `format` value (derived view, commits nothing new) | `src/bankproof/crossbank.py` |
 | `bankproof-m1-proxy-v1` | daily M1 proxy `format` value (derived view, commits nothing new) | `src/bankproof/m1proxy.py` |
+| `bankproof-audit-package-v1` | offline audit-package manifest `format` value (wraps an existing payload + SHA-256 manifest, commits nothing new) | `src/bankproof/audit_package.py` |
 
 ## Versioning rules
 
