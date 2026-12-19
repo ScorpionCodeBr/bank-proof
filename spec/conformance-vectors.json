@@ -3,7 +3,7 @@
     {
       "path": "spec/FORMAT-V1.md",
       "role": "frozen v1 identifier registry and versioning rules",
-      "sha256": "8e248d7f44cb98d78f49c1c850cd5b853a9cfbb52c20dcd202ea1e7a98a9ffcd"
+      "sha256": "b3c3716dde841949c5f09c9157ee46a7670dcea4d7b08eed1c32b6b89920a197"
     },
     {
       "path": "spec/proof-object.schema.json",
