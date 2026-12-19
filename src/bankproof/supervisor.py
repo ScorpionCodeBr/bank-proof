@@ -238,7 +238,7 @@ def render_supervisor_report(report):
         "quarter-ends, and not a DIS / Resolução BCB 54 filing.",
         "",
         "| Row | Metric | " + " | ".join(
-            f"{lab} ({c['date']})" for lab, c in zip(labels, cols)) + " |",
+            f"{lab} ({c['date']})" for lab, c in zip(labels, cols, strict=True)) + " |",
         "|---|---|" + "---|" * len(cols),
     ]
     for row in report["rows"]:
