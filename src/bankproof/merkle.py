@@ -291,7 +291,7 @@ class MerkleSumTree:
             # Stage 1: permute by H(snapshot_salt || account_id), group.
             permuted = sorted(
                 [(ref, bal, h) for (id_bytes, bal, h), (ref, _)
-                 in zip(leaf_entries, self.leaves)],
+                 in zip(leaf_entries, self.leaves, strict=True)],
                 key=lambda t: (_hash(snapshot_salt + self._ids[t[0]]),
                                self._ids[t[0]]))
             group_nodes: list[tuple[bytes, int]] = []
