@@ -2461,6 +2461,89 @@ authorisation, payment institutions, consortia and
 virtual-asset providers — Res. BCB 629 recorded in
 the proof-of-reserves rounds).
 
+**Pipeline 2026–2027 — update of 24 December 2026
+(round 329, 31st queue-#4 pass).** **European Banking
+Authority, press release of 21 December 2026 (primary,
+read directly):** the EBA published the methodology for
+the centralised publication of SNCIs' Pillar 3
+disclosures through the Pillar 3 Data Hub (P3DH) and,
+following a letter from the European Commission of
+25 November 2026, **resubmitted the final draft ITS on
+ESG Pillar 3 disclosures** first published on
+22 June 2026 (EBA/ITS/2026/02). The resubmitted package
+is the whole June ITS, including unchanged parts; it
+streamlines further datapoints and gives institutions
+more time, while institutions that already implemented
+the June templates may keep using them until the new
+ITS are adopted. The SNCI methodology builds on the
+revised ITS on supervisory reporting published
+18 December 2026, which align supervisory reporting
+with Pillar 3 disclosures for SNCIs; the supporting
+technical solution sits in the draft technical package
+for phase 2 of reporting framework 4.4, published for
+consultation on 18 December 2026. Legal bases recorded
+in the primary: Article 434(4) CRR (EBA prepares and
+publishes SNCIs' Pillar 3 disclosures from their
+supervisory reporting) and Article 434a CRR (the ITS
+mandate); the P3DH went live for large and other
+institutions on 26 January 2026. **The phased first
+reference dates are recorded from a secondary summary
+of the EBA final report** (BankRegLens Radar,
+22 December 2026, read directly; the dates are not in
+the press-release text read this round): ESG
+disclosures under Article 449a — 31 December 2027 for
+large listed institutions, 31 December 2028 for large
+non-listed, other institutions and large subsidiaries,
+31 December 2029 for SNCIs; large listed institutions
+may voluntarily use the simplified June 2026 templates
+from the 31 December 2026 reference date via the new
+ESGDIS2 module in
+reporting framework 4.4 Phase 2; equity and
+shadow-banking disclosures unchanged in substance with
+first reference deferred to 31 December 2027; the
+existing no-action relief (EBA/Op/2025/11) kept in
+force; Commission adoption still pending. **This
+changes the dates recorded from the June package**
+(31 December 2026 for most institutions, 31 December
+2027 for SNCIs): the June timetable is superseded, not
+confirmed. **BCBS:** no new Pillar 3 publication was
+located in searches of 24 December 2026 for the period
+since round 319 (16 December); the final standard for
+machine-readable Pillar 3 disclosure is still
+unpublished in those searches — an absence recorded as
+a timed check, not as proof nothing appeared. A
+secondary item dated 17 December 2026 (Legal 500,
+via an aggregator) claiming Committee proposals for a
+"revised Pillar 3 disclosure framework" was **not**
+matched to any BIS primary in this round's searches
+and is recorded as unverified, not as fact. **BCB:**
+no new Pillar 3 act located; CP 132/133 still close
+24 February 2027. Adjacent, secondary only (a daily
+briefing of 23 December 2026, read directly): seven
+CMN/BCB resolutions published in the DOU of
+21 December 2026, effective 15 February 2027, requiring
+immediate capital integration and providing for
+authorisation cancellation on repeated material
+non-compliance, ahead of the 25% milestone of
+Resolução Conjunta 14/2025 due 31 December 2026; the
+seven resolutions are not named in the source and were
+not read in the primary this round, so no numbers or
+identifiers are recorded from it. BankProof reading:
+central publication *on behalf of* SNCIs, derived from
+supervisory reporting, makes the disclosed artefact a
+second-hand one — the provenance chain
+(reporting → hub publication) becomes part of what a
+verifier must check, and a proof layer must commit to
+which artefact it verifies (institution-published or
+hub-derived), because the two can diverge without
+either being forged. The phased dates mean template
+versions coexist by institution class and reference
+date for years: a verifier must pin
+(template version, institution class, reference date)
+and never assume a single live version — the same
+discipline BankProof's format-freeze registry applies
+to its own proof objects.
+
 ### 3.4.5 What this means for BankProof (project readings)
 
 - **The template set is the proof's input schema.** KM1 + OV1
@@ -3176,6 +3259,25 @@ the proof-of-reserves rounds).
   capital para Risco Operacional" — BCB estimate of ~R$ 34bn
   aggregate impact of Resolução BCB nº 356/2023 (secondary
   source for the estimate only).
+
+- European Banking Authority (2026), "The EBA
+  implements an efficient, transparent and comparable
+  Pillar 3 disclosure framework, especially for SNCIs"
+  (press release, 21 December 2026, eba.europa.eu, read
+  directly 24 December 2026): P3DH methodology for
+  SNCIs, resubmission of the final draft ITS on ESG
+  Pillar 3 disclosures after the Commission letter of
+  25 November 2026, revised supervisory-reporting ITS
+  of 18 December 2026, reporting framework 4.4 phase 2.
+  BankRegLens, "RegLens Radar · 22 December 2026"
+  (bankreglens.com, read directly): phased first
+  reference dates of the resubmitted ITS and the
+  ESGDIS2 voluntary early use — secondary summary of
+  the EBA final report, used only for the dates.
+  Radar xTech briefing, 23 December 2026
+  (efagundes.com, read directly): seven CMN/BCB
+  resolutions in the DOU of 21 December 2026 —
+  adjacent, secondary, details unverified.
 
 > Research log: `docs/research/2026-12-07-round-05.md`,
 > `docs/research/2026-12-07-round-18.md`,

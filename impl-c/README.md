@@ -81,11 +81,13 @@ exits 0/1.
   implementations written for cross-checking. No constant-time
   claim is made or needed for hashing public proof data; do not
   reuse this code for secret material without independent review.
-- Duplicate detection is O(n²) and `bp_tree_build` is not
-  thread-safe against concurrent builds (the permutation sort
-  uses a file-scope comparator base; C11 `qsort` has no context
-  pointer). Both are acceptable for a prototype cross-check and
-  would need revisiting in a production port.
+- `bp_tree_build` is not thread-safe against concurrent builds
+  (the permutation sort uses a file-scope comparator base; C11
+  `qsort` has no context pointer). Acceptable for a prototype
+  cross-check; would need revisiting in a production port.
+  (Duplicate detection was O(n^2) until round 329; it is now an
+  adjacent scan after the canonical sort, and `bp_tree_proof`
+  binary-searches the sorted leaves — see the round-329 log.)
 - Same limits as the Python prototype: this checks structure and
   arithmetic, not input honesty or completeness; synthetic data
   only — do not use this for a real bank. Anonymous/pseudonymous

@@ -174,6 +174,9 @@ typedef struct {
 } bp_group;
 
 struct bp_tree {
+    uint8_t salt[BP_SALT_LEN]; /* kept so bp_tree_proof can derive
+                                * the account id and binary-search
+                                * the (id, ref)-sorted leaves */
     uint8_t root[BP_HASH_LEN];
     uint64_t total;
     int grouped;
@@ -320,7 +323,7 @@ bp_status bp_tree_build(const bp_account *accounts, size_t n,
 {
     bp_tree *tree;
     bp_status status = BP_OK;
-    size_t i, j;
+    size_t i;
     uint64_t total = 0;
 
     if (out == NULL || salt == NULL || (accounts == NULL && n > 0)) {
@@ -338,6 +341,7 @@ bp_status bp_tree_build(const bp_account *accounts, size_t n,
     if (tree == NULL) {
         return BP_ERR_NOMEM;
     }
+    memcpy(tree->salt, salt, BP_SALT_LEN);
     tree->leaf_count = n;
 
     if (n == 0) {
@@ -394,19 +398,24 @@ bp_status bp_tree_build(const bp_account *accounts, size_t n,
 
     /* Duplicate refs / ids fail closed (the Python dict cannot
      * hold duplicate refs; a C array can, so reject explicitly).
-     * O(n^2): fine for a prototype cross-check, stated in README. */
-    for (i = 0; i < n; i++) {
-        for (j = i + 1; j < n; j++) {
-            if (strcmp(tree->leaves[i].ref, tree->leaves[j].ref) == 0
-                || memcmp(tree->leaves[i].id, tree->leaves[j].id,
-                          BP_ID_LEN) == 0) {
-                bp_tree_free(tree);
-                return BP_ERR_DUPLICATE;
-            }
+     * Round 329: the pairwise O(n^2) scan measured in round 328
+     * (build ~4 s at 40k leaves) is replaced by an adjacent scan
+     * after the canonical sort below: leaves are ordered by
+     * (id, ref), so equal ids are adjacent, and equal refs are
+     * adjacent too because the id is derived deterministically
+     * from (salt, ref). Same BP_ERR_DUPLICATE verdicts; the
+     * differential oracle in the round-329 log compares roots,
+     * totals and proofs against the pairwise implementation. */
+    qsort(tree->leaves, n, sizeof *tree->leaves, cmp_leaf_canonical);
+    for (i = 1; i < n; i++) {
+        if (memcmp(tree->leaves[i - 1].id, tree->leaves[i].id,
+                   BP_ID_LEN) == 0
+            || strcmp(tree->leaves[i - 1].ref, tree->leaves[i].ref)
+                   == 0) {
+            bp_tree_free(tree);
+            return BP_ERR_DUPLICATE;
         }
     }
-
-    qsort(tree->leaves, n, sizeof *tree->leaves, cmp_leaf_canonical);
     for (i = 0; i < n; i++) {
         tree->leaves[i].plain_index = i;
     }
@@ -568,10 +577,33 @@ bp_status bp_tree_proof(const bp_tree *tree, const char *ref,
         return BP_ERR_NULL;
     }
     memset(proof_out, 0, sizeof *proof_out);
-    for (i = 0; i < tree->leaf_count; i++) {
-        if (strcmp(tree->leaves[i].ref, ref) == 0) {
-            leaf = &tree->leaves[i];
-            break;
+    /* Round 329: leaves are sorted by (id, ref); derive the id
+     * from (salt, ref) and binary-search instead of the linear
+     * ref scan measured in round 328. The strcmp confirmation
+     * keeps the verdict identical to the scan: a derived id that
+     * collides with a different ref is not a match. */
+    {
+        uint8_t want_id[BP_ID_LEN];
+        size_t lo = 0, hi = tree->leaf_count;
+        if (bp_derive_account_id(ref, tree->salt, want_id) != BP_OK) {
+            return BP_ERR_NOT_FOUND;
+        }
+        while (lo < hi) {
+            size_t mid = lo + (hi - lo) / 2;
+            int by_id = memcmp(tree->leaves[mid].id, want_id,
+                               BP_ID_LEN);
+            int cmp = (by_id != 0)
+                          ? by_id
+                          : strcmp(tree->leaves[mid].ref, ref);
+            if (cmp == 0) {
+                leaf = &tree->leaves[mid];
+                break;
+            }
+            if (cmp < 0) {
+                lo = mid + 1;
+            } else {
+                hi = mid;
+            }
         }
     }
     if (leaf == NULL || tree->level_count == 0) {

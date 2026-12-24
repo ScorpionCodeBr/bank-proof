@@ -195,7 +195,7 @@ The prototype computes, from a synthetic bank balance sheet:
 - A pass/fail verdict against Basel III minima, with every input shown
 
 ```text
-BankProof 1.0.3 — synthetic demo (NOT a real bank)
+BankProof 1.0.4 — synthetic demo (NOT a real bank)
 
 [PASS] balance-sheet identity  A = L + E 0.00   (minimum 0.00%)
 [PASS] CET1 / RWA                       12.40%   (minimum 7.00%)

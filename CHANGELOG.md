@@ -8,6 +8,17 @@ in this repository — it is not a claim that any bank, supervisor or
 auditor has adopted BankProof, and nothing here is production
 software for judging a real bank.
 
+## [1.0.4] — 2026-12-24
+
+- impl-c: duplicate detection in `bp_tree_build` is now an
+  adjacent scan after the canonical sort (was pairwise O(n^2)),
+  and `bp_tree_proof` binary-searches the (id, ref)-sorted
+  leaves by the derived account id (was a linear ref scan).
+  Build at 40,000 leaves: ~4.0 s -> ~0.16 s CPU; proof at
+  40,000 leaves: ~150 us -> ~2 us CPU. Verdicts, roots, totals
+  and proof bytes unchanged (differential oracle, round 329).
+  No proof-format change.
+
 ## [1.0.3] — 2026-12-18
 
 Response-time round 328 (synthetic data only, shared-VM CPU times).

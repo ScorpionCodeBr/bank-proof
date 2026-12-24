@@ -459,12 +459,83 @@ static void test_rejections(void)
     }
 }
 
+/* Round 329 regression: duplicate detection is an adjacent scan
+ * after the canonical sort and proof lookup is a binary search
+ * over the (id, ref)-sorted leaves. A duplicate hidden at the
+ * end of a large array must still be rejected, and a proof must
+ * be found and verify for EVERY position of a large tree (the
+ * pairwise/linear implementations are the oracle, via the
+ * round-329 differential log). No clock assertions. */
+static void test_round329_scale(void)
+{
+    uint8_t salt[BP_SALT_LEN];
+    bp_tree *tree = NULL;
+    size_t n = 2000, i;
+    bp_account *accounts;
+    char (*refs)[32];
+    memset(salt, 3, sizeof salt);
+    accounts = (bp_account *)malloc(n * sizeof *accounts);
+    refs = (char (*)[32])malloc(n * sizeof *refs);
+    check(accounts != NULL && refs != NULL, "r329 allocations");
+    if (accounts == NULL || refs == NULL) {
+        free(accounts);
+        free(refs);
+        return;
+    }
+    for (i = 0; i < n; i++) {
+        snprintf(refs[i], 32, "r329-%zu", i);
+        accounts[i].ref = refs[i];
+        accounts[i].balance = 100 + i;
+    }
+    check(bp_tree_build(accounts, n, salt, 0, &tree) == BP_OK
+              && tree != NULL,
+          "r329 2000-leaf tree builds");
+    if (tree != NULL) {
+        uint8_t root[BP_HASH_LEN];
+        int all_ok = 1;
+        bp_tree_root(tree, root);
+        for (i = 0; i < n; i++) {
+            bp_proof proof;
+            uint8_t id[BP_ID_LEN];
+            if (bp_tree_proof(tree, refs[i], &proof) != BP_OK
+                || bp_derive_account_id(refs[i], salt, id) != BP_OK
+                || bp_verify_inclusion(root, bp_tree_total(tree), id,
+                                       accounts[i].balance, &proof)
+                       != 1) {
+                all_ok = 0;
+            }
+            bp_proof_free(&proof);
+            if (!all_ok) {
+                break;
+            }
+        }
+        check(all_ok, "r329 proof found+verified at every position");
+        {
+            bp_proof proof;
+            check(bp_tree_proof(tree, "r329-absent", &proof)
+                      == BP_ERR_NOT_FOUND,
+                  "r329 absent ref not found in large tree");
+        }
+        bp_tree_free(tree);
+        tree = NULL;
+    }
+    /* Duplicate of the first ref, hidden in the last slot. */
+    snprintf(refs[n - 1], 32, "r329-0");
+    check(bp_tree_build(accounts, n, salt, 0, &tree)
+                  == BP_ERR_DUPLICATE
+              && tree == NULL,
+          "r329 duplicate at last slot rejected");
+    free(accounts);
+    free(refs);
+}
+
 int main(void)
 {
     test_sha256();
     test_vector_cases();
     test_tampers();
     test_rejections();
+    test_round329_scale();
     printf("impl-c: %d/%d checks passed\n",
            checks_total - checks_failed, checks_total);
     return checks_failed == 0 ? 0 : 1;
