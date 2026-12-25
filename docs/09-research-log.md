@@ -7611,6 +7611,75 @@ proved in Lean; none was, and Lean stays removed.
 No real bank data, no solvency claim about any named
 bank — per the rules.
 
+### 9.8.35 Thirty-first pass — December 2026: one canonical home for the invariant
+
+Research round 331 (25 December 2026) revisited the
+formal-foundations topic, updating round 321
+(§9.8.34). Framing unchanged: Lean was removed from
+BankProof on 10 December 2026; the neighbour
+ecosystem is evidence for a future purpose-built
+"Lean for bank auditing", not the present method.
+No Lean material was touched.
+
+**New independent source, read in the primary:
+wanderbooks v0.1.2.** Waits (2026), wanderbooks,
+`docs/verification.md` at tag v0.1.2
+(git.swaits.com/swaits/wanderbooks; page marked
+"Last Updated: 9 days ago" when read on 25 December
+2026, i.e. about 16 December 2026; entry 499),
+reconfirmed in the primary by this round's own
+reading. The project proves the laws of
+double-entry bookkeeping in three layers: Kani
+bounded model checking of the Rust kernel (up to
+4 lines, 3 accounts, amounts to 2^40), Lean 4
+(the laws for books of any size, after any
+sequence of commands, with no bounds), and a
+proptest bridge between the engine's Decimal
+kernel and the Kani-proved i64 kernel, with an
+independent i128 reference and 2,000 random cases
+per property. The new fact against earlier
+readings of the same document (§9.8.4 already
+covers bookspec as a neighbour): in v0.1.2 the
+Lean model no longer lives in the consuming
+project at all — it lives exactly once, in
+bookspec's own Lean (`bookspec/lean/`, namespace
+`Bookspec`); wanderbooks' `verify/lean` merely
+requires it at the same pinned revision as the
+Rust checker (decision D-69) and holds no copy of
+its files. The cited theorems are therefore
+`Bookspec.*` (`Accepted`, `Accepted.net_zero`,
+`sum_movements`, `accepted_reversal_iff`,
+`trial_balance_iff`, `accounting_equation`,
+`Reachable.accounting_equation`): an entry is
+accepted exactly when it has two or more lines,
+positive in-range amounts and debits equal to
+credits; an accepted entry nets to zero; grouping
+by account loses and invents nothing; a reversal
+mirrors and cancels; the trial balance balances
+exactly when the books net to zero; and the
+accounting equation — Assets = Liabilities +
+Equity + (Revenue − Expenses) — holds in every
+reachable state and at every date.
+
+Reading for BankProof, marked as reading: a
+formal invariant earns an independent oracle when
+its specification lives exactly once and the
+proved code and the executed code are joined by a
+tested bridge. A specification duplicated across
+two repositories is the formal analogue of round
+330's undeclared numerator perimeter (§9.5.39):
+two artefacts, and neither says which one governs.
+For a solvency proof object, each invariant —
+assets − liabilities = equity, Merkle sums
+conserved — should have one canonical definition,
+with every other representation derived from it
+and checked against it, never an independent copy.
+
+No claim is made that any BankProof invariant was
+proved in Lean; none was, and Lean stays removed.
+No real bank data, no solvency claim about any named
+bank — per the rules.
+
 ## Bibliography — entries cited only by the passes above (original numbering of docs/09)
 
 The entries below moved here from `docs/09-theoretical-foundations.md` with the passes. They keep their **original numbers** ("numeração original de docs/09") so that no number collides with any other document's bibliography and no citation loses its target. Entries cited by the normative document as well (78, 83, 128, 170) stayed in `docs/09-theoretical-foundations.md` and are referred to in the passes above by those numbers; so are entries 1–30, 31–43, 44–68, 92–102, 103–119, 144–152, 180–188, 213–222, 249–257 and 278–288. Together the two files hold entries 1–495 exactly once, with no duplication.
@@ -11206,3 +11275,25 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     client inclusion and the zk-STARK liability
     sum. Secondary reports; NOT confirmed on
     the primary page this round.
+
+## Bibliography — additions, research round 331 (25 Dec 2026)
+
+499. Waits, S. (2026). wanderbooks,
+    `docs/verification.md` at tag v0.1.2
+    (git.swaits.com/swaits/wanderbooks),
+    "Last Updated: 9 days ago" when read
+    25 December 2026 (about 16 December 2026);
+    original patch "prove the accounting laws
+    (Kani + Lean)" of 13 October 2026. Three
+    layers: Kani bounded model checking of the
+    Rust kernel (up to 4 lines, 3 accounts,
+    amounts to 2^40); Lean 4 laws unbounded;
+    proptest bridge (Decimal engine kernel vs.
+    Kani-proved i64 kernel, independent i128
+    reference, 2,000 random cases per
+    property). New against earlier readings:
+    the Lean model lives once, in bookspec
+    (`bookspec/lean/`, namespace `Bookspec`,
+    decision D-69); `verify/lean` requires it
+    at the same pinned revision as the Rust
+    checker and holds no copy.
