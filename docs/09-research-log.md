@@ -3873,6 +3873,114 @@ hygiene move reads as a disappearance and every
 disappearance can plead hygiene.
 
 
+### 9.5.39 Thirty-first pass — December 2026: the numerator's perimeter, and a verifier that quietly checks less
+
+Research round 330 (researched 24 December 2026,
+applied 25 December 2026, ~00:05 America/Sao_Paulo)
+revisited proof of reserves. What is new is a
+50th monthly report whose own table splits the
+numerator by custody, a second exchange whose
+published ratio changes with the perimeter a
+reader chooses, and two independent secondary
+reports that the oldest publisher's public tool
+no longer verifies wallet ownership. No solvency
+claim is made here about any named entity; every
+figure is the cited source's.
+
+**The 50th report, and a dollar total that is a
+price thermometer.** OKX's official Proof of
+Reserves page (primary, read via search results
+24 December 2026 and reconfirmed 25 December
+2026) shows its 50th report: snapshot
+3 December 2026 00:00 UTC+8, US$ 29.92bn across
+21 assets, US$ 25.13bn of it in BTC, ETH, USDT
+and USDC. BTC 108% — 192,407 in wallets
+(185,933 in the exchange's own wallets plus
+6,474 in third-party custody) against 177,717
+of user balances; ETH 100% (2,085,319 against
+2,082,188); USDT 106%; USDC 103%. Method:
+zk-STARK over the liability side. Against the
+49th report (snapshot 1 November 2026) user
+balances moved BTC +13.48% (156,609 → 177,717),
+ETH +8.62%, USDT −1.87%, while the declared
+dollar total fell from US$ 33.87bn to
+US$ 29.92bn: coin balances rose and the dollar
+total fell, so the dollar total is a price
+thermometer, not a coverage measure — the
+per-asset ratio is the measure. The split of
+the BTC numerator on the face of the report
+(own wallets vs. third-party custody) is the
+perimeter declaration §9.5.36–§9.5.38 asked
+for; what the custody leg's evidence is, the
+page does not say.
+
+**One snapshot, two ratios, differing only in
+perimeter.** Binance's snapshot of
+1 December 2026 00:00 UTC (BTC block 978255,
+report ID PR01DEC26, 199 assets — 198 in the
+12 November snapshot) is read by secondaries
+citing the same official page as BTC 100.11%
+(on-chain wallets only: 675,638.804 against
+674,902.034 of user balances) or BTC 100.15%
+(including 7,245.59 BTC in third-party
+custody). ETH 100.58%, USDT 102.80%, USDC
+100.16%, BNB 100.23% on the same readings. The
+official page is script-rendered and was not
+read directly this round, so the dispute is
+recorded as unresolved in the primary — and
+that is the lesson: a ratio published without
+a statement of whether third-party custody
+enters the numerator is not one number but a
+family of numbers, and a reader cannot tell
+which one was meant. BankProof transfer: the
+proof face must fix `numerator_scope` (own
+signed wallets only / plus declared custody,
+with the custody evidence named), the method
+version and the reference date — the same
+fixing round 329 required of a hub-published
+Pillar 3 artefact (§3.4).
+
+**The verifier's scope shrank; the headline
+did not.** Two secondaries (The Merkle's
+proof-of-reserves tool page, updated
+24 December 2026; GemsEconomy, 21 December
+2026) report that OKX no longer publishes
+public keys or address signatures and that its
+public tool no longer checks address balances
+or wallet ownership — it checks only the
+client's own inclusion and the zk-STARK sum /
+non-negativity of liabilities. A third
+secondary (21 December 2026) states the same
+in terms of the exchange's own position: it
+stopped publishing public keys and address
+signatures, and its tool no longer supports
+checks of address balances or ownership. This
+round did not confirm the change on the
+primary page itself, so it is recorded as
+reported-by-secondary, primary pending. If
+confirmed, the asset side of the oldest
+monthly proof is no longer independently
+verifiable: the numerator rests on the firm's
+word, while the liability side keeps its
+proof. BankProof transfer: a proof must state
+what the public verifier actually checks
+*today* — method, perimeter and checked
+claims, versioned and dated — not what it
+checked when the method was announced; a
+method that changes in silence (Merkle sum
+tree 2022 → zk-STARK 2023 → no ownership
+check, as reported, 2026) leaves every old
+headline speaking for a stronger proof than
+the one now on offer (cf. §9.5.28).
+
+**No new fact.** Kraken's latest snapshot
+remains 30 September 2026, BTC 103.2%,
+attested by an independent accountant (The
+Network Firm LLP, per secondaries): an
+identical re-verification, recorded as such,
+not as a new fact.
+
+
 ## Passes §9.8.6–§9.8.28 — formal foundations
 
 ### 9.8.6 Second pass — December 2026: new neighbours, and the challenge's first day
@@ -11055,3 +11163,46 @@ The entries below moved here from `docs/09-theoretical-foundations.md` with the 
     of functional correctness for that client;
     repository `lean-openssl` open. Announcement
     claim, not independently verified this round.
+
+## Bibliography — additions, research round 330 (24–25 Dec 2026)
+
+496. OKX (2026). "Proof of Reserves"
+    (okx.com/proof-of-reserves), 50th report,
+    snapshot 3 December 2026 00:00 UTC+8, read
+    via search results 24 December 2026 and
+    reconfirmed 25 December 2026: US$ 29.92bn
+    across 21 assets, US$ 25.13bn in BTC, ETH,
+    USDT and USDC; BTC 108% (192,407 wallet —
+    185,933 own wallets + 6,474 third-party
+    custody — against 177,717 user); ETH 100%
+    (2,085,319 against 2,082,188); USDT 106%;
+    USDC 103%; liability side by zk-STARK.
+    Against the 49th report (1 November 2026):
+    user BTC +13.48%, ETH +8.62%, USDT −1.87%;
+    declared dollar total US$ 33.87bn → 29.92bn.
+497. Binance (2026). "Proof of Reserves",
+    snapshot 1 December 2026 00:00 UTC, BTC
+    block 978255, report ID PR01DEC26, 199
+    assets; official page script-rendered, NOT
+    read directly this round — figures via
+    secondaries citing it (BSCN / CryptoCompass,
+    8 December 2026; CoinPopBit, 22 December
+    2026; Jason-Finance, checked 21 December
+    2026): BTC ratio disputed by perimeter —
+    100.11% wallets only (675,638.804 /
+    674,902.034) vs. 100.15% including 7,245.59
+    BTC in third-party custody; ETH 100.58%,
+    USDT 102.80%, USDC 100.16%, BNB 100.23%.
+    Recorded unresolved in the primary.
+498. The Merkle (2026). "Merkle Proof Generator
+    and Checker, with Proof of Reserves",
+    updated 24 December 2026; GemsEconomy
+    (2026), 21 December 2026; and a third
+    secondary of 21 December 2026 on the 50th
+    report — all reporting that OKX no longer
+    publishes public keys / address signatures
+    and its public tool no longer verifies
+    address balances or wallet ownership, only
+    client inclusion and the zk-STARK liability
+    sum. Secondary reports; NOT confirmed on
+    the primary page this round.
