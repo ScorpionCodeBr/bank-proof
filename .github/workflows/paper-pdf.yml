@@ -29,7 +29,7 @@ jobs:
       - name: Copy and hash compiled PDF
         run: |
           mkdir -p dist-paper
-          cp paper/paper.pdf dist-paper/bank-proof-preprint.pdf
+          if [ -f paper.pdf ]; then cp paper.pdf dist-paper/bank-proof-preprint.pdf; else cp paper/paper.pdf dist-paper/bank-proof-preprint.pdf; fi
           sha256sum dist-paper/bank-proof-preprint.pdf > dist-paper/bank-proof-preprint.pdf.sha256
           ls -lh dist-paper/
       - name: Upload ready-to-submit preprint PDF
