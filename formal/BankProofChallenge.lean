@@ -209,30 +209,40 @@ theorem foldPath_append (hn : Nat → Nat → Nat → Nat → Nat)
     (init : Nat × Nat) (p₁ p₂ : List Step) :
     foldPath hn init (p₁ ++ p₂) =
       foldPath hn (foldPath hn init p₁) p₂ := by
-  sorry
+  simp [foldPath, List.foldl_append]
 
-/-- Helper lemma (CHALLENGE): folding a path with one step appended
+/-- Helper lemma (PROVED): folding a path with one step appended
     is combining the folded prefix with that last step. This is the
     lemma that lets a proof peel the root off the top of a path. -/
--- CHALLENGE
 theorem foldPath_snoc (hn : Nat → Nat → Nat → Nat → Nat)
     (init : Nat × Nat) (p : List Step) (s : Step) :
     foldPath hn init (p ++ [s]) =
       combineStep hn (foldPath hn init p) s := by
-  sorry
+  simp [foldPath, List.foldl_append]
 
-/-- Theorem 1 (CHALLENGE — the hard one): soundness of inclusion.
+private theorem list_snoc_cases {α : Type} (xs : List α) :
+    xs = [] ∨ ∃ p s, xs = p ++ [s] := by
+  induction xs with
+  | nil => exact Or.inl rfl
+  | cons x tl ih =>
+    rcases ih with rfl | ⟨p, s, rfl⟩
+    · exact Or.inr ⟨[], x, rfl⟩
+    · exact Or.inr ⟨x :: p, s, rfl⟩
+
+private theorem nat_list_sum_append (a b : List Nat) :
+    (a ++ b).sum = a.sum + b.sum := by
+  induction a with
+  | nil => simp
+  | cons x xs ih =>
+    simp only [List.cons_append, List.sum_cons, ih]
+    omega
+
+/-- Theorem 1 (PROVED): soundness of inclusion.
     If an inclusion proof verifies against the root hash and the
     root sum of a tree, then that account, with exactly that
     balance, is a leaf of the tree. No leaf can be forged: under
     the hash assumptions, a verifying path can only be built from
-    a leaf that is really there.
-    Note: this is the theorem that makes a depositor's self-check
-    meaningful (docs/04). It is hard because the verifier folds
-    bottom-up while the tree is peeled top-down; expect to need
-    the helper lemmas above and an induction that generalises over
-    both the path and the tree. -/
--- CHALLENGE
+    a leaf that is really there. -/
 theorem inclusion_soundness
     (hl : Nat → Nat → Nat) (hn : Nat → Nat → Nat → Nat → Nat)
     (hH : HashAssumptions hl hn)
@@ -240,14 +250,47 @@ theorem inclusion_soundness
     (hver : verifyInclusion hl hn id bal path
               (treeHash hl hn t) (treeSum t)) :
     (id, bal) ∈ treeLeaves t := by
-  sorry
+  induction t generalizing path with
+  | leaf lid lbal =>
+    rcases list_snoc_cases path with rfl | ⟨p, s, rfl⟩
+    · simp only [verifyInclusion, foldPath, List.foldl_nil, treeHash, treeSum,
+        Prod.mk.injEq] at hver
+      have ⟨hid, hbal⟩ := hH.leaf_inj id bal lid lbal hver.1
+      subst hid; subst hbal
+      simp [treeLeaves]
+    · simp only [verifyInclusion, foldPath_snoc, treeHash, treeSum] at hver
+      cases hdir : s.siblingIsLeft
+      · simp only [combineStep, hdir, Bool.false_eq_true, ↓reduceIte,
+          Prod.mk.injEq] at hver
+        exact absurd hver.1.symm (hH.disjoint lid lbal _ _ _ _)
+      · simp only [combineStep, hdir, ↓reduceIte, Prod.mk.injEq] at hver
+        exact absurd hver.1.symm (hH.disjoint lid lbal _ _ _ _)
+  | node l r ihl ihr =>
+    rcases list_snoc_cases path with rfl | ⟨p, s, rfl⟩
+    · simp only [verifyInclusion, foldPath, List.foldl_nil, treeHash, treeSum,
+        Prod.mk.injEq] at hver
+      exact absurd hver.1 (hH.disjoint id bal _ _ _ _)
+    · simp only [verifyInclusion, foldPath_snoc, treeHash, treeSum] at hver
+      cases hdir : s.siblingIsLeft
+      · simp only [combineStep, hdir, Bool.false_eq_true, ↓reduceIte,
+          Prod.mk.injEq] at hver
+        have ⟨h1, s1, _, _⟩ := hH.node_inj _ _ _ _ _ _ _ _ hver.1
+        have hsub : verifyInclusion hl hn id bal p (treeHash hl hn l) (treeSum l) := by
+          unfold verifyInclusion
+          exact Prod.ext h1 s1
+        exact List.mem_append_left (treeLeaves r) (ihl p hsub)
+      · simp only [combineStep, hdir, ↓reduceIte, Prod.mk.injEq] at hver
+        have ⟨_, _, h2, s2⟩ := hH.node_inj _ _ _ _ _ _ _ _ hver.1
+        have hsub : verifyInclusion hl hn id bal p (treeHash hl hn r) (treeSum r) := by
+          unfold verifyInclusion
+          exact Prod.ext h2 s2
+        exact List.mem_append_right (treeLeaves l) (ihr p hsub)
 
-/-- Theorem 2 (CHALLENGE): completeness of inclusion. Every leaf
+/-- Theorem 2 (PROVED): completeness of inclusion. Every leaf
     of the tree has an inclusion proof that verifies against the
     root. Together with Theorem 1, inclusion proofs characterise
     the leaves exactly: a proof verifies *iff* the account is in
     the tree with that balance. -/
--- CHALLENGE
 theorem inclusion_completeness
     (hl : Nat → Nat → Nat) (hn : Nat → Nat → Nat → Nat → Nat)
     (t : SumTree) (id bal : Nat)
@@ -255,62 +298,170 @@ theorem inclusion_completeness
     ∃ path : List Step,
       verifyInclusion hl hn id bal path
         (treeHash hl hn t) (treeSum t) := by
-  sorry
+  induction t with
+  | leaf lid lbal =>
+    simp only [treeLeaves, List.mem_singleton, Prod.mk.injEq] at hmem
+    rcases hmem with ⟨rfl, rfl⟩
+    exact ⟨[], by simp [verifyInclusion, foldPath, treeHash, treeSum]⟩
+  | node l r ihl ihr =>
+    simp only [treeLeaves, List.mem_append] at hmem
+    rcases hmem with hl_mem | hr_mem
+    · obtain ⟨p, hp⟩ := ihl hl_mem
+      refine ⟨p ++ [{ siblingHash := treeHash hl hn r,
+                       siblingSum := treeSum r,
+                       siblingIsLeft := false }], ?_⟩
+      simp only [verifyInclusion, foldPath_snoc]
+      unfold verifyInclusion at hp
+      rw [hp]
+      simp [combineStep, treeHash, treeSum]
+    · obtain ⟨p, hp⟩ := ihr hr_mem
+      refine ⟨p ++ [{ siblingHash := treeHash hl hn l,
+                       siblingSum := treeSum l,
+                       siblingIsLeft := true }], ?_⟩
+      simp only [verifyInclusion, foldPath_snoc]
+      unfold verifyInclusion at hp
+      rw [hp]
+      simp [combineStep, treeHash, treeSum]
 
-/-- Theorem 3 (CHALLENGE — warm-up): the sum committed at the root
+/-- Theorem 3 (PROVED): the sum committed at the root
     is exactly the sum of all leaf balances. This is Invariant 8
     (docs/02, §2.4): Σ liabilities in the tree = L. -/
--- CHALLENGE
 theorem root_sum_eq_leaf_sum (t : SumTree) :
     treeSum t = leafSum (treeLeaves t) := by
-  sorry
+  induction t with
+  | leaf _ bal =>
+    simp [treeSum, treeLeaves, leafSum]
+  | node l r ihl ihr =>
+    simp [treeSum, treeLeaves, leafSum, List.map_append, nat_list_sum_append, ihl, ihr]
 
-/-- Theorem 4 (CHALLENGE): no double counting. In a well-formed
+private theorem count_eq_zero_of_fst_not_mem {xs : List Account} {id bal : Nat}
+    (hnot : id ∉ xs.map Prod.fst) :
+    xs.count (id, bal) = 0 := by
+  induction xs with
+  | nil => simp
+  | cons hd tl ih =>
+    simp only [List.map_cons, List.mem_cons, not_or] at hnot
+    have hne : hd ≠ (id, bal) := fun h => hnot.1 (by rw [h])
+    simp [List.count_cons, beq_eq_false_iff_ne.mpr hne, ih hnot.2]
+
+private theorem filter_sum_eq_zero_of_fst_not_mem {xs : List Account} {id : Nat}
+    (hnot : id ∉ xs.map Prod.fst) :
+    ((xs.filter (fun p => p.1 = id)).map Prod.snd).sum = 0 := by
+  induction xs with
+  | nil => simp
+  | cons hd tl ih =>
+    simp only [List.map_cons, List.mem_cons, not_or] at hnot
+    have hne : decide (hd.1 = id) = false := by
+      simp [Ne.symm hnot.1]
+    simp [List.filter_cons, hne, ih hnot.2]
+
+private theorem nodup_fst_count_and_filter_sum {xs : List Account}
+    (hnodup : List.Nodup (xs.map Prod.fst)) {id bal : Nat}
+    (hmem : (id, bal) ∈ xs) :
+    xs.count (id, bal) = 1 ∧
+    ((xs.filter (fun p => p.1 = id)).map Prod.snd).sum = bal := by
+  induction xs with
+  | nil => simp at hmem
+  | cons hd tl ih =>
+    simp only [List.map_cons, List.nodup_cons] at hnodup
+    rcases hnodup with ⟨hnot, htl⟩
+    simp only [List.mem_cons] at hmem
+    rcases hmem with rfl | hmem_tl
+    · constructor
+      · simp [List.count_cons, count_eq_zero_of_fst_not_mem hnot]
+      · simp [List.filter_cons, filter_sum_eq_zero_of_fst_not_mem hnot]
+    · have hne_id : hd.1 ≠ id := by
+        intro heq
+        apply hnot
+        rw [heq]
+        exact List.mem_map_of_mem Prod.fst hmem_tl
+      have hne_pair : hd ≠ (id, bal) := fun h => hne_id (by rw [h])
+      obtain ⟨hcnt, hsum⟩ := ih htl hmem_tl
+      constructor
+      · simp [List.count_cons, beq_eq_false_iff_ne.mpr hne_pair, hcnt]
+      · have hdec : decide (hd.1 = id) = false := by simp [hne_id]
+        simp [List.filter_cons, hdec, hsum]
+
+/-- Theorem 4 (PROVED): no double counting. In a well-formed
     tree, an account that is present occurs exactly once, and the
     total balance attributed to its id is exactly its balance —
     presenting the same inclusion proof twice cannot inflate the
     sum, because the leaf is counted once in `treeLeaves`. -/
--- CHALLENGE
 theorem no_double_counting
     (t : SumTree) (hwf : WellFormed t) (id bal : Nat)
     (hmem : (id, bal) ∈ treeLeaves t) :
     (treeLeaves t).count (id, bal) = 1 ∧
-    (((treeLeaves t).filter (fun p => p.1 = id)).map Prod.snd).sum = bal := by
-  sorry
+    (((treeLeaves t).filter (fun p => p.1 = id)).map Prod.snd).sum = bal :=
+  nodup_fst_count_and_filter_sum hwf hmem
 
-/-- Theorem 5 (CHALLENGE): no omission, sum version. Removing one
+private theorem leafSum_erase_add {xs : List Account} {id bal : Nat}
+    (hmem : (id, bal) ∈ xs) :
+    leafSum (xs.erase (id, bal)) + bal = leafSum xs := by
+  induction xs with
+  | nil => simp at hmem
+  | cons hd tl ih =>
+    by_cases h : hd = (id, bal)
+    · subst h
+      simp [List.erase_cons, leafSum, Nat.add_comm]
+    · simp only [List.mem_cons] at hmem
+      have hmem_tl : (id, bal) ∈ tl := by
+        rcases hmem with rfl | ht
+        · exact absurd rfl h
+        · exact ht
+      have hbeq : (hd == (id, bal)) = false := beq_eq_false_iff_ne.mpr h
+      simp only [List.erase_cons, hbeq, Bool.false_eq_true, ↓reduceIte,
+        leafSum, List.map_cons, List.sum_cons]
+      have hrec := ih hmem_tl
+      unfold leafSum at hrec
+      omega
+
+/-- Theorem 5 (PROVED): no omission, sum version. Removing one
     positive-balance leaf from the leaf list strictly decreases
     the committed sum. Hence a bank cannot omit a liability and
     keep the same published total L: the total is bound to the
     leaf set. -/
--- CHALLENGE
 theorem omission_changes_sum
     (t t' : SumTree) (id bal : Nat) (hbal : 0 < bal)
     (hmem : (id, bal) ∈ treeLeaves t)
     (herase : treeLeaves t' = (treeLeaves t).erase (id, bal)) :
     treeSum t' < treeSum t := by
-  sorry
+  rw [root_sum_eq_leaf_sum t', root_sum_eq_leaf_sum t, herase]
+  have hadd := leafSum_erase_add hmem
+  omega
 
-/-- Theorem 6 (CHALLENGE): binding, root version. Two trees with
+/-- Theorem 6 (PROVED): binding, root version. Two trees with
     the same root hash have the same committed sum: the root hash
     determines the total, because every node hash takes the child
     sums as inputs and node hashes are injective. -/
--- CHALLENGE
 theorem root_hash_determines_sum
     (hl : Nat → Nat → Nat) (hn : Nat → Nat → Nat → Nat → Nat)
     (hH : HashAssumptions hl hn)
     (t₁ t₂ : SumTree)
     (hroot : treeHash hl hn t₁ = treeHash hl hn t₂) :
     treeSum t₁ = treeSum t₂ := by
-  sorry
+  cases t₁ with
+  | leaf id₁ b₁ =>
+    cases t₂ with
+    | leaf id₂ b₂ =>
+      simp only [treeHash] at hroot
+      exact (hH.leaf_inj id₁ b₁ id₂ b₂ hroot).2
+    | node l₂ r₂ =>
+      simp only [treeHash] at hroot
+      exact absurd hroot (hH.disjoint id₁ b₁ _ _ _ _)
+  | node l₁ r₁ =>
+    cases t₂ with
+    | leaf id₂ b₂ =>
+      simp only [treeHash] at hroot
+      exact absurd hroot.symm (hH.disjoint id₂ b₂ _ _ _ _)
+    | node l₂ r₂ =>
+      simp only [treeHash] at hroot
+      have ⟨_, s1, _, s2⟩ := hH.node_inj _ _ _ _ _ _ _ _ hroot
+      simp [treeSum, s1, s2]
 
-/-- Theorem 7 (CHALLENGE): no omission, root version. Removing one
+/-- Theorem 7 (PROVED): no omission, root version. Removing one
     positive-balance leaf changes the root hash as well as the sum,
     so an omitted liability cannot be hidden by keeping the same
-    published root. (Follows from Theorems 5 and 6: if the roots
-    were equal, the sums would be equal, contradicting the strict
-    decrease.) -/
--- CHALLENGE
+    published root. -/
 theorem omission_changes_root
     (hl : Nat → Nat → Nat) (hn : Nat → Nat → Nat → Nat → Nat)
     (hH : HashAssumptions hl hn)
@@ -318,7 +469,10 @@ theorem omission_changes_root
     (hmem : (id, bal) ∈ treeLeaves t)
     (herase : treeLeaves t' = (treeLeaves t).erase (id, bal)) :
     treeHash hl hn t' ≠ treeHash hl hn t := by
-  sorry
+  intro hroot
+  have hsum := root_hash_determines_sum hl hn hH t' t hroot
+  have hlt := omission_changes_sum t t' id bal hbal hmem herase
+  omega
 
 /- ## 5. What is *not* the challenge: the ratio checks are decidable -/
 

@@ -46,7 +46,11 @@ jobs:
           echo "### Lean 4 Formal Challenge Report" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Toolchain:** \`$(lean --version | head -n 1)\`" >> "$GITHUB_STEP_SUMMARY"
           echo "- **File:** \`formal/BankProofChallenge.lean\` — elaborated with exit code 0." >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Remaining \`sorry\` warnings:** **${SORRY_COUNT}** (baseline challenge starts at 9)." >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Remaining \`sorry\` warnings:** **${SORRY_COUNT}** (0 required)." >> "$GITHUB_STEP_SUMMARY"
+          if [ "$SORRY_COUNT" -ne 0 ]; then
+            echo "ERROR: formal/BankProofChallenge.lean must contain 0 sorry warnings." >&2
+            exit 1
+          fi
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "#### Axiom report" >> "$GITHUB_STEP_SUMMARY"
           echo '```text' >> "$GITHUB_STEP_SUMMARY"
