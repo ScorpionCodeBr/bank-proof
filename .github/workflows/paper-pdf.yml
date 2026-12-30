@@ -19,9 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Compile LaTeX paper to PDF
-        uses: xu-cheng/latex-action@v3
+        uses: xu-cheng/latex-action@v4
         with:
           root_file: paper/paper.tex
           working_directory: .
@@ -33,7 +33,7 @@ jobs:
           sha256sum dist-paper/bank-proof-preprint.pdf > dist-paper/bank-proof-preprint.pdf.sha256
           ls -lh dist-paper/
       - name: Upload ready-to-submit preprint PDF
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: bank-proof-preprint-pdf
           path: dist-paper/*
