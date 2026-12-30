@@ -1,0 +1,19 @@
+{
+  "title": "BankProof: Continuous Cryptographic Proof of Solvency and Liability Completeness via Merkle-Sum Trees",
+  "description": "Open-source specification, multi-language reference implementations (Python, Go, C, JS), and constructive Lean 4.15.0 formal verification (9/9 theorems, 0 sorry, 0 Classical.choice) for continuous bank liability completeness and solvency proofs.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "ScorpionCodeBr"
+    }
+  ],
+  "keywords": [
+    "proof of solvency",
+    "Merkle-Sum tree",
+    "Lean 4",
+    "formal verification",
+    "financial cryptography"
+  ]
+}

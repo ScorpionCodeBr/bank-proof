@@ -1,0 +1,40 @@
+name: Build Preprint PDF (IACR / Zenodo / arXiv)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'paper/paper.tex'
+      - 'CITATION.cff'
+      - '.zenodo.json'
+      - '.github/workflows/paper-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-pdf:
+    name: Compile paper/paper.tex to ready-to-submit PDF
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile LaTeX paper to PDF
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: paper/paper.tex
+          working_directory: .
+          latexmk_use_lualatex: false
+      - name: Copy and hash compiled PDF
+        run: |
+          mkdir -p dist-paper
+          cp paper/paper.pdf dist-paper/bank-proof-preprint.pdf
+          sha256sum dist-paper/bank-proof-preprint.pdf > dist-paper/bank-proof-preprint.pdf.sha256
+          ls -lh dist-paper/
+      - name: Upload ready-to-submit preprint PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: bank-proof-preprint-pdf
+          path: dist-paper/*
+          retention-days: 30

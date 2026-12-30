@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use BankProof or its Lean 4 formal proofs in your work, please cite it using this metadata."
+title: "BankProof: Continuous Cryptographic Proof of Solvency and Liability Completeness via Merkle-Sum Trees"
+type: software
+authors:
+  - alias: "ScorpionCodeBr"
+    name: "ScorpionCodeBr"
+repository-code: "https://github.com/ScorpionCodeBr/bank-proof"
+url: "https://github.com/ScorpionCodeBr/bank-proof"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - proof-of-solvency
+  - merkle-sum-tree
+  - cryptography
+  - lean4
+  - formal-verification
+  - banking-transparency
