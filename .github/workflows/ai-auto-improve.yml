@@ -2,7 +2,7 @@ name: AI Auto-Improve
 
 on:
   schedule:
-    - cron: '0 5 * * 1'
+    - cron: '0 5 * * 1,4'
   workflow_dispatch:
 
 permissions:
@@ -16,6 +16,7 @@ jobs:
       go_version: '1.23'
       setup_cmd: 'python -m pip install "pytest==9.2.0" "setuptools==68.1.2" "wheel==0.42.0"'
       test_cmd: 'python scripts/ci_check.py'
-      auto_merge: false
+      lean_file: 'formal/BankProofChallenge.lean'
+      auto_merge: true
     secrets:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
