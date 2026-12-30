@@ -1,0 +1,54 @@
+name: Lean 4 Formal Challenge Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'formal/**'
+      - '.github/workflows/lean-formal-check.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'formal/**'
+      - '.github/workflows/lean-formal-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-formal-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean-check:
+    name: Elaborate formal/BankProofChallenge.lean (Lean 4.15.0)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Lean 4.15.0 via elan
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.15.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Elaborate formal/BankProofChallenge.lean and count remaining sorry warnings
+        run: |
+          set -euo pipefail
+          lean --version
+          OUT_FILE="$RUNNER_TEMP/lean-output.txt"
+          lean formal/BankProofChallenge.lean 2>&1 | tee "$OUT_FILE"
+          SORRY_COUNT="$(grep -c "declaration uses 'sorry'" "$OUT_FILE" || true)"
+          echo "### Lean 4 Formal Challenge Report" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Toolchain:** \`$(lean --version | head -n 1)\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **File:** \`formal/BankProofChallenge.lean\` — elaborated with exit code 0." >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Remaining \`sorry\` warnings:** **${SORRY_COUNT}** (baseline challenge starts at 9)." >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "#### Axiom report" >> "$GITHUB_STEP_SUMMARY"
+          echo '```text' >> "$GITHUB_STEP_SUMMARY"
+          grep -E "depends on axioms|does not depend on any axioms" "$OUT_FILE" >> "$GITHUB_STEP_SUMMARY" || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
