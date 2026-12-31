@@ -4246,6 +4246,103 @@ prevention; at most, published aggregates can include
 reimbursed-fraud totals so the cost is visible, while
 interdiction belongs to transaction monitoring.
 
+### 11.6.33 31 December 2026: thirty-first cyber pass — Neon DICT exposure (471,843 keys) and the BRB Pix suspension
+
+Two new dated cases since round 323 (§11.6.32), both
+labelled by source tier per the rule of that section.
+
+(1) Neon Pagamentos — DICT registration-data exposure.
+Banco Central do Brasil press note 21372, published
+22/12/2026 18h29 -03 (reported by Agência Brasil,
+22/12/2026 19h49, and G1; BCB detailed incident notice
+cited by secondary trackers read this round; the BCB
+primary PDF for this case was not itself opened this
+round, so figures carry the tier “reported from the
+regulator’s note by the state news agency”).
+Registration data linked to 471,843 Pix keys under
+Neon Pagamentos S.A. was obtained by an unauthorised
+third party between 1 August and 27 November 2026,
+attributed by the BCB to one-off failures in the
+institution’s systems. Exposed fields: user name,
+CPF, account-holding institution, branch, account
+number and type, the Pix key itself, and the user’s
+fraud statistics — the last field is new in this
+series of notices. Not exposed: passwords, balances,
+statements or transactions (banking secrecy intact);
+the data alone does not move money or open accounts.
+Seventh Pix-key incident disclosed in 2026 and 27th
+since November 2020 (Agência Brasil count). By keys,
+it is ~93% of the 506,787 keys summed across the six
+quantified 2026 incidents (secondary tally, The
+Crossing Time, 23/12/2026) and the largest 2026 case
+by an order of magnitude. Neon’s own statement
+disagrees on characterisation: it says it identified
+an unusual pattern of Pix-key lookups and found no
+leak of sensitive or secrecy-protected data; neither
+side has published who ran the lookups, through which
+access, or at what daily rate. The BCB opened a
+detailed investigation; sanctions under the Pix
+penalty manual range from fine to suspension or
+exclusion. Affected people are notified only via
+their institution’s app or internet banking.
+
+Design reading: the exposure window is ~119 days at
+a *reader* of the directory, not at the settlement
+core — the same shape as §11.6.31/32, now at
+scale. A solvency/liabilities proof says nothing
+about directory-reader query abuse; what it can do
+is refuse to borrow credibility from the core’s
+integrity. For BankProof records the lesson is the
+§11.6.32 tier rule applied to scale claims: a
+count carried from a regulator note via press
+reporting is labelled as such, and a participant’s
+denial is recorded beside the regulator’s finding,
+not averaged into it. The fraud-statistics field
+also matters: a proof ecosystem that publishes
+per-user fraud aggregates must treat them as
+personal data with the same exposure discipline as
+the key mapping itself.
+
+(2) BRB — internal Pix security incident and
+self-suspension. BRB – Banco de Brasília S.A.,
+Comunicado ao Mercado under CVM Resolution 44/2021,
+30/12/2026 (operator statement, primary tier as
+reproduced by Correio Braziliense and Poder360,
+30/12/2026): a security incident restricted to the
+bank’s internal environment, linked to Pix, was
+detected on 30/12; the bank activated its security
+protocols, mobilised specialist teams and suspended
+Pix to protect the operation. The bank states client
+accounts and funds were not compromised and no
+customer suffered financial loss. Outbound Pix stayed
+unavailable into 31/12 with inbound gradually
+resuming (press reports, 30–31/12); TED, intra-BRB
+transfers, boletos, cards and ATM withdrawals were
+reported working. No recovery deadline was given in
+the notice. Poder360 (30/12/2026) additionally
+reported that intruders reached a Pix operations
+middleware layer aiming to divert the bank’s own
+funds and were stopped — NOT confirmed in the
+bank’s notice, recorded here as an unconfirmed
+press claim, not a finding. This is the second BRB
+Pix incident on this list in 2026 (cf. the BRBJUS
+judicial-deposit case, 17/09/2026, 520 improper
+transfers totalling R$ 53.1 million, as reported).
+
+Design reading: the two cases are mirror images.
+Neon is a confidentiality failure with settlement
+untouched; BRB is (on the operator’s own account)
+an integrity/availability event answered by
+self-disconnection, with confidentiality of customer
+data stated intact. A proof-of-solvency snapshot
+taken during a self-suspension is still a snapshot
+of balances, not evidence about the incident: the
+proof object must therefore carry the operational
+status and incident disclosures of its reference
+instant alongside the root, or a reader will mistake
+a balance proof for an operational-health claim
+BankProof does not make.
+
 ## 11.7 Open questions
 
 - Should the proof object's hash chain be anchored in a public
