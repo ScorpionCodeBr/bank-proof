@@ -4463,3 +4463,100 @@ da prova; registra-se, não se reversiona.
   diretamente em 17/12/2026: depósitos judiciais fora da
   cobertura; finalidade de assistência de liquidez; limite
   de R$ 250.000).
+
+## Atualização — round 334 (31 dez 2026)
+
+FATO NOVO: SIM, critérios (a) e (e).
+
+- **Homologação do acordo do BRB (18 dez 2026).** O que a
+  round 324 registou como proposta relatada (17 dez) foi
+  homologado pelo relator no STF, ministro Luiz Fux, em
+  18 dez 2026, segundo a Agência Brasil (lida nesta rodada
+  por republicação integral; o texto primário da decisão
+  não foi lido nesta rodada — camada de fonte registada).
+  Termos relatados: o BRB permanece público sob controle
+  do GDF, sem federalização; empréstimo da Caixa ao BRB de
+  R$ 3 bilhões, 10 anos, juros limitados a 100% do CDI,
+  pago por cessão de direitos creditórios ou outros ativos
+  do GDF; fundo de reserva para os depósitos judiciais
+  formado pelo incremento nominal anual do FCDF, com
+  segunda linha de crédito ao GDF ainda sem valor definido
+  e sem garantias do Tesouro Nacional, se o fundo for
+  insuficiente; empresa pública não financeira nova do GDF
+  assume obrigações ligadas a cerca de R$ 24 bilhões em
+  depósitos judiciais e administrativos, precatórios, RPVs
+  e fianças; Caixa administra os pagamentos e participa da
+  governança; comitê gestor com CNJ, Caixa e Executivo
+  distrital. **Condição pendente relatada:** a adesão
+  integral de cinco tribunais (TJDFT, Alagoas, Bahia,
+  Maranhão, Paraíba), com contratos novos com a Caixa de
+  prazo mínimo de 15 anos e remuneração limitada a 75% da
+  Selic; até a decisão, Alagoas, Maranhão e Paraíba haviam
+  manifestado concordância, a Bahia pediu mais prazo e o
+  TJDFT ainda não respondeu. Nenhum juízo de solvência.
+- **Apuração do incidente do próprio FGC concluída
+  (15 dez 2026).** Em atualização de 15 dez 2026, o FGC
+  informou ter concluído a investigação do acesso não
+  autorizado a ambientes dos seus processos de garantia
+  (suspeita identificada em 26 out 2026, nota primária de
+  05 nov 2026 já registada nas rondas de cibersegurança),
+  sem evidências de extração de dados para fora dos seus
+  ambientes, de perda financeira ou de fraude decorrente
+  do episódio, mantida a recomendação de cautela com
+  contactos que usem dados verdadeiros de credores. Lido
+  nesta rodada por fonte secundária que reproduz a nota
+  (Bolso Atento, atualizado 16 dez 2026); a página primária
+  do comunicado não foi aberta nesta rodada — camada
+  registada. Isto fecha, com a conclusão relatada, o item
+  que estava aberto desde a nota de 05 nov.
+
+Re-verificações, **não** fato novo: limites do FGC
+inalterados (R$ 250 mil por CPF/CNPJ por instituição ou
+conglomerado; teto de R$ 1 milhão / 4 anos); demonstrações
+mensais do FGC mais recentes localizadas seguem as de
+ago/2026; FDIC sem valor novo além do Q3 2026 já registado
+(DIF US$ 163,5 bilhões, rácio 1,50% em 30 set 2026); o
+testemunho de Hill de 01 dez 2026 sobre a secção 11(g) e a
+regra final do GENIUS Act de 10 dez 2026 já estavam
+registados (rounds 185 e seguintes).
+
+Implicação BankProof: a mudança de perímetro da round 324
+ganhou data e ato (homologação), mas **não** ganhou
+completude: enquanto a adesão dos tribunais estiver
+incompleta, a entrada de mudança de perímetro no registo
+da prova deve ser marcada como condicional/pendente de
+adesão, com a lista das classes e dos titulares que ainda
+não aderiram — uma raiz nova que tratasse a transferência
+como consumada esconderia exatamente a parte do passivo
+cuja saída ainda não ocorreu. Do mesmo modo, a segunda
+linha de crédito sem valor definido e sem garantia do
+Tesouro não é cobertura nem garantia: regista-se como
+compromisso contingente não quantificado, nunca como
+reforço do fundo. E o fecho da apuração do incidente do
+garantidor mostra o outro lado da lição da round 333: o
+estado operacional do próprio garantidor (incidente aberto
+ou concluído, e com que conclusão) faz parte do estado
+divulgado na data de referência da prova, porque a lista
+de credores que a prova resume é produzida dentro dos
+processos desse garantidor.
+
+## Bibliografia — adições, round 334 (31 dez 2026)
+
+- Agência Brasil (Wellton Máximo), 17–18 dez 2026,
+  acordo e homologação do BRB (segregação de cerca de
+  R$ 24 bilhões, empréstimo Caixa de R$ 3 bilhões, fundo
+  de reserva do FCDF, adesão dos tribunais) — lido nesta
+  rodada por republicação integral (barramansa.rio.br,
+  publicado 18 dez 2026, 18:03 -03); texto primário da
+  decisão do STF não lido nesta rodada.
+- FGC, nota de atualização sobre incidente de segurança,
+  15 dez 2026 (conclusão da apuração; sem evidências de
+  extração, perda financeira ou fraude) — lida nesta
+  rodada por Bolso Atento, "Recebeu garantia do FGC?
+  Nota de 15/12 conclui apuração de acesso a dados",
+  atualizado 16 dez 2026 (bolsoatento.com.br); página
+  primária fgc.org.br/comunicado não aberta nesta rodada.
+- FGC, "Nota de esclarecimento — incidente de segurança",
+  São Paulo, 05 nov 2026 (fgc.org.br, PDF primário) —
+  suspeita identificada em 26 out 2026; base do item que
+  a nota de 15 dez encerra.
