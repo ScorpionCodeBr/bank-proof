@@ -2655,6 +2655,71 @@ declares is thus being enforced by letter, fund by fund,
 after the fact — the same register gap the restitution
 proof exposed, now at industry-association level.
 
+The Brazilian sequence did not end with BMP. On
+17 December 2026 the BCB decreed the extrajudicial
+liquidation of BK Instituição de Pagamento S.A.
+(BK Bank), by Act of the President nº 1.398 of
+17 December 2026, published in the Diário Oficial da
+União on 18 December (BCB official note of
+17 December 2026, read directly in round 332). The
+stated ground was again conduct, not declared
+insolvency: "serious, repeated and persistent
+violations of legal and regulatory duties essential
+to the regular functioning of institutions in the
+Brazilian Payment System (SPB)", together with
+serious violations of the rules governing the
+activity — the conduct ground of article 15, I, "b"
+of Law nº 6,024/1974. The institution held less than
+0.0004% of the financial system's total assets; it
+held **no funding through instruments covered by
+the FGC**; and the assets of its controllers and
+former administrators were made unavailable from
+17 December, with the BCB investigating
+responsibilities. Secondary reporting (labelled as
+such) adds that Marina Ramos was named liquidator,
+that the legal term (termo legal) was set at
+19 October 2026, that BK had been authorised on
+12 November 2024 as an electronic-money issuer, and
+that the institution had been a target of the
+Carbono Oculto operation (August 2025, Federal
+Police and prosecutors, on suspicion of laundering
+linked to the PCC) — a suspicion, not a conviction;
+the liquidation is an administrative act, not a
+criminal judgment. On the broad count (Fronteira
+Econômica, secondary, read in round 332), BK is the
+BCB's 25th liquidation of 2026 and the fourth of
+December, after BMP SCD, BMP SCMEPP and Conta
+Pronta on 4 December — updating the count of 24
+recorded above after 4 December. Another secondary
+source (Lawletter) counts 14 liquidations for the
+year; the two counts diverge by universe (payment
+institutions alone versus all institution types),
+and this log records the divergence without
+reconciling it, as it did for the BMP fund counts.
+The project reading is the BMP reading, now with a
+pattern instead of an exception: the second
+consecutive Brazilian liquidation on the conduct
+ground, with no insolvency declared and no FGC
+coverage — the 2026 Brazilian case log runs through
+payment and credit institutions whose failure does
+not pass through the deposit guarantee at all, so a
+balance holder's protection is the segregation
+register (third-party money outside the estate,
+article 34 of Law nº 12,865/2013), not deposit
+insurance. Two cases are a pattern, not an anomaly.
+
+The United States year closed, on the readings
+available, where November left it: no new FDIC
+failure after United Fidelity Bank (27 November
+2026). Readings of 25 December (House Financial
+Services material, on BankFind data) and 26 December
+2026 (Finantrix, updated 26 December) keep 2026 at
+**7 FDIC failures totalling US$ 7.36bn in assets**.
+The honest caveat stands: a failure on 30–31
+December would only appear in a later reading, so
+the year is recorded as closing at 7 on readings
+through 26 December, not asserted beyond them.
+
 ### 9.9.4 The regulatory aftermath
 
 The Financial Stability Board's review *2023 Bank Failures:
@@ -5053,3 +5118,37 @@ This bibliography keeps the entries cited by the normative text above. Entries c
     critical moment; transfer tools, bail-in execution
     and cross-border recognition (SEC no-action letters
     for UK and Swiss bail-in) discussed.
+
+## Bibliography — additions, research round 332 (31 Dec 2026)
+
+363. Banco Central do Brasil (2026), official note on
+    the extrajudicial liquidation of BK Instituição
+    de Pagamento S.A., Brasília, 17 December 2026
+    (bcb.gov.br/detalhenoticia/21364/nota) — read
+    directly this round: serious, repeated and
+    persistent violations of duties essential to the
+    SPB; institution below 0.0004% of the financial
+    system's assets; no funding covered by the FGC;
+    controllers' and former administrators' assets
+    unavailable; responsibilities under investigation.
+364. Fronteira Econômica (2026), count of BCB
+    liquidations in 2026 — secondary, read this
+    round: BK as the 25th liquidation of the year
+    and the fourth of December (after BMP SCD, BMP
+    SCMEPP and Conta Pronta on 4 December).
+365. Lawletter (2026), count of BCB liquidations in
+    2026 — secondary, read this round: 14
+    liquidations; the divergence from entry 364 is
+    by universe and is recorded unreconciled.
+366. Finantrix (2026), FDIC bank failures list,
+    updated 26 December 2026 — secondary, read this
+    round: 2026 closes at 7 failures totalling
+    US$ 7.36bn in assets, none after United Fidelity
+    Bank (27 November 2026); corroborated by House
+    Financial Services material of 25 December 2026
+    on BankFind data.
+367. BitNotícias (2026), on the Diário Oficial da
+    União of 18 December 2026 — secondary, read this
+    round: Act of the President nº 1.398 of
+    17 December 2026 (BK liquidation), liquidator
+    Marina Ramos, legal term 19 October 2026.
