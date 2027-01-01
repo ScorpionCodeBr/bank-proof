@@ -17017,3 +17017,98 @@ SPSAV repetidos, prazos de janeiro/fevereiro de
 para upload nomeando estes fatos, a partir de clone
 limpo sincronizado com origin/main e respeitando as
 exclusões permanentes.
+
+## 10.102 Trigésima segunda volta SGS (jan/2027): nov/2026 entra na série — e out/2026 é REVISADO em quase todos os agregados; o valor primário também é uma vintage
+
+**Estado em 01/01/2027 ~06h10 -03.** Coleta direta
+na API do BCB (HTTP 200 nas dez séries). Duas
+mudanças contra a coleta da §10.99 (18/12/2026):
+
+1. **Mês novo (nov/2026), estoques de fim de
+   período, R$ mil:** M1 (27791) 665.663.148;
+   M2 (27810) 7.936.297.564; M3 (27813)
+   14.258.587.167; M4 (27815) 16.201.012.111;
+   base restrita (1788) 442.340.506; K (7534)
+   1,47; M1 médio (27788) 642.127.770; M1
+   dessazonalizado (27841) 664.539.409 — a série
+   dessazonalizada, parada em set/2026 na
+   §10.99, avança dois meses de uma vez.
+2. **Revisão de out/2026** (valor coletado em
+   18/12/2026 → valor coletado hoje): M1
+   650.687.929 → 647.965.584 (−2.722.345;
+   −0,42%); M2 7.910.949.081 → 7.911.096.657
+   (+147.576); M3 14.266.116.876 →
+   14.259.857.382 (−6.259.494); M4
+   16.173.898.265 → 16.164.082.202
+   (−9.816.063); base restrita imóvel em
+   438.019.276; K de out/2026 1,47 → 1,46;
+   M1 médio de out/2026 638.228.514 →
+   635.506.169; M1 dessazonalizado de set/2026
+   650.724.890 → 650.315.260. Componentes do
+   M1 de out/2026 também revisados: papel-moeda
+   em poder do público (27789) 334.122.529 →
+   334.361.363; depósitos à vista (27790)
+   316.565.399 → 313.604.221.
+
+Oráculo aritmético da §10.99 reexecutado sobre
+os valores novos: 346.712.442 + 318.950.706 =
+665.663.148, o M1 de nov/2026 EXATO (sem o
+R$ 1 mil de arredondamento da volta anterior);
+334.361.363 + 313.604.221 = 647.965.584, o M1
+revisado de out/2026 exato. Aninhamento
+M1 ⊆ M2 ⊆ M3 ⊆ M4 vale em nov/2026. Nota de
+leitura: o M3 de nov/2026 (14.258.587.167) fica
+ABAIXO do M3 revisado de out/2026
+(14.259.857.382) — contração mensal de
+1.270.215 R$ mil no agregado, registrada como
+está na série, sem interpretação adicional.
+
+### Lição para o BankProof
+
+A §10.99 mostrou que o rótulo do cliente pode
+estar errado sobre o primário. Esta volta
+mostra o complemento: o próprio primário muda
+depois de citado. O "M1 de out/2026" das
+§§10.96/10.99 (650.687.929) não é mais o M1 de
+out/2026 (647.965.584) — diferença de −0,42%,
+da mesma ordem do erro plausível média vs fim
+de período que a §10.99 temia (−1,9%), e grande
+o bastante para virar o K de out/2026 de 1,47
+para 1,46. Consequência para o bloco de
+proveniência: além de `stock_convention`, toda
+citação de série temporal oficial carrega
+`vintage` — a data da coleta que produziu
+aquele número. Sem vintage, duas citações
+corretas do mesmo mês se contradizem e nenhuma
+das duas está errada; com vintage, a revisão
+vira fato registrável (critério (b) do gate),
+não ruído. É o mesmo desenho do snapshot do
+BankProof: o objeto citado é o par
+(valor, instante da coleta), nunca o valor só.
+
+### Referências desta seção
+
+- BCB/SGS, coleta direta 01/01/2027: séries
+  27788, 27789, 27790, 27791, 27810, 27813,
+  27815, 1788, 7534, 27841, todas HTTP 200;
+  valores brutos guardados no registro interno
+  da rodada (bp-round336).
+- Coleta anterior comparada: §10.99 e log
+  `docs/research/2026-12-18-round-326.md`
+  (18/12/2026).
+- Log da rodada: `docs/research/2027-01-01-round-336.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** Critérios (a) e (b):
+(a) mês novo nov/2026 publicado no SGS com os
+estoques acima, e a série dessazonalizada
+avançando de set para nov/2026; (b) out/2026
+revisado contra a coleta de 18/12/2026 em M1,
+M2, M3, M4, K, M1 médio, M1 dessazonalizado e
+nos dois componentes do M1 (base restrita
+imóvel). Não é fato novo: o método de coleta e
+o oráculo aritmético, reexecutados sem mudança
+de desenho. Esta rodada pode ser proposta para
+upload nomeando estes fatos, a partir de clone
+limpo sincronizado com origin/main e
+respeitando as exclusões permanentes.
