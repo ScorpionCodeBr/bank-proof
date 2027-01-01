@@ -17112,3 +17112,97 @@ de desenho. Esta rodada pode ser proposta para
 upload nomeando estes fatos, a partir de clone
 limpo sincronizado com origin/main e
 respeitando as exclusões permanentes.
+
+## 10.103 Trigésima segunda volta MED/SPI (jan/2027): o MED ganha nov/2026 (59 meses) e revisa out/2026 para baixo; 18/12/2026 é o novo recorde diário do Pix — 331.309.578 transações, R$ 220,68 bilhões — confirmado no primário
+
+Coleta direta BCB/Olinda em 01/01/2027 ~18:06 -03, só
+fontes primárias, comparada à §10.100 (rodada 327,
+18/12/2026).
+
+### MED (EstatisticasFraudesPix)
+
+- Sexta versão viva da série: hash SHA-256
+  `d97bd372…3db5f0`, 63.660 bytes, uniforme em 6/6
+  coletas desta rodada — contra `6467cab9…949f`,
+  62.574 bytes, da §10.100.
+- (a) Mês novo: nov/2026 entra na série, que passa a
+  59 meses (jan/2022–nov/2026). Nov/2026: 3.625.347
+  Pix contestados, 342.002 contestações aceitas,
+  3.283.345 rejeitadas; valor dos aceitos
+  R$ 961.705.904,16; devolvidos integralmente
+  R$ 156.576.335,99 e parcialmente R$ 65.987.659,57;
+  residual não devolvido R$ 275.475.323,01;
+  percentual de devolução 23,14% — bem acima dos
+  11,37% de out/2026 na mesma vintage, diferença a
+  acompanhar nas próximas vintages antes de qualquer
+  leitura estrutural (mês recente tende a concentrar
+  devoluções já processadas sobre aceitos ainda
+  parciais).
+- (b) Revisão para baixo, na direção oposta à da
+  §10.100: out/2026 contestados 4.072.618 →
+  4.072.269 (−349), aceitas 350.120 → 349.937
+  (−183), percentual de devolução 11,38% → 11,37%.
+  Jan–out/2026 contestados 31.674.875 → 31.674.027
+  (−848). Confirma a lição da §10.100: a revisão
+  silenciosa não é monotônica em nenhuma direção;
+  só o par (payload, instante da coleta) distingue
+  revisão oficial de erro de citação.
+
+### Série diária do SPI (PixLiquidadosAtual)
+
+- (a) Novo recorde diário histórico, confirmado no
+  primário: 18/12/2026 com 331.309.578 transações e
+  R$ 220.675.354,87 mil (R$ 220,68 bilhões),
+  superando o recorde anterior de 04/12/2026
+  (330.506.576 transações, R$ 188,19 bilhões). O
+  valor circulou em secundárias (Agência Brasil,
+  21/12/2026: 331,3 milhões, R$ 220,7 bilhões) e
+  confere com o primário nos dois campos.
+- (a) A série ganha os dias 18–31/12/2026 (último
+  dia: 31/12/2026, 252.136.776 transações,
+  R$ 63,45 bilhões).
+- (b) 17/12/2026 revisado para cima outra vez:
+  261.682.294 → 261.724.110 transações (+41.816),
+  R$ 160,70 → R$ 160,71 bilhões — o mesmo padrão de
+  revisão pós-publicação de 15/12 na §10.100. A
+  série diária é provisória também nos dias
+  seguintes, não só no dia da publicação.
+- Hashes desta coleta: PixLiquidadosAtual
+  `d1a6f648…0d1`, PixDisponibilidadeSPI
+  `12793fe2…8ef`, PixInterrupcaoSPI `e7c56a88…5d2`.
+
+### Disponibilidade e interrupções
+
+- Nesta coleta, o endpoint PixDisponibilidadeSPI
+  termina em out/2026 (99,99176%, mínimo normativo
+  99,9%): nov/2026 ainda não consta da série mensal
+  do endpoint. Nenhum valor novo de disponibilidade
+  é registrado nesta rodada.
+- Interrupções imóveis: um único registro TOTAL
+  "-", como em todas as voltas desde a §10.97.
+
+### Referências desta seção
+
+- BCB/Olinda, coleta direta 01/01/2027 ~18:06 -03:
+  `Pix_DadosAbertos/EstatisticasFraudesPix(Database='')`
+  (6 coletas, HTTP 200, hash único), `SPI/PixLiquidadosAtual`,
+  `SPI/PixDisponibilidadeSPI`, `SPI/PixInterrupcaoSPI`
+  — todos HTTP 200; payloads brutos no registro
+  interno da rodada (bp-round337).
+- Coleta anterior comparada: §10.100 e log
+  `docs/research/2026-12-18-round-327.md`.
+- Secundária conferida contra o primário: Agência
+  Brasil (21/12/2026), recorde diário de 18/12/2026.
+- Log da rodada: `docs/research/2027-01-01-round-337.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** Critérios (a) e (b):
+(a) mês novo do MED (nov/2026), recorde diário novo
+de 18/12/2026 e dias 18–31/12/2026 novos na série do
+SPI; (b) out/2026 do MED e 17/12/2026 da série
+diária revisados contra a coleta de 18/12/2026.
+Não é fato novo: interrupções imóveis e a ausência
+de nov/2026 no endpoint de disponibilidade. Esta
+rodada pode ser proposta para upload nomeando estes
+fatos, a partir de clone limpo sincronizado com
+origin/main e respeitando as exclusões permanentes.
