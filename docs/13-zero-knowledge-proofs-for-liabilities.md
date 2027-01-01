@@ -4936,3 +4936,110 @@ nunca como saldo exato disfarçado. Sem completude de saídas,
      completude de gastos, limite inferior após cada transação
      finalizada, ~2,9 s/transação adicional, ~3,8 GB de memória
      máxima. Número do relatório não exibido nas páginas lidas.
+
+## Atualização — rodada 335 (1 jan 2027)
+
+Nenhum evento datado novo de 31/12/2026–01/01/2027 sobre
+provas ZK de passivos foi localizado nas buscas desta
+rodada; o fato novo é do critério (c): duas fontes primárias
+independentes ainda não registradas aqui, lidas diretamente
+no IACR Cryptology ePrint Archive, ambas sobre o primitivo
+que sustenta a prova de não-negatividade de cada folha da
+árvore de passivos — a prova de intervalo (range proof):
+
+1. **Chen, Ning; Fu, Shihui & Zhou, Zongqian (2026),
+   "FlexRP: Fast Transparent Range Proofs for Arbitrary
+   Ranges", IACR Cryptology ePrint Archive, relatório
+   2026/3424 (resumo lido diretamente em eprint.iacr.org;
+   a página do resumo não exibe a data de recebimento, logo
+   ela não é afirmada aqui; a listagem é da sequência de
+   dezembro de 2026 do arquivo)**: o resumo motiva provas
+   de intervalo explicitamente por "proofs of solvency",
+   entre transações confidenciais e credenciais anônimas.
+   A família FlexRP tem setup transparente e suporta
+   intervalos públicos arbitrários numa única prova, em
+   vez de apenas intervalos padrão [0, 2^N) — usando a
+   codificação de intervalos arbitrários do Bulletproofs++
+   (EUROCRYPT 2024). FlexRP-I é desenhado para verificação
+   eficiente; FlexRP-II troca para prova mais rápida.
+   Implementação sobre secp256k1, avaliada em intervalos
+   de 8 a 128 bits: contra o Bulletproofs++, FlexRP-I
+   verifica 2,1–4,7× mais rápido e FlexRP-II prova
+   4,0–5,7× mais rápido, conforme o resumo. Nota de
+   proveniência registrada sem resolver: o cabeçalho da
+   página do resumo lista só Fu e Zhou como autores,
+   enquanto o BibTeX da mesma página lista os três nomes
+   acima; o SNARK Express lista o trabalho como FC 2027.
+
+2. **Fu, Shihui (2026), "Transparent Constant-Size Range
+   Proofs in Hidden-Order Groups", IACR Cryptology ePrint
+   Archive, relatório 2026/3412 (resumo lido diretamente
+   em eprint.iacr.org)**: afirma a primeira prova de
+   intervalo transparente com tamanho de prova constante
+   e complexidade de verificação constante ao mesmo
+   tempo, com solidez de conhecimento padrão (não
+   relaxada) — todas as construções transparentes
+   eficientes anteriores cresciam ao menos
+   logaritmicamente na largura do intervalo. Para um
+   intervalo bilateral geral, a prova tem apenas 11
+   elementos de grupo e 28 inteiros de λ bits — cerca de
+   2,5 KB instanciada sobre curvas hiperelípticas,
+   conforme o resumo. A construção repousa em grupos de
+   ordem oculta, sem CRS com trapdoor.
+
+Para o BankProof, três leituras de desenho. (i) **O teto
+provado faz parte da afirmação**: saldos reais têm bandas
+e limites que não são potências de dois; uma prova que só
+aceita [0, 2^N) prova um teto maior que o declarado, e a
+diferença é folga escondida dentro da folha — intervalo
+arbitrário numa única prova fecha essa folga sem custo de
+provas adicionais. (ii) **Custo do verificador em escala
+bancária**: com uma prova de intervalo por folha, o fator
+logarítmico por folha é o que o depositante paga ao
+conferir a própria inclusão; tamanho e verificação
+constantes removem esse fator — mas a construção do
+2026/3412 confia em hipóteses de grupos de ordem oculta,
+diferentes das hipóteses de curva do restante da pilha, e
+o inventário de hipóteses da prova tem de declarar em
+qual grupo cada componente confia, em vez de herdar a
+confiança do vizinho. (iii) **Números não transplantam**:
+os 2,1–4,7× do FlexRP-I são contra Bulletproofs++ sobre
+secp256k1, não contra o caminho Merkle simples deste
+repositório; velocidade medida numa construção não é
+evidência sobre outra, e o §13 continua sem adotar prova
+de intervalo em produção — o que muda é o custo conhecido
+da linha "prova de não-negatividade por folha" no modelo
+de custo, que deixou de ser logarítmico por necessidade.
+
+Também verificado e **não** citado como fato: resumos
+secundários de baixa qualidade sobre "auditorias ZK de
+solvência" circulando em dezembro de 2026 (valores e
+adoções institucionais sem fonte primária legível) foram
+lidos e descartados; e o Estudo n.º 98 da Banca d'Italia
+(9 dez 2026) reapareceu nas buscas, mas já está registrado
+nesta bibliografia (itens 96–98) — não é fato novo.
+
+## Bibliografia — adições, rodada de pesquisa 335 (1 jan 2027)
+
+159. Chen, Ning; Fu, Shihui & Zhou, Zongqian (2026).
+     "FlexRP: Fast Transparent Range Proofs for Arbitrary
+     Ranges", IACR Cryptology ePrint Archive, Paper
+     2026/3424 (eprint.iacr.org/2026/3424) — resumo lido
+     diretamente, 01 jan 2027: setup transparente,
+     intervalos arbitrários numa única prova, FlexRP-I
+     com verificação 2,1–4,7× mais rápida que
+     Bulletproofs++ e FlexRP-II com prova 4,0–5,7× mais
+     rápida, secp256k1, 8–128 bits; motivação explícita
+     inclui provas de solvência. Data de recebimento não
+     exibida na página lida; cabeçalho da página lista
+     só Fu & Zhou, BibTeX lista os três autores.
+160. Fu, Shihui (2026). "Transparent Constant-Size Range
+     Proofs in Hidden-Order Groups", IACR Cryptology
+     ePrint Archive, Paper 2026/3412
+     (eprint.iacr.org/2026/3412) — resumo lido
+     diretamente, 01 jan 2027: primeira prova de
+     intervalo transparente com tamanho e verificação
+     constantes e solidez de conhecimento padrão;
+     intervalo bilateral = 11 elementos de grupo + 28
+     inteiros de λ bits (~2,5 KB sobre curvas
+     hiperelípticas).
