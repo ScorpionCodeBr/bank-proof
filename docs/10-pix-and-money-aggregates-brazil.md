@@ -17206,3 +17206,138 @@ de nov/2026 no endpoint de disponibilidade. Esta
 rodada pode ser proposta para upload nomeando estes
 fatos, a partir de clone limpo sincronizado com
 origin/main e respeitando as exclusões permanentes.
+
+## 10.104 Trigésima segunda volta Drex/tokenização (jan/2027): o BCB entra como observador no Piloto DLT da CVM por determinação do STF (ADI 7791) — fórum permanente CVM–BC até 15/01/2027; testes sobem de sete para oito redes e o primeiro relatório chega dos oito projetos; a página do Piloto Drex segue imóvel, com o relatório da fase 2 "em construção"
+
+**Estado em 02/01/2027 ~00:07 -03.** A volta
+anterior do tema (§10.101, 18/12/2026) fechou o
+item do 3º Encontro do GTT com as duas notícias da
+CVM de 16/12/2026. Uma terceira notícia primária
+da CVM, de 22/12/2026 17:31 — posterior àquela
+leitura — muda o arranjo institucional da
+tokenização regulada no Brasil, e a página oficial
+do Piloto Drex, relida ao vivo nesta rodada, segue
+sem nenhuma alteração de estado.
+
+### Fonte primária nova: CVM, 22/12/2026 17:31
+
+1. **O BC entra no GTT como observador.** CVM
+   (22/12/2026 17:31), lida diretamente nesta
+   rodada: o Grupo de Trabalho de Tokenização
+   "receberá a colaboração do Banco Central do
+   Brasil"; a autoridade monetária indicará
+   técnicos com acesso, como observadores, aos
+   ambientes de experimentação aprovados para o
+   Piloto DLT CVM e aos documentos recebidos e
+   produzidos pelas superintendências envolvidas.
+   O objetivo declarado é o BC ajudar a equipe
+   técnica da CVM na regulação de ativos
+   tokenizados, sobretudo nas matérias de sua
+   competência. Observador não aprova nem rejeita
+   projeto — o papel é de acompanhamento e leitura,
+   não de autorização.
+2. **Fórum permanente por ordem judicial, com
+   prazo.** Na mesma notícia: no âmbito da ADI
+   7791, o ministro Flávio Dino (STF) determinou
+   a instituição, até 15 de janeiro de 2027, de um
+   fórum permanente entre CVM e BC para coordenar
+   a supervisão da tokenização e de criptoativos;
+   as duas instituições estão em tratativas para
+   formalizá-lo no contexto do Acordo de
+   Cooperação Técnica (ACT) já existente. É a
+   primeira vez, neste fio de voltas, que a
+   coordenação CVM–BC sobre tokenização ganha
+   prazo externo e nome de processo — não é
+   anúncio de produto nem de lançamento do Drex.
+3. **Prazo do próprio GTT.** Portaria do
+   presidente da CVM: o GTT funcionará até o fim
+   do prazo de 150 dias contados da publicação da
+   Resolução CVM 249, de 13/10/2026, prorrogável
+   por mais 30 dias pela Presidência, mediante
+   solicitação fundamentada da coordenação.
+4. **Dois valores mudaram contra a §10.101.**
+   Contra o balanço de 16/12/2026 (testes em sete
+   redes; primeiro relatório de seis projetos), a
+   notícia de 22/12/2026 registra testes em
+   andamento em **oito redes DLT** e o primeiro
+   relatório já recebido de **oito projetos**
+   participantes. As oito propostas aceitas são as
+   mesmas já listadas (ABCripto, ABFintech,
+   ABToken multichain, ABToken em Stellar, ANBIMA,
+   B3, BEE4 & Nuclea, CSD), os testes começaram
+   oficialmente em 03/12/2026 e cada participante
+   deverá emitir quatro relatórios.
+
+### O Drex em si: página oficial imóvel na virada do ano
+
+Página oficial do Piloto Drex (BCB), relida ao
+vivo em 02/01/2027 ~00:06–00:07 -03: títulos
+"Fase 2 (Encerrada)" e "Fase 1 (Encerrada)";
+"Relatório do Piloto Drex fase 2 (em construção)"
+— ainda não publicado; nenhuma menção a fase 3, a
+data de lançamento (a palavra "lançamento" não
+aparece) ou a gravames; notícias relacionadas
+continuam sendo as de 2023–2024 e nenhuma data de
+atualização é exibida. Buscas desta rodada por
+anúncio novo do BCB sobre Drex/nova fase em
+dez/2026–jan/2027 não localizaram nenhum: os
+secundários mais recentes (28–31/12/2026) repetem
+o estado já registrado — plataforma de testes
+desligada em nov/2025 segundo a imprensa, sem
+confirmação em publicação do BCB localizada até
+aqui, e retomada tratada como expectativa de
+fontes de mercado para 2027, não como cronograma
+oficial. Ausência registrada como verificação com
+hora, não como prova de que nada foi publicado.
+
+### Implicação para o objeto de prova
+
+- **A evidência pública sobre tokenização está
+  sendo produzida no piloto da CVM, não no Drex.**
+  Com o BC dentro como observador, os quatro
+  relatórios por participante do Piloto DLT passam
+  a ser lidos também pela autoridade monetária —
+  quando publicados, são candidatos a fonte
+  primária de evidência sobre liquidação
+  tokenizada, na mesma disciplina de citação
+  verificável das séries do Pix/SGS.
+- **Nada muda na regra de não depender do Drex.**
+  Sem relatório da fase 2, sem fase nova anunciada
+  e sem data, o Drex continua não sendo fonte de
+  dados nem objeto de prova disponível; o desenho
+  do BankProof segue ancorado em Pix, SGS e
+  demonstrações públicas — o fórum CVM–BC é um
+  fato de governança a acompanhar (prazo
+  15/01/2027), não uma entrega.
+
+### Referências desta seção
+
+- CVM (22/12/2026 17:31), "Grupo de Trabalho de
+  Tokenização da CVM terá colaboração do Banco
+  Central", gov.br/cvm — lida diretamente nesta
+  rodada (02/01/2027).
+- BCB, página oficial do Piloto Drex
+  (`bcb.gov.br/estabilidadefinanceira/piloto-drex`),
+  relida ao vivo em 02/01/2027 ~00:06–00:07 -03.
+- Secundários conferidos contra os primários:
+  Livecoins (22/12/2026); Veritum (dez/2026);
+  Controle Cripto (28/12/2026); HotBrains
+  (30/12/2026); Quasight (31/12/2026).
+- Log da rodada: `docs/research/2027-01-02-round-338.md`.
+
+**Classificação do gate (decisão de 09/12/2026,
+22h08): FATO NOVO: SIM.** Critérios (a) e (b):
+(a) comunicado oficial novo da CVM de 22/12/2026
+(colaboração do BC no GTT; fórum permanente
+CVM–BC por determinação do STF na ADI 7791, com
+prazo de 15/01/2027; prazo de 150+30 dias do GTT);
+(b) valores alterados contra o balanço de
+16/12/2026 — testes de sete para oito redes e
+primeiro relatório de seis para oito projetos.
+Não é fato novo: a página do Piloto Drex imóvel
+(relida ao vivo, sem alteração de estado) e a
+ausência de anúncio novo do BCB sobre o Drex.
+Esta rodada pode ser proposta para upload
+nomeando estes fatos, a partir de clone limpo
+sincronizado com origin/main e respeitando as
+exclusões permanentes.
